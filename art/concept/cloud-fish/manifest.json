@@ -1,0 +1,87 @@
+{
+  "id": "cloud-fish",
+  "name": "Cá mây",
+  "englishName": "Cloudfish",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "cloud-fish-art.png",
+    "source": "cloud-fish-sheet.html",
+    "sheet": "cloud-fish-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Ashborne approved High Elf v04 creature dossier branch; one natural activity scene",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/scavvers.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://www.dndbeyond.com/posts/1303-space-hamsters-and-other-curious-creatures-youll"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi bạn, after the four-row discussion of appearance, ecological presence and natural life scenes. Static concepts only.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "presence": "View from BELOW the rim of a thick cloud bank: FIVE muted fish-shaped shadows with their sail-fin silhouettes become visible within the cloud underside, all banking together along one corridor. Bodies remain partly obscured by cloud, rhythmic grouped shadows are the clue. A few clean negative sky gaps separate the sail silhouettes. No long contrails, wakes, sonar symbols, literal music notes or text; membrane rustling is explained later by a native caption.",
+    "scene": "A small school of FIVE matching cloudfish circles the EDGE of a floating island and feeds on a sparse cluster of tiny airborne insects/organic morsels carried by the current. Nearest fish has a slightly open small mouth toward one insect, same sail fins and fork tail. Layered clouds below and open pale sky above make aerial feeding unambiguous. No water, corals, boats or new portal."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "ONE slender fusiform living aerial FISH with a clear fish head, TWO normal lateral eyes, small terminal mouth, gill cover, elongated narrow body and forked tail. ONE PAIR of large long flexible PECTORAL SAIL FINS grows from the shoulders, with a few broad structural rays; modest small dorsal/ventral median fins, no extra wings or limbs. Muted blue-grey dorsal body, ivory belly, broad amber-edged pale blue sail membranes. The fish curves gently upward diagonally so its ENTIRE body, both sail fins and forked tail fit the main portrait column. Long lateral body not diamond ray, no seahorse snout/coil, shark maw or Scavver single eye. Mature natural animal, not smiling pet. D&D input3 supports fish-body-in-air idea only: DO NOT copy one-eyed predatory scavvers, huge teeth, poisonous gas or starfield.",
+    "style": "Broad matte painted planes and legible silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Distinct silhouette and readable large anatomical planes checked in reduced dossier preview. This is concept design, not runtime validation."
+  },
+  "notes": [
+    "Ecological presence, not generic footprints or aerial movement trails",
+    "Approved Ashborne biology/ecology takes precedence over D&D analogues",
+    "No animation, sprites, rig, turnarounds, new combat statistics or game-code integration"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "53577815b5ac353fdfdea441ab701c280693d70a5006a47f1d8b4a38d55b9ab6"
+  },
+  "reviewGallery": "../flying-creatures.html",
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "6b0078b8ed67e678d2726b55d6c581cee58008aa536b436595498b855bbaa338",
+    "sourceSha256": "4ab0ca9e701fe1a9b1b5531bf3ed367c9b2a35bfa13a01627fbb4097bc63dfad",
+    "visualInspection": "Reviewed full dossier at 700px and four-species overview: complete main silhouette, coherent repeated anatomy/portrait/details, ecological presence and one natural-life scene. Real Veil Vietnamese typography; no overlap/overflow, fonts and images loaded. Phoenix uses separate corrected thin ash-shroud recovery scene."
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "có vể ổn hơn rồi đó, Tiếp theo đến loài nào nè. Mấy bản phác này chốt nhá",
+    "scope": "Current complete static concept dossier. Thunderbird and Phoenix use latest simplified mythic-power revision; includes body, anatomy, presence, life-cycle panels and native text. No runtime or animation approval.",
+    "sha256": {
+      "art": "53577815b5ac353fdfdea441ab701c280693d70a5006a47f1d8b4a38d55b9ab6",
+      "source": "4ab0ca9e701fe1a9b1b5531bf3ed367c9b2a35bfa13a01627fbb4097bc63dfad",
+      "sheet": "6b0078b8ed67e678d2726b55d6c581cee58008aa536b436595498b855bbaa338"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": 24,
+  "slug": "linh-cau-nhan",
+  "title": "Linh cẩu nhân",
+  "english": "Gnoll",
+  "ref": "gnoll",
+  "source": "https://www.dndbeyond.com/monsters/16904-gnoll",
+  "tags": "Đầu linh cẩu · Vai cao · Săn theo bầy",
+  "hab": "Trại đá ven đồng khô.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Phối hợp bầy",
+      "Chia hướng di chuyển<br>và hỗ trợ khi săn đuổi."
+    ],
+    [
+      "Hàm khỏe",
+      "Khối hàm lớn là nét<br>nhận diện của bản phác."
+    ]
+  ],
+  "social": "Cùng sửa dây cung<br>và chuẩn bị đồ đi săn.",
+  "common": "Tai tròn và bờm gáy · ví dụ.",
+  "details": [
+    "Mắt",
+    "Mõm rộng",
+    "Lông đốm"
+  ],
+  "tools": "Cung săn · giáo gọn · túi da.",
+  "emblem": "Ba dấu chân trên đá · đề xuất.",
+  "life": "Sửa dây cung và sắp đồ ở trại.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R24 Gnoll / Linh cẩu nhân. Image3 official Gnoll anatomical guidance ONLY, no imported demonic origin, alignment, gore, terrifying snarl or compulsory ragged armor. Both genuine SPOTTED HYENA HEADS, not wolves or generic dogs: large rounded ears, thick short broad blunt muzzle and heavy bone-crushing cheek/jaw mass, big dark nose, heavier front neck, raised shoulder and high withers, lower hip producing subtly sloped back, bristled short dark nape mane, long powerful forearms, angular lean hindquarters, digitigrade hyena feet and short bushy tails. Muted sandy spotted coat, sparse LARGE dark spot clusters not microtexture. Pair adult near-equal sizes, BOTH lean-strong, female slightly broader chest and neck plausible, never dainty. Male darker ochre coat, broad forehead, thick square snout and one ear more oval, slate olive short mantle and brown trousers with cream cloth sleeves. Female lighter ash-sand coat, rounder larger ears and shorter but broad snout, short dark nape stripe, russet shoulder wrap, dark teal practical tunic and olive trousers. Faces distinct at jaw, eye and ear. Calm attentive expressions, lips closed with no human smiles. Main figures no large held weapons obscuring pose. Habitat low stacked-stone shelter and hide windbreak on dry grassland at cool dusk, no skull piles. Main anatomy digitigrade paw/ankle; small hyena eye, heavy broad muzzle, rounded ear. Bottom hunting bow, short spear and utility satchel; this lean-bodied hunting species can have spear, no heavy giant maul. Simple emblem three paw marks over a low stone arc. Daily same pair sitting near shelter repairing a bowstring and packing gear; male and female retain fur patches, skull and clothes. Do not accidentally regenerate Wolfkin.",
+  "prompt": "Use case: stylized-concept. Produce ONE ORIGINAL Ashborne race dossier unlettered artwork plate, not a collage of multiple pages. Reference image1 is the approved dossier's GEOMETRY/NEGATIVE SPACE template ONLY. Replace ALL Elf people, objects, culture, emblem and scenes. Reference image2 is the approved global PAINTING STYLE. Reference image3 is D&D SUBJECT ANATOMY ONLY; use its species structure, do NOT copy its action pose, violence, texture, armor, background, rules or lore. Clean hand-painted stylized fantasy 2D. Broad shaped light/midtone/shadow masses, organic substantial silhouettes, selective clean edges, matte surfaces and restrained detail, no photorealistic fur, noisy microtexture, plastic, heavy black outlines, mechanical polygon faceting, bloom or glow. Original proposed Ashborne clothing and scenes, not official canon.\n\nSTRICT 1024x1536 portrait canvas, exact template folio geometry with quiet very pale warm ivory paper. Header y0-265 COMPLETELY EMPTY for later real-font text, no decorative borders or writing. Central hero art x275-775,y315-1098: TWO fully clothed distinct ADULT individuals, male LEFT and female RIGHT, equal prominence and similar relative scale; whole body each, ears and tail if any, both hands and both feet fully in frame, grounded short shadows, calm natural slightly three-quarter stance, both silhouettes separated. Each exactly two arms, two legs, two ears, one normal species tail if applicable. Keep heads no higher than y310, no lower than y380; feet at y1085. Different skull/muzzle/brow/eye/ear proportions as individual identity, same biological species, not same face pasted with different color or clothing. No woman with human face and ears only. Ordinary practical modest clothes reveal body silhouette, no massive armor. DO NOT reuse outfits of Elf template.\n\nLeft habitat panel confined x25-258,y390-635. LEAVE x20-260,y650-1130 ENTIRELY BLANK IVORY for ability/social text. Right one primary BIOLOGICAL study x790-1000,y390-630; three smaller face-detail patches x795-930 at y670-755, y798-883,y925-1010; leave x940-1015 blank for detail labels. Right anatomy studies are ONE shared example or distinct individuals, no paired redundant samples. Keep y1098-1210 empty ivory for sex labels and bottom section headings. Bottom row y1220-1460: left tools x25-330, middle simple wordless emblem x350-590, right everyday life x615-1000 featuring THE SAME TWO main adults with same personal faces, fur markings, outfit colors and accessories. Leave y1470-1536 empty for captions. Quiet background around each vignette, no boxes/grid, no additional illustrations. NO LETTERS, TEXT, NUMBERS, PSEUDO-WRITING, WATERMARK, magical glyphs or title anywhere. Avoid invented racial rules or biologic measurements.\n\nR24 Gnoll / Linh cẩu nhân. Image3 official Gnoll anatomical guidance ONLY, no imported demonic origin, alignment, gore, terrifying snarl or compulsory ragged armor. Both genuine SPOTTED HYENA HEADS, not wolves or generic dogs: large rounded ears, thick short broad blunt muzzle and heavy bone-crushing cheek/jaw mass, big dark nose, heavier front neck, raised shoulder and high withers, lower hip producing subtly sloped back, bristled short dark nape mane, long powerful forearms, angular lean hindquarters, digitigrade hyena feet and short bushy tails. Muted sandy spotted coat, sparse LARGE dark spot clusters not microtexture. Pair adult near-equal sizes, BOTH lean-strong, female slightly broader chest and neck plausible, never dainty. Male darker ochre coat, broad forehead, thick square snout and one ear more oval, slate olive short mantle and brown trousers with cream cloth sleeves. Female lighter ash-sand coat, rounder larger ears and shorter but broad snout, short dark nape stripe, russet shoulder wrap, dark teal practical tunic and olive trousers. Faces distinct at jaw, eye and ear. Calm attentive expressions, lips closed with no human smiles. Main figures no large held weapons obscuring pose. Habitat low stacked-stone shelter and hide windbreak on dry grassland at cool dusk, no skull piles. Main anatomy digitigrade paw/ankle; small hyena eye, heavy broad muzzle, rounded ear. Bottom hunting bow, short spear and utility satchel; this lean-bodied hunting species can have spear, no heavy giant maul. Simple emblem three paw marks over a low stone arc. Daily same pair sitting near shelter repairing a bowstring and packing gear; male and female retain fur patches, skull and clothes. Do not accidentally regenerate Wolfkin.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-6cadf88e-8a7a-467b-abff-741a0be3dc1b.png",
+  "art": "linh-cau-nhan-art.png",
+  "typesetting": "linh-cau-nhan.html",
+  "preview": "linh-cau-nhan.png",
+  "sheetSha256": "98c8188fe5f7b7ad61c0bcb70fd2c37ad58c37ec8128f09bf7ea1ac7433d0eb5",
+  "status": "concept_approved",
+  "referenceRoles": [
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved folio geometry only"
+    },
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "references/gnoll.png",
+      "role": "D&D anatomical comparison only",
+      "source": "https://www.dndbeyond.com/monsters/16904-gnoll"
+    }
+  ],
+  "visualReview": {
+    "allFiguresInFrame": true,
+    "individualIdentityAndRepeatedSceneChecked": true,
+    "anatomicalLabelsMatchedToGeneratedPanels": true,
+    "typography": "Ashborne Veil v0.3 real TTF, visually checked after rendering",
+    "scope": "concept only; cultural details and emblem are proposals"
+  },
+  "race": "Linh cẩu nhân",
+  "englishName": "Gnoll",
+  "date": "2026-11-30",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "linh-cau-nhan-art.png",
+    "typesetting": "linh-cau-nhan.html",
+    "sheet": "linh-cau-nhan.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceProvenance": {
+    "id": "gnoll",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30784/505/1000/1000/638062044385041691.png",
+    "page": "https://www.dndbeyond.com/monsters/16904-gnoll",
+    "role": "anatomical reference only; no lore, curse, mechanics or alignment imported"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Six P3 visual concept dossiers; Lionfolk includes the corrected stronger male body in the main and everyday figures.",
+    "sheetSha256": "98c8188fe5f7b7ad61c0bcb70fd2c37ad58c37ec8128f09bf7ea1ac7433d0eb5"
+  },
+  "notes": [
+    "Approved visual concept. Depicted culture and emblems do not automatically establish lore or gameplay rules.",
+    "No sprite, animation or gameplay integration implied."
+  ]
+}

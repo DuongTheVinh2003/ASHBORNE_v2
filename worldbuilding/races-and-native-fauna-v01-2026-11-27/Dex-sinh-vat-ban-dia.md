@@ -4,11 +4,15 @@
 
 Ngày: 27/11/2026. Bốn họ bản địa độc lập với 54 dòng Ấn; mỗi họ có một biến thể ở mỗi vùng trong 58 vùng thống kê. Không phải 232 loài sinh học đã được xác lập.
 
-Niêm thể dùng chung họ với hồ sơ chủng số 60. Tiểu long là sinh vật trưởng thành cỡ nhỏ/vừa, không phải rồng con hay Long nhân. Linh hỏa không mặc định là người chết. Các biến thể địa phương là quần thể ổn định, không có nghĩa một cá thể tự đổi thành mọi dạng ngay khi đổi vùng.
+Niêm thể dùng chung họ với hồ sơ chủng số 60. Tiểu long là sinh vật trưởng thành cỡ nhỏ/vừa, không phải rồng con hay Long nhân. Theo làm rõ ngày 01/12/2026, Linh hỏa sinh ra từ linh hồn, không giới hạn ở linh hồn người. Các biến thể địa phương là quần thể ổn định, không có nghĩa một cá thể tự đổi thành mọi dạng ngay khi đổi vùng.
+
+**Tập tính nền đã chốt ngày 30/11/2026:** Slime và Linh hỏa về cơ bản không chủ động tấn công người chơi khi không bị điều khiển hoặc khi người chơi chưa chủ động tấn công chúng, cùng định hướng tập tính của Mimic mà người dùng xác định. Có thể phản kháng khi bị tấn công; không mặc định mọi cá thể là kẻ săn người, cũng không coi trung lập là vô hại hay không có khả năng tự vệ. Khả năng chiến đấu cụ thể và chỉ số chưa được thiết kế trong task phác tạo hình.
+
+**Làm rõ của người dùng ngày 01/12/2026:** Mimic dùng ngụy trang để dụ con người/chủng hình người; **mở rương là tác động khiến nó phản kích**, không đồng nghĩa nó tự đuổi đánh mọi người đi ngang. Linh hỏa không tự săn: nó ký sinh, đi theo vật chủ mạnh và ăn cảm xúc tiêu cực của **nạn nhân bị vật chủ uy hiếp**, không phải ăn cảm xúc của chính vật chủ. Nguồn gốc và cách kiếm ăn mới thay mô tả Linh hỏa chỉ nạp linh lực môi trường/cộng sinh trước đây. Các bảng biến thể cũ phía dưới là lịch sử ý tưởng; chúng chưa được duyệt lại theo thay đổi này và không ghi đè thiết lập nền mới.
 
 ## Niêm thể hoang — Slime
 
-Lõi gel và màng thân biến dạng; bản địa độc lập với 54 dòng Ấn. Phân giải mùn, vật hữu cơ và khoáng; làm tầng sinh vật nền.
+Lõi gel và màng thân biến dạng; bản địa độc lập với 54 dòng Ấn. Theo định hướng người dùng ngày 01/12/2026, Slime phân hủy được mọi loại vật chất, không chỉ mùn hoặc vật hữu cơ; cảnh phác minh họa bằng gỗ, kim loại và đá đang bị phân hủy khi tiếp xúc gel. Tốc độ và thông số cơ chế chưa chốt trong task tạo hình.
 
 **Mức gặp:** rất thường gặp theo bãi nhỏ. Phân bố và độ phổ biến được thiết kế rộng hơn hậu duệ Ấn Thú trong cùng sinh cảnh.
 
@@ -142,7 +146,7 @@ Sinh vật bò sát trưởng thành bốn chi, không mặc định có cánh; 
 
 ## Ngụy vật — Mimic
 
-Thân mềm có lõi và mặt dính, sao dáng vật thể/vật liệu địa phương; không chỉ giả rương. Ngụy trang phục kích sinh vật nhỏ và ăn xác; không mặc định thù địch mọi cư dân.
+Thân mềm có lõi và mặt dính, sao dáng vật thể/vật liệu địa phương; không chỉ giả rương. Ngụy trang chủ yếu để dụ con người hoặc các chủng hình người tới tương tác. Với dạng rương, hành vi mở nắp là tác động kích hoạt phản kích; không mặc định thù địch hay truy đuổi mọi cư dân đi ngang. Cảnh phác được chọn là một người vừa mở rương, Mimic lộ hàm và chuẩn bị giữ người mở.
 
 **Mức gặp:** thường gặp tại những điểm có vật liệu phù hợp. Phân bố và độ phổ biến được thiết kế rộng hơn hậu duệ Ấn Thú trong cùng sinh cảnh.
 
@@ -209,7 +213,7 @@ Thân mềm có lõi và mặt dính, sao dáng vật thể/vật liệu địa 
 
 ## Linh hỏa — Wisp
 
-Hạch sống nhỏ được bao bằng linh quang, không mang hình người cố định; khác cơ thể nguyên tố thuần của hồ sơ 57. Dạng dưới nước có bọt/màng linh. Tích và trao linh lực môi trường, báo đường và cộng sinh; không mặc định là hồn người chết.
+Sinh ra từ linh hồn, biểu hiện thành hạch được bao bằng linh quang, không mang hình người cố định; khác cơ thể nguyên tố thuần của hồ sơ 57. Ăn cảm xúc tiêu cực, không thể tự săn; sống ký sinh bên vật chủ mạnh để hưởng nguồn sợ hãi, đau khổ và cảm xúc tiêu cực của những nạn nhân bị vật chủ uy hiếp. Không tự thêm lợi ích chữa lành, bảo vệ hay điều khiển vật chủ. Tạo hình chính đã duyệt tiếp tục được giữ; nội dung và cảnh sinh hoạt phải phản ánh thiết lập mới.
 
 **Mức gặp:** thường gặp theo cụm tại nơi có nguồn linh lực. Phân bố và độ phổ biến được thiết kế rộng hơn hậu duệ Ấn Thú trong cùng sinh cảnh.
 

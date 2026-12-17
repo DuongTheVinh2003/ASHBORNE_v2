@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "tool": "built-in ImageGen",
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "discussionRequirement": "Completed: sources, anatomy, presence and life scene presented; user authorized sketch generation.",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "bạn làm bản phác đi",
+    "scope": "Five proposed forms and life scenes from the preceding discussion, including two unsexed adult individuals for Treant and Fungusfolk."
+  },
+  "id": 46,
+  "slug": "nam-nhan",
+  "title": "Nấm nhân",
+  "english": "Fungusfolk / Myconid",
+  "ref": "myconid",
+  "anatomy": "Two distinct fungal bodies with integrated mushroom caps, visible gill/porous structures, spongy stalk torsos and fungal limbs; no humans wearing mushroom hats or female human face/body. Muted ochre/russet/gray-sage, broad clean planes rather than dense fungi texture.",
+  "life": "Hai cá thể trao đổi bằng bào tử.<br>Không phải đám mây bệnh dịch.",
+  "presence": "Sparse active spores and soft-soil fungal-foot contact if needed, not glowing universal tracks or a disease cloud.",
+  "sexPlan": "Propose two adult individuals differentiated by cap/body shape, no claimed male/female anatomy.",
+  "approvedLifePlan": "Two fungal adults exchanging thoughts through restrained rapport spores in a shaded fungal sanctuary. Matches D&D communication and Ashborne symbiosis/leaf-mould setting; no corpse servants or automatic disease.",
+  "tags": "Cơ thể nấm · Mũ liền thân · Bào tử",
+  "hab": "Hốc rừng ẩm và râm mát.<br>Giữ sinh cảnh Ashborne.",
+  "powers": [
+    [
+      "Bào tử liên lạc",
+      "Chia sẻ ý nghĩ.<br>Kết nối đồng loại."
+    ],
+    [
+      "Sống cộng sinh",
+      "Sống cùng hệ nấm.<br>Gắn với nền mùn."
+    ]
+  ],
+  "social": "Trao đổi bằng bào tử<br>trong nơi trú rợp bóng.",
+  "common": "Phiến dưới mũ và cuống.",
+  "details": [
+    "Mắt",
+    "Lỗ bào tử",
+    "Bàn tay"
+  ],
+  "toolHeading": "Dấu hiện diện",
+  "tools": "Nền mùn tì chân · bào tử khi hiện diện.",
+  "emblem": "Mũ nấm và sợi nấm · đề xuất.",
+  "bioFoot": "Hai cá thể trưởng thành.<br>Chưa xác định khác biệt giới.",
+  "pairHeading": "Hai cá thể trưởng thành",
+  "labels": [
+    "Cá thể A",
+    "Cá thể B"
+  ],
+  "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.jaw{font-size:12px}.nose{font-size:12px}.bioFoot{font-size:13px}.common{top:620px;font-size:12px;line-height:1}.powers{width:165px}.powers .label{font-size:19px}.social{top:1080px}.social p{font-size:16px}.social h3{font-size:19px}",
+  "subject": "TWO mature FUNGUSFOLK/MYCONID individuals A left B right, no assigned sex, wholly fungal living bodies, not people wearing mushroom hats. Each TWO fungal arms with THREE short blunt finger lobes per hand and TWO stout stalk legs with THREE broad soft fungal foot lobes. Integrated mushroom CAP continuous with stalk/head/neck and prominent sparse broad GILLS underside; no separate human head/skull, hair, nose, lips, ears, human breasts/waist or genitals, no clothing/belt/boots. Calm adult fungal faces have two small sunken non-glowing eyes in fibrous stalk under cap, tiny irregular mouth seam if needed, NO human face or cute baby button face. Left broad rounded muted russet/brown cap with cream gills, broad stout gray-beige fibrous torso, short thick limbs. Right narrower gently flared ochre/gray-sage cap and more tapering adult pale warm-gray stalk, differently placed small eyes and natural asymmetry. Both roughly equal prominence, grown adult, not adult and sprout. All surface is dense MATTE soft fungus grouped in a few broad shaped planes, sparse pores, no wet skin, dense alien growths, glow, corpse or disease design. Main cap all inside each lane; no full cap lost in overlap. Main biology integrated cap-to-stalk and gill underside study. Small eye, spore pore cluster and three-lobed fungal hand, no humanoid nose. Habitat shaded damp forest hollow with rotting logs and modest fungi patches, Ashborne native setting, not automatically Underdark world lore. Bottom LEFT instead of tools: matching three-lobed soft fungal foot at contact in damp leaf mould plus a few sparse pale airborne spores issuing while creature is present, not permanent glowing footprints, paw pad or toxic green gas. Wordless emblem broad mushroom cap over branching mycelial strands. Daily SAME TWO distinct fungal adults gently facing each other in shaded fungal sanctuary, small sparse neutral pale ochre rapport-spore wisps linking shared space; restrained local motes only, no magic beam, disease cloud, raised corpses, domination or human agricultural tools. Active exchange of thoughts is represented quietly.",
+  "prompt": "Use case: stylized-concept. Create ONE original unlettered Ashborne race dossier art plate. Input image1 approved High Elf plate is GEOMETRY/NEGATIVE SPACE ONLY, not its characters, face, skin, clothing, tools or scene. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE. Input image3 species illustration is ANATOMY/IDENTITY reference only, not its paint style, detailed rendering, action pose, imported alignment/rules/origins. User-approved subject design below prevails.\nSTYLE: clean hand-painted fantasy 2D in broad shaped light/mid/shadow masses, organic living silhouettes, natural weight and volume, selective clean edges, matte surfaces, quiet details, layered cool background atmosphere with restrained warm accents. Same big-form language as master; no photorealism, glossy 3D, airbrushed toy look, anime, dense hair/scales/veins, blanket noise, scratch texture, uniform heavy black outlines, neon glow or particles.\nSTRICT 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 COMPLETELY BLANK for separately typeset real font. Main TWO full adult figures x270–778,y315–1090, LEFT male/A, RIGHT female/B as specified. Each separate silhouette, equal prominence, all actual limbs/crown/tips uncut and readable. Main positions x275–505 and x530–775. Keep ENTIRE x20–258,y650–1130 EMPTY for text, including no shadow, limb, wing or root. Quiet calm three-quarter views, adult distinct personal faces/body shapes, no identical face with gender hair swap. Habitat vignette ONLY x25–258,y390–635. Primary anatomy study x790–1000,y390–630; small studies x795–930,y670–755 / y798–883 / y925–1010, leave x940–1015 empty for text labels. Empty label bands y1098–1210. Bottom y1220–1460 contains left equipment/presence study x25–330; center wordless emblem x350–590; right daily-life scene x615–1000 with SAME TWO identities/materials/anatomy/clothing as main. y1470–1536 blank for captions. No borders, page boxes, letters, words, numbers, runes, glyphs, fake writing or watermark. Nonhuman natural bodies are biological and nonsexual; humanoids modestly clothed. Anatomy/culture examples are concept proposals, no numerical claims.\nSUBJECT:\nTWO mature FUNGUSFOLK/MYCONID individuals A left B right, no assigned sex, wholly fungal living bodies, not people wearing mushroom hats. Each TWO fungal arms with THREE short blunt finger lobes per hand and TWO stout stalk legs with THREE broad soft fungal foot lobes. Integrated mushroom CAP continuous with stalk/head/neck and prominent sparse broad GILLS underside; no separate human head/skull, hair, nose, lips, ears, human breasts/waist or genitals, no clothing/belt/boots. Calm adult fungal faces have two small sunken non-glowing eyes in fibrous stalk under cap, tiny irregular mouth seam if needed, NO human face or cute baby button face. Left broad rounded muted russet/brown cap with cream gills, broad stout gray-beige fibrous torso, short thick limbs. Right narrower gently flared ochre/gray-sage cap and more tapering adult pale warm-gray stalk, differently placed small eyes and natural asymmetry. Both roughly equal prominence, grown adult, not adult and sprout. All surface is dense MATTE soft fungus grouped in a few broad shaped planes, sparse pores, no wet skin, dense alien growths, glow, corpse or disease design. Main cap all inside each lane; no full cap lost in overlap. Main biology integrated cap-to-stalk and gill underside study. Small eye, spore pore cluster and three-lobed fungal hand, no humanoid nose. Habitat shaded damp forest hollow with rotting logs and modest fungi patches, Ashborne native setting, not automatically Underdark world lore. Bottom LEFT instead of tools: matching three-lobed soft fungal foot at contact in damp leaf mould plus a few sparse pale airborne spores issuing while creature is present, not permanent glowing footprints, paw pad or toxic green gas. Wordless emblem broad mushroom cap over branching mycelial strands. Daily SAME TWO distinct fungal adults gently facing each other in shaded fungal sanctuary, small sparse neutral pale ochre rapport-spore wisps linking shared space; restrained local motes only, no magic beam, disease cloud, raised corpses, domination or human agricultural tools. Active exchange of thoughts is represented quietly.",
+  "referenceProvenance": {
+    "id": "myconid",
+    "image": "https://files.d20.io/images/424033875/cxITGxDDIVbbf1CqZ70j6Q/original.png",
+    "source": "https://roll20.net/compendium/dnd5e/Monsters:Myconid%20Adult?expansion=34653&from_listings=true",
+    "role": "Licensed Monster Manual 2024: fungal anatomy, sanctuary and rapport-spore communication.",
+    "local": "myconid.png"
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared directly to global master and approved folio.",
+    "anatomy": "All five art plates visually inspected for individual identities, body structure and repeated scene.",
+    "scope": "Static concept proposal only; no gameplay implementation or project export.",
+    "typography": "Real Ashborne Veil v0.3 fonts; rendered full sheets visually checked.",
+    "layout": "Caption positions adjusted to actual artwork; no type over wing, branch, root or air silhouettes. Bottom headings raised where generated vignettes start early.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-3c563e1a-554e-4f44-9cce-161591e1300b.png",
+  "art": "nam-nhan-art.png",
+  "typesetting": "nam-nhan.html",
+  "preview": "nam-nhan.png",
+  "sheetSha256": "913dea19977094b92ad196bc2f2744b81bb5008e642fa2a202e5f1426255592a",
+  "race": "Fungusfolk — Nấm nhân",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "nam-nhan-art.png",
+    "sheet": "nam-nhan.png",
+    "typesetting": "nam-nhan.html"
+  }
+}

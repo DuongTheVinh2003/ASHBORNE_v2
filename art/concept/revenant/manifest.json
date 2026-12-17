@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "commonProposal": "Two distinct adult individuals on Human base for each dossier. Do not imply all undead originate from Human. Depict prior-life sex only where anatomy permits, no forced dimorphism in bare bones/wrapped bodies. Same established Ashborne folio, broad matte painted forms and restrained decomposition.",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "tool": "built-in ImageGen",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "làm đi",
+    "scope": "Six proposed Human-base undead dossiers, anatomy, presence and life scenes presented in preceding discussion."
+  },
+  "id": 53,
+  "slug": "vong-binh-phuc-han",
+  "title": "Vong binh phục hận",
+  "english": "Revenant",
+  "ref": "revenant",
+  "anatomy": "Substantial dead humanoid body with alert purposeful stance and distinct preserved identity, weathered practical garments and restrained signs of death. Differ from Zombie through controlled movement and focused expression; not a transparent Ghost or automatically full-armored death knight.",
+  "life": "Hai ví dụ truy đuổi mục tiêu riêng.<br>Cảnh dựng từ hướng phục hận.",
+  "presence": "Normal physical boot/foot contacts matching the chosen costumes; no compass-glyph trail, permanent glowing footprints or obligatory blood leaks.",
+  "source": "https://www.dndbeyond.com/monsters/17196-revenant",
+  "approvedLifePlan": "Two representative revenants on separate paths or separated composition advance with fixed intent toward a revenge target at distance. Do not imply they share one enemy, form a compulsory faction or always travel together. Staging based on Vengeful Tracker; no arbitrary map reading required.",
+  "tags": "Thi thể có ý chí · Ký ức · Phục hận",
+  "hab": "Đường cũ giữa phế tích.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Ý chí còn nguyên",
+      "Tư thế có kiểm soát.<br>Giữ nhận diện đời trước."
+    ],
+    [
+      "Truy đuổi phục hận",
+      "Tiến về mục tiêu đã định.<br>Tham khảo Revenant."
+    ]
+  ],
+  "social": "Giữ ý chí truy đuổi.<br>Mỗi mẫu một mục tiêu.",
+  "common": "Bàn tay còn mô và dấu chết.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Da"
+  ],
+  "tools": "Giày tì nền bụi · dấu suy từ hình thể.",
+  "emblem": "Nút thề và kiếm · đề xuất.",
+  "layoutCss": "h1{font-size:62px;top:57px}.powers{width:195px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.bioFoot{font-size:13px}.common{top:655px;font-size:12px;line-height:1}",
+  "pairHeading": "Hai cá thể · nền Nhân tộc",
+  "labels": [
+    "Mẫu A",
+    "Mẫu B"
+  ],
+  "toolHeading": "Dấu hiện diện",
+  "bioFoot": "Ví dụ trên nền Nhân tộc.<br>Không đại diện mọi chủng nền.",
+  "subject": "R53 REVENANT: TWO distinct mature HUMAN-BASE purposeful undead representatives, physical substantial body with mostly retained identity, posture controlled and alert, unlike limp Zombie, skeletal bones, wrapped Mummy or transparent Ghost. A left adult male long rectangular face, wide crooked nose/heavy brow/short stubble and rough swept dark hair; B right adult female broad cheekbones/smaller flattened nose/angular chin/different eyes and short tied dark hair. Dead muted pale gray-olive and gray-beige skin, a few dry old scars and shadowed eye sockets, dull concentrated eyes with only a small natural warm accent if any, not glowing magical rage. Fully modest practical weathered long-sleeve tunics, trousers and simple leather BOOTS; A faded russet short travel mantle over slate tunic and dark trousers, B gray-olive short mantle over flax/dark moss layered tunic and charcoal trousers. One plain belt each, sparse repaired cloth, no full knight plate, skull crown, ornate spikes or swords covering anatomy. Main hands empty/relaxed-but-intent, exactly two arms/two legs, five human digits, boots visible grounded. Different adult facial structures not same model recolored. Calm determined emotion, not both roaring villains. Prior-life memories visible only through personal worn objects, no involuntary random kill scene.\nHabitat two quiet diverging paths by low ruined walls, not a new supernatural plane. Main right study a dead but articulate HUMAN hand/wrist with dry old scar and visible fingers, not bone-only. Small focused eye, individual face/nose and pale dead skin patch. Bottom-left PRESENCE study one SAME plain leather boot sole contacting dust and one matching shallow BOOTPRINT with heel/sole tread, NO bare toes, animal pads, glowing tracking rune or compulsory blood. Center wordless emblem a simple tied oath-knot over straight narrow blade silhouette, not official faction. Daily SAME TWO individuals in ONE landscape on clearly SEPARATE diverging paths divided by low ruined stone wall: A advances left-to-background, B right-to-background, each intent toward their own unseen revenge target. They do not hold hands, speak to each other, use a compass/map or share one prey, no forced team or common enemy. Both same faces/clothing as main, purposeful gait and tangible foot contact, no new target murdered in frame. Visual staging from Vengeful Tracker, not full D&D time limits or soul mechanics.",
+  "prompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED static undead dossier plate, no text.\nImage1 approved High Elf folio: PAGE GEOMETRY/NEGATIVE SPACE ONLY. Do NOT copy elf faces, ears, clothes, equipment or life scene. Image2 approved-scene-v2.png: GLOBAL PAINT STYLE. Image3 D&D monster image: anatomy and distinctive identity ONLY, NOT its gore level, dense rendering, exact outfit, combat pose, rules, moral alignment or origin lore. User-agreed Ashborne directions below prevail.\nSTYLE: clean hand-painted 2D fantasy, broad shaped light/mid/shadow masses, substantial natural organic volume and readable silhouette, matte materials, selective edges, quiet surfaces with restrained sparse details, layered cool background atmosphere and warm muted accents. Death/decay indicated through large planes, restrained dry material shifts and posture. NO photoreal horror, glossy 3D, airbrushed toy look, dense noise/scales/scratches/wrinkles, uniform thick black outlines, excessive glow, neon eyes or particles.\nLAYOUT STRICT 1024x1536 portrait quiet pale ivory/peach paper. y0–265 entirely BLANK for separate real-font typography. Main TWO COMPLETE adult Human-base figures x275–775,y315–1090: individual A left x275–505, individual B right x530–775. Same relative scale/equal prominence, visibly distinct adult skull/face/proportions/identity; no duplicated face with hair swap. Both TWO arms/TWO legs, all hands/feet/tips uncut and readable; ordinary materials grounded, Ghost hovering as specified. Calm 3/4 study pose appropriate to species, no large held props obscuring main anatomy. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, including no limbs, fabric, mist or shadows. Habitat vignette x25–258,y390–635 ONLY. Primary anatomy study x790–1000,y390–630; three smaller details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 blank for label text. y1098–1210 EMPTY for labels and section headings. Bottom illustrations ONLY y1220–1460: left PRESENCE study x25–330; center wordless emblem x350–590; right life/behavior x615–1000 showing SAME TWO individual identities/materials/anatomy/clothes. Keep bottom y1470–1536 blank for captions. No panels, borders, page boxes, names, labels, letters, numbers, runes, pseudo-writing or watermark. Background must remain quiet and clean behind planned typography. Concepts only; no numerical claims.\nSUBJECT:\nR53 REVENANT: TWO distinct mature HUMAN-BASE purposeful undead representatives, physical substantial body with mostly retained identity, posture controlled and alert, unlike limp Zombie, skeletal bones, wrapped Mummy or transparent Ghost. A left adult male long rectangular face, wide crooked nose/heavy brow/short stubble and rough swept dark hair; B right adult female broad cheekbones/smaller flattened nose/angular chin/different eyes and short tied dark hair. Dead muted pale gray-olive and gray-beige skin, a few dry old scars and shadowed eye sockets, dull concentrated eyes with only a small natural warm accent if any, not glowing magical rage. Fully modest practical weathered long-sleeve tunics, trousers and simple leather BOOTS; A faded russet short travel mantle over slate tunic and dark trousers, B gray-olive short mantle over flax/dark moss layered tunic and charcoal trousers. One plain belt each, sparse repaired cloth, no full knight plate, skull crown, ornate spikes or swords covering anatomy. Main hands empty/relaxed-but-intent, exactly two arms/two legs, five human digits, boots visible grounded. Different adult facial structures not same model recolored. Calm determined emotion, not both roaring villains. Prior-life memories visible only through personal worn objects, no involuntary random kill scene.\nHabitat two quiet diverging paths by low ruined walls, not a new supernatural plane. Main right study a dead but articulate HUMAN hand/wrist with dry old scar and visible fingers, not bone-only. Small focused eye, individual face/nose and pale dead skin patch. Bottom-left PRESENCE study one SAME plain leather boot sole contacting dust and one matching shallow BOOTPRINT with heel/sole tread, NO bare toes, animal pads, glowing tracking rune or compulsory blood. Center wordless emblem a simple tied oath-knot over straight narrow blade silhouette, not official faction. Daily SAME TWO individuals in ONE landscape on clearly SEPARATE diverging paths divided by low ruined stone wall: A advances left-to-background, B right-to-background, each intent toward their own unseen revenge target. They do not hold hands, speak to each other, use a compass/map or share one prey, no forced team or common enemy. Both same faces/clothing as main, purposeful gait and tangible foot contact, no new target murdered in frame. Visual staging from Vengeful Tracker, not full D&D time limits or soul mechanics.",
+  "referenceProvenance": {
+    "id": "revenant",
+    "source": "https://www.dndbeyond.com/monsters/17196-revenant",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/16/558/1000/1000/636376343309269811.jpeg",
+    "local": "revenant.png",
+    "role": "D&D identity/anatomy comparison only; Ashborne style and lore take priority."
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Global master and approved folio directly compared.",
+    "identity": "Two distinct adult Human-base identities and repeated scenes inspected.",
+    "anatomy": "Subject-specific tissue/material and limbs checked; Ghost has two fading leg forms and no ground contact.",
+    "presence": "Depicted contact matches bony/fleshy/clawed/wrapped/booted feet. No separate generic footprints for Skeleton/Mummy. Ghost has no footprint.",
+    "scope": "Concept previews only, outside project; not gameplay or animation.",
+    "typography": "Ashborne Veil v0.3 real TTF, final full-page rendering inspected.",
+    "layout": "All six full sheets visually inspected; anatomy captions aligned with actual studies, text clear of figures and footer illustrations. Ghoul uses narrower left text and lowered pair title to fit crouched form.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-83efdd94-fb9e-42ec-b7aa-fe0514888afd.png",
+  "art": "vong-binh-phuc-han-art.png",
+  "typesetting": "vong-binh-phuc-han.html",
+  "preview": "vong-binh-phuc-han.png",
+  "sheetSha256": "f1d1c3a13c0bfb372289589d0b10ca2c8f1bda62dcc69fef30153c145c265932",
+  "race": "Revenant — Vong binh phục hận",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "vong-binh-phuc-han-art.png",
+    "sheet": "vong-binh-phuc-han.png",
+    "typesetting": "vong-binh-phuc-han.html"
+  }
+}

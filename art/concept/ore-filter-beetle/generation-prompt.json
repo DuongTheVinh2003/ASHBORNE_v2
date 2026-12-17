@@ -1,0 +1,145 @@
+{
+  "id": "ore-filter-beetle",
+  "name": "Bọ lọc quặng",
+  "english": "Ore-filter Beetle",
+  "ref": "rust-monster.png",
+  "source": "https://www.dndbeyond.com/monsters/17001-rust-monster",
+  "body": "ONE mature thick-armored BEETLE with EXACTLY SIX short sturdy insect legs attached to thorax, TWO short bent club-ended antennae, wide low armored head and pair of thick opposing grinding mandibles with broad blunt tooth ridges. Broad convex dark slate-charcoal beetle elytra split by ONE clear dorsal center seam. Extended rear abdomen shows TWO large ochre-bronze protective side plates over a modest enlarged natural mineral-sorting sac, not transparent, hanging organ or machine. Short broad wedge shape, stocky high back, no long cricket hindlegs, no tail, no spines or rhinoceros horn. Muted slate armor with restrained earthy copper seams and warm amber abdominal flanks. Main at elevated three-quarter view oriented toward lower-left, all SIX legs separate enough to count. No jewels stuck all over shell, metallic chrome, mining gear or mascot face. D&D Rust Monster input supports armored arthropod/metal-ecology analogy ONLY. Do NOT copy four-leg plan, long feathery antennae, long paddle tail, instant corrosion or iron-only diet.",
+  "habitat": "Cool cave edge with a narrow dull copper/iron mineral seam in friable layered rock, humus and small fungi beneath, a nearby fissure retaining slight volcanic warmth expressed by warm rock color, no lava pool.",
+  "portrait": "Same low slate armored beetle head, TWO short club antennae and opposed thick blunt grinding mandibles, strong biological joints.",
+  "details": [
+    "Pair of broad opposing tooth-ridged mandibles contacting a small friable mineral crumb, no humanoid teeth",
+    "Rear abdomen's two protective ochre side plates over expanded natural sorting sac, exterior intact, no exposed viscera",
+    "One short stout jointed insect foot with two tiny terminal hooks gripping rough rock, not mammal paw"
+  ],
+  "presence": "Close view of a dull mineral vein exposed in friable cave wall: small repeated opposing grinding notches match main mandibles. At its base a SMALL fan of crushed stone waste and a few dull metallic grains separated from rubble, not a heap of minted gold or glowing ore. Subtle moist secretion on fresh crumbly surface, no corrosion melting an entire rock wall.",
+  "surface": "One broad charcoal chitin shell plate with a warm copper-brown seam, adjoining ochre abdominal plate and dark flexible joint. Matte biologic chitin, no metal armor bolted on.",
+  "life": "ONE matching stocky SIX-legged beetle at a friable mineral seam, jaws crushing a small loosened ore fragment while feet brace rock. Small stone crumbs and a few existing metal grains below, fungi and damp humus beside its feeding site. Mineral and organic food sources both visible. No people, tools, furnace, treasure pile or instant destruction of solid bedrock.",
+  "text": {
+    "description": "Giáp dày · Hàm nghiền · Túi bụng lọc khoáng",
+    "habitat": "Rìa mạch quặng, khe đá có mùn.<br>Eldavar · Namarai · Hắc Nham.",
+    "figure": "Lưng giáp vồng, hàm nghiền rộng.<br>Bụng có bộ phận tách hạt khoáng.",
+    "powers": [
+      [
+        "Làm rời vật liệu bở",
+        "Dịch miệng hỗ trợ tách<br>vụn khoáng thích hợp."
+      ],
+      [
+        "Tách hạt kim loại",
+        "Bộ phận lọc ở bụng tách<br>hạt sẵn có trong vụn quặng."
+      ]
+    ],
+    "limit": "Lọc chậm, kén khoáng và có cặn.<br>Cần cả nguồn thức ăn hữu cơ.",
+    "behavior": "Ăn mùn, nấm và hạt khoáng.<br>Sống gần mạch khoáng.",
+    "anatomy": "Hàm nghiền, râu ngắn, giáp đầu.<br>Ba đôi chân chống thân vững.",
+    "features": [
+      [
+        "Hàm nghiền",
+        "Bản khỏe;<br>gờ nghiền thô."
+      ],
+      [
+        "Túi bụng",
+        "Giáp che ngoài;<br>lọc khoáng."
+      ],
+      [
+        "Chân bám",
+        "Khớp ngắn;<br>móc bám đá."
+      ]
+    ],
+    "biology": "Hạt kim loại có sẵn trong quặng.<br>Không sinh kim loại từ hư không.",
+    "presence": "Vết hàm trên quặng bở, cặn đá rơi.<br>Lẫn vài hạt kim loại đã được tách.",
+    "surface": "Giáp kitin tối, mép nâu đồng.<br>Khớp mềm và đốt bụng tách rõ.",
+    "life": "Nghiền vụn quặng ở rìa nền có nấm, mùn.<br>Nguồn khoáng đi cùng nguồn hữu cơ."
+  },
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: ONE mature thick-armored BEETLE with EXACTLY SIX short sturdy insect legs attached to thorax, TWO short bent club-ended antennae, wide low armored head and pair of thick opposing grinding mandibles with broad blunt tooth ridges. Broad convex dark slate-charcoal beetle elytra split by ONE clear dorsal center seam. Extended rear abdomen shows TWO large ochre-bronze protective side plates over a modest enlarged natural mineral-sorting sac, not transparent, hanging organ or machine. Short broad wedge shape, stocky high back, no long cricket hindlegs, no tail, no spines or rhinoceros horn. Muted slate armor with restrained earthy copper seams and warm amber abdominal flanks. Main at elevated three-quarter view oriented toward lower-left, all SIX legs separate enough to count. No jewels stuck all over shell, metallic chrome, mining gear or mascot face. D&D Rust Monster input supports armored arthropod/metal-ecology analogy ONLY. Do NOT copy four-leg plan, long feathery antennae, long paddle tail, instant corrosion or iron-only diet.\nHABITAT TILE: Cool cave edge with a narrow dull copper/iron mineral seam in friable layered rock, humus and small fungi beneath, a nearby fissure retaining slight volcanic warmth expressed by warm rock color, no lava pool.\nUPPER RIGHT BIOLOGY: Same low slate armored beetle head, TWO short club antennae and opposed thick blunt grinding mandibles, strong biological joints.\nTHREE ANATOMY TILES top to bottom: Pair of broad opposing tooth-ridged mandibles contacting a small friable mineral crumb, no humanoid teeth; Rear abdomen's two protective ochre side plates over expanded natural sorting sac, exterior intact, no exposed viscera; One short stout jointed insect foot with two tiny terminal hooks gripping rough rock, not mammal paw\nBOTTOM LEFT PRESENCE: Close view of a dull mineral vein exposed in friable cave wall: small repeated opposing grinding notches match main mandibles. At its base a SMALL fan of crushed stone waste and a few dull metallic grains separated from rubble, not a heap of minted gold or glowing ore. Subtle moist secretion on fresh crumbly surface, no corrosion melting an entire rock wall.\nBOTTOM CENTER SURFACE: One broad charcoal chitin shell plate with a warm copper-brown seam, adjoining ochre abdominal plate and dark flexible joint. Matte biologic chitin, no metal armor bolted on.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE matching stocky SIX-legged beetle at a friable mineral seam, jaws crushing a small loosened ore fragment while feet brace rock. Small stone crumbs and a few existing metal grains below, fungi and damp humus beside its feeding site. Mineral and organic food sources both visible. No people, tools, furnace, treasure pile or instant destruction of solid bedrock.",
+  "refs": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+    "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/rust-monster.png"
+  ],
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-9724160a-4e8f-40c5-96b5-d40b4485d6ca.png",
+  "composition": {
+    "main": [
+      164,
+      575,
+      591,
+      451
+    ],
+    "mainClip": "polygon(18% 0,100% 0,100% 100%,0 100%,0 46%,18% 46%)",
+    "habitat": [
+      22,
+      419,
+      235,
+      365
+    ],
+    "portrait": [
+      729,
+      411,
+      279,
+      232
+    ],
+    "details": [
+      [
+        784,
+        652,
+        186,
+        134
+      ],
+      [
+        784,
+        795,
+        186,
+        143
+      ],
+      [
+        784,
+        949,
+        186,
+        147
+      ]
+    ],
+    "presence": [
+      22,
+      1222,
+      304,
+      286
+    ],
+    "surface": [
+      342,
+      1222,
+      219,
+      286
+    ],
+    "life": [
+      577,
+      1222,
+      428,
+      286
+    ]
+  },
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+  "status": "approved",
+  "referenceRoles": [
+    "Mandatory global Ashborne painted style",
+    "Approved creature dossier layout and finish only",
+    "D&D analogue restricted by Ashborne anatomy and ecology"
+  ],
+  "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/30835/1/1000/1000/638063902184679029.png",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "208de284c4a567df9e469012492b9f38a950402aeff0cbf568effd0c834cb3db",
+      "source": "29fa322166e475b589b1973916e8eddaecbb0b2f4b72f564bd10a5d9ce1dc1a3",
+      "sheet": "84d195be29bc0a4bac676c37ec0dd0d47f47296fffed660cf1b4b2db0d30a458"
+    }
+  },
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/rust-monster.png"
+  ]
+}

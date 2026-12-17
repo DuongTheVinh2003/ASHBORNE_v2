@@ -4,7 +4,7 @@ Ngày tổng hợp: 24 tháng 11 năm 2026
 
 ## 1 Phạm vi và nguyên tắc sử dụng
 
-Bản tổng hợp ghi lại các quyết định cuối cùng của cuộc thảo luận, từ nhận định ban đầu về độ nặng của game đến các điều chỉnh về quân đội, dung hợp, Quá tải, hồi phục, Ấn Thú và cốt truyện. Khi một ý được sửa nhiều lần, áp dụng phiên bản mới nhất. Những cấu hình số đã được chấp thuận là giá trị ban đầu để cân bằng về sau, không phải kết quả đã kiểm chứng bằng gameplay.
+Bản tổng hợp ghi lại các quyết định cuối cùng của cuộc thảo luận, từ nhận định ban đầu về độ nặng của game đến các điều chỉnh về quân đội, dung hợp, Quá tải, hồi phục, Thủy Tổ và cốt truyện. Khi một ý được sửa nhiều lần, áp dụng phiên bản mới nhất. Những cấu hình số đã được chấp thuận là giá trị ban đầu để cân bằng về sau, không phải kết quả đã kiểm chứng bằng gameplay.
 
 Dung hợp được giữ làm cơ chế trung tâm, cho phép người chơi có nhiều cách giải quyết tình huống. Việc tổ chức lại các hệ thống nhằm giảm thao tác lặp và tải phải xử lý cùng lúc, đồng thời giữ giá trị của chuẩn bị, khám phá công thức và xây dựng lực lượng.
 
@@ -23,7 +23,7 @@ Khám phá và giải phóng vùng đất → mở khóa Chủng tộc và nội
 - Trại là nơi xây dựng lực lượng, thử công thức và kiểm tra đạo quân bằng trận mô phỏng.
 - Khi bắt đầu công thành, phần chuẩn bị quân chỉ còn xếp đội hình từ các đạo quân đã có. Không lặp lại chế tạo, nâng bậc hoặc dung hợp quân tại màn công thành.
 - Phase 1 tiếp tục là giao tranh mô phỏng tự động sau khi xếp đội hình.
-- Phase 2 là combat thẻ bài theo lượt, gồm đánh lẻ, cường hóa, Tuyệt kỹ, Nguyên tố, bình hồi HP và Ấn Thú.
+- Phase 2 là combat thẻ bài theo lượt, gồm đánh lẻ, cường hóa, Tuyệt kỹ, Nguyên tố, bình hồi HP và Thủy Tổ.
 - Một cuộc công thành có thể gồm nhiều trận PvE. Cần phân biệt một trận boss trong thành với một lần công thành toàn bộ thành đó.
 
 Các hệ thống mở khóa dần theo tiến trình. Không yêu cầu người chơi tiếp nhận toàn bộ cơ chế ngay từ đầu.
@@ -31,6 +31,8 @@ Các hệ thống mở khóa dần theo tiến trình. Không yêu cầu ngườ
 ## 3 Thu thập và chế tạo đạo quân
 
 ### 3.1 Chủng tộc được mở khóa vĩnh viễn
+
+**Phạm vi mở đầu đã chốt — 01/12/2026:** bắt đầu chỉ với Nhân tộc, ba binh chủng Khiên, Giáo, Cung. Kiếm và Pháp mở sau. Bán cự nhân là chủng giới thiệu thêm đầu tiên, Cự nhân núi sau đó; mốc và điều kiện mở cụ thể thiết kế khi đến giai đoạn tương ứng. Các chủng khác để tiến trình sau.
 
 Chủng tộc mới được mở khóa qua giải phóng vùng đất, thương nhân bí ẩn và các nguồn nội dung khác. Đây là quyền mở khóa vĩnh viễn để sử dụng khi tạo quân; không coi lá Chủng tộc là vật liệu chỉ dùng được một lần rồi mất quyền sử dụng.
 
@@ -45,6 +47,8 @@ Lưu cả đạo quân thực tế, công thức tạo ra nó và chi phí sản
 Cấu trúc đạo quân gồm Chủng tộc, Binh chủng, công thức dung hợp và quân số hiện tại. Đạo quân được giữ trong danh sách lực lượng qua các cuộc công thành, chịu tổn thất theo kết quả chiến đấu. Quy ước cũ chỉ tồn tại đến hết Phase 1 không còn dùng cho mô hình đạo quân đã chế tạo tại trại.
 
 ### 3.3 Bỏ bước nâng bậc bằng ghép lá
+
+**Cập nhật đã chốt ngày 01/12/2026:** ATK là mức sát thương chung của chủng tộc/đơn vị, dùng cho cả ma pháp và vật lý. Phase 1 giữ bốn chỉ số HP, ATK, DEF, SPD; không tách công phép, công vật lý hoặc kháng theo loại sát thương. Tạm thời khóa ghép để nâng bậc chủng tộc. Bước ghép lá Binh chủng để nâng bậc đã bỏ theo quyết định 24/11 và tiếp tục không dùng. Ghép Chủng tộc + Binh chủng để tạo quân và dung hợp là các cơ chế riêng, không bị đồng nhất với ghép nâng bậc.
 
 Bỏ bước ghép nhiều lá Binh chủng cùng loại để nâng bậc trước khi tạo quân. Nền sức mạnh khác nhau của các Chủng tộc và cách phối hợp với Binh chủng thay thế vai trò của lớp nâng bậc này trong hướng hiện tại.
 
@@ -63,7 +67,7 @@ Trận thử không gây tổn thất quân thật, không trả phần thưởn
 | Chỉ số | Vai trò |
 | --- | --- |
 | Sinh lực | Khả năng chịu sát thương và tổn thất của đơn vị quân |
-| Công kích | Khả năng gây sát thương |
+| Công kích (ATK) | Mức sát thương chung, bao gồm ma pháp và vật lý; không tách hai loại công trong Phase 1 |
 | Phòng ngự | Giảm sát thương nhận |
 | Tốc độ hành động | Nhịp tấn công và phân biệt quân nhanh với quân nặng |
 
@@ -164,7 +168,7 @@ Trong cuộc công thành, Quá tải đang hoạt động giữ hiệu lực qu
 
 Nếu công thành A bị Quá tải Lửa, sang B tiếp tục dùng các lá Nguyên tố Lửa thì hiệu quả của chúng giảm. Các hệ khác không bị giảm theo.
 
-Suy yếu và khóa chỉ ảnh hưởng các thẻ Nguyên tố của hệ tương ứng. Không áp dụng sự suy yếu hoặc khóa đó lên thẻ Vũ khí, Ấn Thú hay các thẻ thuộc hệ khác. Điều này không tự giới hạn buff Quá tải trong trận; buff và debuff cụ thể vẫn theo thiết kế riêng của từng hệ.
+Suy yếu và khóa chỉ ảnh hưởng các thẻ Nguyên tố của hệ tương ứng. Không áp dụng sự suy yếu hoặc khóa đó lên thẻ Vũ khí, Thủy Tổ hay các thẻ thuộc hệ khác. Điều này không tự giới hạn buff Quá tải trong trận; buff và debuff cụ thể vẫn theo thiết kế riêng của từng hệ.
 
 ### 7.3 Hai lần liên tiếp tính theo cuộc công thành
 
@@ -222,7 +226,7 @@ Bình là nguồn hồi phục nền của hướng hiện tại. Không cộng 
 
 Hai ý tưởng hồi ít HP tự động sau boss và mua từng vật phẩm hồi phục đã được thay bằng hướng bình có lượt dùng, nạp lại và nâng cấp. Điều này không tự cấm mọi vật phẩm khác, nhưng không có thêm một hệ vật phẩm mới được chốt trong task.
 
-## 9 Ấn Thú và sức chứa Khai Ấn
+## 9 Thủy Tổ và sức chứa Khai Ấn
 
 ### 9.1 Mô hình cuối cùng
 
@@ -272,7 +276,7 @@ Hướng cây kỹ năng hoặc nâng cấp sức chứa được giữ, nhưng 
 
 Không mặc định cả 4 A cùng Joker là nhóm luôn mạnh nhất theo một thang duy nhất. A có vai trò riêng, không nhất thiết có hiệu ứng lớn hơn mọi J, Q, K. Mức tải cuối cùng dựa trên tác dụng thực tế và khả năng phối hợp của Ấn.
 
-## 10 Thu phục Ấn Thú và quan hệ cốt truyện
+## 10 Thu phục Thủy Tổ và quan hệ cốt truyện
 
 ### 10.1 Cách thu thập
 
@@ -290,7 +294,7 @@ Qua việc đánh bại và thu phục, nhân vật chính có được một ng
 
 ### 10.3 Không bắt buộc sưu tầm đủ để hoàn thành game
 
-Người chơi không phải thu thập đủ toàn bộ Ấn Thú mới hoàn thành trò chơi. Bộ Ấn được chọn theo hành trình và cách chơi. Có thể kết thúc hành trình khi mới sở hữu một phần bộ sưu tập; những sinh vật còn lại vẫn giữ giá trị khám phá, thử thách và thu phục.
+Người chơi không phải thu thập đủ toàn bộ Thủy Tổ mới hoàn thành trò chơi. Bộ Ấn được chọn theo hành trình và cách chơi. Có thể kết thúc hành trình khi mới sở hữu một phần bộ sưu tập; những sinh vật còn lại vẫn giữ giá trị khám phá, thử thách và thu phục.
 
 Không tự thêm yêu cầu phải có toàn bộ 54 Ấn, cả 4 A hay đủ Joker để mở kết thúc. Những điều kiện cốt truyện cụ thể chưa từng được xác định không được suy ra từ mục tiêu sưu tầm.
 

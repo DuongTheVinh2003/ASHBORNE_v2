@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-27",
+  "status": "concept_proposal_for_review",
+  "tool": "built-in image_gen",
+  "asset": "Cao tiên tộc — High Elf",
+  "prompt": "Use case: stylized-concept.\nAsset type: Ashborne HIGH ELF racial study dossier, ONE portrait illustration plate with NO TEXT, to be typeset afterwards with the game's actual Ashborne Veil v0.3 TTF files.\nInput images:\n1 approved-scene-v2.png is the BINDING rendering, shape language and detail-level reference.\n2 green crystal dragon field journal, 3 forest humanoid anatomy folio, 4 fire dragon alchemical folio, 5 Lumira creature sheet: COMPOSITION REFERENCES ONLY, for central whole body plus anatomy and habitat vignettes. Do not borrow their subjects, ornate borders, Latin/runes, dense hatching, photoreal textures or sepia illustration style.\nPrimary request: Create a clean beautiful racial design study of an original Ashborne High Elf (Vietnamese name will be Cao tiên tộc, but draw NO letters). This is an exploratory art proposal, no canonical claims. Adult near-human, tall slender athletic proportions, long pointed fleshy ears, long graceful neck and limbs, distinct angular cheek planes, living warm ivory skin, pale ash-silver shoulder-length hair loosely tied behind ears, dark desaturated green eyes. A calm intelligent adult male elf with quietly assured expression, no wings. Simple layered ivory and midnight-teal scholar clothing, narrow antique-brass fasteners, refined restrained geometric seams, fitted sleeves and practical soft dark boots. Delicate metal accents, no crown or extravagant battle armor. Do not turn into a child, tiny fairy, angel, tree spirit, horned demon or human with tiny prosthetic ears.\nStyle: Match image 1 very closely: matte hand-painted 2D fantasy, large intentional color planes, organic silhouettes, selective edges, dark/light surface planes, restrained detail, painterly volume without dense texture. No photorealism, no 3D, no anime, no thick black outline, no decorative rune letters. The dossier paper is softly aged light ivory, CLEAN and flat, no heavy burnt edges, ink stains or texture noise. Dark navy, muted teal, ivory and restrained antique-brass accents within pictures; leave plenty of plain paper outside paintings.\nExact normalized layout of ONE portrait 2:3 plate:\n- Entire TOP 0%-15% is BLANK clean ivory for future main title and subtitle. No illustrations in this band.\n- The middle band is y=18%-72%.\n- Main full-body figure: centered x=28%-71%, y=20%-70%, head to feet entirely visible, calm natural 3/4 standing, arms separated sufficiently for anatomy. One relaxed hand gently extended, the other rests by a CLOSED slim book at the belt. Foot contact and soft painted shadow, no rectangular landscape behind the main figure. Character should read strongly at small scale.\n- Top-left vignette x=5%-24%, y=22%-36%: a modest scholarly courtyard with tall stone arches, restrained mineral inlays, a book table, cold atmospheric depth and selective amber light. This is a proposed cultural setting, not a mapped capital.\n- Lower-left portrait x=5%-24%, y=47%-60%: same adult face seen in profile with ear fully exposed, consistent skin/hair/clothing.\n- Top-right anatomy vignette x=77%-95%, y=22%-35%: close-up of long pointed elf ear and head side planes; skin looks alive, not metallic.\n- Lower-right vignette x=77%-95%, y=47%-60%: same long-fingered adult hand making a restrained precise magical gesture with one simple pale cyan light arc, no alphabet, sigil or complex magic circle.\n- Bottom strip: three separate art vignettes at y=79%-90%, with clear blank vertical gutters: left x=5%-32% walking posture of the SAME adult in side view; middle x=36%-64% close-up of the SAME ivory cloth, muted teal lapel and antique brass fastener; right x=69%-95% a quiet everyday scene of a high elf copying a book at a stone desk, no visible writing.\n- Leave bands y=15%-20%, y=37%-45%, y=61%-65%, y=73%-79%, y=91%-100% as quiet BLANK paper for proper typesetting later. Keep small vignettes within their specified rectangles so text can sit outside, never overlay faces.\n- Thin restrained hand-painted framing only around small habitat and material vignettes if useful, NOT a rigid app UI grid. Subtle print folio feeling, no flourishes occupying label areas.\nAll secondary views must match the central character's face, ear type, skin, hair and garments. The walking pose and everyday scene may be simplified at small size. No weapons, no creatures, no scales, no antlers, no wings. No text, numbers, logos, glyphs, invented script, captions, signatures or watermark anywhere.",
+  "inputImageRoles": [
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "binding painting style"
+    },
+    {
+      "path": "references/01-crystal-dragon.png",
+      "role": "composition only"
+    },
+    {
+      "path": "references/02-forest-spirit.png",
+      "role": "composition and anatomical study only"
+    },
+    {
+      "path": "references/03-fire-dragon.png",
+      "role": "composition only"
+    },
+    {
+      "path": "references/04-lumira-sheet.png",
+      "role": "composition only"
+    }
+  ],
+  "typography": "Actual Ashborne Veil v0.3 TTF files used by the HTML typesetting layer; generated artwork contains no text.",
+  "notes": "Appearance, clothing and courtyard are an art proposal. No new racial abilities, final homeland, lifespan or cultural laws are established. This is one adult representative, not the whole population."
+}

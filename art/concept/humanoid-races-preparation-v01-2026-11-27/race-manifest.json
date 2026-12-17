@@ -1,0 +1,858 @@
+{
+  "date": "2026-11-27",
+  "status": "60_races_63_dossiers_project_stored",
+  "userScope": "All 60 candidate race dossiers have static concepts stored in the project. Eleven previously external previews approved by the user on 2026-12-01. Gameplay roster remains a separate decision.",
+  "source": "Ashborne-Chung-toc-va-Binh-chung.md",
+  "sourceStatus": "60 hồ sơ ứng viên, không phải 60 chủng chính thức đã duyệt",
+  "visualBriefStatus": "p1_layout_and_visual_concepts_approved",
+  "npcBranches": "Các nhánh thích nghi là NPC/cộng đồng thiểu số, không tạo thẻ hoặc chỉ số mới.",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "productionOrder": [
+    [
+      1,
+      5,
+      9,
+      10
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      7,
+      8,
+      6
+    ],
+    [
+      17,
+      11,
+      12,
+      13,
+      14,
+      16
+    ]
+  ],
+  "primary": [
+    {
+      "id": 1,
+      "name": "Human — Nhân tộc",
+      "draftVisual": "Adult human anatomy as the comparison baseline. Plain practical clothes reveal body proportions. Do not copy the Heir's gold armor onto an entire people.",
+      "sheet": "../human/human-sheet.png",
+      "typesetting": "../human/human-sheet.html",
+      "promptMetadata": "../human/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 2,
+      "name": "High Elf — Thượng tiên tộc",
+      "draftVisual": "Propose a slender elongated adult humanoid with elven ears and a refined scholarly visual rhythm. Exact facial anatomy, skin and proportions remain exploratory.",
+      "sheet": "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+      "typesetting": "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.html",
+      "promptMetadata": "../high-elf-v04-2026-11-27/generation-prompt.json",
+      "artStatus": "concept_approved",
+      "roleDirection": "Kiếm sĩ ma pháp và pháp sư; kiếm thanh, đũa phép/pháp khí, cổ thư.",
+      "weaponArtPolicy": "Elf: sword, bow, magic weapon/focus, occasional light spear; not heavy blunt weapons."
+    },
+    {
+      "id": 3,
+      "name": "Wood Elf — Mộc tiên tộc",
+      "draftVisual": "Propose an agile compact elven adult with clearly articulated limbs and restrained forest clothing. Differentiate facial planes and posture from High Elf. Living humanoid skin, not a tree body.",
+      "sheet": "../wood-elf/moc-tien-toc-sheet.png",
+      "typesetting": "../wood-elf/moc-tien-toc-sheet.html",
+      "promptMetadata": "../wood-elf/manifest.json",
+      "artStatus": "concept_approved",
+      "roleDirection": "Cung thủ; cung, tên và kiếm nhẹ. Giáo nhẹ là lựa chọn tùy trường hợp.",
+      "weaponArtPolicy": "Elf: sword, bow, magic weapon/focus, occasional light spear; not heavy blunt weapons."
+    },
+    {
+      "id": 4,
+      "name": "Dark Elf — Hắc tiên tộc",
+      "draftVisual": "Keep recognizably elven humanoid anatomy. Explore restrained low-light eye adaptation and distinctive facial planes. Skin color is exploratory; no evil alignment or mandatory assassin styling.",
+      "sheet": "../dark-elf/hac-tien-toc-sheet.png",
+      "typesetting": "../dark-elf/hac-tien-toc-sheet.html",
+      "promptMetadata": "../dark-elf/manifest.json",
+      "artStatus": "concept_approved",
+      "roleDirection": "Kiếm sĩ ma pháp, pháp sư hoặc xạ thủ; kiếm mảnh, cung gọn và pháp khí.",
+      "weaponArtPolicy": "Elf: sword, bow, magic weapon/focus, occasional light spear; not heavy blunt weapons."
+    },
+    {
+      "id": 5,
+      "name": "Dwarf — Người lùn",
+      "draftVisual": "Explore a short broad adult body, large ribcage and shoulders, compact legs and grounded weight. Simple clothing exposes the silhouette. Do not rely on a beard or smith tools as the only identity.",
+      "sheet": "../dwarf/dwarf-sheet.png",
+      "typesetting": "../dwarf/dwarf-sheet.html",
+      "promptMetadata": "../dwarf/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 6,
+      "name": "Orc",
+      "draftVisual": "Explore a strong adult humanoid with substantial shoulders and jaw. Skin color, degree of musculature and tusks are design proposals, not fixed canon. No animal muzzle or forced savage expression.",
+      "sheet": "../orc/orc-sheet.png",
+      "typesetting": "../orc/orc-sheet.html",
+      "promptMetadata": "../orc/manifest.json",
+      "artStatus": "concept_approved",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    },
+    {
+      "id": 7,
+      "name": "Goblin",
+      "draftVisual": "Explore a small lean adult humanoid, distinctive head and ears, mobile joints and readable hands. Distinguish from Gnome and Halfling without relying on skin color. Avoid a childlike body.",
+      "sheet": "../goblin/goblin-sheet.png",
+      "typesetting": "../goblin/goblin-sheet.html",
+      "promptMetadata": "../goblin/manifest.json",
+      "artStatus": "concept_approved",
+      "magicalAptitude": "Strong innate magical talent, per user direction 2026-11-30; specific illustrated spells remain proposals."
+    },
+    {
+      "id": 8,
+      "name": "Hobgoblin",
+      "draftVisual": "Explore adult humanoid proportions distinct from small Goblin, with controlled upright posture. Show the body through simple clothes, not a full suit of military armor. Avoid making this only a recolored Goblin.",
+      "sheet": "../hobgoblin/hobgoblin-sheet.png",
+      "typesetting": "../hobgoblin/hobgoblin-sheet.html",
+      "promptMetadata": "../hobgoblin/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 9,
+      "name": "Halfling — An cư tộc",
+      "draftVisual": "Explore a small-statured adult humanoid with balanced softer body masses. Clearly adult features and proportions; not a child, broad Dwarf or pointed angular Goblin.",
+      "sheet": "../halfling/halfling-sheet.png",
+      "typesetting": "../halfling/halfling-sheet.html",
+      "promptMetadata": "../halfling/manifest.json",
+      "artStatus": "concept_approved",
+      "nameStatus": "replacement_name_approved_2026-12-01"
+    },
+    {
+      "id": 10,
+      "name": "Gnome",
+      "draftVisual": "Explore a small adult humanoid with a distinctive facial silhouette and body rhythm separate from Halfling and Goblin. Avoid depending on goggles, gadgets or a pointed hat for recognition.",
+      "sheet": "../gnome/gnome-sheet.png",
+      "typesetting": "../gnome/gnome-sheet.html",
+      "promptMetadata": "../gnome/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 11,
+      "name": "Giant — Cự nhân núi",
+      "draftVisual": "Keep the mountain giant's existing slate-skinned face, dark beard with copper rings and massive shoulder identity from the supporting reference. Explore unseen full-body anatomy without claiming a canonical height or stone transformation.",
+      "identityReference": "art/v2/media/minh-hoa-cong-thanh.png",
+      "sheet": "../mountain-giant/mountain-giant-sheet.png",
+      "typesetting": "../mountain-giant/mountain-giant-sheet.html",
+      "promptMetadata": "../mountain-giant/manifest.json",
+      "artStatus": "concept_approved",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    },
+    {
+      "id": 12,
+      "name": "Ogre — Quỷ khổng lồ",
+      "draftVisual": "Explore a heavy adult humanoid with a low center of mass. Distinguish from mountain Giant using head, neck, torso, belly and arm proportions. Exact anatomy is a proposal; no arbitrary monster limbs.",
+      "sheet": "../ogre/ogre-sheet.png",
+      "typesetting": "../ogre/ogre-sheet.html",
+      "promptMetadata": "../ogre/manifest.json",
+      "artStatus": "concept_approved",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    },
+    {
+      "id": 13,
+      "name": "Troll — Hướng tái sinh",
+      "draftVisual": "Explore an adult humanoid silhouette with longer arms and a flexible torso, distinct from heavy Ogre and Giant. Leave habitat-specific moss, ice and regeneration effects for a selected local NPC branch.",
+      "sheet": "../troll/troll-sheet.png",
+      "typesetting": "../troll/troll-sheet.html",
+      "promptMetadata": "../troll/manifest.json",
+      "artStatus": "concept_approved",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    },
+    {
+      "id": 14,
+      "name": "Cyclops — Độc nhãn cự nhân",
+      "draftVisual": "Exactly one central eye in ALL main and repeated figures; physically strong but generally dim-witted. Coarse clothing, simple shelter and everyday activity; no engineering or surveying. Large blunt club, rocks and simple shield.",
+      "sheet": "../cyclops/cyclops-sheet.png",
+      "typesetting": "../cyclops/cyclops-sheet.html",
+      "promptMetadata": "../cyclops/manifest.json",
+      "artStatus": "concept_approved",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    },
+    {
+      "id": 16,
+      "name": "Oni — Quỷ sừng",
+      "draftVisual": "Adult near-human face and body with clearly readable horns and powerful body masses. Explore horn shape; do not add animal muzzle, hooves, tail, obligatory mask or club.",
+      "sheet": "../oni/oni-sheet.png",
+      "typesetting": "../oni/oni-sheet.html",
+      "promptMetadata": "../oni/manifest.json",
+      "artStatus": "concept_approved",
+      "magicalAptitude": "Strong innate magical talent, per user direction 2026-11-30; specific illustrated spells remain proposals.",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    },
+    {
+      "id": 17,
+      "name": "Bán cự nhân",
+      "draftVisual": "Explore an adult humanoid body intermediate in visual mass between Human and Giant, with its own head-to-body and limb structure. Do not merely shrink the Giant or invent ancestry, height or regional adaptation as settled lore.",
+      "sheet": "../half-giant/half-giant-sheet.png",
+      "typesetting": "../half-giant/half-giant-sheet.html",
+      "promptMetadata": "../half-giant/manifest.json",
+      "artStatus": "concept_approved",
+      "weaponArtPolicy": "Prefer large blunt maces/clubs/mauls; swords and shields allowed. Do not default to spears. Oni may visibly use magic focus and sword."
+    }
+  ],
+  "existenceStatesSeparatePass": [],
+  "needsSpecificHumanoidFormBeforeProduction": [],
+  "deferredOutsideCurrentPass": [],
+  "updatedDate": "2026-12-01",
+  "gallery": "index.html",
+  "contactSheet": "contact-sheet.png",
+  "generatedInLatestBatch": 13,
+  "availableDossiers": 63,
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "productionRule": "Ungendered single main specimens for Golem, Living Construct, Gargoyle and each Elemental form. Other dossiers retain their individually established presentation. No blanket male/female requirement.",
+  "latestRevision": {
+    "date": "2026-11-30",
+    "scope": "Halfling replacement name; Cyclops eye count/intellect/life scene; innate magic for Goblin/Oni; large-bodied weapon policy.",
+    "reviewStatus": "p1_visual_concepts_approved"
+  },
+  "elfRevision": {
+    "date": "2026-11-30",
+    "ids": [
+      2,
+      3,
+      4
+    ],
+    "status": "p1_visual_concepts_approved",
+    "researchReferences": [
+      "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/races#Elf",
+      "https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Elf"
+    ]
+  },
+  "supplementalDossiers": [
+    {
+      "id": 41,
+      "name": "Yaksha — Dạ xoa",
+      "draftVisual": "Hình người, canh giữ nơi linh thiêng. Mắt hổ phách là đề xuất tạo hình.",
+      "sheet": "../yaksha/da-xoa-sheet.png",
+      "typesetting": "../yaksha/da-xoa-sheet.html",
+      "promptMetadata": "../yaksha/manifest.json",
+      "artStatus": "concept_preview_accepted"
+    },
+    {
+      "id": 45,
+      "name": "Nymph — Tự nhiên linh",
+      "draftVisual": "Bản thử hình người gắn với mạch suối. Vệt gợn nước là đề xuất tạo hình.",
+      "sheet": "../nymph/tu-nhien-linh-sheet.png",
+      "typesetting": "../nymph/tu-nhien-linh-sheet.html",
+      "promptMetadata": "../nymph/manifest.json",
+      "artStatus": "concept_preview_accepted"
+    },
+    {
+      "id": 50,
+      "name": "Vampire — Huyết tộc",
+      "draftVisual": "Dáng gần người, trang phục quý tộc và nanh nhỏ trong bản thử.",
+      "sheet": "../vampire/huyet-toc-sheet.png",
+      "typesetting": "../vampire/huyet-toc-sheet.html",
+      "promptMetadata": "../vampire/manifest.json",
+      "artStatus": "concept_preview_accepted"
+    }
+  ],
+  "contactSheetScope": "Historical initial 16 near-human dossier contact sheet. Current index links all 60 races / 63 pages stored in the project.",
+  "conceptApprovalP1": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Existing visual concept dossiers from the initial near-human art pass (P1)."
+  },
+  "approvedBeastfolkDossiers": [
+    {
+      "id": 15,
+      "name": "Minotaur — Ngưu đầu nhân",
+      "sheet": "../minotaur/nguu-dau-nhan.png",
+      "typesetting": "../minotaur/nguu-dau-nhan.html",
+      "promptMetadata": "../minotaur/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 18,
+      "name": "Wolfkin — Lang nhân",
+      "sheet": "../wolfkin/lang-nhan.png",
+      "typesetting": "../wolfkin/lang-nhan.html",
+      "promptMetadata": "../wolfkin/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 32,
+      "name": "Centaur — Nhân mã",
+      "sheet": "../centaur/nhan-ma.png",
+      "typesetting": "../centaur/nhan-ma.html",
+      "promptMetadata": "../centaur/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 36,
+      "name": "Lamia — Xà nhân",
+      "sheet": "../lamia/xa-nhan.png",
+      "typesetting": "../lamia/xa-nhan.html",
+      "promptMetadata": "../lamia/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 37,
+      "name": "Harpy — Dực nhân",
+      "sheet": "../harpy/dieu-yeu.png",
+      "typesetting": "../harpy/dieu-yeu.html",
+      "promptMetadata": "../harpy/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 19,
+      "name": "Catfolk — Miêu nhân",
+      "sheet": "../catfolk/mieu-nhan.png",
+      "typesetting": "../catfolk/mieu-nhan.html",
+      "promptMetadata": "../catfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 20,
+      "name": "Lionfolk — Sư nhân",
+      "sheet": "../lionfolk/su-nhan.png",
+      "typesetting": "../lionfolk/su-nhan.html",
+      "promptMetadata": "../lionfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 21,
+      "name": "Bearfolk — Hùng nhân",
+      "sheet": "../bearfolk/hung-nhan.png",
+      "typesetting": "../bearfolk/hung-nhan.html",
+      "promptMetadata": "../bearfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 22,
+      "name": "Boarfolk — Trư nhân",
+      "sheet": "../boarfolk/tru-nhan.png",
+      "typesetting": "../boarfolk/tru-nhan.html",
+      "promptMetadata": "../boarfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 23,
+      "name": "Ratfolk — Thử nhân",
+      "sheet": "../ratfolk/thu-nhan.png",
+      "typesetting": "../ratfolk/thu-nhan.html",
+      "promptMetadata": "../ratfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 24,
+      "name": "Gnoll — Linh cẩu nhân",
+      "sheet": "../gnoll/linh-cau-nhan.png",
+      "typesetting": "../gnoll/linh-cau-nhan.html",
+      "promptMetadata": "../gnoll/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 25,
+      "name": "Lizardfolk — Tích dịch nhân",
+      "sheet": "../lizardfolk/tich-dich-nhan.png",
+      "typesetting": "../lizardfolk/tich-dich-nhan.html",
+      "promptMetadata": "../lizardfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 26,
+      "name": "Kobold — Kobold",
+      "sheet": "../kobold/kobold.png",
+      "typesetting": "../kobold/kobold.html",
+      "promptMetadata": "../kobold/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 27,
+      "name": "Dragonfolk — Long nhân",
+      "sheet": "../dragonfolk/long-nhan.png",
+      "typesetting": "../dragonfolk/long-nhan.html",
+      "promptMetadata": "../dragonfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 28,
+      "name": "Turtlefolk — Quy nhân",
+      "sheet": "../turtlefolk/quy-nhan.png",
+      "typesetting": "../turtlefolk/quy-nhan.html",
+      "promptMetadata": "../turtlefolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 29,
+      "name": "Birdfolk — Điểu nhân",
+      "sheet": "../birdfolk/dieu-nhan.png",
+      "typesetting": "../birdfolk/dieu-nhan.html",
+      "promptMetadata": "../birdfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 30,
+      "name": "Insectfolk — Trùng nhân",
+      "sheet": "../insectfolk/trung-nhan.png",
+      "typesetting": "../insectfolk/trung-nhan.html",
+      "promptMetadata": "../insectfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 31,
+      "name": "Spiderfolk — Chu nhân",
+      "sheet": "../spiderfolk/chu-nhan.png",
+      "typesetting": "../spiderfolk/chu-nhan.html",
+      "promptMetadata": "../spiderfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 33,
+      "name": "Satyr / Faun — Dương nhân",
+      "sheet": "../satyr/duong-nhan.png",
+      "typesetting": "../satyr/duong-nhan.html",
+      "promptMetadata": "../satyr/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 34,
+      "name": "Merfolk — Ngư nhân",
+      "sheet": "../merfolk/ngu-nhan.png",
+      "typesetting": "../merfolk/ngu-nhan.html",
+      "promptMetadata": "../merfolk/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 35,
+      "name": "Naga — Xà linh",
+      "sheet": "../naga/xa-linh.png",
+      "typesetting": "../naga/xa-linh.html",
+      "promptMetadata": "../naga/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 38,
+      "name": "Kitsune — Hồ ly",
+      "sheet": "../kitsune/ho-ly.png",
+      "typesetting": "../kitsune/ho-ly.html",
+      "promptMetadata": "../kitsune/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 39,
+      "name": "Tengu — Thiên cẩu",
+      "sheet": "../tengu/thien-cau.png",
+      "typesetting": "../tengu/thien-cau.html",
+      "promptMetadata": "../tengu/manifest.json",
+      "artStatus": "concept_approved"
+    }
+  ],
+  "conceptApprovalBeastfolk": {
+    "date": "2026-11-30",
+    "by": "user",
+    "ids": [
+      15,
+      18,
+      32,
+      36,
+      37
+    ],
+    "scope": "Five P2 visual concepts, including the corrected Minotaur; no gameplay integration."
+  },
+  "conceptApprovalBeastfolkP3": {
+    "date": "2026-11-30",
+    "by": "user",
+    "ids": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "scope": "Six P3 visual concepts, including the corrected powerful Lionfolk male; no gameplay integration."
+  },
+  "conceptApprovalScalesAndMultiLimb": {
+    "date": "2026-12-01",
+    "by": "user",
+    "ids": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "scope": "Seven visual concepts: Lizardfolk, Kobold, Dragonfolk, Turtlefolk, Birdfolk, Insectfolk and Spiderfolk; no gameplay integration."
+  },
+  "conceptApprovalHybridsAndEastern": {
+    "date": "2026-12-01",
+    "by": "user",
+    "ids": [
+      33,
+      34,
+      35,
+      38,
+      39
+    ],
+    "scope": "Five visual concepts; Naga revised with two reptilian arms, a python head, one crown horn per individual and sex differentiation through horn and skin patterns."
+  },
+  "remainingDossierIds": [],
+  "approvedArtificialAndOuterworldDossiers": [
+    {
+      "id": 54,
+      "name": "Golem — Ma tượng",
+      "title": "Ma tượng",
+      "english": "Golem · Mẫu đá",
+      "sheet": "../golem/ma-tuong.png",
+      "typesetting": "../golem/ma-tuong.html",
+      "promptMetadata": "../golem/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 55,
+      "name": "Living Construct — Nhân tạo có ý thức",
+      "title": "Nhân tạo có ý thức",
+      "english": "Living Construct",
+      "sheet": "../living-construct/nhan-tao-co-y-thuc.png",
+      "typesetting": "../living-construct/nhan-tao-co-y-thuc.html",
+      "promptMetadata": "../living-construct/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 56,
+      "name": "Gargoyle — Thạch quỷ",
+      "title": "Thạch quỷ",
+      "english": "Gargoyle",
+      "sheet": "../gargoyle/thach-quy.png",
+      "typesetting": "../gargoyle/thach-quy.html",
+      "promptMetadata": "../gargoyle/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 57,
+      "name": "Elemental — Nguyên tố thể",
+      "title": "Nguyên tố thể",
+      "english": "Elemental",
+      "sheet": "../elemental/nguyen-to-the.png",
+      "typesetting": "../elemental/nguyen-to-the.html",
+      "promptMetadata": "../elemental/manifest.json",
+      "artStatus": "concept_approved",
+      "elementalForm": "water",
+      "forms": [
+        {
+          "id": 57,
+          "name": "Elemental — Nguyên tố thể",
+          "title": "Nguyên tố đất",
+          "english": "Earth Elemental",
+          "sheet": "../elemental/nguyen-to-dat.png",
+          "typesetting": "../elemental/nguyen-to-dat.html",
+          "promptMetadata": "../elemental/manifest.json",
+          "artStatus": "concept_approved",
+          "elementalForm": "earth"
+        },
+        {
+          "id": 57,
+          "name": "Elemental — Nguyên tố thể",
+          "title": "Nguyên tố nước",
+          "english": "Water Elemental",
+          "sheet": "../elemental/nguyen-to-the.png",
+          "typesetting": "../elemental/nguyen-to-the.html",
+          "promptMetadata": "../elemental/manifest.json",
+          "artStatus": "concept_approved",
+          "elementalForm": "water"
+        },
+        {
+          "id": 57,
+          "name": "Elemental — Nguyên tố thể",
+          "title": "Nguyên tố lửa",
+          "english": "Fire Elemental",
+          "sheet": "../elemental/nguyen-to-lua.png",
+          "typesetting": "../elemental/nguyen-to-lua.html",
+          "promptMetadata": "../elemental/manifest.json",
+          "artStatus": "concept_approved",
+          "elementalForm": "fire"
+        },
+        {
+          "id": 57,
+          "name": "Elemental — Nguyên tố thể",
+          "title": "Nguyên tố khí",
+          "english": "Air Elemental",
+          "sheet": "../elemental/nguyen-to-khi.png",
+          "typesetting": "../elemental/nguyen-to-khi.html",
+          "promptMetadata": "../elemental/manifest.json",
+          "artStatus": "concept_approved",
+          "elementalForm": "air"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Celestial — Thiên giới tộc",
+      "title": "Thiên giới tộc",
+      "english": "Celestial · Mẫu Deva",
+      "sheet": "../celestial/thien-gioi-toc.png",
+      "typesetting": "../celestial/thien-gioi-toc.html",
+      "promptMetadata": "../celestial/manifest.json",
+      "artStatus": "concept_approved"
+    },
+    {
+      "id": 59,
+      "name": "Fiend — Ma giới tộc",
+      "title": "Ma giới tộc",
+      "english": "Fiend · Mẫu Cambion",
+      "sheet": "../fiend/ma-gioi-toc.png",
+      "typesetting": "../fiend/ma-gioi-toc.html",
+      "promptMetadata": "../fiend/manifest.json",
+      "artStatus": "concept_approved"
+    }
+  ],
+  "existingCreatureDossiers": [
+    {
+      "id": 60,
+      "name": "Slime — Niêm thể",
+      "title": "Niêm thể / Slime",
+      "english": "Slime",
+      "sheet": "../slime/slime-sheet.png",
+      "typesetting": "../slime/slime-sheet.html",
+      "promptMetadata": "../slime/manifest.json",
+      "artStatus": "approved_static_concept"
+    }
+  ],
+  "previewDossiers": [],
+  "availableRaceCount": 60,
+  "inventorySummary": {
+    "catalogRaceCount": 60,
+    "racesWithConcepts": 60,
+    "dossierPageCount": 63,
+    "projectStoredRaceCount": 60,
+    "projectStoredDossierPageCount": 63,
+    "externalPreviewRaceCount": 0,
+    "remainingUnmadeRaceIds": [],
+    "countingRule": "Count each parent race ID once. ID57 has four pages. ID60 reuses the existing Slime dossier. Revised versions do not add races."
+  },
+  "pendingVisualApprovalIds": [],
+  "conceptApprovalArtificialAndOuterworld": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+    "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+    "parentRaceIds": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "dossierCount": 9
+  },
+  "approvedPreviewDossiers": [
+    {
+      "id": 40,
+      "name": "Jinn — Tinh linh kiểu Tây Á",
+      "title": "Jinn",
+      "english": "Jinn · Mẫu Djinni",
+      "sheet": "../jinn/jinn.png",
+      "typesetting": "../jinn/jinn.html",
+      "promptMetadata": "../jinn/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 42,
+      "name": "Fairy hoặc Pixie — Tinh linh",
+      "title": "Tinh linh",
+      "english": "Fairy / Pixie",
+      "sheet": "../fairy/tinh-linh.png",
+      "typesetting": "../fairy/tinh-linh.html",
+      "promptMetadata": "../fairy/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 43,
+      "name": "Dryad — Mộc linh",
+      "title": "Mộc linh",
+      "english": "Dryad",
+      "sheet": "../dryad/moc-linh.png",
+      "typesetting": "../dryad/moc-linh.html",
+      "promptMetadata": "../dryad/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 44,
+      "name": "Treant — Thụ nhân",
+      "title": "Thụ nhân",
+      "english": "Treant",
+      "sheet": "../treant/thu-nhan-cay.png",
+      "typesetting": "../treant/thu-nhan-cay.html",
+      "promptMetadata": "../treant/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 46,
+      "name": "Fungusfolk — Nấm nhân",
+      "title": "Nấm nhân",
+      "english": "Fungusfolk / Myconid",
+      "sheet": "../fungusfolk/nam-nhan.png",
+      "typesetting": "../fungusfolk/nam-nhan.html",
+      "promptMetadata": "../fungusfolk/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 47,
+      "name": "Skeleton — Khô lâu",
+      "title": "Khô lâu",
+      "english": "Skeleton",
+      "sheet": "../skeleton/kho-lau.png",
+      "typesetting": "../skeleton/kho-lau.html",
+      "promptMetadata": "../skeleton/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 48,
+      "name": "Zombie — Hoạt thi",
+      "title": "Hoạt thi",
+      "english": "Zombie",
+      "sheet": "../zombie/hoat-thi.png",
+      "typesetting": "../zombie/hoat-thi.html",
+      "promptMetadata": "../zombie/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 49,
+      "name": "Ghoul — Thực thi quỷ",
+      "title": "Thực thi quỷ",
+      "english": "Ghoul",
+      "sheet": "../ghoul/thuc-thi-quy.png",
+      "typesetting": "../ghoul/thuc-thi-quy.html",
+      "promptMetadata": "../ghoul/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 51,
+      "name": "Ghost hoặc Wraith — U linh",
+      "title": "U linh",
+      "english": "Ghost · Mẫu đại diện",
+      "sheet": "../ghost/u-linh.png",
+      "typesetting": "../ghost/u-linh.html",
+      "promptMetadata": "../ghost/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 52,
+      "name": "Mummy — Xác ướp",
+      "title": "Xác ướp",
+      "english": "Mummy",
+      "sheet": "../mummy/xac-uop.png",
+      "typesetting": "../mummy/xac-uop.html",
+      "promptMetadata": "../mummy/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    },
+    {
+      "id": 53,
+      "name": "Revenant — Vong binh phục hận",
+      "title": "Vong binh phục hận",
+      "english": "Revenant",
+      "sheet": "../revenant/vong-binh-phuc-han.png",
+      "typesetting": "../revenant/vong-binh-phuc-han.html",
+      "promptMetadata": "../revenant/manifest.json",
+      "artStatus": "concept_approved",
+      "exportedToProject": true,
+      "conceptApproval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "Duyệt 11 tộc có bản xem trước",
+        "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+      }
+    }
+  ],
+  "conceptApprovalPreviousPreviews": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets.",
+    "parentRaceIds": [
+      40,
+      42,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      51,
+      52,
+      53
+    ],
+    "dossierCount": 11
+  }
+}

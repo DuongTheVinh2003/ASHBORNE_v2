@@ -1,0 +1,79 @@
+{
+  "id": "van-bi",
+  "lineage": "Vạn Bì",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Kính Bì",
+      "form": "Thằn lằn cổ thân dẹt, bốn chân bám rộng, đuôi dài dẹt, nếp da mềm có thể nâng/ép và màu hòa nền.",
+      "specialty": "Ngụy trang bằng màu, độ phản sáng và độ gồ ghề, che đường bao cơ thể."
+    },
+    {
+      "index": 2,
+      "name": "Thô Giáp",
+      "form": "Cua hộp cổ mai thấp rộng, tám chân đi và hai càng lớn khép như chắn trước thân, lớp phủ giáp dày có gờ.",
+      "specialty": "Tạo lớp phủ bảo vệ cứng/dày và bề mặt làm đòn đánh dễ trượt."
+    },
+    {
+      "index": 3,
+      "name": "Niêm Túc",
+      "form": "Bọ que fantasy không cánh, thân dẹt dài, hai râu và sáu chân với đệm tiếp xúc lớn; dùng bản đã chỉnh số chân.",
+      "specialty": "Điều chỉnh độ bám/ma sát để bám chắc, giữ mục tiêu và nhả tiếp xúc nhanh."
+    }
+  ],
+  "power": "Tàng Bì: cả ba loài chủ động thay đổi lớp bề mặt cơ thể về màu/độ phản sáng, độ nhám/cứng và kết cấu lớp phủ, độ bám/ma sát. Giữ cấu trúc thân riêng; khác sở trường và cách biểu hiện, không chia thành ba quyền năng độc lập hoặc tự giới hạn mỗi loài chỉ còn một công dụng.",
+  "files": {
+    "art": "van-bi-kinh-bi-tho-giap-niem-tuc-art.png"
+  },
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "chốt 3 loài này nha",
+    "scope": "Chốt ba tên, tạo hình ở bản chung mới nhất đã sửa Niêm Túc và năng lực Tàng Bì vừa làm rõ. Phác tĩnh; chưa có cảnh đời sống/dấu hiện diện riêng, sprite, rig, animation hoặc kiểm chứng runtime.",
+    "artSha256": "9bd642b8c16eccf4f97c5192f9c38ca131ea1b2d88e71710f51788504d39c41e"
+  },
+  "references": [
+    {
+      "role": "Approved global art style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Natural leaf-tailed gecko body/skin-fold reference for Kinh Bi; not photographic texture",
+      "sourcePage": "https://www.biology.ox.ac.uk/article/island-reptiles-face-extinction-before-they-are-even-studied",
+      "image": "https://www.biology.ox.ac.uk/sites/default/files/biology2/images/media/ricardo_rocha_-_uroplatus_phantasticus_restricted_to_madagascar.jpg"
+    },
+    {
+      "role": "Natural box-crab shell and front-shielding chelae anatomy",
+      "sourcePage": "https://www.waikikiaquarium.org/experience/animal-guide/invertebrates/crustaceans/box-crab/",
+      "image": "https://www.waikikiaquarium.org/wp-content/uploads/2013/12/3-2-1-7-5_boxcrab.jpg"
+    },
+    {
+      "role": "Natural stick-insect six-leg arrangement only; omit specimen pin/ruler",
+      "sourcePage": "https://www.inaturalist.org/taxa/362333-Clitarchus-hookeri",
+      "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/116117283/original.jpg"
+    },
+    {
+      "role": "Natural adhesive-pad function reference; fantasy surface control is Ashborne",
+      "sourcePage": "https://www.cam.ac.uk/research/news/how-the-stick-insect-sticks-and-unsticks-itself"
+    },
+    {
+      "role": "D&D Giant Crab supporting crustacean joint and load-bearing anatomy only",
+      "sourcePage": "https://www.dndbeyond.com/monsters/4775818-giant-crab"
+    },
+    {
+      "role": "D&D Roper environmental camouflage comparison only; not copied body, tendrils or stone identity",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16999-roper"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "initialSourceImage": "exec-d67c7e1b-4c93-4826-8f26-69ebde0732ef.png",
+    "approvedSourceImage": "exec-fda42313-3941-458f-8b80-85aa33064854.png",
+    "initialPrompt": "Use case: stylized-concept.\nCreate ONE wide landscape comparison painting of EXACTLY THREE original fantasy creatures from Ashborne's VAN BI lineage: KINH BI on LEFT, THO GIAP in CENTER, NIEM TUC on RIGHT. Equal visual importance, clear separated complete silhouettes, generous margins, every tail/antenna/foot/claw tip inside frame. ONE individual of each, no extra specimens, no inset diagrams, text, labels, border, UI or watermark.\n\nREFERENCE ROLES:\nImage 1 is the ONLY authoritative PAINTING STYLE: hand-painted dimensional 2D fantasy with broad deliberately shaped light/midtone/shadow planes, solid organic volume, readable silhouette and restrained detail, matte materials. No copied lion/human/armor.\nImage 2 is natural LEAF-TAILED GECKO anatomy/camouflage reference ONLY for the LEFT animal's low four-legged reptilian structure, broad toe grip, skin folds and flattened tail. Do NOT import photographic fine scales, perfect invisibility or busy speckle texture.\nImage 3 is natural BOX CRAB reference ONLY for the CENTER animal's compact wide carapace and two broad flat chelae shielding the front. Preserve that distinctive compact box-crab structure, not generic giant lobster claws.\nImage 4 is a natural STICK INSECT specimen reference ONLY for the RIGHT animal's SIX legs at three thoracic attachment levels, two antennae and elongated nonhumanoid body. Ignore/remove specimen pin, mounting, ruler, scale bar, white photo background and dead pose.\nImage 5 is D&D GIANT CRAB supporting reference ONLY for coherent load-bearing crustacean joints and legs of the CENTER creature. Do not copy upright exaggerated pincer pose, colors, spikes, background or painterly realism. Natural box-crab reference 3 takes priority for claw shape/position.\n\nSHARED POWER / DIFFERENT STRUCTURES:\nThese living animals use TANG BI to alter their own OUTER SURFACE: color, reflection, roughness and coating structure. Left chiefly expresses sophisticated surface camouflage; center grows a robust defensive outer coating; right controls contact-pad adhesion and friction. Their fundamental body structures remain readable and distinct, no whole-body animal shapeshifting, magical glass bodies, rock golems or copied armor outfits. This is an anatomy preview in quiet attentive poses, NOT an effects scene.\n\nLEFT KINH BI:\nOne original ancient soft-skinned LIZARD/GECKO fantasy animal, low flattened supple torso, wide triangular but recognizably reptilian head, short neck, TWO alert green-gold eyes with vertical pupils, exactly FOUR splayed reptilian legs and ONE long flattened tapering tail. Head toward center and partly toward camera, body three-quarter side view, tail curves behind within left third of picture. Correct reptile elbows and broad five-toed gripping feet, no mammal paws, extra limbs or horns.\nSignature: a few large soft skin folds and expandable flattened dermal frills along jawline, flanks and tail margins. Some folds lie pressed flat, others lift subtly to change the apparent surface relief, like controllable living skin papillae. These are pliable living skin, NOT leaf armor, razor fins or glass shards. A muted pale jade/slate/ivory base with FEW broad patches imitating the adjoining mossy gray rock; warm browns where belly/toes meet bark. Select one back/flank region where the color and roughness visibly match the nearby stone while head, legs and outer silhouette remain very clear. Moderate sheen only on a few selected planes suggests adjustable reflectivity, not transparent glass or mirrors. No rainbow glow. Strong long flattened fantasy-reptile shape, intelligent watchful expression, no cute frog or ordinary garden gecko.\nIt crouches against a low mossy stone slope with one foreground foot extended, anatomical structure visible rather than hidden by camouflage.\n\nCENTER THO GIAP:\nOne ancient armored BOX-CRAB fantasy animal, broad squat rounded-rectangular carapace, low thick layered perimeter and TWO short stout eye stalks visible above the front. A coherent living crustacean with EXACTLY EIGHT WALKING LEGS (four per side, some naturally occluded behind shell) PLUS TWO CHELIPED ARMS ending in broad flattened claw shields. No bonus pincers, legs with mammal paws or lobster tail.\nThe two large broad flat chelae fit across its FRONT like a pair of curved overlapping shields, top edges just under the eyes. One held close to center, the other slightly angled open to reveal its real hinged pincer joint and feeding mouthparts behind. Both are real functional CLAWS, not hands carrying separate shields. No tall upright scorpion pincers. Natural broad carapace overhang shelters proximal legs, pointed walking legs still show enough to read body support.\nSignature defensive outer coating: several LARGE thick organic calcified growth plates on the shell and claw shields, dark warm umber/charcoal with pale worn ochre/ivory growth rims. Rounded weighty low ridges and a few smoother sloped contact faces shed blows; do not use dozens of tiny spikes or geometric mechanical panels. Some coarse outer patches and smoother rounded shield edges show surface tuning. Plates are grown crustacean anatomy, not stone slabs glued to flesh, mineral crystals, metal or a walking boulder. Visible supple darker joints clarify life and motion. No glowing cracks.\nSet center animal on a simple patch of damp sand with a few small stones and shallow water nearby, whole body clearly shown at low three-quarter angle. Imposing compact defensive silhouette, eyes visible, no comical face.\n\nRIGHT NIEM TUC:\nOne imposing original wingless STICK-INSECT fantasy animal, horizontal/diagonal elongated flattened body, small coherent insect head with TWO small amber compound eyes, exactly TWO long antennae, narrow elongated thorax, segmented slightly broader leaflike abdomen. No human head, arms, clothing, mantis scythes, beetle wing-cases or butterfly wings.\nEXACTLY SIX long sturdy jointed walking legs, arranged as THREE anatomical pairs attached along the thorax. Natural side-three-quarter climbing stance on an angled low stone/wood slab. Front pair reaches forward/down to grip, middle pair braces laterally, hind pair supports from behind. Separate limbs clearly, some far-side occlusion acceptable, never add an extra support foot. These are all walking/gripping legs, no folded raptorial praying-mantis forelegs.\nSignature: each terminal foot has a clearly enlarged oval soft CONTACT PAD with a pair of tiny claw tips. A nearest front foot is lifted/turned just enough to show its pale flexible underside while other legs maintain a plausible stable grip. Pads are biological soft flattened tarsal structures, NOT mechanical suction cups, octopus suckers, inflated balloons, gloves, wheels or sticky liquid buckets. Keep large contact shapes readable without microscopic hairs.\nRust-brown and deep desaturated olive chitin, a few broad pale lichen-like patches matching branch bark, muted plum at joints, soft ivory/slate contact pads. Abdomen/thorax edges have a FEW broad flexible flanges, strong simple segments, restrained detail. Substantial old fantasy arthropod, not just a thin photographic twig, not insect humanoid. Both antenna tips and abdominal tip inside picture.\nIts gripping pose visibly communicates controllable adhesion while preserving insect anatomy.\n\nCOMMON SCENE / STYLE:\nQuiet cool blue-gray ancient stone clearing with a little moss, sand and a leaning old root; very low-contrast ruins and mist far behind. Ground gently transitions between individual supports without dividing panels or creating scenic clutter. Animals dominate frame. Consistent soft warm upper-left lighting, clear contact shadows, cool receding background and restrained warm shell/pad highlights.\nMatch image 1's broad confident shaped paint, 3-5 major values per material, organic substantial volumes and clean selective edges. Do not merely apply same colors to photorealistic animals. No microtexture, tiny scales, individual insect hairs, pores, noisy grain, uniform thick black outline, glossy 3D, magical circles, particles, excessive bloom, transparency, text or watermark. Exactly three creatures, lizard left / compact box crab center / six-legged wingless stick insect right.",
+    "sixLegCleanupPrompt": "Use case: precise-object-edit.\nIMAGE 1 is the edit target, an Ashborne comparison of Kinh Bi lizard LEFT, Tho Giap box crab CENTER, Niem Tuc stick insect RIGHT. IMAGE 2 is a natural stick insect anatomical reference ONLY.\nMake ONE targeted anatomical cleanup on the RIGHT INSECT ONLY. Preserve the LEFT lizard and CENTER crab, their colors, anatomy, poses, exact positions, all background and lighting, and the whole image's broad-plane 2D painting style as faithfully as possible.\n\nThe right insect currently has ambiguous surplus bent appendages above its thorax/back and its farthest foot crowds the right edge. Reorganize it to show EXACTLY SIX walking legs, THREE PAIRS, all attached to the THORAX, with no walking legs coming from the abdomen. Keep exactly two antennae and no wings. Natural six-legged structure from reference 2, no specimen pin, ruler or mounting details.\nClearly show three NEAR-SIDE legs: front leg with lifted pale oval foot pad, middle leg planted on lower foreground slope, rear leg planted farther back on right slope.\nClearly show three FAR-SIDE legs: front leg reaching down-left to brace on slope, middle leg partly behind thorax with its foot naturally occluded, rear leg braced on upper rear part of slope. Occlusion is allowed, but no detached or extra leg stubs behind the body. Remove the superfluous raised upside-down-V appendage above the back so only anatomically necessary far-side limbs remain. Do not add any seventh or eighth leg, small foot or arm.\nTuck the far rear limb inward a little so the WHOLE foot and pad are inside frame with visible margin; preserve antennae and abdominal tip inside frame.\nKeep body horizontal/diagonal, existing rust/olive chitin and ivory pad colors, same eyes and head, segmented leaflike abdomen and quiet climbing pose. Foot pads should be soft flexible biological terminal tarsal pads with small claw tips, not metallic or ceramic suction devices. Retain size and overall insect silhouette, do not redesign into mantis, spider, humanoid or another species.\nOnly alter limbs/foot-pad clarity on the right insect as needed. No added labels, text, frame, effects, scales, arrows, duplicates or new objects. Match original hand-painted style exactly."
+  },
+  "scope": "Static creature concepts and qualitative power design; no quantitative card effects or game-code integration."
+}

@@ -1,0 +1,96 @@
+{
+  "id": 27,
+  "slug": "long-nhan",
+  "title": "Long nhân",
+  "english": "Dragonfolk",
+  "ref": "dragonborn",
+  "tags": "Đầu rồng · Vai rộng · Vảy lớn",
+  "hab": "Bậc đá trên cao nguyên.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Sức vóc",
+      "Vai và ngực khỏe,<br>thế đứng chắc chắn."
+    ],
+    [
+      "Năng lực siêu nhiên",
+      "Hướng nền của hồ sơ.<br>Biểu hiện còn chờ chốt."
+    ]
+  ],
+  "social": "Cùng kiểm tra kiếm<br>và sửa dây khiên.",
+  "common": "Đầu rồng, gờ sừng · đề xuất.",
+  "details": [
+    "Mắt",
+    "Mõm rồng",
+    "Gờ gáy"
+  ],
+  "tools": "Kiếm bản rộng · khiên.",
+  "emblem": "Gờ rồng và vòm đá · đề xuất.",
+  "life": "Sửa dây khiên ở sân đá.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R27 Dragonfolk / Long nhân, use D&D Dragonborn as the explicitly proposed representative form, NOT importing lore or racial abilities. Two visibly powerful fully draconic-headed adults, deep broad barrel ribcage, very wide strong shoulders supporting large dragon heads, thick neck, arms, core and legs. No tiny torso underneath a massive head: structural bulk must balance skull. Whole strong DRAGON SKULL with broad blunt wedge snout, heavy brow ridges, small horned cheek/jaw plates and backwards bony cranial crest; no mammalian ears, hair, mane or fur. Large matte scale planes, cream throat segmented plates, clawed thick fingers and strong three-toed feet. This chosen Dragonborn-inspired form has NO wings and NO tail, unlike long-tailed Lizardfolk and tiny Kobolds. Male muted antique bronze scales and heavier cranial ridges, square wide snout, dark teal sleeved tunic and dull ochre work mantle; female muted copper/gray-green scales, broad head with higher eye ridge and different modest crest, rounder snout and thick arms, russet sash over olive/cream layered practical tunic/trousers. Both solid athletic, not delicate human-faced female or metal full plate. No breath attack or magical glow; innate ability illustration intentionally not specified. Habitat highland stone steps and quiet settlement. Main anatomical profile dragon head clearly showing crest with no giant dramatic horns; smaller eye, dragon muzzle/nose and large scale planes. Tools substantial sword and simple round shield, NOT spear. Simple wordless emblem dragon ridge under a stone arch. Daily same pair repairing shield leather straps at low stone bench; keep distinct heads/scales/outfits.",
+  "prompt": "Use case: stylized-concept. Make ONE original unlettered illustrated Ashborne race dossier, no multi-page collage. Input image1: approved High Elf folio is LAYOUT/NEGATIVE-SPACE template only. Replace all its subjects, costume, scenes, emblem and equipment with the specified race. Input image2: approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3: D&D illustration is SPECIES ANATOMY reference only, NOT action pose, texture, specific armor, origin, rules or alignment.\nSTYLE: clean hand-painted stylized 2D fantasy with shaped large light/midtone/shadow masses, natural organic substantial volume and silhouettes, selective edges, soft layered atmospheric backgrounds, matte materials and restrained surface details. Match project master, NOT photorealistic scaled/fur texture, 3D gloss, dense scratches, uniform black outlines, neon glow, bloom, or monotonous mechanical polygon faceting. Subject materials and anatomy must be readable at whole-page size. Ordinary practical modest adapted clothing, no ornate full armor.\nLAYOUT STRICT: 1024x1536 portrait, quiet pale ivory/peach paper; y0–265 COMPLETELY BLANK for later real font. Center x275–775,y315–1095 contains two full-body ADULT male left and female right at equal prominence and similar relative scale unless subject-specific override says otherwise. BOTH different identities through head, face/skull, brow, muzzle/beak, eye and proportions, not mere recoloring, no generic female human face on animal species. Species limb count STRICT as specified, do not assume all are two-armed or human-legged. Ears/horns/antennae/tails/wings/feet all contained; grounded feet/contact shadows; main poses calm 3/4, hands relaxed and visible. Left habitat ONLY x25–258,y390–635; keep x20–258,y650–1130 ENTIRELY EMPTY for separately typeset abilities. Right main biology study x790–1000,y390–630; smaller detail patches x795–930 at y670–755,y798–883,y925–1010; keep x940–1015 empty for labels. y1098–1210 blank for labels and bottom section headings. Bottom y1220–1460: equipment x25–330, wordless emblem x350–590, everyday scene x615–1000 showing the SAME TWO characters with identical personal faces, colors, clothing and species anatomy. Keep y1470–1536 blank caption area. No boxes, page frames or ornamental borders. Absolutely NO TEXT, titles, labels, digits, runes, glyphs, pseudo-writing or watermark anywhere. These are concept proposals, no numeric/gameplay claims.\n\nR27 Dragonfolk / Long nhân, use D&D Dragonborn as the explicitly proposed representative form, NOT importing lore or racial abilities. Two visibly powerful fully draconic-headed adults, deep broad barrel ribcage, very wide strong shoulders supporting large dragon heads, thick neck, arms, core and legs. No tiny torso underneath a massive head: structural bulk must balance skull. Whole strong DRAGON SKULL with broad blunt wedge snout, heavy brow ridges, small horned cheek/jaw plates and backwards bony cranial crest; no mammalian ears, hair, mane or fur. Large matte scale planes, cream throat segmented plates, clawed thick fingers and strong three-toed feet. This chosen Dragonborn-inspired form has NO wings and NO tail, unlike long-tailed Lizardfolk and tiny Kobolds. Male muted antique bronze scales and heavier cranial ridges, square wide snout, dark teal sleeved tunic and dull ochre work mantle; female muted copper/gray-green scales, broad head with higher eye ridge and different modest crest, rounder snout and thick arms, russet sash over olive/cream layered practical tunic/trousers. Both solid athletic, not delicate human-faced female or metal full plate. No breath attack or magical glow; innate ability illustration intentionally not specified. Habitat highland stone steps and quiet settlement. Main anatomical profile dragon head clearly showing crest with no giant dramatic horns; smaller eye, dragon muzzle/nose and large scale planes. Tools substantial sword and simple round shield, NOT spear. Simple wordless emblem dragon ridge under a stone arch. Daily same pair repairing shield leather straps at low stone bench; keep distinct heads/scales/outfits.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-5379958a-df74-499a-9c71-6919b94838fb.png",
+  "art": "long-nhan-art.png",
+  "typesetting": "long-nhan.html",
+  "preview": "long-nhan.png",
+  "sheetSha256": "7d35dd89fb3588bf860f574a88102d4a862e37486567c00b6095fa540fd0f21f",
+  "status": "concept_approved",
+  "referenceProvenance": {
+    "id": "dragonborn",
+    "source": "https://www.dndbeyond.com/species/1751435-dragonborn",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/43940/435/340/340/638607448651696917.png",
+    "local": "dragonborn.png",
+    "role": "D&D anatomy only"
+  },
+  "review": {
+    "status": "concept_approved",
+    "paintingAndLayout": "Compared against project style and approved folio.",
+    "typography": "Veil v0.3 real TTF; rendered labels visually checked.",
+    "identity": "Main individuals and repeated everyday scene checked.",
+    "anatomy": "Species silhouette and shown limbs checked.",
+    "scope": "Concept only; cultural elements and broad-category representative forms are proposals."
+  },
+  "race": "Long nhân",
+  "englishName": "Dragonfolk",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "long-nhan-art.png",
+    "typesetting": "long-nhan.html",
+    "sheet": "long-nhan.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved folio geometry only"
+    },
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "references/dragonborn.png",
+      "role": "D&D anatomical comparison only",
+      "source": "https://www.dndbeyond.com/species/1751435-dragonborn"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Visual concepts for dossiers 25-31, including the proposed representative anatomy and adapted layout shown.",
+    "sheetSha256": "7d35dd89fb3588bf860f574a88102d4a862e37486567c00b6095fa540fd0f21f"
+  },
+  "notes": [
+    "Approved visual concept; cultural details and emblems do not automatically establish lore or gameplay rules.",
+    "No sprite, animation or gameplay integration implied."
+  ],
+  "representativeForm": {
+    "reference": "dragonborn",
+    "status": "visual_concept_approved",
+    "scope": "Depicted anatomy only; D&D origin, alignment and full rules are not adopted."
+  }
+}

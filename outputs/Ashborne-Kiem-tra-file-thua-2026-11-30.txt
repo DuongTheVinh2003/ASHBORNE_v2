@@ -1,0 +1,26 @@
+﻿ASHBORNE — FILE ĐÃ GOM ĐỂ NGƯỜI DÙNG TỰ XÓA
+Cập nhật: 2026-11-30T01:21:14+07:00
+
+THƯ MỤC DUY NHẤT
+C:\Users\Admin\Pictures\Saved Pictures\ASHBORNE_FILE_THUA_XOA
+
+Đã gom 16.446 file, tổng 1.665.759.130 byte, khoảng 1,55 GiB.
+Đây là di chuyển các file hiện có, không sao chép, không tạo thêm bản sao lưu và không xóa vĩnh viễn.
+Người dùng có thể xóa toàn bộ thư mục ASHBORNE_FILE_THUA_XOA.
+
+THÀNH PHẦN
+- Trong-du-an/: 92 file từ .backups và hai thư mục art/aces/v03/backup, art/aces/v04/backup.
+- Card_Game_Backups/: 15.190 file trong kho sao lưu ngoài dự án, gồm cả cache đã dọn trước đó và bản ZIP của chúng.
+- Tam-kiem-tra/: 1.164 file của bản build kiểm tra tạm và các file trung gian được tạo trong chat này.
+
+DỰ ÁN SAU KHI GOM
+- Còn 1.667 file ngoài Git; ở bước này giảm thêm 92 file sao lưu so với 1.759 file trước đó.
+- Code, Three.js, tài nguyên art/UI hiện hành, font, giấy phép, tài liệu và 8 gói ZIP bàn giao được giữ nguyên.
+- 1.665 file còn giữ ngoài hai báo cáo đã được kiểm chứng SHA-256 không đổi; hai báo cáo này được cập nhật tại chỗ.
+- npm test sau khi gom: 34/34 kiểm tra đạt, 0 lỗi.
+- Kho Card_Game_Backups cũ và .backups trong dự án không còn ở vị trí cũ; đều đã nằm trong thư mục gom duy nhất nêu trên.
+
+QUY TẮC SAO LƯU
+Mọi bản sao lưu do Codex chủ động tạo phải hỏi và được người dùng đồng ý trước. Lần gom này không tạo bản sao lưu mới.
+
+Báo cáo JSON cùng tên lưu kiểm kê các file còn lại và kết quả xác minh. Không tạo báo cáo v2/v3.

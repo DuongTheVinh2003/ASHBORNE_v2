@@ -4,7 +4,9 @@ Mốc lưu ngày 26 tháng 11 năm 2026, áp dụng cho [wireframe v05](index.ht
 
 ## Cách dựng thế giới và trại
 
-Game dùng sprite 2D, với nhiều góc vẽ, lớp cảnh và che khuất để tạo cảm giác 2.5D. Nhân vật, công trình và vật thể được thiết kế theo cách này.
+Game dùng sprite 2D được vẽ ở nhiều góc. Khi chủ thể chuyển động hoặc góc nhìn thay đổi, hiển thị góc sprite tương ứng để tạo cảm giác như 3D. Nhân vật, công trình và vật thể được thiết kế theo cách này. Lớp cảnh và che khuất bổ trợ chiều sâu.
+
+**Làm rõ theo xác nhận của người dùng ngày 29/11/2026:** “2,5D” ở đây bao gồm cách dùng sprite 2D nhiều góc để tạo cảm giác khối 3D khi chuyển động hoặc chuyển góc nhìn. Áp dụng khi dựng lại wireframe và tiếp tục phát triển hình ảnh của game. Số góc vẽ cụ thể chưa được chốt.
 
 Thế giới là khu vực để điều khiển nhân vật đi khám phá. Người chơi tới gần NPC, trại, thành hoặc lối nối rồi tương tác. Bản đồ vùng phục vụ xem vị trí và theo dõi mục tiêu.
 

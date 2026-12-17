@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hắc tiên tộc — Hồ sơ theo wireframe đã duyệt</title>
+  <style>
+    @font-face{font-family:Veil;src:url('../../fonts/ashborne-veil-v03/AshborneVeil-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:block}
+    @font-face{font-family:Veil;src:url('../../fonts/ashborne-veil-v03/AshborneVeil-Medium.ttf') format('truetype');font-style:normal;font-weight:500;font-display:block}
+    @font-face{font-family:Veil;src:url('../../fonts/ashborne-veil-v03/AshborneVeil-Italic.ttf') format('truetype');font-style:italic;font-weight:400;font-display:block}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:#f3e8d4}
+    body{width:1024px;height:1536px;font-family:Veil,serif;font-weight:400;color:#253b3e}
+    .folio{position:relative;width:1024px;height:1536px;overflow:hidden}
+    .plate{position:absolute;inset:0;width:1024px;height:1536px;display:block}
+    .text{position:absolute;margin:0;z-index:1}
+    .overline{top:25px;left:0;width:100%;text-align:center;font-size:15px;letter-spacing:2.5px;font-weight:500}
+    h1{top:51px;left:0;width:100%;text-align:center;font-size:73px;line-height:1.1;font-style:italic;font-weight:400}
+    .english{top:135px;left:0;width:100%;text-align:center;font-size:25px;line-height:1.2;font-style:italic}
+    .description{top:176px;left:0;width:100%;text-align:center;font-size:20px;line-height:1.3;color:#5a574a}
+    .metadata{top:218px;left:0;width:100%;text-align:center;font-size:17px;line-height:1.3;color:#6c6857}
+    .label{font-size:23px;line-height:1.2;font-style:italic;font-weight:400}
+    .index{font-size:13px;letter-spacing:1px;font-style:normal;font-weight:500;margin-right:7px;vertical-align:middle;color:#776746}
+    .caption{font-size:18px;line-height:1.3;color:#55594e}
+    .habitat-label{left:28px;top:349px;width:238px}
+    .habitat-caption{left:29px;top:675px;width:230px;font-size:17px}
+    .duo-label{left:277px;top:278px;width:486px;text-align:center;font-size:22px}
+    .sex-label{top:1117px;width:230px;text-align:center;font-size:26px;font-style:italic}
+    .male-label{left:280px}
+    .female-label{left:538px}
+    .biology-label{left:784px;top:349px;width:225px}
+    .ear-caption{left:786px;top:614px;width:218px;font-size:15px;line-height:1.25}
+    .feature-heading{left:786px;top:1040px;width:218px;font-size:17px;line-height:1.2;font-style:italic;font-weight:400}
+    .feature-label{left:944px;width:65px;font-size:18px;line-height:1.2;font-style:italic}
+    .feature-detail{left:944px;width:65px;font-size:14px;line-height:1.3;color:#55594e}
+    .eye-label{top:690px}.eye-detail{top:720px}
+    .nose-label{top:818px}.nose-detail{top:848px}
+    .forehead-label{top:943px}.forehead-detail{top:973px}
+    .biology-caption{left:786px;top:1065px;width:218px;font-size:16px;line-height:1.3;color:#55594e}
+    .powers{left:29px;top:742px;width:230px}
+    .powers h2{margin:0 0 12px}
+    .power{margin-bottom:11px}
+    .power h3{font-size:19px;line-height:1.2;font-style:italic;font-weight:400;margin:0 0 5px}
+    .power p{font-size:16px;line-height:1.3;color:#55594e;margin:0}
+    .power-note{font-size:15px;line-height:1.3;color:#6c6857;margin:0;padding-top:8px;border-top:1px solid #c8bca4}
+    .social{left:29px;top:1081px;width:232px}
+    .social h3{font-size:20px;line-height:1.2;font-style:italic;font-weight:400;margin:0 0 7px}
+    .social p{font-size:17px;line-height:1.3;color:#55594e;margin:0}
+    .equipment-label{left:31px;top:1170px;width:280px}
+    .emblem-label{left:355px;top:1170px;width:288px}
+    .life-label{left:675px;top:1170px;width:310px}
+    .equipment-caption{left:32px;top:1490px;width:290px;font-size:16px}
+    .emblem-caption{left:355px;top:1490px;width:288px;font-size:16px}
+    .life-caption{left:675px;top:1490px;width:310px;font-size:16px}
+    @media print{@page{size:1024px 1536px;margin:0}html,body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+  .equipment-caption,.emblem-caption,.life-caption{top:1495px;font-size:15px;line-height:1.2}</style>
+</head>
+<body>
+  <main class="folio" aria-label="Hồ sơ phác thảo Hắc tiên tộc theo wireframe đã duyệt, gồm nam và nữ, năng lực, đặc điểm sinh học, công cụ, biểu trưng và đời sống">
+    <img class="plate" src="hac-tien-toc-art.png" alt="Hai cá thể Hắc tiên tộc nam và nữ khác khuôn mặt; một mẫu tai chung và các nét mặt ví dụ; bên dưới là kiếm mảnh, cung và pháp khí, biểu trưng vòm đá và cảnh khảo sát hang">
+    <p class="text overline">ASHBORNE · HỒ SƠ CHỦNG TỘC · PHÁC THẢO</p>
+    <h1 class="text">Hắc tiên tộc</h1>
+    <p class="text english">Dark Elf · Một nhánh của Tiên tộc</p>
+    <p class="text description">Rừng tối · Hang đá · Kiếm và Pháp</p>
+    <p class="text metadata">Nam &amp; nữ · Tạo hình và chi tiết văn hóa đề xuất</p>
+    <h2 class="text label habitat-label"><span class="index">01</span>Sinh cảnh</h2>
+    <p class="text caption habitat-caption">Rừng tối và những hang đá.<br>Khu cư trú minh họa đề xuất.</p>
+    <h2 class="text label duo-label"><span class="index">02</span>Hình thể nam &amp; nữ</h2>
+    <p class="text sex-label male-label">Nam</p>
+    <p class="text sex-label female-label">Nữ</p>
+    <section class="text powers" aria-label="Năng lực và sở trường">
+      <h2 class="label"><span class="index">03</span>Năng lực &amp; sở trường</h2>
+      <div class="power"><h3>Kiếm thuật &amp; ma pháp</h3><p>Kết hợp kiếm nhẹ với<br>khả năng thi triển phép.</p></div>
+      <div class="power"><h3>Giác quan · nhánh NPC</h3><p>Mắt hợp thiếu sáng;<br>nghe dư chấn theo vùng.</p></div>
+      <div class="power"><h3>Thạch Ảnh · nhánh NPC</h3><p>Tạo bóng cảm giác ngắn,<br>che giấu chuyển động.</p></div>
+      <p class="power-note">Thích nghi tùy nhánh;<br>ánh, âm rối dễ lộ dấu.</p>
+    </section>
+    <section class="text social" aria-label="Tính cách thể hiện qua cách cư xử và lời nói"><h3>Ứng xử · đề xuất</h3><p>Giữ lễ và khoảng cách;<br>kiêu ngạo qua lời nói.</p></section>
+    <h2 class="text label biology-label"><span class="index">04</span>Đặc điểm sinh học</h2>
+    <p class="text ear-caption">Chung kiểu tai; khác diện mạo.</p>
+    <h3 class="text feature-heading">Khuôn mặt · ví dụ cá thể</h3>
+    <p class="text feature-label eye-label">Mắt</p><p class="text feature-detail eye-detail">Sắc<br>hổ phách.</p>
+    <p class="text feature-label nose-label">Mũi</p><p class="text feature-detail nose-detail">Dáng<br>ngắn.</p>
+    <p class="text feature-label forehead-label">Trán</p><p class="text feature-detail forehead-detail">Chân tóc<br>lệch.</p>
+    <p class="text biology-caption">Mắt, mũi, trán là ví dụ cá thể;<br>các nét mặt có biến thiên.</p>
+    <h2 class="text label equipment-label"><span class="index">05</span>Công cụ / vũ khí</h2>
+    <h2 class="text label emblem-label"><span class="index">06</span>Gia huy &amp; biểu trưng</h2>
+    <h2 class="text label life-label"><span class="index">07</span>Đời sống &amp; tập tục</h2>
+    <p class="text caption equipment-caption">Kiếm mảnh · cung · pháp khí.<br>Vật dụng mang theo — đề xuất.</p>
+    <p class="text caption emblem-caption">Vòm đá, rễ và khoáng — đề xuất.<br>Chưa gán với gia tộc cụ thể.</p>
+    <p class="text caption life-caption">Khảo sát lối đi trong hang đá.<br>Cảnh sinh hoạt đề xuất.</p>
+  </main>
+<pre hidden id="elf-layout-qa"></pre><script>document.fonts.ready.then(()=>{const ns=[...document.querySelectorAll('.text')].map(e=>({t:e.innerText.slice(0,40),r:e.getBoundingClientRect()}));const overlaps=[];for(let a=0;a<ns.length;a++)for(let b=a+1;b<ns.length;b++){let x=ns[a],y=ns[b];if(Math.min(x.r.right,y.r.right)-Math.max(x.r.left,y.r.left)>1&&Math.min(x.r.bottom,y.r.bottom)-Math.max(x.r.top,y.r.top)>1)overlaps.push([x.t,y.t]);}document.getElementById('elf-layout-qa').textContent=JSON.stringify({overlaps,overflow:ns.filter(x=>x.r.right>1024||x.r.bottom>1536).map(x=>x.t),fonts:['400 17px Veil','italic 400 23px Veil','500 15px Veil'].map(f=>document.fonts.check(f))});});</script></body>
+</html>

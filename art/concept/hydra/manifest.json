@@ -1,0 +1,86 @@
+{
+  "id": "hydra",
+  "name": "Rồng nhiều đầu",
+  "englishName": "Hydra",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "hydra-art.png",
+    "source": "hydra-sheet.html",
+    "sheet": "hydra-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same FIVE-headed FOUR-legged wingless Hydra lurks partly submerged in a reed marsh: FIVE heads visible, each looking a different direction over the water, shared low body partially visible. No prey corpses, no humans, no regeneration wounds. Natural coordinated vigilance and ambush."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature massive HYDRA: ONE single heavy broad reptilian quadruped torso, EXACTLY FIVE separate long necks, each ending in ONE distinct hornless or low-crested reptilian head; EXACTLY FIVE heads total in main creature. EXACTLY FOUR walking legs, NO wings, NO humanoid torso. Deep muted marsh olive/slate-green large scale masses with warm pale swamp-stone belly. Spread five necks in an open fan with clear negative gaps; neck bases converge naturally onto shared shoulders, not five complete animals. Powerful broad FOUR-digit scaled reptile feet with hooked claws, no round bear pawpads. Full single heavy tapering tail visible.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Một thân bốn chân, năm đầu tách rõ ở cá thể minh họa; dấu ngón sâu và vệt bụng/đuôi; phục trong đầm canh nhiều hướng. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "41c2902680e518b0f129abec6d6b72e7879db837b80ac7b4e5f0a339f58f6c2c"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "523b36182358911f0e65df3f5c77ae0d0958715c6101c439e4e7223503ad3759",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "523b36182358911f0e65df3f5c77ae0d0958715c6101c439e4e7223503ad3759",
+    "artSha256": "41c2902680e518b0f129abec6d6b72e7879db837b80ac7b4e5f0a339f58f6c2c",
+    "sourceSha256": "6d809b031fa616fa4cefeef2a3790fc11cf3eca27dd8fd40a0930975ab3fe72b"
+  }
+}

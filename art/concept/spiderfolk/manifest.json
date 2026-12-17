@@ -1,0 +1,97 @@
+{
+  "id": 31,
+  "slug": "chu-nhan",
+  "title": "Chu nhân",
+  "english": "Spiderfolk",
+  "ref": "drider",
+  "tags": "Thân người–nhện · Tám chân · Tơ",
+  "hab": "Gờ hang và giàn dệt.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Tơ tự nhiên",
+      "Tơ gắn với cấu trúc nhện.<br>Công dụng còn đề xuất."
+    ],
+    [
+      "Bám nền",
+      "Tám chân chia điểm tì<br>trên địa hình gồ ghề."
+    ]
+  ],
+  "social": "Cùng cuốn sợi và<br>sửa một tấm lưới.",
+  "common": "Khớp chân nhện · đề xuất.",
+  "details": [
+    "Mắt",
+    "Gương mặt",
+    "Bề mặt"
+  ],
+  "tools": "Cung gọn · thoi dệt · cuộn tơ.",
+  "emblem": "Tám nhánh và nút tơ · đề xuất.",
+  "life": "Cuốn sợi và sửa lưới dệt.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R31 Spiderfolk / Chu nhân. Use D&D Drider image3 ONLY for centaur-like spider body architecture: upright humanoid upper torso from waist upward connects DIRECTLY to front-upper spider cephalothorax, followed by distinct large rounded SPIDER ABDOMEN, with exactly EIGHT articulated SPIDER WALKING LEGS attaching to cephalothorax, four per side, no human legs or feet. Exactly TWO humanoid arms/hands on upper torso. Not a human riding a spider, not a four-legged centaur, not a scorpion; no tail stinger, no extra arms. No imported drow origin, curse, alignment, goddess, blood, horror or nudity. Calm original adult Ashborne identities fully modestly clothed on humanoid torso.\nIMPORTANT OVERRIDE OF SIDE-BY-SIDE TEMPLATE: spider bodies need width. Central x275–775 place MALE fully shown in upper tier y320–680 and FEMALE fully shown in lower tier y735–1090. Both equally prominent, same relative scale and fully readable eight legs, all eight endpoints in each tier. Label gaps later at y690 and y1108, keep y270–310 blank. Narrow 3/4 view, large simple spider leg arcs separated enough to count FOUR on each side, no clipped/hidden or tangled limbs. Upper tier spider body widest x280–770, lower likewise. Preserve all other page zones exactly: left habitat only y390–635, left abilities x20–258,y650–1130 blank; right anatomy column; bottom objects, emblem, daily scene.\nMale humanoid head adult angular long face, heavy brow and wide nose, cool warm-gray skin, short dark brown swept hair, modest slate/cream high-neck sleeved fitted tunic and rust belt; spider body matte charcoal brown with simple ochre band on abdomen. Female humanlike head adult broad cheekbones, shorter broad nose, differently shaped eyes and square chin, light gray-bronze skin, dark auburn tied braid, muted moss/cream sleeved layered tunic; spider body deep gray olive, simple pale gray patch at back of abdomen. No human sexualized waist/breasts, corset, armored bikini, human legs, naked body; large matte chitin volumes and restrained sparse hairs only. Both recognizable distinct faces, not cloned Elf models.\nHabitat quiet rocky cavern shelf with modest wood weaving frame and natural silk supports, cool layered air, no corpse web. Main study ONE articulated spider walking leg joint. Smaller humanlike eye closeup, individual face cheek/jaw section, and simple chitin surface patch. Bottom compact bow, wooden weaving shuttle, natural silk spool. Wordless emblem exactly eight simple radiating strokes around one knot. Daily scene same two at a low weaving frame winding silk and repairing net; partial scene okay but same upper faces/costumes/spider abdomen colors, no human lower bodies. D&D reference guides anatomy only, not all lore.",
+  "prompt": "Use case: stylized-concept. Make ONE original unlettered illustrated Ashborne race dossier, no multi-page collage. Input image1: approved High Elf folio is LAYOUT/NEGATIVE-SPACE template only. Replace all its subjects, costume, scenes, emblem and equipment with the specified race. Input image2: approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3: D&D illustration is SPECIES ANATOMY reference only, NOT action pose, texture, specific armor, origin, rules or alignment.\nSTYLE: clean hand-painted stylized 2D fantasy with shaped large light/midtone/shadow masses, natural organic substantial volume and silhouettes, selective edges, soft layered atmospheric backgrounds, matte materials and restrained surface details. Match project master, NOT photorealistic scaled/fur texture, 3D gloss, dense scratches, uniform black outlines, neon glow, bloom, or monotonous mechanical polygon faceting. Subject materials and anatomy must be readable at whole-page size. Ordinary practical modest adapted clothing, no ornate full armor.\nLAYOUT STRICT: 1024x1536 portrait, quiet pale ivory/peach paper; y0–265 COMPLETELY BLANK for later real font. Center x275–775,y315–1095 contains two full-body ADULT male left and female right at equal prominence and similar relative scale unless subject-specific override says otherwise. BOTH different identities through head, face/skull, brow, muzzle/beak, eye and proportions, not mere recoloring, no generic female human face on animal species. Species limb count STRICT as specified, do not assume all are two-armed or human-legged. Ears/horns/antennae/tails/wings/feet all contained; grounded feet/contact shadows; main poses calm 3/4, hands relaxed and visible. Left habitat ONLY x25–258,y390–635; keep x20–258,y650–1130 ENTIRELY EMPTY for separately typeset abilities. Right main biology study x790–1000,y390–630; smaller detail patches x795–930 at y670–755,y798–883,y925–1010; keep x940–1015 empty for labels. y1098–1210 blank for labels and bottom section headings. Bottom y1220–1460: equipment x25–330, wordless emblem x350–590, everyday scene x615–1000 showing the SAME TWO characters with identical personal faces, colors, clothing and species anatomy. Keep y1470–1536 blank caption area. No boxes, page frames or ornamental borders. Absolutely NO TEXT, titles, labels, digits, runes, glyphs, pseudo-writing or watermark anywhere. These are concept proposals, no numeric/gameplay claims.\n\nR31 Spiderfolk / Chu nhân. Use D&D Drider image3 ONLY for centaur-like spider body architecture: upright humanoid upper torso from waist upward connects DIRECTLY to front-upper spider cephalothorax, followed by distinct large rounded SPIDER ABDOMEN, with exactly EIGHT articulated SPIDER WALKING LEGS attaching to cephalothorax, four per side, no human legs or feet. Exactly TWO humanoid arms/hands on upper torso. Not a human riding a spider, not a four-legged centaur, not a scorpion; no tail stinger, no extra arms. No imported drow origin, curse, alignment, goddess, blood, horror or nudity. Calm original adult Ashborne identities fully modestly clothed on humanoid torso.\nIMPORTANT OVERRIDE OF SIDE-BY-SIDE TEMPLATE: spider bodies need width. Central x275–775 place MALE fully shown in upper tier y320–680 and FEMALE fully shown in lower tier y735–1090. Both equally prominent, same relative scale and fully readable eight legs, all eight endpoints in each tier. Label gaps later at y690 and y1108, keep y270–310 blank. Narrow 3/4 view, large simple spider leg arcs separated enough to count FOUR on each side, no clipped/hidden or tangled limbs. Upper tier spider body widest x280–770, lower likewise. Preserve all other page zones exactly: left habitat only y390–635, left abilities x20–258,y650–1130 blank; right anatomy column; bottom objects, emblem, daily scene.\nMale humanoid head adult angular long face, heavy brow and wide nose, cool warm-gray skin, short dark brown swept hair, modest slate/cream high-neck sleeved fitted tunic and rust belt; spider body matte charcoal brown with simple ochre band on abdomen. Female humanlike head adult broad cheekbones, shorter broad nose, differently shaped eyes and square chin, light gray-bronze skin, dark auburn tied braid, muted moss/cream sleeved layered tunic; spider body deep gray olive, simple pale gray patch at back of abdomen. No human sexualized waist/breasts, corset, armored bikini, human legs, naked body; large matte chitin volumes and restrained sparse hairs only. Both recognizable distinct faces, not cloned Elf models.\nHabitat quiet rocky cavern shelf with modest wood weaving frame and natural silk supports, cool layered air, no corpse web. Main study ONE articulated spider walking leg joint. Smaller humanlike eye closeup, individual face cheek/jaw section, and simple chitin surface patch. Bottom compact bow, wooden weaving shuttle, natural silk spool. Wordless emblem exactly eight simple radiating strokes around one knot. Daily scene same two at a low weaving frame winding silk and repairing net; partial scene okay but same upper faces/costumes/spider abdomen colors, no human lower bodies. D&D reference guides anatomy only, not all lore.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-9c642dd8-cc56-46ae-a47a-893180126cda.png",
+  "art": "chu-nhan-art.png",
+  "typesetting": "chu-nhan.html",
+  "preview": "chu-nhan.png",
+  "sheetSha256": "e51ed3a2cd46551fc54d578b57166a07b25608a2e42aeea62c487f432b8cd16e",
+  "status": "concept_approved",
+  "referenceProvenance": {
+    "id": "drider",
+    "source": "https://www.dndbeyond.com/monsters/16847-drider",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30782/751/1000/1000/638061974723624008.png",
+    "local": "drider.png",
+    "role": "D&D anatomy only; not its origin, curse, alignment or lore"
+  },
+  "review": {
+    "status": "concept_approved",
+    "paintingAndLayout": "Compared against project style and approved folio.",
+    "typography": "Veil v0.3 real TTF; rendered labels visually checked.",
+    "identity": "Main individuals and repeated everyday scene checked.",
+    "anatomy": "Species silhouette and shown limbs checked.",
+    "scope": "Concept only; cultural elements and broad-category representative forms are proposals.",
+    "limbCheck": "Eight spider legs and two humanoid arms per main individual; stacked layout."
+  },
+  "race": "Chu nhân",
+  "englishName": "Spiderfolk",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "chu-nhan-art.png",
+    "typesetting": "chu-nhan.html",
+    "sheet": "chu-nhan.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved folio geometry only"
+    },
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "references/drider.png",
+      "role": "D&D anatomical comparison only",
+      "source": "https://www.dndbeyond.com/monsters/16847-drider"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Visual concepts for dossiers 25-31, including the proposed representative anatomy and adapted layout shown.",
+    "sheetSha256": "e51ed3a2cd46551fc54d578b57166a07b25608a2e42aeea62c487f432b8cd16e"
+  },
+  "notes": [
+    "Approved visual concept; cultural details and emblems do not automatically establish lore or gameplay rules.",
+    "No sprite, animation or gameplay integration implied."
+  ],
+  "representativeForm": {
+    "reference": "drider",
+    "status": "visual_concept_approved",
+    "scope": "Depicted anatomy only; D&D origin, alignment and full rules are not adopted."
+  }
+}

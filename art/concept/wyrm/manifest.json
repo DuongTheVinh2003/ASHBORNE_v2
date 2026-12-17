@@ -1,0 +1,86 @@
+{
+  "id": "wyrm",
+  "name": "Rồng thân rắn",
+  "englishName": "Wyrm",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "wyrm-art.png",
+    "source": "wyrm-sheet.html",
+    "sheet": "wyrm-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same legless wingless Wyrm threads through an open cutaway earthen passage toward one small distant mole-like prey silhouette, loose soil displaced at the snout. Entire body understandable, no tunnels crossing its body."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature subterranean WYRM: one horned wedge-shaped draconic head, thick long continuous serpentine body with broad dark ochre-brown overlapping scale masses and pale sand belly plates. NO legs, arms, wings or vestigial limb stubs. Powerful blunt digging snout, short swept rear horns, small watchful amber eye, low dorsal ridge. Broad muscular S curve with one heavy coil, full tapering tail visible, not a segmented insect or purple worm.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Thân không chi/cánh; rãnh trườn và cửa đào; đào luồn theo con mồi. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "fb8c049a005a19f037db5cc6b4d55156eced9ba8f335212941ab8fb249cf6f1a"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "3daf442cc7b3bbf5c7d687f4fec599b49a2601f857f5b1079939f238b0a5e231",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "3daf442cc7b3bbf5c7d687f4fec599b49a2601f857f5b1079939f238b0a5e231",
+    "artSha256": "fb8c049a005a19f037db5cc6b4d55156eced9ba8f335212941ab8fb249cf6f1a",
+    "sourceSha256": "631a9b6b592dc425601474c3b8962b1545887740c8e0706fa5a714e5ff6c26e9"
+  }
+}

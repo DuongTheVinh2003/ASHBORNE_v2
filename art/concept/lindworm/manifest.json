@@ -1,0 +1,86 @@
+{
+  "id": "lindworm",
+  "name": "Rồng hai chân không cánh",
+  "englishName": "Lindworm",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "lindworm-art.png",
+    "source": "lindworm-sheet.html",
+    "sheet": "lindworm-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same two-foreleg Lindworm coils its long rear body around the base of a massive root while both forelegs brace on the ground, head watching one small deer silhouette farther down a forest trail. Natural ambush, no people, no attack impact or gore."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature LINDWORM: ONE long serpentine muscular body, EXACTLY TWO powerful FORELEGS near the chest and NO hindlegs or wings. Dark moss-green broad scaled body, warm grey-ivory belly, blunt powerful draconic jaw, two short swept horns, sparse blunt back spines. Broad forefeet each with FOUR articulated scaled digits and hooked claws, no circular mammal paw pads. Long rear body coils to support the chest, clear tail tip. Mature small eyes, no baby proportions.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Hai chân trước, không cánh/chân sau; dấu ngón xen rãnh thân; quấn rễ rình thú. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "348dfbe9efbc52b513e4649b244c44cb524318adbe9a5fc4e098d0ffa518d5f0"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "8f60a504363ad70fd22d13ae0c53cd2d3c4d5cae70dc6899dbc05a071e842c0b",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "8f60a504363ad70fd22d13ae0c53cd2d3c4d5cae70dc6899dbc05a071e842c0b",
+    "artSha256": "348dfbe9efbc52b513e4649b244c44cb524318adbe9a5fc4e098d0ffa518d5f0",
+    "sourceSha256": "17d9030add15ce53f2cddda9322470fdfcb186245f00a98a15ec53aa0e4073ae"
+  }
+}

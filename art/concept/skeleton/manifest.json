@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "commonProposal": "Two distinct adult individuals on Human base for each dossier. Do not imply all undead originate from Human. Depict prior-life sex only where anatomy permits, no forced dimorphism in bare bones/wrapped bodies. Same established Ashborne folio, broad matte painted forms and restrained decomposition.",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "tool": "built-in ImageGen",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "làm đi",
+    "scope": "Six proposed Human-base undead dossiers, anatomy, presence and life scenes presented in preceding discussion."
+  },
+  "id": 47,
+  "slug": "kho-lau",
+  "title": "Khô lâu",
+  "english": "Skeleton",
+  "ref": "skeleton",
+  "anatomy": "Animated bones with readable skull, rib cage, pelvis and separate bones of limbs; sparse worn clothes reveal structure, five bony digits and appropriate foot bones or footwear. No skin, muscles, fleshy eyeballs, universal glowing core, or identity based only on armor.",
+  "life": "Canh cổng theo mệnh lệnh đơn giản.<br>Cách dựng cảnh là đề xuất.",
+  "presence": "Bony foot/footwear contact in dust matching the actual main sample; any trail is inferred, not an official D&D footprint.",
+  "source": "https://www.dndbeyond.com/monsters/17015-skeleton",
+  "behaviorSource": "https://www.dndbeyond.com/posts/1865-thinking-tactically-with-monsters-using-a-vtt",
+  "approvedLifePlan": "Two skeletons standing guard at a ruined gateway under a simple prior order. Proposed staging based on D&D simple orders behavior; no human meal, sleep or affectionate village chores.",
+  "tags": "Cơ thể xương · Khớp rời · Tàn tích",
+  "hab": "Cổng đá trong phế tích.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Bộ xương chuyển động",
+      "Xương và khớp vận động.<br>Cơ thể không còn mô thịt."
+    ],
+    [
+      "Thi hành mệnh lệnh",
+      "Thực hiện lệnh đơn giản.<br>Cảnh canh gác đề xuất."
+    ]
+  ],
+  "social": "Canh gác nơi được giao.<br>Hành vi đơn giản, lặp lại.",
+  "common": "Cẳng tay và bàn tay xương.",
+  "details": [
+    "Hốc mắt",
+    "Hàm răng",
+    "Xương sườn"
+  ],
+  "tools": "Chân xương tì bụi · dấu suy từ hình thể.",
+  "emblem": "Vòm sườn và kiếm · đề xuất.",
+  "pairHeading": "Hai cá thể · nền Nhân tộc",
+  "labels": [
+    "Mẫu A",
+    "Mẫu B"
+  ],
+  "toolHeading": "Dấu hiện diện",
+  "bioFoot": "Ví dụ trên nền Nhân tộc.<br>Không đại diện mọi chủng nền.",
+  "layoutCss": ".powers{width:195px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.bioFoot{font-size:13px}.common{top:662px;font-size:11px;line-height:1}.sex{top:1090px}.footLabel{top:1142px}",
+  "subject": "R47 SKELETON: Two distinct adult HUMAN-BASE animated skeletons, A left broad skull/strong brow/angular jaw and broader ribcage, B right narrower oval skull/different jaw/longer neck and slender ribcage. Both anatomically HUMAN skulls, not elf/orc. Exactly two arms/two legs each. Bare bone surfaces everywhere visible, NO skin, flesh, breasts, hair, eyeballs, glowing eye or glowing heart. Hollow eye sockets and separate human teeth. Clearly rib cage around empty space, vertebral column, bony pelvis and TWO separate bones of forearms/lower legs, human skeletal wrists/hands with five bony digits each. All bones connected plausibly at joints, no floating hand, missing arm or extra elbow. Sparse worn cloth: A a muted slate short torn sleeveless shoulder wrap, simple russet belt and worn knee-length cloth skirt; B narrow moss short shoulder sash and flax-gray knee-length ragged wrap. Clothes cover the pelvic region modestly but reveal bone rib cages and forearms/legs, no full plate armor or helmets. Bare HUMAN BONY FEET each with five toes, tarsal/metatarsal/phalange architecture, NO fleshy pads or shoes. Dry ivory/ochre bones in broad shaped planes, no dense cracks. Calm upright slightly angled stance, jaws mostly closed, not comedic grin pose.\nHabitat ruined gateway with shadowed threshold. Main right study ONE forearm/wrist and complete skeletal human hand. Small details EMPTY EYE SOCKET; teeth/lower jaw; short rib cage section. Bottom left PRESENCE study a matching bare skeletal foot placed on dusty stone with a faint corresponding elongated irregular toe/sole contact impression; show bony toes rather than animal paw icon. Center wordless emblem a simple rib-arch and small vertical sword shape. Daily SAME TWO skeleton identities, skull shapes and clothing guarding ruined gate, A holds a short plain sword downward, B a small shortbow held low, no arrows through skull, no battle/corpses or meal. This is a proposed simple-order scene, not autonomous village life.",
+  "prompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED static undead dossier plate, no text.\nImage1 approved High Elf folio: PAGE GEOMETRY/NEGATIVE SPACE ONLY. Do NOT copy elf faces, ears, clothes, equipment or life scene. Image2 approved-scene-v2.png: GLOBAL PAINT STYLE. Image3 D&D monster image: anatomy and distinctive identity ONLY, NOT its gore level, dense rendering, exact outfit, combat pose, rules, moral alignment or origin lore. User-agreed Ashborne directions below prevail.\nSTYLE: clean hand-painted 2D fantasy, broad shaped light/mid/shadow masses, substantial natural organic volume and readable silhouette, matte materials, selective edges, quiet surfaces with restrained sparse details, layered cool background atmosphere and warm muted accents. Death/decay indicated through large planes, restrained dry material shifts and posture. NO photoreal horror, glossy 3D, airbrushed toy look, dense noise/scales/scratches/wrinkles, uniform thick black outlines, excessive glow, neon eyes or particles.\nLAYOUT STRICT 1024x1536 portrait quiet pale ivory/peach paper. y0–265 entirely BLANK for separate real-font typography. Main TWO COMPLETE adult Human-base figures x275–775,y315–1090: individual A left x275–505, individual B right x530–775. Same relative scale/equal prominence, visibly distinct adult skull/face/proportions/identity; no duplicated face with hair swap. Both TWO arms/TWO legs, all hands/feet/tips uncut and readable; ordinary materials grounded, Ghost hovering as specified. Calm 3/4 study pose appropriate to species, no large held props obscuring main anatomy. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, including no limbs, fabric, mist or shadows. Habitat vignette x25–258,y390–635 ONLY. Primary anatomy study x790–1000,y390–630; three smaller details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 blank for label text. y1098–1210 EMPTY for labels and section headings. Bottom illustrations ONLY y1220–1460: left PRESENCE study x25–330; center wordless emblem x350–590; right life/behavior x615–1000 showing SAME TWO individual identities/materials/anatomy/clothes. Keep bottom y1470–1536 blank for captions. No panels, borders, page boxes, names, labels, letters, numbers, runes, pseudo-writing or watermark. Background must remain quiet and clean behind planned typography. Concepts only; no numerical claims.\nSUBJECT:\nR47 SKELETON: Two distinct adult HUMAN-BASE animated skeletons, A left broad skull/strong brow/angular jaw and broader ribcage, B right narrower oval skull/different jaw/longer neck and slender ribcage. Both anatomically HUMAN skulls, not elf/orc. Exactly two arms/two legs each. Bare bone surfaces everywhere visible, NO skin, flesh, breasts, hair, eyeballs, glowing eye or glowing heart. Hollow eye sockets and separate human teeth. Clearly rib cage around empty space, vertebral column, bony pelvis and TWO separate bones of forearms/lower legs, human skeletal wrists/hands with five bony digits each. All bones connected plausibly at joints, no floating hand, missing arm or extra elbow. Sparse worn cloth: A a muted slate short torn sleeveless shoulder wrap, simple russet belt and worn knee-length cloth skirt; B narrow moss short shoulder sash and flax-gray knee-length ragged wrap. Clothes cover the pelvic region modestly but reveal bone rib cages and forearms/legs, no full plate armor or helmets. Bare HUMAN BONY FEET each with five toes, tarsal/metatarsal/phalange architecture, NO fleshy pads or shoes. Dry ivory/ochre bones in broad shaped planes, no dense cracks. Calm upright slightly angled stance, jaws mostly closed, not comedic grin pose.\nHabitat ruined gateway with shadowed threshold. Main right study ONE forearm/wrist and complete skeletal human hand. Small details EMPTY EYE SOCKET; teeth/lower jaw; short rib cage section. Bottom left PRESENCE study a matching bare skeletal foot placed on dusty stone with a faint corresponding elongated irregular toe/sole contact impression; show bony toes rather than animal paw icon. Center wordless emblem a simple rib-arch and small vertical sword shape. Daily SAME TWO skeleton identities, skull shapes and clothing guarding ruined gate, A holds a short plain sword downward, B a small shortbow held low, no arrows through skull, no battle/corpses or meal. This is a proposed simple-order scene, not autonomous village life.",
+  "presenceRevision": {
+    "date": "2026-12-01",
+    "tool": "built-in ImageGen",
+    "prompt": "Use case: precise-object-edit. Image1 is the existing unlettered Ashborne Skeleton dossier and ONLY edit target; image2 global painting style only. Make ONE tiny localized correction, keep exactly the same 1024x1536 framing, paper and ALL main figures, clothing, bones, hands, faces, right studies, habitat, emblem and daily scene unchanged.\nONLY IN BOTTOM-LEFT PRESENCE VIGNETTE x20–335,y1190–1465: the separate footprint located to the lower-right of the skeletal foot at approx x180–305,y1355–1448 incorrectly resembles a fleshy human or animal pad imprint. REMOVE THAT SEPARATE FOOTPRINT COMPLETELY, every rounded toe-pad, continuous fleshy sole and heel shape. Restore matching quiet dusty stony floor there. Do NOT replace it with another foot icon, diagram, dotted bone footprint, blood, rune or symbols. KEEP the existing complete skeletal foot itself, its five bony toes, ankle, perspective and placement unchanged. Show only natural small contact indentations and compressed dust DIRECTLY UNDER the bone points where the actual skeletal foot already rests, plus restrained local contact shadow, enough to read the existing foot pressing dusty ground. Do not add a second foot or move the foot.\nNo other changes anywhere. In particular do not redraw main pair or text zones. Preserve broad clean matte hand-painted Ashborne planes, restrained material detail. No text, labels, borders or fake writing.",
+    "originalSource": "C:/Users/Admin/.codex/generated_images/01a22d38-bcee-79c1-bfeb-c7e6143e0e98/exec-72b3f543-c1ce-4be2-8362-6cb993dcccf9.png",
+    "source": "C:/Users/Admin/.codex/generated_images/01a22d38-bcee-79c1-bfeb-c7e6143e0e98/exec-a42dd7b6-8f85-4f4e-8b8a-032da204bbfd.png",
+    "scope": "Removed incorrect separate fleshy-looking footprint; retained bone contact directly on dusty floor."
+  },
+  "referenceProvenance": {
+    "id": "skeleton",
+    "source": "https://www.dndbeyond.com/monsters/17015-skeleton",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30835/849/1000/1000/638063922565505819.png",
+    "local": "skeleton.png",
+    "role": "D&D identity/anatomy comparison only; Ashborne style and lore take priority."
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Global master and approved folio directly compared.",
+    "identity": "Two distinct adult Human-base identities and repeated scenes inspected.",
+    "anatomy": "Subject-specific tissue/material and limbs checked; Ghost has two fading leg forms and no ground contact.",
+    "presence": "Depicted contact matches bony/fleshy/clawed/wrapped/booted feet. No separate generic footprints for Skeleton/Mummy. Ghost has no footprint.",
+    "scope": "Concept previews only, outside project; not gameplay or animation.",
+    "typography": "Ashborne Veil v0.3 real TTF, final full-page rendering inspected.",
+    "layout": "All six full sheets visually inspected; anatomy captions aligned with actual studies, text clear of figures and footer illustrations. Ghoul uses narrower left text and lowered pair title to fit crouched form.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-a42dd7b6-8f85-4f4e-8b8a-032da204bbfd.png",
+  "art": "kho-lau-art.png",
+  "typesetting": "kho-lau.html",
+  "preview": "kho-lau.png",
+  "sheetSha256": "c8fe70d32a2713e0e9a05afeba28ffc05fcc816bbc7acbe4c4172f43a7ae725d",
+  "race": "Skeleton — Khô lâu",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "kho-lau-art.png",
+    "sheet": "kho-lau.png",
+    "typesetting": "kho-lau.html"
+  }
+}

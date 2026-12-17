@@ -1,27 +1,71 @@
 # Ashborne — Tổng hợp task làm rõ gameplay
 
-Tài liệu ghi lại các quyết định và câu hỏi còn mở từ lúc ghép đạo quân đến khi chiếm xong một thành. Phạm vi của task là luật gameplay chính. Công thức, chỉ số, chi phí và thông số cân bằng sẽ được thiết kế sau. Đã ghi nhận các quyết định qua năm nhóm vấn đề. Cơ chế nạp lại Ấn Thú khi Quá tải và cách xử lý tiến trình, phần thưởng, tổn thất sau khi thua sẽ quyết định sau playtest. Những câu hỏi và phần đặc tả còn mở nằm trong từng mục. Luật đã được đồng bộ vào [GDD/FDD](Ashborne-GDD-va-FDD.md), [hệ quân](Ashborne-Chung-toc-va-Binh-chung.md) và [concept thẻ](Ashborne-Concept-The-Combat.md). Core Combat System và bản quyết định gameplay ngắn đã được gộp vào các tài liệu này, bản gốc lưu trong `.backups`.
+Tài liệu ghi lại các quyết định và câu hỏi còn mở từ lúc ghép đạo quân đến khi chiếm xong một thành. Phạm vi của task là luật gameplay chính. Công thức, chỉ số, chi phí và thông số cân bằng sẽ được thiết kế sau. Đã ghi nhận các quyết định qua năm nhóm vấn đề. Cơ chế nạp lại Thủy Tổ khi Quá tải và cách xử lý tiến trình, phần thưởng, tổn thất sau khi thua sẽ quyết định sau playtest. Những câu hỏi và phần đặc tả còn mở nằm trong từng mục. Luật đã được đồng bộ vào [GDD/FDD](Ashborne-GDD-va-FDD.md), [hệ quân](Ashborne-Chung-toc-va-Binh-chung.md) và [concept thẻ](Ashborne-Concept-The-Combat.md). Core Combat System và bản quyết định gameplay ngắn đã được gộp vào các tài liệu này, bản gốc lưu trong `.backups`.
 
-## 1. Phase 1 — Ghép quân, xếp đội hình và công thành
+## 1. Phase 1 — Tạo quân, xếp đội hình và công thành
 
-### Đã chốt
+### Đã chốt — cập nhật 01/12/2026
 
-- **Luồng chơi.** Ghép binh chủng → xếp đội hình → hệ thống tự mô phỏng giao tranh → nhận kết quả và kết thúc Phase 1. Nếu phá được phòng tuyến, chuyển sang Phase 2. Lối chơi Phase 1 theo hướng battle simulator hoặc formation strategy.
-- **Nâng bậc trước, dung hợp sau.** Nâng bậc tăng chỉ số mặc định của lá, các chỉ số phụ chỉ tăng theo phần trăm. Luật ghép đã có trong tài liệu hệ quân cho phép ghép các lá cùng binh chủng, cùng bậc để lên bậc. Ghép lá Chủng tộc với lá Binh chủng tạo quân nhận bậc của lá Binh chủng. Tổ hợp ngoài sở trường vẫn tạo được quân với chi phí và hiệu quả tùy tổ hợp.
-- **Chồng bài là dung hợp.** Phase 1 dùng quy ước tính chỉ số chung cho các lá tham gia, với lá dưới cùng làm gốc. Mỗi đạo quân có tối đa 3–4 chỉ số. Một chỉ số đặc trưng của lá gốc giữ nguyên lúc dung hợp. Các chỉ số còn lại tăng hoặc giảm dựa trên chỉ số các lá tham gia theo công thức sẽ thiết kế sau. Từng tổ hợp quân dùng chung quy ước này.
-- **Vai trò định hình chỉ số gốc.** Binh chủng có đặc điểm riêng, lấy đặc điểm tiêu biểu làm cơ sở chọn chỉ số gốc. Ví dụ, bộ binh mở đường có HP hoặc DEF cao, sát thương thấp và chi phí rẻ. Cung thủ thiên về tấn công tầm xa, sát thương cao, HP thấp và chi phí cao. Áp dụng cùng nguyên tắc để xây bản sắc cho các binh chủng và chủng tộc. Chọn chỉ số cụ thể sau khi hoàn thiện bộ chỉ số hai hệ.
-- **Đội quân khởi đầu.** Phạm vi ban đầu là đánh gần và đánh xa. Có thể giới thiệu một nhánh trước nếu hai nhánh mở đầu khiến phạm vi quá lớn. Các nhánh khác thu nhận về sau.
-- **Thời hạn đạo quân dung hợp.** Ghép ở vòng nào thì dùng trong vòng đó, tồn tại đến hết Phase 1. Về bối cảnh, quân dưới quyền vẫn giao tranh trong lúc các thủ lĩnh đánh nhau cho đến khi chiếm xong thành.
-- **Ảnh hưởng sang Phase 2.** Phá thành càng nhanh thì tướng càng ít bị bào mòn trong Phase 1, nên nhận một buff nhẹ khi vào Phase 2. Cách đo tốc độ, dạng buff và thời hạn sẽ xác định sau.
+**Phạm vi mở đầu đã chốt — 01/12/2026:** bắt đầu chỉ với Nhân tộc, ba binh chủng Khiên, Giáo, Cung. Kiếm và Pháp mở sau. Bán cự nhân là chủng giới thiệu thêm đầu tiên, Cự nhân núi sau đó; mốc và điều kiện mở cụ thể thiết kế khi đến giai đoạn tương ứng. Các chủng khác để tiến trình sau.
 
-### Còn mở
+- Tạo, thử và lưu đạo quân tại trại; khi công thành chọn lực lượng đã có và xếp đội hình. Quân và công thức được giữ qua các cuộc công thành, thương vong ghi vào quân số thực tế.
+- ATK là mức sát thương chung của chủng tộc/đơn vị, dùng cho cả ma pháp và vật lý. Phase 1 giữ bốn chỉ số HP, ATK, DEF, SPD; không tách công phép, công vật lý hoặc kháng theo loại sát thương. Tạm thời khóa ghép để nâng bậc chủng tộc. Bước ghép lá Binh chủng để nâng bậc đã bỏ theo quyết định 24/11 và tiếp tục không dùng. Ghép Chủng tộc + Binh chủng để tạo quân và dung hợp là các cơ chế riêng, không bị đồng nhất với ghép nâng bậc.
+- Tương thích ngoài sở trường vẫn tạo quân được, đổi hiệu quả và chi phí. Bộ số thử có đủ 60 chủng × 5 binh chủng = 300 tổ hợp, chưa phải bộ số gameplay đã duyệt.
+- Dung hợp giữ một chỉ số đặc trưng của lá gốc, đóng góp các phần khác theo quy ước chung. Hệ số trong bộ cân bằng hiện là đề xuất.
+- Đã duyệt thêm 11 bản xem trước và lưu vào dự án; tổng 60 mã tộc / 63 trang phác. Duyệt art không tự mở toàn bộ vào gameplay.
+- Đối chiếu luật và thứ tự ưu tiên với [quyết định gameplay](Ashborne-Quyet-dinh-gameplay-da-chot-2026-11-24.md) và [phân tích Phase 1](Ashborne-Phase-1-Phan-tich-xep-quan-cong-thanh-2026-11-25.md). Các mục Phase 2 trở đi dưới đây còn ghi lịch sử; dùng quyết định gameplay khi có khác biệt.
 
-- Có cần quân thủ thành riêng, hay có thể thể hiện phòng thủ bằng đặc tính công sự? Cân nhắc chi phí thiết kế khi khoảng 60 chủng tộc kết hợp với các binh chủng có thể tạo gần hoặc hơn 400 tổ hợp quân.
-- Hoàn thiện chỉ số của chủng tộc và binh chủng rồi mới đặc tả chỉ số gốc của từng tổ hợp, vai trò sau dung hợp, công thức cộng trừ, xử lý lá đầu vào và giới hạn nâng bậc.
-- Lưu tổ hợp để dùng lại ở trận sau là ý tưởng tùy chọn. Nếu đưa vào, cần chốt lưu cách ghép để ráp lại hay lưu đạo quân đã tạo.
-- Chi tiết mô phỏng đội hình, điều kiện phá phòng tuyến và công thức buff theo tốc độ sẽ đặc tả sau.
+### Phương án triển khai tối thiểu đã chốt — 01/12/2026
 
-Nguồn đối chiếu gồm [GDD §03](Ashborne-GDD-va-FDD.md#03-fdd-công-thành) và [Chủng tộc và Binh chủng](Ashborne-Chung-toc-va-Binh-chung.md).
+Người dùng xác nhận: “ok chốt như này nhá”. Phạm vi chốt là phương án sáu mục đã trình bày: mở đầu Nhân tộc với Khiên/Giáo/Cung, dùng bộ số khởi điểm đã nêu, tạo và bổ sung quân tại trại, Vàng tuyển/bổ sung và Lương khi xuất quân, dung hợp hai thành phần giữ vai trò/chỉ số gốc, nối kết quả và lưu tiến trình, hoàn thành vòng Nhân tộc trước khi mở rộng. Đây là duyệt thiết kế và bộ số làm nền thử; chưa xác nhận cân bằng qua giao tranh hoặc cho phép tự thay code đang hoạt động. Các hệ số chi tiết ngoài phần đã trình bày tiếp tục là cấu hình thử.
+
+#### A. Nội dung khởi đầu
+
+- Bắt đầu chỉ với Nhân tộc; có ba vai trò Khiên, Giáo, Cung. Cấp sẵn đạo quân mẫu của ba vai trò để học xếp quân trước, rồi mới hướng dẫn tuyển thêm/bổ sung. Kiếm và Pháp có thể mở sau khi nắm lớp nền; không yêu cầu thêm chủng mới để có binh chủng mới.
+- Bán cự nhân là chủng giới thiệu thêm đầu tiên để thấy khác biệt về sức bền và tốc độ. Cự nhân núi giới thiệu sau để làm rõ lựa chọn quân nặng. Thứ tự giới thiệu đã chốt; không mở cả hai từ đầu và chưa ấn định mốc mở khóa cụ thể.
+- Quân thủ thành có thể dùng cùng dữ liệu Nhân tộc và các binh chủng này. Không cần tạo một danh sách chủng địch mới hoặc sản xuất toàn bộ 60 chủng để hoàn thành vòng đầu.
+
+#### B. Dữ liệu và chi phí dùng làm nền thử
+
+Đã chốt dùng bộ số hiện có của ba tổ hợp sau làm nền thử; cần kiểm chứng cân bằng chiến trường khi triển khai. SPD là hành động/giây; chỉ số chiến đấu trên một quân, giá tuyển bằng vàng trên một quân.
+
+| Nhân tộc + | HP | ATK | DEF | SPD | Vàng/quân | Lương/8 quân/lần triển khai |
+| --- | --- | --- | --- | --- | --- | --- |
+| Khiên | 16.20 | 1.94 | 3.60 | 0.85 | 2 | 1 |
+| Giáo | 12.00 | 3.08 | 2.00 | 0.95 | 2 | 2 |
+| Cung | 7.80 | 3.31 | 0.70 | 0.80 | 3 | 2 |
+
+Lấy từ bộ sinh hiện hành và đối chiếu độc lập công thức. ATK dùng chung, không thêm nội tại để thể hiện ma pháp/vật lý. Sở trường Nhân tộc Giáo/Khiên giữ theo dữ liệu hiện có; Cung ngoài sở trường vẫn tuyển được. Bán cự nhân/Cự nhân giữ hồ sơ nền hiện có khi đến lượt thử, không ép cân bằng bằng cùng chỉ số với người.
+
+#### C. Tạo và bổ sung quân tại trại
+
+Một luồng duy nhất: chọn chủng đã mở → chọn binh chủng → chọn số quân → xem chỉ số, giá và lương → xác nhận. Tạo hồ sơ đạo quân có ID, chủng, binh chủng, công thức và quân số. Công thức không có quân chưa được triển khai. Trùng chủng/binh chủng có thể tuyển thành đạo quân độc lập, không nhân bản một đạo quân khi đặt lên nhiều ô.
+
+Vàng trả khi tuyển hoặc bổ sung quân thiếu. Lương trả một lần lúc xác nhận xuất quân thật, tính theo nhóm 8 quân của từng đạo quân; không thu trong mô phỏng, không thu lại giữa trận hoặc mỗi lần phát báo cáo, chưa thêm bảo trì theo thời gian. Giao dịch không đủ tài nguyên không thay đổi quân hay tiền. Giữ đường trợ giúp một lần tại trại như prototype; nếu không còn cách phục hồi thì kết thúc hành trình rõ ràng, không cho trợ giúp vô hạn để farm. Ngân sách khởi đầu và thu nhập cần kiểm tra với vòng trận đã chọn trước khi chốt chi phí chiến dịch.
+
+#### D. Dung hợp cơ bản
+
+Chỉ cho thiết kế hồ sơ bằng hai thành phần gốc trong bản đầu. Lá dưới cùng quyết định binh chủng, tầm đánh, hành vi và chỉ số giữ: Khiên giữ DEF, các binh chủng khác giữ ATK. Giữ công thức đề xuất hiện có: trọng số gốc:phụ = 2:1, thưởng phối hợp 3% khi khác vai trò, các chỉ số không giữ giới hạn 80–120% gốc; giá hồ sơ dung hợp dùng công thức hiện có. Không dung hợp kết quả lần nữa hoặc lặp cùng một thành phần để nhân thưởng.
+
+Ví dụ đã kiểm tra: Nhân tộc Khiên làm gốc + Nhân tộc Cung cho HP 13.80, ATK 2.33, DEF 3.60, SPD 0.86; giá tuyển 3 vàng/quân và lương 2/8 quân. Vẫn là vai trò Khiên, không tự nhận khả năng bắn cung. Dung hợp tạo công thức sản xuất; tuyển theo công thức mới trả chi phí, không tự cộng quân số, tiêu hoặc biến đổi quân đã sở hữu. Chưa cần chuyển đổi đạo quân cũ, quân hai chuyên môn hoặc công thức theo từng loài.
+
+#### E. Kết quả, lưu tiến trình và thông tin người chơi
+
+Giữ mô phỏng vị trí hiện có. Chuyển bộ quân được chọn sang dữ liệu chủng × binh chủng và kiểm tra lại; không làm lại bàn, di chuyển hoặc công cổng chỉ để nối dữ liệu. Giữ buff áp đảo +1 mana tối đa suốt Phase 2 theo luật đã chốt; ngưỡng từng thành tiếp tục là số thử đến khi có kết quả đội hình mới.
+
+Kết quả phải hiển thị thắng/thua, quân còn/mất theo đạo quân, thời lượng và buff. Ghi thương vong đúng một lần; thắng chuyển Phase 2, thua/rút lui về trại theo luật hiện hành. Mở rộng lưu hiện có để giữ chủng đã mở, công thức, từng đạo quân, tài nguyên và đội hình; tải lại không hồi quân hoặc thu phí lần nữa. UI tối thiểu hiện tên chủng/binh chủng, 4 chỉ số, quân số, chi phí và tầm/vai trò dễ hiểu. Dùng đồ họa đại diện đọc rõ phe và trạng thái; chưa cần bộ chuyển động riêng cho mọi chủng.
+
+#### F. Thứ tự làm và điều kiện nghiệm thu
+
+Dữ liệu quân → tạo/tuyển/bổ sung tại trại → dung hợp cơ bản → nối mô phỏng và kết quả/lưu → kiểm chứng vòng chơi. Cần chạy ca thông thường, đổi riêng đội hình, thiếu tài nguyên, hết quân, thắng thường, thắng áp đảo, thua/rút lui, mô phỏng không mất quân, tải lại và đổi tốc độ phát. Chỉ tăng số chủng sau khi vòng Nhân tộc hoạt động kín.
+
+Kiểm tra tính toán ngày 01/12/2026: đối chiếu độc lập 15 hồ sơ của Nhân tộc, Bán cự nhân và Cự nhân; kiểm tra 60 cặp dung hợp có thứ tự trong từng chủng, chỉ số giữ và giới hạn đóng góp; tất cả đạt. Script chạy qua stdin, không tạo file tạm. Đây là kiểm tra công thức và ràng buộc, chưa mô phỏng thắng/thua hoặc chứng minh kinh tế chiến dịch cân bằng.
+
+Để sau: mở toàn bộ 60 chủng/300 tổ hợp; nội tại riêng từng loài; ghép nâng bậc; quân hai chuyên môn; cây nâng cấp; nhiều loại mục tiêu công thành; trinh sát sâu; bản đồ/tuyến tuyển đầy đủ; sprite/animation riêng cho toàn bộ chủng và hoàn thiện mọi hồ sơ lore. Các phần hoãn và cấu hình thử không tự cho phép thay code đang chạy.
+
+#### G. Các điểm về chủng tộc để xử lý khi mở rộng
+
+Vòng mở đầu chỉ dùng Nhân tộc nên không còn quyết định về chủng mới chặn việc đặc tả/triển khai phần này. Khi mở thêm chủng cần xác định mốc/điều kiện mở khóa, kiểm chứng sức mạnh–chi phí–quân số và độ đọc/kích thước trong sân. Quy tắc dung hợp giữa hai chủng khác nhau chưa được đặc tả rõ; cần quyết định trước khi mở tổ hợp đó. Đề xuất giới hạn bản đầu ở dung hợp cùng chủng, chưa coi giới hạn này là quyết định mới đã được người dùng chốt. Các điểm mở rộng không yêu cầu thêm nội tại, loại sát thương hoặc chỉ số mới ngay bây giờ.
 
 ## 2. Phase 2 — Chơi và chồng bài PvE
 
@@ -53,26 +97,26 @@ Quyết định về thao tác và thứ tự xử lý đã được ghi vào [G
 
 - Số lần hiệu ứng Nguyên tố áp lên các chiêu trong chuỗi và cách xử lý nhiều lá Nguyên tố trong cùng chồng.
 - Ngưỡng và tốc độ tích lũy, lượng Tiết Chế, thời hạn và cường độ theo phẩm, vai trò của Nguyên tố trong công thức Tuyệt kỹ.
-- Hậu quả cụ thể của Quá tải và tương tác với thẻ Nguyên tố, thẻ Vũ khí và Ấn Thú.
+- Hậu quả cụ thể của Quá tải và tương tác với thẻ Nguyên tố, thẻ Vũ khí và Thủy Tổ.
 
 GDD §04–05 và các mục liên quan đã ghi luật xử lý hiện hành. Bảng lá và luật Quá tải đã được đồng bộ với concept. [GDD §05](Ashborne-GDD-va-FDD.md#05-fdd-nguyên-tố) · [Concept thẻ Nguyên tố](Ashborne-Concept-The-Combat.md#thẻ-nguyên-tố)
 
-## 4. Ấn Thú
+## 4. Thủy Tổ
 
 Tài liệu hiện có mô tả bộ 54 ấn, gồm bốn chất ứng với bốn hệ và hai Joker. Người chơi mang tối đa ba ấn trong khu vực riêng của Phase 2. Concept dùng ♠ Gió, ♥ Lửa, ♦ Nước và ♣ Đất. Các quyết định sử dụng và kết hợp ấn được ghi bên dưới.
 
 ### Đã chốt
 
-- **Giới hạn theo cả cuộc công thành.** Mỗi lá Ấn Thú dùng một lần trong toàn bộ Phase 2 của một lần công thành. Dù thành có bao nhiêu quái hay trận nhỏ, lá đã dùng sẽ bị vô hiệu cho phần còn lại của cuộc công thành. Khả năng nạp lại khi Quá tải đang được cân nhắc ở phần dưới.
-- **Nguồn điểm riêng.** Kích hoạt Ấn Thú cần một loại điểm riêng, độc lập với điểm dùng bài thường. Lượng điểm, chi phí và quy tắc hồi điểm sẽ thiết kế sau.
+- **Giới hạn theo cả cuộc công thành.** Mỗi lá Thủy Tổ dùng một lần trong toàn bộ Phase 2 của một lần công thành. Dù thành có bao nhiêu quái hay trận nhỏ, lá đã dùng sẽ bị vô hiệu cho phần còn lại của cuộc công thành. Khả năng nạp lại khi Quá tải đang được cân nhắc ở phần dưới.
+- **Nguồn điểm riêng.** Kích hoạt Thủy Tổ cần một loại điểm riêng, độc lập với điểm dùng bài thường. Lượng điểm, chi phí và quy tắc hồi điểm sẽ thiết kế sau.
 - **Hướng kết hợp.** Ưu tiên combo poker. Nếu khi triển khai hệ thống có quá nhiều luật, phương án dự phòng là kết hợp theo nguyên tố, số lá tham gia quyết định bội số sức mạnh. Các tổ hợp, số lá và công thức cụ thể sẽ thiết kế sau.
-- **Đổi bộ ấn sau khi chiếm thành.** Bộ Ấn Thú đã chọn được giữ suốt cuộc công thành. Chỉ sau khi chiếm được thành, người chơi mới có thể mang bộ mới vào. Ấn vừa thu phục trong thành chỉ có thể được đưa vào bộ mới sau mốc này.
+- **Đổi bộ ấn sau khi chiếm thành.** Bộ Thủy Tổ đã chọn được giữ suốt cuộc công thành. Chỉ sau khi chiếm được thành, người chơi mới có thể mang bộ mới vào. Ấn vừa thu phục trong thành chỉ có thể được đưa vào bộ mới sau mốc này.
 
 ### Chờ playtest
 
-- Khả năng nạp lại sức mạnh của Ấn Thú khi người chơi đang Quá tải để dùng lại lá đã vô hiệu sẽ quyết định sau khi thử nghiệm cơ chế. Điều kiện, số lần nạp và quan hệ với nguồn điểm riêng còn để mở.
+- Khả năng nạp lại sức mạnh của Thủy Tổ khi người chơi đang Quá tải để dùng lại lá đã vô hiệu sẽ quyết định sau khi thử nghiệm cơ chế. Điều kiện, số lần nạp và quan hệ với nguồn điểm riêng còn để mở.
 
-[GDD §06](Ashborne-GDD-va-FDD.md#06-fdd-bộ-bài-và-ấn-thú) · [Concept Ấn Thú](Ashborne-Concept-The-Combat.md#ấn-thú)
+[GDD §06](Ashborne-GDD-va-FDD.md#06-fdd-bộ-bài-và-thủy-tổ) · [Concept Thủy Tổ](Ashborne-Concept-The-Combat.md#thủy-tổ)
 
 ## 5. Tiến trình trong thành
 
@@ -99,7 +143,7 @@ Quái có sẵn bộ kỹ năng. Định hướng điều chỉnh theo độ kh�
 
 ### Còn mở
 
-1. **Chuyển trạng thái giữa các trận.** Chốt Khiên, bộ bài, mana và các hiệu ứng khác được giữ hoặc đặt lại khi chuyển trận. HP được giữ xuyên trận, hồi phục phụ thuộc hướng chơi theo quyết định ở trên. Luật Quá tải xuyên trận đã chốt ở mục 3, thời điểm được đổi bộ ấn đã chốt ở mục 4. Màn Thành Kính Lạnh dùng cùng luật HP, Quá tải và Ấn Thú đã chốt.
+1. **Chuyển trạng thái giữa các trận.** Chốt Khiên, bộ bài, mana và các hiệu ứng khác được giữ hoặc đặt lại khi chuyển trận. HP được giữ xuyên trận, hồi phục phụ thuộc hướng chơi theo quyết định ở trên. Luật Quá tải xuyên trận đã chốt ở mục 3, thời điểm được đổi bộ ấn đã chốt ở mục 4. Màn Thành Kính Lạnh dùng cùng luật HP, Quá tải và Thủy Tổ đã chốt.
 2. **Khôi phục trạng thái khi chơi lại.** Cách khôi phục HP, bộ bài, trạng thái ấn và tài nguyên tại mốc chơi lại sẽ đặc tả sau.
 
 ### Chờ playtest

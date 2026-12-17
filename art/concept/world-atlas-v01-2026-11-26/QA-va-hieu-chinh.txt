@@ -1,0 +1,19 @@
+BẢN CHỌN CUỐI
+01-the-gioi-aethran.png
+02-linh-gioi-v02.png
+03-am-gioi.png
+
+02-linh-gioi.png là bản nháp đầu, lưu để đối chiếu; dùng bản v02 đã sửa hướng la bàn.
+Gói ZIP chỉ chứa ba bản chọn cuối, không chứa bản nháp la bàn sai.
+
+ĐÃ KIỂM TRA BẰNG MẮT
+Thế giới có 6 tên lục địa, 24 tên quốc gia và Ashborne được đánh dấu rõ.
+Linh giới có 12 miền, ghi diện tích 50%, la bàn cuối N trên / E phải / S dưới / W trái.
+Âm giới có 12 miền, Vong Hà, Biển Tĩnh, ghi diện tích 50%, la bàn đúng.
+Địa lý ba cõi khác nhau và có cùng hệ khung atlas.
+
+PROMPT HIỆU CHỈNH LINH GIỚI (image_gen tích hợp, bản gốc là ảnh đầu vào)
+Edit ONLY the FOUR direction letters surrounding the compass rose in the lower-right corner. Replace with N at TOP, E at RIGHT, S at BOTTOM, W at LEFT. Preserve all other map content, place names, title, terrain, border, composition and 50% footer unchanged. Maintain original aspect and resolution.
+
+GIỚI HẠN
+Ảnh concept raster, không phải GIS hoặc bản đồ có thước đo chính xác. Tỷ lệ diện tích 100:50:50 là quy ước thiết kế của ba cõi, các tấm ảnh dùng độ phóng riêng.

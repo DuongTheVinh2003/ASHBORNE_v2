@@ -324,7 +324,7 @@ Họ dẫn Aren tới chỗ nhìn xuống một vùng trũng. Giữa đống cô
 
 Aren nhận ra những cử động dài và thấp trong lời kể của đội cứu hộ ở kinh thành. Mỗi lần nó dịch chuyển quanh vết nối, đá ở mép vùng trũng lại vỡ ra. Những mảnh vật liệu khác màu, có cả một đoạn mái ngói của Ashborne, nằm lẫn trong đống đá đen.
 
-Một Ấn Thú từng đủ giúp Aren phá tuyến phòng thủ ở Kính Lạnh chỉ đẩy nó lùi được một quãng ngắn. Sức mạnh bật ngược qua nền đá làm người giữ khiên phía trước ngã xuống. Đoàn rút về sau vách trước khi nó quay hẳn về phía họ.
+Một Thủy Tổ từng đủ giúp Aren phá tuyến phòng thủ ở Kính Lạnh chỉ đẩy nó lùi được một quãng ngắn. Sức mạnh bật ngược qua nền đá làm người giữ khiên phía trước ngã xuống. Đoàn rút về sau vách trước khi nó quay hẳn về phía họ.
 
 Họ từ bỏ ý định đánh trực diện.
 

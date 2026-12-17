@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "counts": {
+    "dragon": 8,
+    "water": 4,
+    "sky": 4,
+    "underground": 4
+  },
+  "profiles": 20,
+  "newProfiles": 19,
+  "reusedDrake": 1,
+  "allNonDragonGroupsWithinFive": true,
+  "noSealAncestorsOrCardsOrStatsAdded": true,
+  "allProfilesHaveDietHabitatPowerLimitAndRole": true,
+  "reportLinksResolve": true,
+  "oldWithdrawnMimicWispTemplatesRemainWithdrawn": true,
+  "globalSpeciesCount": null,
+  "scope": "Structured catalog and documents only; no gameplay or image changes."
+}

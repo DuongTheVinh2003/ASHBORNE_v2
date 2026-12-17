@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "commonProposal": "Two distinct adult individuals on Human base for each dossier. Do not imply all undead originate from Human. Depict prior-life sex only where anatomy permits, no forced dimorphism in bare bones/wrapped bodies. Same established Ashborne folio, broad matte painted forms and restrained decomposition.",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "tool": "built-in ImageGen",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "làm đi",
+    "scope": "Six proposed Human-base undead dossiers, anatomy, presence and life scenes presented in preceding discussion."
+  },
+  "id": 49,
+  "slug": "thuc-thi-quy",
+  "title": "Thực thi quỷ",
+  "english": "Ghoul",
+  "ref": "ghoul",
+  "anatomy": "Lean but physically agile humanoid predator with pronounced toothy jaw, jagged finger claws and low alert torso; distinct from rigid heavy Zombie. Not generic blue Zombie or long-eared Elf; opaque worn clothes, nonsexual anatomy.",
+  "life": "Tụ quanh xác để kiếm ăn.<br>Tham khảo tập tính Ghoul.",
+  "presence": "Bare humanoid feet and claw contacts only where limbs actually touch; no paw pads or bird tracks.",
+  "source": "https://www.dndbeyond.com/monsters/16872-ghoul",
+  "behaviorSource": "https://www.dndbeyond.com/posts/275-how-to-play-a-ghoul-like-a-beast-of-insatiable",
+  "approvedLifePlan": "Two ghouls gather over humanoid carrion in a dark ruin, poised to consume it; small non-graphic partial body obscured by cloth, no exposed organs required. D&D supports packs, humanoid flesh and preference for carrion.",
+  "tags": "Thân gầy linh hoạt · Răng sắc · Móng",
+  "hab": "Phế tích tối, nơi có xác.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Răng và móng",
+      "Hàm và móng sắc.<br>Thân gọn, linh hoạt."
+    ],
+    [
+      "Bản năng kiếm ăn",
+      "Tìm xác hình người.<br>Hoạt động theo nhóm."
+    ]
+  ],
+  "social": "Kiếm ăn quanh xác.",
+  "common": "Ngón tay và móng sắc.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Hàm răng"
+  ],
+  "tools": "Chân trần và vết móng tại điểm tì.",
+  "emblem": "Hàm và ba nét móng · đề xuất.",
+  "pairHeading": "Hai cá thể · nền Nhân tộc",
+  "labels": [
+    "Mẫu A",
+    "Mẫu B"
+  ],
+  "toolHeading": "Dấu hiện diện",
+  "bioFoot": "Ví dụ trên nền Nhân tộc.<br>Không đại diện mọi chủng nền.",
+  "layoutCss": ".powers{width:195px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.bioFoot{font-size:13px}.duo{top:410px}.powers{width:145px}.powers .label{font-size:18px}.powers h3{font-size:17px}.powers p{font-size:15px}.social{top:1103px;width:220px}.social h3{font-size:18px;margin-bottom:4px}.social p{font-size:16px}.footLabel{top:1159px}.common{top:667px;font-size:12px;line-height:1}",
+  "subject": "R49 GHOUL: Two distinct mature HUMAN-BASE undead flesh-eaters, lean wiry agile bodies, hunch from hips with flexible knees, long thin sinewy forearms/hands, prominent sharp triangular human-derived teeth and jagged long fingernails/claws. Exactly TWO human arms/TWO legs, five digits per hand with dark jagged claws and five toes per bare HUMAN foot with sharp nails, NOT animal paws, bird feet or reptilian limbs. Head architecture clearly gaunt humanoid, no wolf muzzle, snake face, giant Elf ears or horns. A left broad wedge skull/heavy low brow, wide nose remains and angular toothy jaw, sparse short black hair; B right higher narrow skull with different sunken eyes/longer nose and wider hollow cheeks, sparse swept dark hair. Skin subdued cool blue-gray and gray-sage, matte lean muscle planes, no universal glowing eyes/heart. Alert predatory attention with closed or only slightly parted mouths, not both screaming. Distinguish from stiff shambling Zombie by supple low stance and purposeful hands held near knees. Both modest opaque worn burial cloth: A russet-gray sleeveless short tunic over loose dark knee breeches, B sage-gray wrapped sleeveless tunic over taupe knee breeches; no exposed sexual anatomy/breasts, heavy armor or wizard robes. No blood on main pair or severed limb props.\nHabitat dim old ruin near burial sites. Main right study human-derived hand showing five clawed digits and joint structure. Small sunken eye, sharp-toothed jaw and taut gray skin study. Bottom-left PRESENCE matching bare human ghoul foot contacting dusty ground and one hand's claw contact marks where hand rests, human toe configuration not a paw icon or bird track. Center wordless emblem a curved jaw and three short claw strokes. Daily SAME TWO recognizable ghouls crouch over a single partly cloth-covered humanoid dead body in ruin preparing to consume carrion, heads/bodies of pair remain legible. The body is still and identifiable from one ordinary hand and boot beside its draped outline; no exposed organs, bloody dismemberment, bite wound detail or gore. Implied carrion feeding, calm dark fantasy illustration, no human communal meal or cooking.",
+  "prompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED static undead dossier plate, no text.\nImage1 approved High Elf folio: PAGE GEOMETRY/NEGATIVE SPACE ONLY. Do NOT copy elf faces, ears, clothes, equipment or life scene. Image2 approved-scene-v2.png: GLOBAL PAINT STYLE. Image3 D&D monster image: anatomy and distinctive identity ONLY, NOT its gore level, dense rendering, exact outfit, combat pose, rules, moral alignment or origin lore. User-agreed Ashborne directions below prevail.\nSTYLE: clean hand-painted 2D fantasy, broad shaped light/mid/shadow masses, substantial natural organic volume and readable silhouette, matte materials, selective edges, quiet surfaces with restrained sparse details, layered cool background atmosphere and warm muted accents. Death/decay indicated through large planes, restrained dry material shifts and posture. NO photoreal horror, glossy 3D, airbrushed toy look, dense noise/scales/scratches/wrinkles, uniform thick black outlines, excessive glow, neon eyes or particles.\nLAYOUT STRICT 1024x1536 portrait quiet pale ivory/peach paper. y0–265 entirely BLANK for separate real-font typography. Main TWO COMPLETE adult Human-base figures x275–775,y315–1090: individual A left x275–505, individual B right x530–775. Same relative scale/equal prominence, visibly distinct adult skull/face/proportions/identity; no duplicated face with hair swap. Both TWO arms/TWO legs, all hands/feet/tips uncut and readable; ordinary materials grounded, Ghost hovering as specified. Calm 3/4 study pose appropriate to species, no large held props obscuring main anatomy. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, including no limbs, fabric, mist or shadows. Habitat vignette x25–258,y390–635 ONLY. Primary anatomy study x790–1000,y390–630; three smaller details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 blank for label text. y1098–1210 EMPTY for labels and section headings. Bottom illustrations ONLY y1220–1460: left PRESENCE study x25–330; center wordless emblem x350–590; right life/behavior x615–1000 showing SAME TWO individual identities/materials/anatomy/clothes. Keep bottom y1470–1536 blank for captions. No panels, borders, page boxes, names, labels, letters, numbers, runes, pseudo-writing or watermark. Background must remain quiet and clean behind planned typography. Concepts only; no numerical claims.\nSUBJECT:\nR49 GHOUL: Two distinct mature HUMAN-BASE undead flesh-eaters, lean wiry agile bodies, hunch from hips with flexible knees, long thin sinewy forearms/hands, prominent sharp triangular human-derived teeth and jagged long fingernails/claws. Exactly TWO human arms/TWO legs, five digits per hand with dark jagged claws and five toes per bare HUMAN foot with sharp nails, NOT animal paws, bird feet or reptilian limbs. Head architecture clearly gaunt humanoid, no wolf muzzle, snake face, giant Elf ears or horns. A left broad wedge skull/heavy low brow, wide nose remains and angular toothy jaw, sparse short black hair; B right higher narrow skull with different sunken eyes/longer nose and wider hollow cheeks, sparse swept dark hair. Skin subdued cool blue-gray and gray-sage, matte lean muscle planes, no universal glowing eyes/heart. Alert predatory attention with closed or only slightly parted mouths, not both screaming. Distinguish from stiff shambling Zombie by supple low stance and purposeful hands held near knees. Both modest opaque worn burial cloth: A russet-gray sleeveless short tunic over loose dark knee breeches, B sage-gray wrapped sleeveless tunic over taupe knee breeches; no exposed sexual anatomy/breasts, heavy armor or wizard robes. No blood on main pair or severed limb props.\nHabitat dim old ruin near burial sites. Main right study human-derived hand showing five clawed digits and joint structure. Small sunken eye, sharp-toothed jaw and taut gray skin study. Bottom-left PRESENCE matching bare human ghoul foot contacting dusty ground and one hand's claw contact marks where hand rests, human toe configuration not a paw icon or bird track. Center wordless emblem a curved jaw and three short claw strokes. Daily SAME TWO recognizable ghouls crouch over a single partly cloth-covered humanoid dead body in ruin preparing to consume carrion, heads/bodies of pair remain legible. The body is still and identifiable from one ordinary hand and boot beside its draped outline; no exposed organs, bloody dismemberment, bite wound detail or gore. Implied carrion feeding, calm dark fantasy illustration, no human communal meal or cooking.",
+  "referenceProvenance": {
+    "id": "ghoul",
+    "source": "https://www.dndbeyond.com/monsters/16872-ghoul",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/14/483/1000/1000/636364323937041514.png",
+    "local": "ghoul.png",
+    "role": "D&D identity/anatomy comparison only; Ashborne style and lore take priority."
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Global master and approved folio directly compared.",
+    "identity": "Two distinct adult Human-base identities and repeated scenes inspected.",
+    "anatomy": "Subject-specific tissue/material and limbs checked; Ghost has two fading leg forms and no ground contact.",
+    "presence": "Depicted contact matches bony/fleshy/clawed/wrapped/booted feet. No separate generic footprints for Skeleton/Mummy. Ghost has no footprint.",
+    "scope": "Concept previews only, outside project; not gameplay or animation.",
+    "typography": "Ashborne Veil v0.3 real TTF, final full-page rendering inspected.",
+    "layout": "All six full sheets visually inspected; anatomy captions aligned with actual studies, text clear of figures and footer illustrations. Ghoul uses narrower left text and lowered pair title to fit crouched form.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-20bbb2e0-71fb-4a85-ad5c-5dcea873ad01.png",
+  "art": "thuc-thi-quy-art.png",
+  "typesetting": "thuc-thi-quy.html",
+  "preview": "thuc-thi-quy.png",
+  "sheetSha256": "adfcc9c1da9d8577ceea661a8a8bc690b76110eaccded4070db1d1369ced5c49",
+  "race": "Ghoul — Thực thi quỷ",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "thuc-thi-quy-art.png",
+    "sheet": "thuc-thi-quy.png",
+    "typesetting": "thuc-thi-quy.html"
+  }
+}

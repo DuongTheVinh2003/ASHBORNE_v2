@@ -1,0 +1,12 @@
+{
+  "pack": "Ashborne UI Sprites v02",
+  "embeddedSprites": 167,
+  "fonts": [
+    "Regular",
+    "Medium",
+    "Italic"
+  ],
+  "cardIllustrations": false,
+  "source": "art/ui-sprites/ashborne-ui-v02-2026-11-29",
+  "scope": "Canonical prototype UI and 2.5D sprite scene"
+}

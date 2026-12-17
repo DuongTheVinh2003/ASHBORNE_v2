@@ -1,0 +1,46 @@
+{
+  "id": 37,
+  "title": "Dực nhân",
+  "art": "dieu-yeu-art.png",
+  "typesetting": "dieu-yeu.html",
+  "preview": "dieu-yeu.png",
+  "generatedSource": "C:/Users/Admin/.codex/generated_images/01a22cfa-a27a-74e1-a966-a3161bfe3a42/exec-a8f5e331-b6b8-4e02-8ad2-9362d3eb6f9f.png",
+  "prompt": "Use case: stylized-concept. Create one original illustrated Ashborne bestiary character dossier art plate by adapting image 1, its exact ivory portrait folio structure, as the visual template only. Image 2 sets the approved painterly 2D fantasy style: flat-brush large light/mid/shadow masses, organic clear silhouette and grounded feet, selective edges, matte surfaces, cool airy depth in vignettes and warm concentrated accents. Paint clean, substantial natural volumes, no uniform black outline, dense micro texture, bloom, glossy render or photorealism. Replace all Elf-specific subjects, props, scenes, insignia, faces and clothes. Canvas 1024×1536, 2:3 portrait. y0-299 entirely blank warm ivory for later typography. Central art x265-780, y315-1100: adult male and female fully shown, each visible and distinguished by silhouette, jaw/head structure, eyes, and plumage/hair or markings. Feet, horns, tails or wings in frame and individually readable. Anatomical traits may be shared, but make the pair visibly different individuals; same pair clearly identifiable with the same clothing and individual markings in the bottom right everyday scene. Upper left habitat x26-250 y390-635, underneath keep x22-250 y650-1130 completely ivory for separately typeset text. Upper right single primary anatomical study x790-997 y390-597; 3 smaller detail tiles x795-930 at y670–756, y797–883, y923–1010; leave x940-1013 blank for labels. Bottom x24-333 tools, x350-590 emblem, x615-1000 daily life, y1215-1460, with blank headings y1155-1210 and captions below y1470. Warm light ivory backing. No ornamental borders, frame or fake writing. No text, numbers, signs, letters, runes, captions or watermark.\nR37 Harpy / Điểu yêu. This is a near-human-faced adult male and female with bird wings and taloned feet. Proposal chosen for this art: one feathered wing pair on shoulder blades distinct from one arm pair, exactly 2 arms with hands, exactly 2 bird lower legs, exactly 2 folded feather wings per individual. Wings should tuck vertically within each silhouette with visible leading edges and tips, no clipping, no wing crossing figures or side panels, and no extra arms. Fully and modestly clothed adults with field clothes adapted around wing roots. Male broad nose and heavy brows, short black featherlike hair, cool umber skin, brown/cream tiered feathers, round barrel chest, olive-cloth vest and ochre sash. Female short upturned nose, high cheekbones and pointed chin, cinnamon skin, long deep brown hair pulled clear of wings, dusk slate and white-tipped wing feathers, dark green close vest with bronze belt. Distinct humanlike faces, feet with visible claws and natural avian joints, grounded shadows. Left sea cliff in slate blue, protective rock ledges and layered wind haze. Main right closeup ONE spread talon foot with clean anatomy. Three small tiles: individual eye, feather root/feather overlap, and a closeup of one face's jaw. Bottom tools a simple compact unstrung bow, cord spool and light wicker wind basket. Emblem two staggered flight feathers above a single cliff-notch, no writing. In everyday scene the same two repair a wind screen at the ledge with wings folded and face, feather color and clothing identities perfectly preserved. No scary or grotesque exaggeration.",
+  "race": "Dực nhân",
+  "englishName": "Harpy",
+  "status": "concept_approved",
+  "date": "2026-11-30",
+  "tool": "Built-in ImageGen",
+  "files": {
+    "art": "dieu-yeu-art.png",
+    "typesetting": "dieu-yeu.html",
+    "sheet": "dieu-yeu.png"
+  },
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3 TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Five beastfolk visual concept dossiers from P2; final corrected Minotaur included.",
+    "userStatement": "chốt 5 bản bản bán nhân đó nha.",
+    "sheetSha256": "f064700e7aaeed99f07255f4c113c8f8d691a0d13f1fd8622e7e8e20f241353d"
+  },
+  "notes": [
+    "Approved existing artwork exported unchanged. Original proposal captions retained in the approved image.",
+    "Approval covers the illustrated concept; it does not establish all depicted lore, gameplay rules, sprites or animations."
+  ],
+  "terminologyUpdate": {
+    "date": "2026-11-30",
+    "previousVietnameseName": "Điểu yêu",
+    "currentVietnameseName": "Dực nhân",
+    "by": "user",
+    "scope": "Rename Harpy dossier 37 to avoid confusion with Birdfolk dossier 29; unchanged artwork and stable internal filenames."
+  }
+}

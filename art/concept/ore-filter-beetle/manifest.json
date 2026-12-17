@@ -1,0 +1,84 @@
+{
+  "id": "ore-filter-beetle",
+  "name": "Bọ lọc quặng",
+  "englishName": "Ore-filter Beetle",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "ore-filter-beetle-art.png",
+    "source": "ore-filter-beetle-sheet.html",
+    "sheet": "ore-filter-beetle-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/rust-monster.png"
+  ],
+  "sources": [
+    "https://www.dndbeyond.com/monsters/17001-rust-monster",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "userDecisions": {
+    "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+    "body": "ONE mature thick-armored BEETLE with EXACTLY SIX short sturdy insect legs attached to thorax, TWO short bent club-ended antennae, wide low armored head and pair of thick opposing grinding mandibles with broad blunt tooth ridges. Broad convex dark slate-charcoal beetle elytra split by ONE clear dorsal center seam. Extended rear abdomen shows TWO large ochre-bronze protective side plates over a modest enlarged natural mineral-sorting sac, not transparent, hanging organ or machine. Short broad wedge shape, stocky high back, no long cricket hindlegs, no tail, no spines or rhinoceros horn. Muted slate armor with restrained earthy copper seams and warm amber abdominal flanks. Main at elevated three-quarter view oriented toward lower-left, all SIX legs separate enough to count. No jewels stuck all over shell, metallic chrome, mining gear or mascot face. D&D Rust Monster input supports armored arthropod/metal-ecology analogy ONLY. Do NOT copy four-leg plan, long feathery antennae, long paddle tail, instant corrosion or iron-only diet.",
+    "presence": "Close view of a dull mineral vein exposed in friable cave wall: small repeated opposing grinding notches match main mandibles. At its base a SMALL fan of crushed stone waste and a few dull metallic grains separated from rubble, not a heap of minted gold or glowing ore. Subtle moist secretion on fresh crumbly surface, no corrosion melting an entire rock wall.",
+    "scene": "ONE matching stocky SIX-legged beetle at a friable mineral seam, jaws crushing a small loosened ore fragment while feet brace rock. Small stone crumbs and a few existing metal grains below, fungi and damp humus beside its feeding site. Mineral and organic food sources both visible. No people, tools, furnace, treasure pile or instant destruction of solid bedrock.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural"
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "208de284c4a567df9e469012492b9f38a950402aeff0cbf568effd0c834cb3db"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "84d195be29bc0a4bac676c37ec0dd0d47f47296fffed660cf1b4b2db0d30a458",
+    "sourceSha256": "29fa322166e475b589b1973916e8eddaecbb0b2f4b72f564bd10a5d9ce1dc1a3",
+    "visualInspection": "Reviewed complete native dossier at 650px and isolated main silhouette at 225px. Full antennae, worm tail, fungal base and insect limbs preserved. Three leg pairs in insect design; presence and natural scene checked against agreed ecology. No runtime validation.",
+    "exportCheck": {
+      "images": true,
+      "fonts": [
+        true,
+        true,
+        true
+      ],
+      "missingText": false,
+      "matchesApprovedPixels": true,
+      "date": "2026-12-01"
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "runtimeValidation": false,
+    "style": "Broad painted value planes, restrained surface detail; reduced-size visual review before delivery"
+  },
+  "reviewGallery": "../underground-creatures.html",
+  "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/30835/1/1000/1000/638063902184679029.png",
+  "referenceComparison": "D&D source is analogue only: Ashborne body, powers and ecology take precedence. Presence signs and natural scenes are design inference approved for this trial, not standard D&D tracks.",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "208de284c4a567df9e469012492b9f38a950402aeff0cbf568effd0c834cb3db",
+      "source": "29fa322166e475b589b1973916e8eddaecbb0b2f4b72f564bd10a5d9ce1dc1a3",
+      "sheet": "84d195be29bc0a4bac676c37ec0dd0d47f47296fffed660cf1b4b2db0d30a458"
+    }
+  }
+}

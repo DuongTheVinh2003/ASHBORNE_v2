@@ -182,8 +182,8 @@
     },
     {
       "id": "R02",
-      "name": "High Elf — Cao tinh linh",
-      "flavor": "Cổ xưa, thanh lịch, kiêu hãnh, học thuật và ma thuật tinh vi.",
+      "name": "High Elf — Thượng tiên tộc",
+      "flavor": "Cổ xưa, thanh lịch, kiêu ngạo, học thuật và ma thuật tinh vi.",
       "specialties": [
         "mage",
         "sword"
@@ -198,7 +198,7 @@
     },
     {
       "id": "R03",
-      "name": "Wood Elf — Mộc tinh linh",
+      "name": "Wood Elf — Mộc tiên tộc",
       "flavor": "Rừng sâu, thợ săn, kín đáo; bảo vệ thiên nhiên quyết liệt.",
       "specialties": [
         "archer",
@@ -214,8 +214,8 @@
     },
     {
       "id": "R04",
-      "name": "Dark Elf — Hắc tinh linh",
-      "flavor": "Bóng tối, xã hội bí mật, âm mưu, độc dược và phép nguy hiểm.",
+      "name": "Dark Elf — Hắc tiên tộc",
+      "flavor": "Cư dân rừng tối và hang đá; các nhánh NPC có mắt thích nghi thiếu sáng, nghe dư chấn và giấu dấu bằng bóng. Không mặc định cùng một đạo đức hoặc phe phái.",
       "specialties": [
         "sword",
         "mage"
@@ -263,7 +263,7 @@
     {
       "id": "R07",
       "name": "Goblin",
-      "flavor": "Nhỏ con, cơ hội, đông đúc, bẫy, đồ chế và mưu mẹo.",
+      "flavor": "Nhỏ con, mưu mẹo, bẫy và đồ chế; có thiên phú ma pháp bẩm sinh mạnh theo định hướng người dùng ngày 30/11/2026.",
       "specialties": [
         "archer",
         "mage"
@@ -294,7 +294,7 @@
     },
     {
       "id": "R09",
-      "name": "Halfling — Tiểu nhân",
+      "name": "Halfling — An cư tộc",
       "flavor": "Thôn quê, nhanh nhẹn, kín đáo, gan dạ dù vóc dáng nhỏ.",
       "specialties": [
         "archer",
@@ -327,7 +327,7 @@
     {
       "id": "R11",
       "name": "Giant — Cự nhân núi",
-      "flavor": "Khổng lồ, thô ráp, cơ bắp, phá cổng và nghiền đội hình.",
+      "flavor": "Cơ thể to lớn gắn với núi đá; các nhánh NPC Sơn Thạch dồn lực bám nền và cảm chấn qua thân, không biến thành chủng pháp sư.",
       "specialties": [
         "shield",
         "spear"
@@ -359,7 +359,7 @@
     {
       "id": "R13",
       "name": "Troll — Hướng tái sinh",
-      "flavor": "Hoang dã, khó giết, cơ thể dị dạng, đầm lầy hoặc hang tối.",
+      "flavor": "Các nhánh NPC tái kết mô theo rêu đầm, nước ấm, hang ẩm hoặc băng ẩm; cần vật chất phù hợp, không hồi sinh vô hạn từ mọi tổn thương.",
       "specialties": [
         "sword",
         "shield"
@@ -375,7 +375,7 @@
     {
       "id": "R14",
       "name": "Cyclops — Độc nhãn cự nhân",
-      "flavor": "Một mắt, sức phá hủy lớn, cổ đại; đôi khi gắn với nghề rèn.",
+      "flavor": "Có đúng một mắt, thân hình lớn và sức mạnh cao; thường chậm hiểu, tư duy đơn giản, không giỏi tính toán hay kỹ nghệ phức tạp. Cảnh art đại diện dùng sinh hoạt đơn giản; không dùng đo đạc/chế tác chính xác. Hướng NPC Băng Nham ở Krynd cần đối chiếu lại khi phát triển riêng.",
       "specialties": [
         "spear",
         "shield"
@@ -407,7 +407,7 @@
     {
       "id": "R16",
       "name": "Oni — Quỷ sừng",
-      "flavor": "Có sừng, hung dữ hoặc uy nghi, sức mạnh siêu nhiên.",
+      "flavor": "Có sừng, sức vóc lớn và thiên phú ma pháp bẩm sinh mạnh; uy nghi hoặc hung dữ tùy cá thể.",
       "specialties": [
         "sword",
         "mage"
@@ -423,7 +423,7 @@
     {
       "id": "R17",
       "name": "Bán cự nhân",
-      "flavor": "Chiến binh vùng núi, chịu đựng tốt, thử thách thể lực và tổ tiên.",
+      "flavor": "Các cộng đồng thiểu số miền núi; hướng NPC Tuyết Lĩnh có lớp cơ thể giữ nhiệt, neo bước và truyền tín hiệu qua nền đá.",
       "specialties": [
         "spear",
         "shield"
@@ -551,7 +551,7 @@
     {
       "id": "R25",
       "name": "Lizardfolk — Tích dịch nhân",
-      "flavor": "Đầm lầy, vảy cứng, săn bắt, sinh tồn và văn hóa cổ.",
+      "flavor": "Giữ hình bò sát và văn hóa cộng đồng; các nhánh NPC Tro Đảo hoặc Dạ Trạch có vảy điều tiết nhiệt, giữ ẩm và đọc dòng nước.",
       "specialties": [
         "spear",
         "shield"
@@ -599,7 +599,7 @@
     {
       "id": "R28",
       "name": "Turtlefolk — Quy nhân",
-      "flavor": "Mai cứng, chậm rãi, trường thọ, du hành hoặc hiền triết.",
+      "flavor": "Giữ mai và thân hình có thể dùng công cụ; các nhánh NPC Hải Nham hoặc Bắc Triều có mai điều áp và kết khoáng theo vùng biển sống.",
       "specialties": [
         "shield",
         "mage"
@@ -711,7 +711,7 @@
     {
       "id": "R35",
       "name": "Naga — Xà linh",
-      "flavor": "Rắn thiêng, thủy vực, đền cổ, bảo hộ và quyền năng huyền bí.",
+      "flavor": "Gắn với thủy vực và đền bờ nước; các nhánh NPC Kính Thủy hoặc Vong Thủy dùng vảy lưu dấu dòng để dẫn đường, giữ sinh cảnh riêng.",
       "specialties": [
         "spear",
         "mage"
@@ -727,7 +727,7 @@
     {
       "id": "R36",
       "name": "Lamia — Xà nhân",
-      "flavor": "Trong nhiều bản fantasy hiện đại: thân người đuôi rắn, mê hoặc và săn mồi.",
+      "flavor": "Giữ thân người và đuôi rắn; các nhánh NPC Cát Kính hoặc Hàn Uyên biến đổi da và điều nhiệt, tạo ảnh lệch theo nền sống.",
       "specialties": [
         "sword",
         "mage"
@@ -742,7 +742,7 @@
     },
     {
       "id": "R37",
-      "name": "Harpy — Điểu yêu",
+      "name": "Harpy — Dực nhân",
       "flavor": "Thân lai chim, móng vuốt, vách đá, tiếng kêu và tập kích từ không trung.",
       "specialties": [
         "sword",
@@ -759,7 +759,7 @@
     {
       "id": "R38",
       "name": "Kitsune hoặc Hồ ly",
-      "flavor": "Biến hình, mưu trí, ảo thuật; linh thiêng, tinh nghịch hoặc nguy hiểm.",
+      "flavor": "Các nhánh NPC Mộng Triều, rừng lạnh hoặc Vực Câm lưu hương và ảnh cảm giác theo sinh cảnh; không sao chép trọn sức mạnh của sinh vật khác.",
       "specialties": [
         "mage",
         "sword"
@@ -822,7 +822,7 @@
     },
     {
       "id": "R42",
-      "name": "Fairy hoặc Pixie — Tiểu tiên",
+      "name": "Fairy hoặc Pixie — Tinh linh",
       "flavor": "Nhỏ, có cánh, đẹp nhưng khó lường, mê hoặc và trò đùa.",
       "specialties": [
         "mage",
@@ -886,7 +886,7 @@
     {
       "id": "R46",
       "name": "Fungusfolk — Nấm nhân",
-      "flavor": "Bào tử, cộng sinh, phân hủy, hang ẩm và giao tiếp khác thường.",
+      "flavor": "Các nhánh NPC Bào Linh sống cộng sinh ở rừng cổ hoặc khe rừng hóa thạch; bào tử truyền tín hiệu và chuyển mùn, không mặc định là dịch bệnh.",
       "specialties": [
         "mage",
         "shield"
@@ -4402,7 +4402,6 @@
       "suit": "♥",
       "family": "Lửa",
       "name": "Người Giữ Lửa Cuối Cùng",
-      "lore": "Người Giữ Lửa Cuối Cùng là thủy tổ mang hình người của các chủng tộc hình người hiện tại. Ngọn lửa nguyên thủy của ngài có thể truyền vào vũ khí, để lại sức mạnh mà các thế hệ sau chỉ thừa hưởng từng phần. Có hậu duệ còn giữ được khả năng liên quan đến lửa; có nhánh chỉ giữ hình dáng mà không còn sức mạnh ấy. Qua những môi trường sống khác nhau, các dòng hậu duệ tiếp tục phân hóa về hình thể và đặc tính. Trong thế giới hiện tại, dấu vết của thủy tổ gắn với những cộng đồng giữ lửa, thợ rèn và người nghiên cứu hỏa thuật. Quan hệ phả hệ cụ thể giữa từng chủng hình người sẽ được xác định riêng.",
       "sourceEffect": "Châm lửa vào đòn vũ khí kế tiếp, cộng một ít sát thương.",
       "params": {
         "bonus": 4
@@ -5145,7 +5144,7 @@
     {
       "id": "R02-sword",
       "raceId": "R02",
-      "race": "High Elf — Cao tinh linh",
+      "race": "High Elf — Thượng tiên tộc",
       "classId": "sword",
       "className": "Kiếm binh",
       "compatibility": "specialty",
@@ -5165,7 +5164,7 @@
     {
       "id": "R02-spear",
       "raceId": "R02",
-      "race": "High Elf — Cao tinh linh",
+      "race": "High Elf — Thượng tiên tộc",
       "classId": "spear",
       "className": "Giáo binh",
       "compatibility": "off",
@@ -5185,7 +5184,7 @@
     {
       "id": "R02-shield",
       "raceId": "R02",
-      "race": "High Elf — Cao tinh linh",
+      "race": "High Elf — Thượng tiên tộc",
       "classId": "shield",
       "className": "Khiên binh",
       "compatibility": "off",
@@ -5205,7 +5204,7 @@
     {
       "id": "R02-archer",
       "raceId": "R02",
-      "race": "High Elf — Cao tinh linh",
+      "race": "High Elf — Thượng tiên tộc",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "off",
@@ -5225,7 +5224,7 @@
     {
       "id": "R02-mage",
       "raceId": "R02",
-      "race": "High Elf — Cao tinh linh",
+      "race": "High Elf — Thượng tiên tộc",
       "classId": "mage",
       "className": "Pháp binh",
       "compatibility": "specialty",
@@ -5245,7 +5244,7 @@
     {
       "id": "R03-sword",
       "raceId": "R03",
-      "race": "Wood Elf — Mộc tinh linh",
+      "race": "Wood Elf — Mộc tiên tộc",
       "classId": "sword",
       "className": "Kiếm binh",
       "compatibility": "off",
@@ -5265,7 +5264,7 @@
     {
       "id": "R03-spear",
       "raceId": "R03",
-      "race": "Wood Elf — Mộc tinh linh",
+      "race": "Wood Elf — Mộc tiên tộc",
       "classId": "spear",
       "className": "Giáo binh",
       "compatibility": "specialty",
@@ -5285,7 +5284,7 @@
     {
       "id": "R03-shield",
       "raceId": "R03",
-      "race": "Wood Elf — Mộc tinh linh",
+      "race": "Wood Elf — Mộc tiên tộc",
       "classId": "shield",
       "className": "Khiên binh",
       "compatibility": "off",
@@ -5305,7 +5304,7 @@
     {
       "id": "R03-archer",
       "raceId": "R03",
-      "race": "Wood Elf — Mộc tinh linh",
+      "race": "Wood Elf — Mộc tiên tộc",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "specialty",
@@ -5325,7 +5324,7 @@
     {
       "id": "R03-mage",
       "raceId": "R03",
-      "race": "Wood Elf — Mộc tinh linh",
+      "race": "Wood Elf — Mộc tiên tộc",
       "classId": "mage",
       "className": "Pháp binh",
       "compatibility": "off",
@@ -5345,7 +5344,7 @@
     {
       "id": "R04-sword",
       "raceId": "R04",
-      "race": "Dark Elf — Hắc tinh linh",
+      "race": "Dark Elf — Hắc tiên tộc",
       "classId": "sword",
       "className": "Kiếm binh",
       "compatibility": "specialty",
@@ -5365,7 +5364,7 @@
     {
       "id": "R04-spear",
       "raceId": "R04",
-      "race": "Dark Elf — Hắc tinh linh",
+      "race": "Dark Elf — Hắc tiên tộc",
       "classId": "spear",
       "className": "Giáo binh",
       "compatibility": "off",
@@ -5385,7 +5384,7 @@
     {
       "id": "R04-shield",
       "raceId": "R04",
-      "race": "Dark Elf — Hắc tinh linh",
+      "race": "Dark Elf — Hắc tiên tộc",
       "classId": "shield",
       "className": "Khiên binh",
       "compatibility": "off",
@@ -5405,7 +5404,7 @@
     {
       "id": "R04-archer",
       "raceId": "R04",
-      "race": "Dark Elf — Hắc tinh linh",
+      "race": "Dark Elf — Hắc tiên tộc",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "off",
@@ -5425,7 +5424,7 @@
     {
       "id": "R04-mage",
       "raceId": "R04",
-      "race": "Dark Elf — Hắc tinh linh",
+      "race": "Dark Elf — Hắc tiên tộc",
       "classId": "mage",
       "className": "Pháp binh",
       "compatibility": "specialty",
@@ -5845,7 +5844,7 @@
     {
       "id": "R09-sword",
       "raceId": "R09",
-      "race": "Halfling — Tiểu nhân",
+      "race": "Halfling — An cư tộc",
       "classId": "sword",
       "className": "Kiếm binh",
       "compatibility": "specialty",
@@ -5865,7 +5864,7 @@
     {
       "id": "R09-spear",
       "raceId": "R09",
-      "race": "Halfling — Tiểu nhân",
+      "race": "Halfling — An cư tộc",
       "classId": "spear",
       "className": "Giáo binh",
       "compatibility": "off",
@@ -5885,7 +5884,7 @@
     {
       "id": "R09-shield",
       "raceId": "R09",
-      "race": "Halfling — Tiểu nhân",
+      "race": "Halfling — An cư tộc",
       "classId": "shield",
       "className": "Khiên binh",
       "compatibility": "off",
@@ -5905,7 +5904,7 @@
     {
       "id": "R09-archer",
       "raceId": "R09",
-      "race": "Halfling — Tiểu nhân",
+      "race": "Halfling — An cư tộc",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "specialty",
@@ -5925,7 +5924,7 @@
     {
       "id": "R09-mage",
       "raceId": "R09",
-      "race": "Halfling — Tiểu nhân",
+      "race": "Halfling — An cư tộc",
       "classId": "mage",
       "className": "Pháp binh",
       "compatibility": "off",
@@ -8645,7 +8644,7 @@
     {
       "id": "R37-sword",
       "raceId": "R37",
-      "race": "Harpy — Điểu yêu",
+      "race": "Harpy — Dực nhân",
       "classId": "sword",
       "className": "Kiếm binh",
       "compatibility": "specialty",
@@ -8665,7 +8664,7 @@
     {
       "id": "R37-spear",
       "raceId": "R37",
-      "race": "Harpy — Điểu yêu",
+      "race": "Harpy — Dực nhân",
       "classId": "spear",
       "className": "Giáo binh",
       "compatibility": "off",
@@ -8685,7 +8684,7 @@
     {
       "id": "R37-shield",
       "raceId": "R37",
-      "race": "Harpy — Điểu yêu",
+      "race": "Harpy — Dực nhân",
       "classId": "shield",
       "className": "Khiên binh",
       "compatibility": "off",
@@ -8705,7 +8704,7 @@
     {
       "id": "R37-archer",
       "raceId": "R37",
-      "race": "Harpy — Điểu yêu",
+      "race": "Harpy — Dực nhân",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "specialty",
@@ -8725,7 +8724,7 @@
     {
       "id": "R37-mage",
       "raceId": "R37",
-      "race": "Harpy — Điểu yêu",
+      "race": "Harpy — Dực nhân",
       "classId": "mage",
       "className": "Pháp binh",
       "compatibility": "off",
@@ -9145,7 +9144,7 @@
     {
       "id": "R42-sword",
       "raceId": "R42",
-      "race": "Fairy hoặc Pixie — Tiểu tiên",
+      "race": "Fairy hoặc Pixie — Tinh linh",
       "classId": "sword",
       "className": "Kiếm binh",
       "compatibility": "off",
@@ -9165,7 +9164,7 @@
     {
       "id": "R42-spear",
       "raceId": "R42",
-      "race": "Fairy hoặc Pixie — Tiểu tiên",
+      "race": "Fairy hoặc Pixie — Tinh linh",
       "classId": "spear",
       "className": "Giáo binh",
       "compatibility": "off",
@@ -9185,7 +9184,7 @@
     {
       "id": "R42-shield",
       "raceId": "R42",
-      "race": "Fairy hoặc Pixie — Tiểu tiên",
+      "race": "Fairy hoặc Pixie — Tinh linh",
       "classId": "shield",
       "className": "Khiên binh",
       "compatibility": "off",
@@ -9205,7 +9204,7 @@
     {
       "id": "R42-archer",
       "raceId": "R42",
-      "race": "Fairy hoặc Pixie — Tiểu tiên",
+      "race": "Fairy hoặc Pixie — Tinh linh",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "specialty",
@@ -9225,7 +9224,7 @@
     {
       "id": "R42-mage",
       "raceId": "R42",
-      "race": "Fairy hoặc Pixie — Tiểu tiên",
+      "race": "Fairy hoặc Pixie — Tinh linh",
       "classId": "mage",
       "className": "Pháp binh",
       "compatibility": "specialty",
@@ -11071,7 +11070,7 @@
     {
       "id": "R03-archer+R05-shield",
       "raceId": "R03",
-      "race": "Wood Elf — Mộc tinh linh",
+      "race": "Wood Elf — Mộc tiên tộc",
       "classId": "archer",
       "className": "Cung binh",
       "compatibility": "specialty",

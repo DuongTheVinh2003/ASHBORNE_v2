@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "tool": "built-in ImageGen",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+  "sourcePreviewDirectory": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\30\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\ashborne-nhan-tao-va-ngoai-gioi",
+  "approval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+    "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+    "approvedSheetSha256": "2684a0f691bf879aaf0997c9671d8ecccaf447a6056d2a7b793f0ab35fc1eb2d",
+    "approvedArtSha256": "91d70280190a395fe1f8d9ee597bb4e031e0737a3bad7c4b8560514943c6bb1b",
+    "typesettingSha256": "4ef001f300517ecdc1efb1ad33bbcfc285bdc09335e58a249babb0b8eed2d702"
+  },
+  "id": 59,
+  "slug": "ma-gioi-toc",
+  "title": "Ma giới tộc",
+  "english": "Fiend · Mẫu Cambion",
+  "ref": "cambion",
+  "anatomy": "Choose CAMBION-like representative: mature humanlike faces with horns, two arms, two legs, one pair bat-membrane wings and one tail; muted russet/ash skin, physical body, modest practical clothes. Two different facial/horn outlines, no sexualized seduction clothing. Distinct from Oni by wings/tail and Gargoyle by living material. Not a definition of every Fiend; do not import Cambion ancestry.",
+  "life": "Thương thuyết với người lữ hành.<br>Cảnh theo hướng giao kèo Ashborne.",
+  "presence": "Boots or feet must match main design; ordinary weight-bearing contact, no automatic hoofprint for booted feet, hellfire scorch or permanent magical symbol.",
+  "source": "https://www.dndbeyond.com/posts/1542-face-off-against-classic-d-d-monsters-in-baldurs",
+  "restrictedMonsterReference": "https://www.dndbeyond.com/monsters/17137-cambion",
+  "referenceLimit": "Monster page redirects to purchase page; anatomy and abilities sourced from freely readable official D&D Beyond article instead.",
+  "approvedLifePlan": "Two individuals bargain with an adult traveler over a small exchanged object/closed scroll, no readable contract text, magical enslavement or sexual scene. Ashborne catalog already proposes bargains; D&D official article supports enchantment and negotiations context. Specific conversation proposed, not mandatory occupation or moral alignment for whole family.",
+  "tags": "Sừng · Cánh màng · Đuôi",
+  "hab": "Chỗ dừng chân giữa phế tích.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Hình thể có cánh",
+      "Hai tay, hai cánh, một đuôi.<br>Thân sống, không phải đá."
+    ],
+    [
+      "Mê hoặc và hỏa thuật",
+      "Hướng tham khảo Cambion.<br>Biểu hiện phép còn đề xuất."
+    ]
+  ],
+  "social": "Trao đổi cùng cư dân.<br>Thương thuyết giao kèo.",
+  "common": "Khớp và màng cánh.",
+  "details": [
+    "Mắt",
+    "Sừng",
+    "Đuôi"
+  ],
+  "tools": "Giày và đế tì bụi · suy từ hình thể.",
+  "emblem": "Cánh và nút giao kèo · đề xuất.",
+  "bioFoot": "Dạng có sừng, cánh, đuôi.<br>Một mẫu đại diện Fiend.",
+  "labels": [
+    "Nam",
+    "Nữ"
+  ],
+  "pairHeading": "Hình thể nam & nữ",
+  "layoutCss": "h1{font-size:68px;top:53px}.powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{top:642px;font-size:12px}.footLabel{top:1142px}.sex{top:1090px}.social{width:193px}.social p{font-size:16px}",
+  "toolHeading": "Dấu hiện diện",
+  "subject": "R59 FIEND, CAMBION-like representative. TWO fully MATURE humanoid individuals, male LEFT/female RIGHT, each exactly TWO humanlike ARMS, TWO normal humanlike LEGS in BOOTS, ONE pair of bat-MEMBRANE WINGS from back with separate roots from arms, TWO small skull HORNS and ONE long tapering tail. Solid living humanoid skin muted russet/brick for male, subdued warm ash-gray/russet for female; not stone Gargoyle material, glowing demon core, fire body or pitch-black silhouette. Wings have living leathery muted russet/gray-umber membranes and sparse broad support finger struts, not feather wings or rigid slabs of stone. Fold wings upright close behind body, keep each own silhouette inside x275–505 or x530–775, all tips and tail end visible, tail curls behind lower leg INSIDE lane. Male mature broad rectangular face, wide hooked nose, low strong brow and angular jaw, short black swept-back hair, short broad backward horns. Female distinct mature broad cheekbones, longer straight nose, wide-set different eyes, strong chin, short dark loose braid, two narrower slightly more curved horns. Normal humanlike faces with restrained pointed upper canine if mouth slightly parts, not screaming monsters, generic elf ears or sexualized succubus. Calm watchful confident demeanor, no blanket evil grin or seductive pose. Fully opaque modest practical personal clothes, male slate high-neck layered short tunic with rust shoulder wrap, dark trousers, plain leather belt; female moss/charcoal wrapped sleeved tunic with flax panel and muted ochre waist sash over dark trousers. FIVE fingers on humanlike hands, ordinary LEATHER BOOTS with heel/sole tread, not hooves/cloven feet or paw pads. No full battle armor, crown, chains, bondage or lingerie, no handheld spear obscuring body.\nHabitat sheltered traveler meeting point by old ruin, no hell portal/new cosmos. Main anatomy one folded batlike wing root/strut/membrane showing organic living material. Small individual eye, ONE horn profile/root, tapering tail surface/end; distinguish sections not human nose on middle study. Bottom LEFT same plain leather BOOT sole contacting dusty stone; direct local contact and an adjacent matching simple heel/tread impression if included, NO hooves, bare toes, hellfire scorch/rune or blood trail. Wordless emblem folded membrane wing pair around simple trade-knot. Life SAME TWO recognizable cambion-like individuals calmly bargain with ONE ordinary adult traveler at low stone table over a small pouch and CLOSED plain scroll, one open-palm gesture and the other observing, no readable writing, forced signature, magic enslavement, erotic exchange, weapon threat or compulsory race morality. Bargaining from Ashborne direction, enchantment only an ability reference; no invented ancestry or copied D&D plane/lore.",
+  "prompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED fantasy race dossier artwork plate.\nInput image1 approved High Elf plate is PAGE GEOMETRY/NEGATIVE SPACE ONLY, replace ALL its elf faces/ears/clothes/tools/scenes. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3 subject illustration is ANATOMY/IDENTITY reference only, not its paint finish, exact costume/action pose, origin, alignment or game rules. User-agreed original form below prevails.\nStyle: clean hand-painted 2D fantasy using broad SHAPED light/mid/shadow color masses, substantial organic living volume and readable silhouette, natural material weight and selective clean edges, matte restrained surfaces, sparse purposeful details, layered cool background atmosphere with quiet warm accents. Same project master language, not photorealism, 3D gloss, toy/plastic look, mechanical polygon faceting everywhere, dense scratches/feathers/pores, blanket noise, black outline, neon glow or particles. Main figures stronger than secondary scenes.\nStrict 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 entirely BLANK for real-font typography later. Main TWO complete adult individuals x275–775,y315–1090, A/male LEFT x275–505 and B/female RIGHT x530–775 as specified; equal prominence/relative scale, different personal face/head/body designs, not a clone with hair change. All actual limbs/crowns/wings/tails fully contained, separate silhouettes, calm neutral three-quarter presentation. Species-specific body count prevails over humanoid template. Grounded contact where actual feet exist, water contact for Water Elemental. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, no limb/wing/shadow/cloth there. Habitat vignette ONLY x25–258,y390–635. Shared primary anatomy study x790–1000,y390–630; three small details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 empty for labels. Blank y1098–1210 for figure labels and section titles. Bottom pictures ONLY y1220–1460: left actual-contact PRESENCE study x25–330, center wordless emblem x350–590, right daily behavior x615–1000 showing SAME TWO identities/materials/clothing/anatomy. y1470–1536 blank for captions. No borders, frames, boxes, text, names, words, labels, digits, glyphs, runes, fake writing or watermark. Humanlike bodies modestly clothed; nonhuman natural bodies nonsexual. No gameplay/animation assets or numerical claims.\nSUBJECT:\nR59 FIEND, CAMBION-like representative. TWO fully MATURE humanoid individuals, male LEFT/female RIGHT, each exactly TWO humanlike ARMS, TWO normal humanlike LEGS in BOOTS, ONE pair of bat-MEMBRANE WINGS from back with separate roots from arms, TWO small skull HORNS and ONE long tapering tail. Solid living humanoid skin muted russet/brick for male, subdued warm ash-gray/russet for female; not stone Gargoyle material, glowing demon core, fire body or pitch-black silhouette. Wings have living leathery muted russet/gray-umber membranes and sparse broad support finger struts, not feather wings or rigid slabs of stone. Fold wings upright close behind body, keep each own silhouette inside x275–505 or x530–775, all tips and tail end visible, tail curls behind lower leg INSIDE lane. Male mature broad rectangular face, wide hooked nose, low strong brow and angular jaw, short black swept-back hair, short broad backward horns. Female distinct mature broad cheekbones, longer straight nose, wide-set different eyes, strong chin, short dark loose braid, two narrower slightly more curved horns. Normal humanlike faces with restrained pointed upper canine if mouth slightly parts, not screaming monsters, generic elf ears or sexualized succubus. Calm watchful confident demeanor, no blanket evil grin or seductive pose. Fully opaque modest practical personal clothes, male slate high-neck layered short tunic with rust shoulder wrap, dark trousers, plain leather belt; female moss/charcoal wrapped sleeved tunic with flax panel and muted ochre waist sash over dark trousers. FIVE fingers on humanlike hands, ordinary LEATHER BOOTS with heel/sole tread, not hooves/cloven feet or paw pads. No full battle armor, crown, chains, bondage or lingerie, no handheld spear obscuring body.\nHabitat sheltered traveler meeting point by old ruin, no hell portal/new cosmos. Main anatomy one folded batlike wing root/strut/membrane showing organic living material. Small individual eye, ONE horn profile/root, tapering tail surface/end; distinguish sections not human nose on middle study. Bottom LEFT same plain leather BOOT sole contacting dusty stone; direct local contact and an adjacent matching simple heel/tread impression if included, NO hooves, bare toes, hellfire scorch/rune or blood trail. Wordless emblem folded membrane wing pair around simple trade-knot. Life SAME TWO recognizable cambion-like individuals calmly bargain with ONE ordinary adult traveler at low stone table over a small pouch and CLOSED plain scroll, one open-palm gesture and the other observing, no readable writing, forced signature, magic enslavement, erotic exchange, weapon threat or compulsory race morality. Bargaining from Ashborne direction, enchantment only an ability reference; no invented ancestry or copied D&D plane/lore.",
+  "referenceProvenance": {
+    "id": "cambion",
+    "source": "https://www.dndbeyond.com/posts/1542-face-off-against-classic-d-d-monsters-in-baldurs",
+    "image": "https://www.dndbeyond.com/attachments/10/711/cambion.jpg",
+    "local": "cambion.jpg",
+    "role": "D&D representative identity/anatomy reference only; Ashborne style and decisions take precedence.",
+    "restrictedMonsterPage": "https://www.dndbeyond.com/monsters/17137-cambion",
+    "note": "Monster page redirects to purchase page; used freely readable official article and its illustration."
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Global painting master and approved folio directly compared.",
+    "identity": "Two distinct adult examples and repeated life scene inspected.",
+    "anatomy": "Subject-specific materials, separate limbs/wings/tails and supporting feet checked. Gargoyle feet corrected consistently.",
+    "presence": "Contact studies match actual carved/fabricated/clawed/sandaled/booted anatomy; water shows active ripples only, no feet.",
+    "scope": "Static concept preview only; representative forms do not establish full lore, D&D ancestry, planes, morality or numerical rules.",
+    "typography": "Real Ashborne Veil v0.3 TTF, final full sheets visually inspected.",
+    "layout": "All six full-page renders reviewed. Text clear of main figures, wings, tails and water; labels aligned to actual closeups. Separate figure labels for representative individuals and male/female only where used."
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-ff30998d-529b-493e-9b5d-b0e15e5b6d22.png",
+  "art": "ma-gioi-toc-art.png",
+  "typesetting": "ma-gioi-toc.html",
+  "preview": "ma-gioi-toc.png",
+  "sheetSha256": "2684a0f691bf879aaf0997c9671d8ecccaf447a6056d2a7b793f0ab35fc1eb2d",
+  "projectDirectory": "art/concept/fiend",
+  "files": {
+    "art": "ma-gioi-toc-art.png",
+    "typesetting": "ma-gioi-toc.html",
+    "sheet": "ma-gioi-toc.png"
+  }
+}

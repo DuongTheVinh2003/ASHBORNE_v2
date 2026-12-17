@@ -1,0 +1,45 @@
+{
+  "id": 50,
+  "race": "Huyết tộc",
+  "englishName": "Vampire",
+  "date": "2026-11-30",
+  "status": "concept_preview_accepted",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "huyet-toc-art.png",
+    "typesetting": "huyet-toc-sheet.html",
+    "sheet": "huyet-toc-sheet.png"
+  },
+  "references": [
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "layout"
+    },
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "project painting style"
+    }
+  ],
+  "sourceFiles": [
+    "Ashborne-Chung-toc-va-Binh-chung.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "prompt": "Use case: stylized-concept. Edit reference image 1 into a new, original Ashborne character dossier artwork plate. Reference 1 is the canvas and exact layout template only: preserve its 2:3 portrait aspect ratio, quiet pale warm ivory page, negative spaces, and the size and locations of all art zones. Replace all High Elf subjects, background vignettes, objects, and studies with the species below. Reference 2 is the approved master for paint handling and materials, not subject or page geometry. Match its hand-painted 2D stylized fantasy technique: broad clean light/midtone/shadow planes, organic shapes, selective firm edges, airy cool distance in vignettes, tidy surfaces, concentrated warm accents. Real visual volume and feet firmly grounded with short contact shadows. No thick outlines, photorealism, 3D render, dense texture, dramatic rim lighting or general glow. The central pair must be equally prominent fully clothed adult male and female full-body, same approximate sizing as plate 1, visible hands and both feet, slight three-quarter poses and separable silhouettes; individually different head proportions, eyes, brows, nose, jaw and hair, no elf ears. Keep the exact 20% blank header, generous ivory gaps underneath and between artwork, and blank captions for later typesetting. Left vignette only in original habitat window. Right use one larger study of the common proposed anatomical trait, followed by three small individual studies in the original eye, nose and hairline/jaw positions. The bottom has tools at left, a simple wordless emblem centered, and a daily-life vignette at right with the SAME two main identities recognizable by their faces, hair, outfits and colors. Keep the original blank bottom margin. No text, pseudo-writing, labels, letters, numbers, runes, or added page border.\r\nSubject 50, Huyết tộc / Vampire. Two adult vampires in fully clothed strictly near-human form, composed expressions, no explicit gore or violence. Anatomical clue is small paired upper canines seen in right anatomy crop and just barely in one central expression, alongside muted cool skin undertones and restrained iris accent. Male has light olive ash-toned skin, rectangular long-jawed face, deep-set eyes, short combed dark hair with a gray streak, broad brow and high curved nose. Female has deep brown skin with cool undertone, oval high-cheekbone face, broad short nose, slightly hooded eyes and a raised braid; keep the pair visibly different beyond sex. Cool skin can vary by person. Ordinary near-human ears, no bat nose, wings, beast shape, horns or glow. Layered practical aristocratic clothing with soot-blue, burgundy wool and dull silver fasteners; folded fabric, slim high collar, identical costume details preserved in the lower daily-life vignette. Male wears a restrained sheathed one-handed sword; female carries a small closed metal flask and a narrow book. Left habitat: cold dusk in a modest old-stone court, amber window lights, layered dark blue stone. Right main upper-canine closeup of the actual male, no exaggerated fangs and no blood; three small studies below show humanlike eyes, nose and jaw/hairline of these individuals. Bottom left one sheathed sword, closed flask and brass key; center wordless dark red enamel emblem of an eclipsed circle and narrow drop, no lettering; bottom right same two characters calmly review a folded blank letter by a warm lamp in a stone gallery. No impersonation of famous vampires. No exaggerated faceting, modern tuxedo, blood stains or Halloween props.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "verification": {
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "sheetSha256": "087ebf533c42e5e1cddfd7a759f12d79a4e7edd1c4ec97303ace37932254e367"
+  },
+  "notes": [
+    "Dáng gần người, trang phục quý tộc và nanh nhỏ trong bản thử.",
+    "Duyệt bản concept để tiếp tục nhóm bán nhân. Các chi tiết sinh học và văn hóa vẫn là đề xuất theo hồ sơ."
+  ]
+}

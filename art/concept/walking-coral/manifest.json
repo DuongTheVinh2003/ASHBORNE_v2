@@ -1,0 +1,101 @@
+{
+  "id": "walking-coral",
+  "name": "San hô di động",
+  "englishName": "Mobile Coral",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "walking-coral-art.png",
+    "source": "walking-coral-sheet.html",
+    "sheet": "walking-coral-sheet.png",
+    "prompt": "generation-prompt.json",
+    "presence": "walking-coral-presence.png"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; one behavior scene as authorized after discussion.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/noaa-coral.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://oceanservice.noaa.gov/facts/coral.html"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "scene": "The SAME colony creeps slowly across a short sandy channel toward a clear gently flowing patch of reef; near edge of the soft base lifts slightly, broad shallow trail behind it. THREE tiny fish shelter between its living branches. No people, transport harness or crab legs. One static natural scene.",
+    "presenceRevision": {
+      "date": "2026-12-01",
+      "authorization": "User accepted ecological-presence proposals and instructed: sửa lại bản phác đi.",
+      "description": "Cá nhỏ trú sát giữa các nhánh và chuyển theo khi cụm đổi chỗ, tạo một cụm cá tập trung nổi bật giữa khoảng đáy trống.",
+      "scope": "Replace section 05 image/caption only; original body, biology, surface, habitat and activity unchanged."
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "One LIVING MOBILE CORAL COLONY, not a plant or a single humanoid monster. A compact mass of five major uneven branching coral stalks with a few strong secondary forks, warm muted ochre/copper and dusty red coral tissue with pale cream growing tips. Branches rise from ONE wide dark slate-teal SOFT MUSCULAR BASAL MAT, whose near edge curls upward slightly to reveal fleshy contact folds used for extremely slow creeping. Several large readable polyp rosettes open on selected branch surfaces, many polyps implied through a few grouped forms rather than hundreds of dots. No face, eyes, mouth in a trunk, leaves, tree roots, crab legs, claws, arms, rock golem or walking skeleton. Branch forms robust, organically irregular and clearly coral; base visibly living soft tissue, not a stone plinth or slime puddle. Main entire colony and soft base fully visible in calm three-quarter view.",
+    "style": "Broad matte painted planes, distinct body structure and legible functional anatomy",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Hình thể gốc giữ nguyên. Dấu hiện diện qua môi trường và sinh vật: Cá nhỏ trú sát giữa các nhánh và chuyển theo khi cụm đổi chỗ, tạo một cụm cá tập trung nổi bật giữa khoảng đáy trống. Static concept only; runtime not validated.",
+    "presenceSign": "Cá nhỏ trú sát giữa các nhánh và chuyển theo khi cụm đổi chỗ, tạo một cụm cá tập trung nổi bật giữa khoảng đáy trống."
+  },
+  "notes": [
+    "One behavior scene only; no split combat/cooperation footer.",
+    "Special abilities follow Ashborne documents; not imported as universal D&D or real-world biology.",
+    "No sprites, animation, rig, numerical balance or game-code integration.",
+    "Section 05 uses separate ecological-presence artwork; old trace tile embedded in the original art plate is not displayed in current dossier."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "d30a0d6d329b4831ad793f08f9cc94a86542cb4b59bdf802bbd5fe3ad8195e71",
+    "presenceImageSha256": "b07d6d02b02870c009eedeb9938a947cd2c1af78fde332d04adcb0f8519400fd"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "286592c696f1e93ba8001cdff4c310ef95f713c5d909b3c97a08df3045d76247",
+    "visualInspection": "Reviewed each ecological-presence tile and final four-tile overview. At dossier size the ray school and ventral organs, fish shelter, attached adhesive joins and seahorse tails/refractive streaks remain legible. Sound is explained by native text. Other illustration sections preserved exactly in HTML and original art SHA-256. No text overlap/overflow; all fonts/images loaded.",
+    "sourceSha256": "2c7547176d332d47b473b39e0e219e86bcc12d0a365f88bb27d46aea25f53660",
+    "originalArtUnchanged": true,
+    "presencePanelCount": 1,
+    "presenceImageSha256": "b07d6d02b02870c009eedeb9938a947cd2c1af78fde332d04adcb0f8519400fd"
+  },
+  "reviewGallery": "../aquatic-creatures.html",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok đẹp rồi á <3. Tiếp theo là đến các loài nào",
+    "scope": "Current four complete static dossiers, including revised ecological-presence panels and captions. No runtime/animation approval.",
+    "sha256": {
+      "art": "d30a0d6d329b4831ad793f08f9cc94a86542cb4b59bdf802bbd5fe3ad8195e71",
+      "source": "2c7547176d332d47b473b39e0e219e86bcc12d0a365f88bb27d46aea25f53660",
+      "sheet": "286592c696f1e93ba8001cdff4c310ef95f713c5d909b3c97a08df3045d76247",
+      "presence": "b07d6d02b02870c009eedeb9938a947cd2c1af78fde332d04adcb0f8519400fd"
+    }
+  }
+}

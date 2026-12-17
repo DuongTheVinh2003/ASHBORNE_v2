@@ -1,0 +1,92 @@
+{
+  "id": "dragon",
+  "name": "Rồng có cánh",
+  "englishName": "Dragon",
+  "date": "2026-11-30",
+  "status": "approved",
+  "approvedLayout": "High Elf v04 creature dossier branch, with user-directed two-frame behavior footer (§23.11, 2026-12-01).",
+  "files": {
+    "art": "dragon-art.png",
+    "source": "dragon-sheet.html",
+    "sheet": "dragon-sheet.png",
+    "behavior": "dragon-behavior.png",
+    "prompt": "generation-prompt.json"
+  },
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "references": [
+    "art/style-reference/approved-scene-v2.png",
+    "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "art/concept/high-elf-v04-2026-11-27/references/approved-wireframe-v02.png",
+    "references/dnd-dragon.png",
+    "references/user-two-frame-layout.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "files": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "art/fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "notes": [
+    "Static concept dossier for Dex and future gameplay design; current output approved by user on 2026-12-01.",
+    "Two slanted frames show natural life without humans and combat cooperation with humans.",
+    "Only the two frame structures are taken from the user reference; Ashborne painting style and Veil v0.3 typography retained.",
+    "Toe plans and footprints are anatomical art proposals, not verified universal D&D tracks.",
+    "No sprites, animation, rig, gameplay prototype or game-code integration produced."
+  ],
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "pairedFrames": 2,
+    "dimensions": [
+      2048,
+      3552
+    ],
+    "sha256": "fda373446bfef4495a7ffafcc6d6ecb5e92933fd1117adc01affc7bb200169cb",
+    "visualInspection": "Complete folio visually checked: real Veil Vietnamese typography, no text overlap; two slanted frames with natural scene free of humans and combat scene with human ally; anatomy and revised feet/claw traces consistent with species topology."
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "ff850c26bffff6b682bc423aa51df402e849eae4fedc7f63aaa8b4d942b11c42",
+    "behaviorSha256": "139321343e247572e1566b43f0fc2bed1424a8364db931fbdda2daf91365a5e5"
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "structure": "Four walking legs plus two separate wings",
+    "feetAndTraces": "Scaled articulated feet and species-specific trace proposals checked together",
+    "style": "Large painted color planes and restrained detail",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Main silhouette and paired scenes inspected at 800–850px folio preview width; no runtime readiness claimed."
+  },
+  "updated": "2026-12-01",
+  "revision": {
+    "date": "2026-12-01",
+    "naturalScene": "Guards own lair and valuables with no humans present.",
+    "humanScene": "Fights in cooperation with an adult human ally; airborne support for Wyvern.",
+    "behaviorFrameCount": 2,
+    "footDesignProposal": "Three main forward digits and one shorter inner gripping digit; long jointed track with claw punctures.",
+    "scope": "Static dossier only; no game-code changes."
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "fda373446bfef4495a7ffafcc6d6ecb5e92933fd1117adc01affc7bb200169cb",
+    "artSha256": "ff850c26bffff6b682bc423aa51df402e849eae4fedc7f63aaa8b4d942b11c42",
+    "sourceSha256": "f9915ef5191412685ef08b0fd95f1fcb2bc46fc3a8959e0cb950e253dfbd214d",
+    "behaviorSha256": "139321343e247572e1566b43f0fc2bed1424a8364db931fbdda2daf91365a5e5"
+  }
+}

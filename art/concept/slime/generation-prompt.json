@@ -1,0 +1,38 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-01",
+  "scope": "Static dossier revision of signs, behavior and matching lore text. Preserve approved main creature design.",
+  "prompt": "Use case: precise-object-edit. Static Ashborne creature dossier art plate, 1024x1536. Image1 is the edit target. Preserve its entire page layout, ivory background, all blank text zones, centerpiece creature identity, habitat and biological studies EXACTLY. Edit ONLY the bottom vignettes explicitly listed below, keep their existing bounds. Image2 is binding GAME PAINT STYLE: broad clean hand-painted 2D light/mid/shadow planes, organic contours and restrained detail; no realism, gloss, 3D, thick black outlines or dense microtexture. Image3 approved folio controls layout only, NO elf content copied. Image4 D&D is anatomical archetype only; Ashborne user decisions below override D&D behavior or universal powers. Keep matched color masses and style across main and small illustrations.\nNO text, letters, numbers, arrows, panel borders, labels or watermarks. No sprites, animation or extra studies. Preserve empty top and side columns for real-font typesetting.\nEDIT BOTTOM LEFT trace vignette only (about x28–315,y1220–1460): a short irregular wet slime track on stone/dirt, contact edges scalloped and clinging around obstacles; visibly shallow pitted/etched stone and one corroded iron scrap along the track. This is a consequence of material breakdown, not animal footprints and not a smooth decorative river.\nEDIT BOTTOM RIGHT behavior vignette only (about x610–1000,y1220–1460): SAME jade-green amorphous Slime with dark internal nucleus and two thick curled pseudopods, enveloping THREE recognizable scraps: wood beam end, dull iron plate/buckle, and angular stone fragment. Each scrap crosses gel boundary: outside part still angular/whole, immersed part visibly eroded, thinned or losing its edge into gel. A few broad residue shapes; no tiny particle noise. Clear wood+metal+stone breakdown rather than merely objects floating intact inside water. No person and no stick prodding Slime, no attack scene, no gore. The living gel remains cohesive and the SAME approved silhouette; do NOT turn it into a cube or plain flat saliva puddle. Bottom center material study remains exactly unchanged.",
+  "references": [
+    {
+      "path": "slime-art.png",
+      "role": "Current creature dossier / edit target identity"
+    },
+    {
+      "path": "../../style-reference/approved-scene-v2.png",
+      "role": "Binding Ashborne painting style"
+    },
+    {
+      "path": "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+      "role": "Approved dossier layout only"
+    },
+    {
+      "path": "references/dnd-slime.jpg",
+      "role": "D&D creature archetype only; user Ashborne decisions override"
+    }
+  ],
+  "source": {
+    "officialDnd": "https://www.dndbeyond.com/posts/949-how-to-play-oozes-like-body-devouring-terrors",
+    "userOverride": "Ashborne Slime breaks down all material types; do not assert all D&D Oozes universally do so."
+  },
+  "decisions": [
+    "Slime can decompose all material types in Ashborne; show wood, metal and stone eroding at gel contact.",
+    "Keep neutral temperament and approved main amorphous design."
+  ],
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-39539c11-978f-4056-afb6-4399877c82e6.png",
+  "priorGenerationProvenance": {
+    "prompt": "NEW STATIC CREATURE CONCEPT DOSSIER for Ashborne. Remake a rejected design from scratch. NOT animation, NOT sprites, NOT pose sheet. One complete creature as centerpiece, small anatomy/environment vignettes only.\nImage1 is binding PAINT STYLE: broad shaped 2D painted light/mid/shadow masses, organic silhouettes, little texture, restrained edges and detail, matching its small warrior and beast. No photorealism, detailed speculars, noisy grain, glossy3D, airbrushed plastic or uniform black outlines. Species-specific color allowed.\nImage2 is approved page LAYOUT ONLY; replace ALL elf subjects, don't copy humans, clothing, ears or heraldry. Image3 D&D is CREATURE ARCHETYPE reference only, not painting style or morality.\nPAGE1024x1536 portrait: plain warm ivory. Entire top y0–300 EMPTY for actual typography later. Center main whole creature ENTIRELY inside x285–750,y390–1070; clear readable silhouette. Keep x275–770,y278–360 blank for heading and y1090–1160 blank for caption. LEFT habitat x28–260,y390–660; left x0–275,y690–1160 completely blank for text. RIGHT big anatomy study x785–995,y390–600; caption band y615–670 blank. Three smaller studies x785–910 at y690–785,830–925,970–1065; x925–1024 of those rows EMPTY for text labels. Right y1080–1150 blank. BOTTOM y1220–1450: traces x30–325; body material close-up x355–640; characteristic behavior x675–995. Keep y1160–1215 and y1470–1536 blank for headings/captions. No text, letters, numbers, writing, arrows, labels, UI, border or watermark. Do not spread center silhouette or shadow into left text column.\nTemperament: normally NEUTRAL and does not attack players unless controlled or first attacked. Main attitude watchful/composed, no cheerful mascot smile, no savage attacking viewer. Design must still clearly read as a living fantasy creature able to resist when provoked. Anatomy additions are art proposals, not new combat rules. Keep consistent identity between centerpiece and small studies.\nSUBJECT: SLIME, a LIVING viscous gelatinous organism inspired by D&D Ooze transparency/engulfment. NOT a flat saliva puddle, camouflage stain, water splash, draped fabric, fixed cube/sphere or animal with a rigid torso. Gather thick jade-green/smoky emerald mucus into an irregular substantial active form: a high asymmetrical central gel fold, TWO thick connected rising pseudopods curling loosely inward, sagging webs of viscous material between them and a broad but contained ground contact. Shape visibly has stored mass and tensile force, able to spread or coalesce. No humanoid arms, legs, hands or fixed anatomical joints. Centerpiece near square-ish irregular footprint rather than very wide flat puddle. Clear 3/4 view, 3–4 major green tonal groups and a few pale edge planes imply semi-transparency, NOT realistic wet reflections.\nWithin gel clearly show a dark irregular living nucleus, one small pale partially digested ANIMAL BONE fragment and one fallen leaf. Not a human skull, no gore. Nucleus and suspended contents distinguish organism from water; don't make a glowing yellow lamp core. No cute face or teeth.\nLEFT habitat: damp forest hollow, decaying wood and stones drawn in broad atmospheric planes.\nRIGHT big biology: gel fold containing dark nucleus and the small bone fragment, showing real body depth. Three small studies top-to-bottom: thick cohesive gel rim with stretched strand; nucleus suspended inside; rounded pseudopod wrapping partially around a twig.\nBOTTOM trace: short thick mucus track with a few plant remnants. Surface: close view of jade gel planes and sparse suspended matter, no microbubbles/noise. Behavior: same Slime recoiling and gathering around its own nucleus after an ordinary WOODEN STICK touches its edge from outside vignette. No person needed, show the contact cue; no unprovoked attack. This scene shows defensive tension and a living response, not passive leaf decoration. Color and body construction consistent across all studies.",
+    "selectedImage": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d1b-be3d-78c1-a32e-e76282b0ab47\\exec-dd61d1c1-a0bc-4f44-a279-f362e869f769.png",
+    "scope": "New static creature concept dossier only, discarded previous design and animation."
+  }
+}

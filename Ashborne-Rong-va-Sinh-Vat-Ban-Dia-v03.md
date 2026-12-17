@@ -10,7 +10,13 @@ Sinh vật bản địa không tự quy về 54 thủy tổ. Mỗi nhóm nước
 
 Biến thể dựa vào sinh cảnh và cách sống, không dựa đơn thuần vào biên giới quốc gia. Một biến thể có thể ở nhiều nơi phù hợp. Phân bố nhiều cõi chỉ là các quần thể cư trú: Linh giới cần cơ thể, tinh thần đủ mạnh và sự chấp nhận; Âm giới cần chịu được hắc ám. Không cho rồng hoặc người cưỡi tự mở cổng.
 
-Drake dùng lại họ DRK. Mười nhánh hiện tại là bộ Drake đang sử dụng trong phần bổ sung; 58 mẫu theo địa danh ở v01 giữ để đối chiếu, không cộng song song. Các Ấn Thú dưới nước đã có không thêm trùng hoặc tự tăng kích thước. Không thay danh mục chủng tộc, thẻ, chỉ số và code game.
+Drake dùng lại họ DRK. Mười nhánh hiện tại là bộ Drake đang sử dụng trong phần bổ sung; 58 mẫu theo địa danh ở v01 giữ để đối chiếu, không cộng song song. Các Thủy Tổ dưới nước đã có không thêm trùng hoặc tự tăng kích thước. Không thay danh mục chủng tộc, thẻ, chỉ số và code game.
+
+**Làm rõ vai trò ngày 01/12/2026:** Khi ở cạnh con người, **Dragon, Drake và Wyvern chủ yếu phục vụ chiến đấu**. **Wyvern và Drake là thú cưỡi chiến đấu:** Wyvern thiên về tốc độ, tập kích tuyến sau và thường do pháp sư hoặc cung thủ kỹ năng cao cưỡi; Drake chậm nhưng bền bỉ, chịu đòn tốt, thường do chiến binh dùng vũ khí cán dài cưỡi để càn quét tuyến trước. Đây là thiết lập Ashborne do người dùng xác định, không phải khẳng định vai trò chung của các sinh vật D&D. Vận chuyển hàng hóa và các công dụng dân sinh khác thường do **Drake** đảm nhiệm; không dùng chở hàng, đưa thư hoặc chăn đàn làm cảnh đại diện quan hệ với con người của cả ba nhóm. Những công dụng phụ từng nêu trong biến thể không xác lập vai trò phổ biến mới. Hồ sơ phác tách hai khung sinh hoạt: **tự nhiên, không có con người** và **phối hợp chiến đấu với con người**. Xem đặc tả art §23.11; không tự chốt kỹ năng hay chỉ số chiến đấu từ minh họa.
+
+**Chín nhóm còn lại — quyết định ngày 01/12/2026:** Wyrm, Lindworm, Amphiptere, Long, Hydra, Hải long, Coatl, Cockatrice và Salamander/Hỏa tích **không hợp tác với con người**. Quyết định này thay thế các vai trò giúp cư dân hoặc nuôi phục vụ con người từng đề xuất. Hồ sơ chỉ có một cảnh sinh hoạt tự nhiên, không chia hai khung như Dragon/Drake/Wyvern; không suy ra rằng chúng luôn chủ động tấn công người.
+
+**Duyệt dàn rồng ngày 01/12/2026:** Người dùng chốt đủ 12 hồ sơ phác hiện hành, gồm Hỏa tích có đầu rồng đã sửa mới nhất. Tạo hình, dấu hiện diện và cảnh tập tính hiện tại được duyệt; giữ phạm vi phác tĩnh, không tự sản xuất animation hay tích hợp gameplay. Xem đặc tả art §23.15 và manifest từng hồ sơ.
 
 ## 2 Danh sách nhóm và loài
 
@@ -57,7 +63,7 @@ Bốn chân và một đôi cánh riêng; có nhiều kích thước trưởng t
 
 **Giới hạn:** Mang nặng làm giảm sức bay; dùng năng lực cần ăn và nghỉ. Cá thể nhỏ không kéo được tải của cá thể lớn.
 
-**Vai trò và quan hệ với cư dân:** Chở hàng giữa các thành, cứu hộ và nâng vật liệu ở nơi đường bộ bị cắt. Các dòng điều khiển tốt nhiệt hoặc hơi nước có thể hỗ trợ xưởng nghề. Những cá thể giao tiếp và hiểu thỏa thuận là đối tác được thương lượng. Cá thể ít khả năng giao tiếp được huấn luyện phù hợp; không mặc định mọi con là gia súc.
+**Vai trò và quan hệ với cư dân:** Chủ yếu phối hợp chiến đấu với con người; hình minh họa thể hiện sức mạnh cơ thể và sự phối hợp với chiến binh, không tự thêm nguyên tố hoặc kỹ năng chiến đấu cho mọi dòng. Những cá thể giao tiếp và hiểu thỏa thuận là đối tác được thương lượng. Cá thể ít khả năng giao tiếp được huấn luyện phù hợp; không mặc định mọi con là gia súc. Công dụng vận chuyển không là cảnh đại diện của hồ sơ nền này.
 
 ### Drake — Tiểu long
 
@@ -73,7 +79,7 @@ Bốn chân, không cánh, cỡ nhỏ đến vừa; cùng họ DRK đã có tron
 
 **Giới hạn:** Chỉ cảm được rung gần qua nền liên tục; không phát hiện mọi nguy hiểm hoặc tìm được mọi người mất tích.
 
-**Vai trò và quan hệ với cư dân:** Giữ đàn, tìm người, kéo xe nhẹ và hỗ trợ khảo sát đường hầm. Không chuyển toàn bộ Drake nhỏ thành rồng kéo tải nặng. Có giống nuôi phổ biến và quần thể hoang; có thể gây hại gia cầm nếu thiếu quản lý.
+**Vai trò và quan hệ với cư dân:** Chủ yếu làm **thú cưỡi chiến đấu tuyến trước**. Drake chậm nhưng bền bỉ, chịu đòn tốt; thường do **chiến binh cầm vũ khí cán dài** cưỡi để càn quét. Cá thể minh họa phải đủ tầm vóc và thể lực để mang người cưỡi; không mặc định mọi Drake nhỏ đều cưỡi được. Drake cũng là nhóm thường đảm nhiệm vận chuyển hàng hóa và các công dụng khác như giữ đàn, tìm người, kéo xe nhẹ hoặc khảo sát đường hầm; không chuyển Drake nhỏ thành rồng kéo tải nặng. Có giống nuôi và quần thể hoang; có thể gây hại gia cầm nếu thiếu quản lý. Hồ sơ phác lần này ưu tiên cảnh chiến đấu, có thể bỏ minh họa công dụng dân sinh.
 
 ### Wyvern — Phi long hai chân
 
@@ -89,7 +95,7 @@ Hai chân sau và hai chi trước biến thành cánh; móng cánh dùng bám v
 
 **Giới hạn:** Khó mang tải nặng; bão, thương tích cánh hoặc thiếu chỗ đáp làm gián đoạn tuyến bay.
 
-**Vai trò và quan hệ với cư dân:** Đưa thư, chở người trên chặng phù hợp, trinh sát và chuyển thuốc tới vùng khó tiếp cận. Được nuôi tại trạm bay; quần thể hoang bảo vệ tổ. Độc đuôi nếu phát triển sau chỉ thuộc một số nhánh, không là đặc điểm bắt buộc.
+**Vai trò và quan hệ với cư dân:** Chủ yếu làm **thú cưỡi chiến đấu thiên về tốc độ**, bay vòng tiếp cận và **tập kích tuyến sau**. Người cưỡi thường là **pháp sư hoặc cung thủ kỹ năng cao**; cảnh phác chọn một cung thủ giỏi đang cưỡi làm ví dụ, không loại bỏ vai trò pháp sư. Tư thế bay và yên phải để chi cánh hoạt động rõ ràng; không tự thêm đôi tay hoặc mặc định độc đuôi. Quần thể hoang bảo vệ tổ. Độc đuôi nếu phát triển sau chỉ thuộc một số nhánh; đưa thư, chuyển thuốc hoặc chở hàng không còn là cảnh đại diện của hồ sơ nền này.
 
 ### Wyrm — Rồng thân rắn
 
@@ -105,7 +111,7 @@ Thân dài, không chân và không cánh; dạng cơ bản sống trong nền �
 
 **Giới hạn:** Không xuyên tức thì qua mọi đá cứng; đào dài tốn năng lượng và có thể gây sụt nền.
 
-**Vai trò và quan hệ với cư dân:** Đường đi cũ giúp lộ mạch nước hoặc khoáng, nhưng cư dân thường khoanh vùng tránh thay vì nuôi. Động vật hoang nguy hiểm khi bị chặn đường hoặc thiếu mồi.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người. Đường đi có thể lộ mạch nước/khoáng nhưng đó là hệ quả tự nhiên, không phải giúp cư dân. Cư dân khoanh vùng tránh; nguy hiểm khi bị chặn đường hoặc thiếu mồi.
 
 ### Lindworm — Rồng hai chân không cánh
 
@@ -121,7 +127,7 @@ Thân dài, một đôi chân trước khỏe, không cánh; dùng thân quấn 
 
 **Giới hạn:** Lúc tăng giáp di chuyển chậm; cần tiếp xúc nền và không duy trì lâu khi đói.
 
-**Vai trò và quan hệ với cư dân:** Hiếm khi hợp tác kéo vật khỏi khe hoặc cứu sập; dấu vảy và đường trượt giúp người dẫn rừng nhận biết lãnh địa. Thường tránh người; không mặc định mọi cá thể đều được thuần dưỡng.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất kéo vật hoặc cứu sập. Thường tránh người; dấu vảy và đường trượt giúp nhận biết lãnh địa.
 
 ### Amphiptere — Rồng cánh không chân
 
@@ -137,7 +143,7 @@ Thân dài không chân, một đôi cánh; đuôi có thể quấn khi nghỉ.
 
 **Giới hạn:** Chỉ tác động gần thân; không tạo hoặc dập được bão lớn.
 
-**Vai trò và quan hệ với cư dân:** Lộ trình di cư là dấu hiệu khí lưu đổi mùa; ít nơi hợp tác với cá thể quen người để dẫn đoàn bay. Đa số sống hoang, nhạy với việc xâm phạm nơi nghỉ.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất dẫn đoàn bay. Lộ trình di cư có thể phản ánh khí lưu đổi mùa; nhạy với việc xâm phạm nơi nghỉ.
 
 ### Long — Rồng bay không cánh
 
@@ -153,7 +159,7 @@ Thân dài, bốn chân, không cánh; bay nhờ cơ quan giữ và điều ti�
 
 **Giới hạn:** Nguồn yếu khiến bay thấp hoặc phải đáp; không gọi mưa tùy ý trên cả lục địa.
 
-**Vai trò và quan hệ với cư dân:** Một số cộng đồng thương lượng để dẫn nước, bảo vệ hồ hoặc cứu người khi lũ. Thường là đối tác độc lập nếu có khả năng giao tiếp; không tự là thần, tổ tiên Long nhân hoặc thực thể mở cõi.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất dẫn nước, bảo vệ hồ hoặc cứu người theo thỏa thuận. Sống độc lập; không tự là thần, tổ tiên Long nhân hoặc thực thể mở cõi.
 
 ### Hydra — Rồng nhiều đầu
 
@@ -169,7 +175,7 @@ Một thân nặng, nhiều cổ và đầu, bốn chân, không cánh; trong ph
 
 **Giới hạn:** Tái tạo cần thời gian và thức ăn; tổn thương cơ quan sống còn vẫn gây chết. Không nhân đầu vô hạn ngay trong một nhát chém.
 
-**Vai trò và quan hệ với cư dân:** Chủ yếu là loài cư dân phải học cách tránh hoặc quản lý lãnh địa; chưa thiết kế nghề nuôi phổ biến. Nguy hiểm khi bảo vệ ổ. Nhiều đầu không mặc định nhiều nhân cách hay khả năng nói.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người. Cư dân tránh hoặc quản lý lãnh địa; nguy hiểm khi bảo vệ ổ. Nhiều đầu không mặc định nhiều nhân cách hay khả năng nói.
 
 ### Hải long — Sea Dragon / Sea Serpent
 
@@ -185,7 +191,7 @@ Thân dài chuyên bơi, đuôi khỏe, các chi tiêu giảm hoặc thành vây
 
 **Giới hạn:** Không dập được bão trên cả vùng biển; săn và dùng lực đều cần hồi sức. Không mặc định mọi cá thể chịu được mọi độ sâu hay độ mặn.
 
-**Vai trò và quan hệ với cư dân:** Một số cộng đồng ven biển hợp tác với cá thể quen thuộc để dẫn tàu qua vùng nước khó; nơi khác phải tránh lãnh địa. Đa số sống hoang; chưa thiết kế nghề nuôi đại trà. Có cá thể lớn nhưng chưa ấn định số đo hoặc ngang kích thước đảo.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất dẫn tàu. Sống hoang, cư dân tránh lãnh địa. Có cá thể lớn nhưng chưa ấn định số đo hoặc ngang kích thước đảo.
 
 ### Coatl — Rồng lông vũ
 
@@ -201,7 +207,7 @@ Thân dài phủ lông vũ, cánh có lông, không chân trong phương án Ash
 
 **Giới hạn:** Cần nguồn lực nạp lại; không thấy mọi vật xuyên núi hoặc ra lệnh cho mọi loài chim.
 
-**Vai trò và quan hệ với cư dân:** Cá thể hợp tác giúp dẫn đoàn qua tầng rừng, tìm đường trong sương; lông rụng được giữ làm vật báo luồng khí. Hiếm, khó tiếp cận. Tên Quetzalcoatl/Coatyl trên ảnh được dùng như gợi ý hình thể, không tự nhập thần linh hoặc tín ngưỡng có sẵn.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất dẫn đoàn hoặc tìm đường cho cư dân. Hiếm, khó tiếp cận. Tên Quetzalcoatl/Coatyl trên ảnh chỉ gợi ý hình thể, không tự nhập thần linh hoặc tín ngưỡng.
 
 ### Cockatrice — Kê long
 
@@ -217,11 +223,11 @@ Long thú có mỏ, mào, hai chân có vuốt, cánh và đuôi dài mang vảy
 
 **Giới hạn:** Cần tiếp xúc và đúng liều; nạn nhân không tự biến toàn thân thành đá chỉ vì nhìn thấy. Dùng độc liên tục làm tuyến cạn.
 
-**Vai trò và quan hệ với cư dân:** Được chuyên gia nuôi với số lượng nhỏ để nghiên cứu dược chất; cư dân biết tránh ổ làm tổ. Không là gia cầm phổ thông. Không mặc định là hậu duệ của một Ấn mang hình chim hoặc rắn.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất nuôi nghiên cứu dược chất. Cư dân tránh ổ. Không là gia cầm phổ thông hay mặc định hậu duệ của một Ấn mang hình chim/rắn.
 
 ### Salamander — Hỏa tích
 
-Long thú nhỏ, bốn chân, không cánh, thân thấp với da giữ ẩm và lớp dịch bảo vệ; khác lớp giáp vảy của Drake.
+Long thú nhỏ, bốn chân, không cánh; da giữ ẩm có lớp dịch bảo vệ, khác giáp vảy Drake. Mẫu phác đã duyệt có thân thuôn, ngực cao, vai khỏe, đầu giống rồng với sừng ngắn và mào da lưỡi lửa, đuôi cuộn cao.
 
 **Mức gặp:** Hiếm; số ít quần thể rải rác tại sinh cảnh phù hợp.
 
@@ -233,7 +239,7 @@ Long thú nhỏ, bốn chân, không cánh, thân thấp với da giữ ẩm và
 
 **Giới hạn:** Có ngưỡng chịu nhiệt, cần nước và chỗ nguội; không bơi trong mọi dòng dung nham hoặc cung cấp nhiệt vô hạn.
 
-**Vai trò và quan hệ với cư dân:** Một số nơi nuôi gần lò để phát hiện nhiệt tăng bất thường, giữ ấm vật liệu và hỗ trợ các công việc dùng nhiệt thấp. Hiếm và kén nơi sống. Không tự nhập các đặc tính của kỳ giông ngoài tự nhiên vào cơ thể fantasy này.
+**Vai trò và quan hệ với cư dân:** Không hợp tác với con người; bỏ đề xuất nuôi gần lò, báo nhiệt và hỗ trợ nghề. Hiếm và kén sinh cảnh địa nhiệt; giữ thiết kế cơ thể Ashborne hiện hành trong khi đối chiếu ref.
 
 ### Cá đuối chuông
 
@@ -251,6 +257,8 @@ Thân dẹt, vây rộng, dưới bụng có các khoang rung hình chuông.
 
 **Vai trò và quan hệ với cư dân:** Cá thể quen người hỗ trợ tìm vật chìm và dẫn thợ lặn qua tuyến quen thuộc. Thường tránh đối đầu; đàn bị bao vây có thể làm bị thương người lặn.
 
+**Dấu hiện diện — thống nhất 01/12/2026:** Đàn thường tụ tại nơi hai luồng nước giao nhau, giàu phù du. Khi dò đường, các khoang bụng cộng hưởng thành tiếng ngân chồng lớp như dàn chuông xa dưới nước; âm thanh báo đàn đang hiện diện.
+
 ### San hô di động
 
 Tập đoàn nhiều nhánh sống trên một đế mềm có thể bò rất chậm.
@@ -266,6 +274,8 @@ Tập đoàn nhiều nhánh sống trên một đế mềm có thể bò rất c
 **Giới hạn:** Di chuyển rất chậm, dễ chết khi nước bẩn hoặc nhiệt thay đổi quá mạnh.
 
 **Vai trò và quan hệ với cư dân:** Tạo nơi trú cho cá nhỏ; cư dân có thể hướng cụm về những đoạn bờ cần giữ bùn cát. Dễ bị khai thác quá mức; cần tránh để cụm bò vào luồng tàu.
+
+**Dấu hiện diện — thống nhất 01/12/2026:** Cá nhỏ trú sát giữa các nhánh và chuyển theo khi cụm đổi chỗ, tạo một cụm cá tập trung nổi bật giữa khoảng đáy trống.
 
 ### Sao biển khâu thương
 
@@ -283,6 +293,8 @@ Thân dẹt nhiều tay mềm, mặt dưới tiết sợi keo sống.
 
 **Vai trò và quan hệ với cư dân:** Được các trạm cứu thương ven biển nuôi để sơ cứu, đi cùng kỹ năng của thầy thuốc. Dễ tổn thương khi ra khỏi nước lâu; không phải vật phẩm dùng vô hạn.
 
+**Dấu hiện diện — thống nhất 01/12/2026:** Dùng ít sợi keo sống gắn rong và vỏ vụn quanh miệng khe đá thành hốc trú. Các mối nối ngà bám vào vật liệu và đá là dấu hiệu nơi trú được duy trì.
+
 ### Hải mã thủy tinh
 
 Cơ thể nhỏ có các mảng giáp trong mờ, đuôi quấn cỏ biển.
@@ -298,6 +310,8 @@ Cơ thể nhỏ có các mảng giáp trong mờ, đuôi quấn cỏ biển.
 **Giới hạn:** Không vô hình trong mọi điều kiện; nước đục và va chạm gần làm lộ vị trí.
 
 **Vai trò và quan hệ với cư dân:** Được nuôi quan sát như chỉ dấu bãi cỏ biển đang khỏe; mảnh giáp rụng có thể dùng làm đồ khảm nhỏ. Dễ suy giảm khi bắt quá nhiều; không sản xuất thủy tinh hoặc khoáng quý vô hạn.
+
+**Dấu hiện diện — thống nhất 01/12/2026:** Khi có bóng lớn đi ngang, đàn quấn cỏ biển tạo những chớp khúc xạ ngắn lệch vị trí thật. Một số đường thân và đuôi quấn vẫn hé lộ giữa cỏ.
 
 ### Cá mây
 
@@ -315,6 +329,8 @@ Thân thon, nhiều màng vây đón gió; có cơ quan cảm nhận linh lực 
 
 **Vai trò và quan hệ với cư dân:** Người dẫn đường quan sát đường đàn bơi để nhận biết luồng khí ổn định; là nguồn mồi cho thú săn tầng cao. Là quần thể đã có khả năng tồn tại và được Linh giới chấp nhận; không tự mở cổng cho người đi theo.
 
+**Dấu hiện diện — nội dung phác thống nhất 01/12/2026:** Bóng vây đổi hướng dưới rìa mây. Tiếng màng vây rì rào báo đàn ở gần.
+
 ### Sứa trời
 
 Túi thân nhẹ như chuông, nhiều tua; nổi bằng túi khí và cơ quan điều chỉnh sức nâng.
@@ -331,37 +347,43 @@ Túi thân nhẹ như chuông, nhiều tua; nổi bằng túi khí và cơ quan 
 
 **Vai trò và quan hệ với cư dân:** Đàn đổi độ cao giúp người đi biển nhận biết thay đổi khí lưu; có thể gây nguy hiểm cho người bay khi tập trung dày. Có thể giữ khoảng cách an toàn để quan sát; chưa đề xuất nuôi làm nguồn điện hoặc phương tiện bay.
 
+**Dấu hiện diện — nội dung phác thống nhất 01/12/2026:** Tua đọng sương buông khỏi mây thấp. Lép bép khi các tua chạm nhau.
+
 ### Chim sét — Thunderbird
 
-Chim lớn với lông dẫn và giữ điện, cơ thể chịu được phóng điện của chính nó.
+Thần điểu làm chủ sấm sét và bão tố; thường mang sắc vàng hoặc xanh nhạt. Mẫu phác dùng xanh nhạt, trắng điện và điểm vàng.
 
 **Mức gặp:** Ít, thường đơn lẻ hoặc theo cặp tại một số vùng có bão.
 
-**Sinh cảnh:** Vách biển nhiều gió và đai núi thường có giông. **Vị trí đề xuất:** W: Orvath — bờ biển; W: núi phía bắc Eldavar; L: Ngân Phong — quần thể được chấp nhận.
+**Sinh cảnh:** Núi cao, vách trời và vùng định cư bị giông bao phủ quanh năm. **Vị trí đề xuất:** W: Orvath — bờ biển; W: núi phía bắc Eldavar; L: Ngân Phong — quần thể được chấp nhận.
 
 **Thức ăn:** Cá, thú nhỏ và con mồi ở địa hình núi; điện không thay thức ăn.
 
-**Năng lực:** Tích điện từ môi trường giông rồi phóng một đợt ngắn để săn hoặc phòng vệ.
+**Năng lực:** Chi phối sấm sét và bão tố. Nơi định cư có giông quanh năm; khi di chuyển kéo theo những mặt trận giông và lượng sấm sét lớn.
 
-**Giới hạn:** Trời khô lặng lâu sẽ cạn điện; không tự tạo bão trên vùng rộng.
+**Giới hạn:** Chưa chốt giới hạn định lượng cho quyền năng thần thoại.
 
-**Vai trò và quan hệ với cư dân:** Lộ trình và hành vi giúp người quan sát cảnh báo giông; cư dân giữ khoảng cách với tổ và tuyến săn. Đa số sống hoang; không mặc định biến thành thú cưỡi hoặc gia súc phổ thông.
+**Vai trò và quan hệ với cư dân:** Sự hiện diện làm biến đổi thời tiết của cả vùng trời. Cư dân nhận ra lãnh địa và đường bay qua các vùng bão thường trực hoặc đang dịch chuyển.
+
+**Dấu hiện diện — sửa theo quyền năng thần thoại 01/12/2026:** Tầng tầng giông sét phủ kín vùng núi. Lãnh địa bão quanh năm tại nơi trú.
 
 ### Phượng hoàng
 
-Chim lớn có lông giữ nhiệt và một hạch sống được bảo vệ trong ngực.
+Chim thần mang điềm lành, ánh sáng, chữa lành và sự tái sinh; đồng thời có hỏa lực hủy diệt rất lớn.
 
 **Mức gặp:** Rất hiếm, vài quần thể nhỏ rải rác tại các vùng nhiệt thích hợp.
 
-**Sinh cảnh:** Vành đai núi lửa có nơi trú, bãi đá ấm và hang thông thoáng. **Vị trí đề xuất:** W: Namarai; W: Sarqesh — vùng địa nhiệt có nguồn mồi.
+**Sinh cảnh:** Đỉnh cao, vách đá và vùng địa nhiệt là sinh cảnh của mẫu phác; quyền năng ánh sáng và hỏa lực không bị ràng vào nơi trú. **Vị trí đề xuất:** W: Namarai; W: Sarqesh — vùng địa nhiệt có nguồn mồi.
 
-**Thức ăn:** Động vật nhỏ và nguồn dinh dưỡng giàu năng lượng; hấp thu nhiệt hỗ trợ tái tạo.
+**Thức ăn:** Động vật nhỏ và nguồn dinh dưỡng giàu năng lượng.
 
-**Năng lực:** Khi bị thương nặng có thể thu cơ thể về trạng thái kén tro rồi tái tạo nếu hạch sống còn nguyên.
+**Năng lực:** Xua tan bóng tối ở nơi bay qua, mang điềm lành và chữa lành. Có thể chủ động dùng lửa và thân nhiệt thiêu rụi vùng bay qua. Khi chết bùng đại hỏa thiêu rụi cả cơ thể và vùng xung quanh; một quả trứng nằm trong tro chờ ngày nở.
 
-**Giới hạn:** Cần thời gian, nhiệt và dinh dưỡng; hạch bị phá thì chết. Không gọi lại linh hồn đã tan hoặc làm người chết sống lại.
+**Giới hạn:** Chưa chốt giới hạn định lượng hoặc cơ chế chữa lành cụ thể. Chu kỳ hiện hành là chết — đại hỏa — tro — trứng tái sinh.
 
-**Vai trò và quan hệ với cư dân:** Lông rụng tự nhiên có thể giữ ấm ổ ấp hoặc vật phẩm; các cộng đồng bảo vệ nơi làm tổ. Hiếm và khó tiếp cận, không trở thành vật nuôi chữa mọi bệnh.
+**Vai trò và quan hệ với cư dân:** Được coi là điềm lành và biểu tượng tái sinh; ánh sáng phục hồi sự sống, nhưng ý chí hỏa diệt hoặc cái chết của nó có thể gây thảm họa lớn.
+
+**Dấu hiện diện — sửa theo quyền năng thần thoại 01/12/2026:** Ánh sáng mở lối xuyên qua hắc ám. Cây cỏ hồi xanh trên đường bay.
 
 ### Giun cát
 
@@ -485,3 +507,13 @@ Các ảnh chỉ tham khảo hình thể. Hải long/Sea Serpent và Coatl đư�
 Con số 541 cũ là kho hồ sơ lịch sử có phần phân bố đã rút. Không cộng trực tiếp với 50 mục ở đây để công bố tổng số loài. Mức hồ sơ gồm nhóm hình thể, loài và biến thể phải được giữ riêng.
 
 Bản trước của các tài liệu được cập nhật đường dẫn nằm tại `.backups/native-dex-v03-before-update-2026-11-27/`. Bộ v02 giữ nguyên dữ liệu để tra cứu lịch sử; dùng chỉ mục v03 cho phần bổ sung hiện tại.
+
+
+- [Chín hồ sơ phác tĩnh hiện hành](art/concept/remaining-dragons.html): đã tạo theo nội dung thảo luận được người dùng cho triển khai ngày 01/12/2026; đã được duyệt ngày 01/12/2026, gồm bản Hỏa tích đầu rồng mới nhất. Mỗi hồ sơ có một cảnh tự nhiên, không hợp tác với con người. Xem đặc tả art §23.13.
+
+- [Bốn hồ sơ phác sinh vật dưới nước](art/concept/aquatic-creatures.html): Cá đuối chuông, San hô di động, Sao biển khâu thương và Hải mã thủy tinh. Đã được người dùng duyệt ngày 01/12/2026, gồm phần dấu hiện diện sinh thái đã sửa. Xem đặc tả art §23.16.
+
+- [Bốn hồ sơ phác sinh vật bay trên trời](art/concept/flying-creatures.html): Cá mây, Sứa trời, Chim sét và Phượng hoàng. Đã được người dùng duyệt ngày 01/12/2026, gồm Thunderbird/Phoenix bản quyền năng thần thoại và style giản lược mới nhất. Xem đặc tả art §23.17–23.18.
+
+
+- [Bốn hồ sơ phác sinh vật dưới đất](art/concept/underground-creatures.html): Giun cát, Dế địa chấn, Nấm đèn và Bọ lọc quặng. Đã được người dùng duyệt ngày 01/12/2026, gồm dấu hiện diện Giun cát là xoáy cát lún tại chỗ ẩn. Xem đặc tả art §23.19.

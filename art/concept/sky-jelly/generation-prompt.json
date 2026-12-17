@@ -1,0 +1,122 @@
+{
+  "id": "sky-jelly",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Produce ONE portrait 1024x1536 art-only creature dossier plate, for Ashborne static creature concept design serving both Dex and later gameplay design.\nREFERENCE ROLES: input 1 mandatory global Ashborne 2D painted art style; input 2 approved creature dossier layout/finish ONLY, do not copy the seahorse or any sea elements; input 3 D&D recognition reference ONLY as limited below. Render the new Ashborne identity and agreed ecology, not a copy of D&D lore or realism.\nSTYLE: clean broad hand-painted shaped light/midtone/shadow masses, matte restrained texture, selective organic edges, large readable anatomical forms. Cool layered atmosphere in scenes, earthy warm accents. Warm ivory plain paper elsewhere. NO photography, glossy 3D, dense texture, heavy black outlines, dense particles, airbrush blur, text, titles, labels, lettering, watermarks, symbols, diagrams with arrows, panel numbers or UI. All Vietnamese typography will be composed separately.\nLAYOUT EXACTLY: top 0-330 blank ivory for native text. Main WHOLE mature creature on ivory, largest and fully contained x280-735 y400-1080 with clear air around its silhouette. A single habitat tile x20-265 y400-710. Large head or important biology close-up x760-1000 y400-650. Three independent anatomy detail tiles x760-890 at y710-820,835-945,960-1070. Bottom row y1220-1470: left ecological presence tile x20-330; center surface detail x350-600; right ONE natural behavior scene x620-1000. Separate all studies with clean blank ivory gutters. Blank bands y1100-1210 and1475-1536 for native labels/captions. Never let main creature touch sidebar pictures. No duplicated main body, no montage mixing species, no humans, harness, saddles or equipment.\nThe exact same species anatomy, coloration and identifying features must recur consistently in all studies. Ecological presence uses an observable relation with environment/body properties; no generic footprints, lasting aerial movement trails, icons or magical glyphs. Effects restrained and do not hide anatomy.\n\nSPECIES IDENTITY: ONE mature floating jellyfish-like animal with a taut broad domed BELL and a thick scalloped lower rim, FOUR large internal gas chambers suggested by simple translucent overlap, TWO short frilled oral feeding arms under center, and a sparse ring of EIGHT long fine trailing tentacles. Rounded bell upper half and trailing tentacles form a vertical silhouette. Pale desaturated jade/ivory bell, blue-teal rim, subdued warm amber internal folds. Anatomically coherent living soft tissue; transparency conveyed by broad planes, not invisible glitter. No eyes, eyestalks, face, smile, humanoid organs, brain, bones or balloon strings. D&D input3 Flumph is only analogy for hovering jellyfish form and separate tentacles; DO NOT copy its eyes, face, spikes, stench attack, telepathy or Underdark lore. Whole bell and all tentacle tips entirely fit main column; no cropped strands, no heavy electricity aura.\nHABITAT: Low humid air above a warm coastal cliff valley, thin low cloud above and sea far BELOW distant coastline; hanging fog layers and wind-bent cliff plants show airborne habitat, not submerged scene.\nUPPER RIGHT BIOLOGY: Close view of translucent bell/rim with broad internal gas chamber divisions and one oral arm root, no face.\nTHREE DETAIL TILES top to bottom: A single broad bell gas chamber and taut membrane boundary, simple readable volume; Two short soft frilled oral arms beneath the central bell separated from thin long tentacles; Two long tentacles lightly touching with ONE tiny short ivory electrical spark at contact, no attack bolt\nBOTTOM LEFT ECOLOGICAL PRESENCE: Cropped LOWER EDGE of a low cloud bank above a cliff: a few jade/teal bell undersides just concealed in mist, long thin condensation-beaded tentacles hanging visibly down out of the cloud like a little curtain. Two adjacent tentacles touch and show only one or two tiny restrained amber-white contact sparks. Dew droplets look like condensation held on tissue, not jewelry. No footprints, long trails, purple glow, lightning storm, metal wind chimes, text or huge magical effect.\nBOTTOM CENTER SURFACE: Close view of stretched translucent ivory/jade bell membrane and thicker teal rim, grouped gentle folds and one broad softly visible inner chamber; no glossy plastic/photographic texture.\nBOTTOM RIGHT SINGLE NATURAL BEHAVIOR: THREE matching Sky Jellies descend slightly into a horizontal cool humid fog layer over a coastal valley. Closest bell has same four gas chambers, short oral arms spread to filter sparse airborne motes, condensation beads cling to its tentacles. Wind drifts them along; no swimming water scene, no human interaction, no magical healing.",
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-d6c1f5aa-463a-4c9d-811c-6d6d346bc977.png",
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+    "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/flying-references/flumph.jpg"
+  ],
+  "referenceRoles": [
+    "Mandatory global Ashborne style",
+    "Approved creature dossier layout and finish only",
+    "D&D recognition analogy only; approved Ashborne anatomy/behavior takes precedence"
+  ],
+  "source": {
+    "page": "https://www.dndbeyond.com/posts/1058-free-adventure-play-as-familiars-and-undo-a",
+    "image": "https://www.dndbeyond.com/attachments/8/872/flumph.jpg",
+    "comparison": "Flumph provides a hovering jellyfish-like body/tentacle analogy, not this species. Ashborne Sky Jelly uses gas chambers, humidity, filtering and weak touch electricity; no eyestalks, face, spikes, telepathy, mood glow or Underdark ecology imported."
+  },
+  "composition": {
+    "main": [
+      280,
+      385,
+      435,
+      723
+    ],
+    "habitat": [
+      23,
+      488,
+      241,
+      334
+    ],
+    "portrait": [
+      743,
+      401,
+      261,
+      254
+    ],
+    "details": [
+      [
+        760,
+        670,
+        220,
+        134
+      ],
+      [
+        760,
+        822,
+        220,
+        129
+      ],
+      [
+        760,
+        965,
+        220,
+        121
+      ]
+    ],
+    "presence": [
+      20,
+      1180,
+      324,
+      286
+    ],
+    "surface": [
+      360,
+      1180,
+      212,
+      286
+    ],
+    "life": [
+      588,
+      1180,
+      416,
+      286
+    ]
+  },
+  "nativeText": {
+    "description": "Chuông thân nhẹ · Túi khí · Tua đọng sương",
+    "habitat": "Khí lưu ẩm trên biển ấm.<br>Cũng gặp ở thung lũng nhiều sương.",
+    "figure": "Chuông nổi, tua miệng và tua dài.<br>Khoang khí đọc bằng mảng trong mờ.",
+    "powers": [
+      [
+        "Điều chỉnh sức nâng",
+        "Thay đổi độ nổi để đi theo<br>những tầng gió phù hợp."
+      ],
+      [
+        "Tích điện yếu",
+        "Tua phóng điện khi bị chạm.<br>Không phải nguồn điện vô hạn."
+      ]
+    ],
+    "limit": "Thiếu ẩm hoặc thủng túi sẽ rơi.<br>Không bay ngược mọi luồng gió.",
+    "behavior": "Lọc sinh vật nhỏ, bụi hữu cơ.<br>Cần nước ngưng tụ giữ cơ thể.",
+    "anatomy": "Chuông và các khoang khí của mẫu phác.<br>Không gán mặt hay cuống mắt Flumph.",
+    "features": [
+      [
+        "Khoang khí",
+        "Màng căng;<br>giữ độ nổi."
+      ],
+      [
+        "Tua miệng",
+        "Ngắn, mềm;<br>lọc thức ăn."
+      ],
+      [
+        "Tua dài",
+        "Đọng sương;<br>điện tiếp xúc."
+      ]
+    ],
+    "biology": "Số khoang, tua là mẫu tạo hình.<br>Không phải loài sứa dưới biển.",
+    "presence": "Tua đọng sương buông khỏi mây thấp.<br>Lép bép khi các tua chạm nhau.",
+    "surface": "Màng chuông trong mờ, viền dày hơn.<br>Giữ thể tích, không phủ glow.",
+    "life": "Đàn hạ vào tầng sương để thu nước.<br>Tua miệng lọc thức ăn theo khí lưu."
+  },
+  "authorization": "User: làm đi bạn, after the four-row discussion of appearance, ecological presence and natural life scenes. Static concepts only.",
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/flumph.jpg"
+  ]
+}

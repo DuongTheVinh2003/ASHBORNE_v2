@@ -1,0 +1,56 @@
+{
+  "id": 15,
+  "title": "Ngưu đầu nhân",
+  "art": "nguu-dau-nhan-art.png",
+  "typesetting": "nguu-dau-nhan.html",
+  "preview": "nguu-dau-nhan.png",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22cfa-a27a-74e1-a966-a3161bfe3a42\\exec-8620fcc9-abb0-4df9-a9f2-6b91b3bf665f.png",
+  "prompt": "Use case: stylized-concept. Create one original illustrated Ashborne bestiary character dossier art plate by adapting image 1, its exact ivory portrait folio structure, as the visual template only. Image 2 sets the approved painterly 2D fantasy style: flat-brush large light/mid/shadow masses, organic clear silhouette and grounded feet, selective edges, matte surfaces, cool airy depth in vignettes and warm concentrated accents. Paint clean, substantial natural volumes, no uniform black outline, dense micro texture, bloom, glossy render or photorealism. Replace all Elf-specific subjects, props, scenes, insignia, faces and clothes. Canvas 1024×1536, 2:3 portrait. y0-299 entirely blank warm ivory for later typography. Central art x265-780, y315-1100: adult male and female fully shown, each visible and distinguished by silhouette, jaw/head structure, eyes, and plumage/hair or markings. Feet, horns, tails or wings in frame and individually readable. Anatomical traits may be shared, but make the pair visibly different individuals; same pair clearly identifiable with the same clothing and individual markings in the bottom right everyday scene. Upper left habitat x26-250 y390-635, underneath keep x22-250 y650-1130 completely ivory for separately typeset text. Upper right single primary anatomical study x790-997 y390-597; 3 smaller detail tiles x795-930 at y670–756, y797–883, y923–1010; leave x940-1013 blank for labels. Bottom x24-333 tools, x350-590 emblem, x615-1000 daily life, y1215-1460, with blank headings y1155-1210 and captions below y1470. Warm light ivory backing. No ornamental borders, frame or fake writing. No text, numbers, signs, letters, runes, captions or watermark.\nR15 Minotaur / Ngưu đầu nhân. Two very sturdy adult bull-headed bipeds, broad rib cage and weighted stance, cloven hooves; strictly two arms, two legs, one short bovine tail each, entire genuine bovine head and broad wet nose on each, both have two natural horns with distinguishable curves. Male dark umber fur, broad rectangle face, wide hooked ivory horns, copper wrap, dark leather and large matte round limestone-rimmed shield and a rounded wooden mace at belt; female reddish chestnut fur, long brow and slimmer nose, more upright short horns, enough visible shoulder width to read strong, moss linen utility apron and brass buckles, heavy hammer at belt. Fully clothed adults, ordinary modest clothes, no thick ornate armor, no leather fetish or roaring faces. Calm. Left stone maze enclave on a dry ridge in fog. Main anatomy detail cloven hoof. Small studies one actual eye, one broad bovine muzzle, one horn base. Bottom tools wooden mace, hammer and round shield, emblem single double-turn stone labyrinth with clean simple lines and no lettering, daily life same two adults, male holds and female re-seats a stone block at a maze corridor wall. Colors slate blue, warm dark fur, dull amber accents.",
+  "revision": {
+    "tool": "Built-in ImageGen",
+    "status": "concept_approved",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a22cfa-a27a-74e1-a966-a3161bfe3a42\\exec-8620fcc9-abb0-4df9-a9f2-6b91b3bf665f.png",
+    "referenceRoles": [
+      {
+        "role": "Existing plate as edited",
+        "path": "nguu-dau-nhan-art.png"
+      },
+      {
+        "role": "Project painting style",
+        "path": "art/style-reference/approved-scene-v2.png"
+      }
+    ],
+    "prompt": "Use case: precise-object-edit. Revise the actual Ashborne Ngưu đầu nhân 1024 × 1536 unlettered concept dossier in IMAGE 1. IMAGE 1 is the only edit target and is the authority for canvas, neutral ivory page, composition, clothing, colors, layout, tools, emblem, habitat, pose and scene. IMAGE 2 is the project painting-style reference only (clean, restrained hand-painted fantasy 2D, large matte colored planes, deliberate edges, quiet ground shadows). Keep the original dossier framing and paper, original vignettes and their geometry, and all existing spaces for the typography. Artwork only. No words, no numbers, no red annotations.\n\nHigh-priority user correction: the FEMALE right figure looks too much like a deer and physically too slight. Redesign her skull to look unmistakably like a muscular domestic horned COW, a weighty bovine in hero proportions. Widen the horizontal brow, cranium, lower jaw and muzzle together. Make the head a visually hefty broad box, not a long tapering wedge. Shorten and substantially widen the snout, include a broad flat near-square dark moist bovine muzzle pad with clearly distinguishable wide-set nostrils and a thick blunt lower lip. The short nasal bridge descends into the wide flat snout rather than tapering to a tight nose at the tip. Give her slightly lowered, sturdy bovine brows over eyes set wider apart from each other, cheeks filled out with a blocky masseter and thick jaw. Broad round-tipped cattle ears extend sideways from below the horns. Both unbranched ivory horns start thick at the outside of the true bovine skull, sweep strongly out to the sides before curling upward with slightly blunt tips. They are shorter and less flared than the male’s, but visibly thick and substantial. Do not keep the female's two upright narrow spikes, fine wedge face, narrow neck, delicate long bridge, deer ears, eyelashes or doe-like face. Retain her reddish chestnut fur, her low tied mane, brown and olive outfit, and her recognizability as a distinct adult female; natural neutral expression, not a roar.\n\nExplicitly make BOTH adult bodies visibly more powerful than the reference, especially the woman. Read strength from mass and load-bearing proportions. Deep barrel rib cages, robust shorter thick necks merging into trapezius, more squared shoulders, stout strong elbows, thick working forearms and bigger hands, compact thick waists and visibly substantial thighs and calves beneath fabric. Male should read like a bull, dark fur and red scarf retained, a little broader and heavier in upper chest and shoulders, same open horn arc and copper wrap, bigger square upper arm emerging below the same rolled sleeve. Female should read like a strong stoneworker, short muscular neck, wide and thick back, broaden substantial shoulders and forearms markedly, grounded weight and thick lower legs, retain her individual chestnut mane and green apron. Do not make her a thin dress figure or simply paste the male’s face onto her. Retain the adult height relationship and center positions, both complete head to hooves and tail tips. Keep stance planted, each with two wide hoof contacts, visible weight on stone-colored ground shadows. Both remain fully clothed and distinct people. No oversized armor, no new weapons. Keep existing round shield and hammer from the starting drawing.\n\nApply these exact cattle-head and sturdy proportions to the same two actors at the bottom-right stonewall vignette. In particular redraw the circled female’s entire head there, with exactly the same wider skull, blunt broad nose pad, lateral ears and thick horns that sweep out before up, chestnut tie and green clothing as her main stance. Give her brawnier shoulders and forearms so the stone-setting pose reads purposeful and strong. Preserve scene composition and masonry action, upper-left habitat, bottom-left tools panel, and labyrinth emblem. Keep eye/muzzle/horn and single-hoof close-ups in the same positions, editing the nose and horn shapes there only to be consistent if necessary. Center figures fully contained and separate, protect space for captions on both sides, no new art extending into text gaps. The revision is complete if the female reads as a cow even at thumbnail size and both stand with visually heavier mass than Image 1."
+  },
+  "sheetSha256": "b2191d313bcd142a3fd43cab64cbe7bab8fb64fa0264517e169796440a772407",
+  "race": "Ngưu đầu nhân",
+  "englishName": "Minotaur",
+  "status": "concept_approved",
+  "date": "2026-11-30",
+  "tool": "Built-in ImageGen",
+  "files": {
+    "art": "nguu-dau-nhan-art.png",
+    "typesetting": "nguu-dau-nhan.html",
+    "sheet": "nguu-dau-nhan.png"
+  },
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3 TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Five beastfolk visual concept dossiers from P2; final corrected Minotaur included.",
+    "userStatement": "chốt 5 bản bản bán nhân đó nha.",
+    "sheetSha256": "b2191d313bcd142a3fd43cab64cbe7bab8fb64fa0264517e169796440a772407"
+  },
+  "notes": [
+    "Approved existing artwork exported unchanged. Original proposal captions retained in the approved image.",
+    "Approval covers the illustrated concept; it does not establish all depicted lore, gameplay rules, sprites or animations."
+  ]
+}

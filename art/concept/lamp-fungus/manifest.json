@@ -1,0 +1,84 @@
+{
+  "id": "lamp-fungus",
+  "name": "Nấm đèn",
+  "englishName": "Lamp Fungus",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "lamp-fungus-art.png",
+    "source": "lamp-fungus-sheet.html",
+    "sheet": "lamp-fungus-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/underdark-fungi.jpg"
+  ],
+  "sources": [
+    "https://www.dndbeyond.com/posts/1701-managing-travel-in-the-underdark-with-out-of-the",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "userDecisions": {
+    "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+    "body": "ONE fixed living FUNGAL COLONY on a small dark organic substrate clump: FIVE uneven-height sturdy cream stalks topped by broad asymmetrical shallow umbrella/bell caps, largest two caps at different heights, three younger smaller caps. Muted slate-teal upper cap skin, warm ivory-amber luminous underside gills drawn as five to seven LARGE readable radial lamella masses, matte cream stems. Visible pale branching mycelial cords connect all stalk bases around decaying wood, contained entirely in main silhouette. Light is localized on gills, NOT bloom drowning out structure. No eyes, mouths, face, arms, legs, humanoid body, fairy creature, crystal cap or floating lamp; recognizably living mushrooms and mycelium. D&D third input supports cave-fungus habitat and biological light ONLY, not exact species identification or artwork style. Ashborne retains cap-growing fixed colony and substrate-disturbance light changes.",
+    "presence": "View around a dark moist rocky crevice: faint warm reflected light reveals fungi hidden deeper inside, then an adjacent patch of SOIL newly shifted by a naturally displaced small root. Colony by disturbed soil is distinctly dimmer than an undisturbed glowing colony farther back; mycelium connects visible stalks. Same teal caps and ivory gills. No fake footprints, magic runes, light rays, arrows or humans.",
+    "scene": "ONE natural colony growing THROUGH and AROUND a rotting fallen root/log in a humid cave. A naturally broken decayed end reveals pale mycelial cords penetrating organic wood and humus; small emerging buds, young rolled caps and large mature caps coexist. Same caps, stalks, gill light. No magical energy tendrils, predation, people, or extra species assigned new abilities.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural"
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "00cd68cc86f3eaec6f08b6e9f94d79432bbcba0fc5e5215e56658fc3b55c7a4a"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "c78cd3356096f5e3dc09e0a2ddc87fe90643ad8604579ab77fad53c18f18f71b",
+    "sourceSha256": "e5eb4040be7751ca1c4fede899f12e3addcb59cf485ef047325fc01fcdd3b3f9",
+    "visualInspection": "Reviewed complete native dossier at 650px and isolated main silhouette at 225px. Full antennae, worm tail, fungal base and insect limbs preserved. Three leg pairs in insect design; presence and natural scene checked against agreed ecology. No runtime validation.",
+    "exportCheck": {
+      "images": true,
+      "fonts": [
+        true,
+        true,
+        true
+      ],
+      "missingText": false,
+      "matchesApprovedPixels": true,
+      "date": "2026-12-01"
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "runtimeValidation": false,
+    "style": "Broad painted value planes, restrained surface detail; reduced-size visual review before delivery"
+  },
+  "reviewGallery": "../underground-creatures.html",
+  "referenceImageUrl": "https://www.dndbeyond.com/attachments/11/293/underdark-fungi.jpg",
+  "referenceComparison": "D&D source is analogue only: Ashborne body, powers and ecology take precedence. Presence signs and natural scenes are design inference approved for this trial, not standard D&D tracks.",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "00cd68cc86f3eaec6f08b6e9f94d79432bbcba0fc5e5215e56658fc3b55c7a4a",
+      "source": "e5eb4040be7751ca1c4fede899f12e3addcb59cf485ef047325fc01fcdd3b3f9",
+      "sheet": "c78cd3356096f5e3dc09e0a2ddc87fe90643ad8604579ab77fad53c18f18f71b"
+    }
+  }
+}

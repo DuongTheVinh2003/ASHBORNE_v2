@@ -1,0 +1,86 @@
+{
+  "id": "sea-dragon",
+  "name": "Hải long",
+  "englishName": "Sea Dragon / Sea Serpent",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "sea-dragon-art.png",
+    "source": "sea-dragon-sheet.html",
+    "sheet": "sea-dragon-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same single paired-flipper Sea Dragon bends around a natural reef outcrop and approaches a compact school of fish in clear deep water; tail visibly drives swimming, no humans, ships or riders. Quiet natural hunting."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature SEA DRAGON / SEA SERPENT: ONE long strong serpentine aquatic dragon body, a draconic narrow wedge head with low swept horn ridges, EXACTLY ONE PAIR of broad pectoral paddle FLIPPERS, no walking feet or hands and no wings. Deep muted ocean-blue large scale masses, grey-ivory ventral plates, restrained short dorsal fin ridge, long powerful laterally flattened tail ending in one fin-like blade. Visible broad swimming body S curve fully contained, not an eel with mammal legs or flying dragon. Both flippers read as aquatic paddles, not wing membranes.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Thân bơi dài, cặp vây ngực và đuôi dẹt của mẫu phác; vệt thân tại hốc nghỉ; áp sát đàn cá quanh rạn. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "5c627a61dddd86b1bbd35f076c939ce5776e400f681bd4a530ec767c20565c50"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "70c8ee9c3eda8a2076895d74cbabed228c0c6b99dc6c7449354fc86c2b1cc5e4",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "70c8ee9c3eda8a2076895d74cbabed228c0c6b99dc6c7449354fc86c2b1cc5e4",
+    "artSha256": "5c627a61dddd86b1bbd35f076c939ce5776e400f681bd4a530ec767c20565c50",
+    "sourceSha256": "0ea230e28fbb8113a5df6c4d28c7e76bb7565e1dcc3bcfef5d9f52b52c536295"
+  }
+}

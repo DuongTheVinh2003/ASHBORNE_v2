@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "tool": "built-in ImageGen",
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "discussionRequirement": "Completed: sources, anatomy, presence and life scene presented; user authorized sketch generation.",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "bạn làm bản phác đi",
+    "scope": "Five proposed forms and life scenes from the preceding discussion, including two unsexed adult individuals for Treant and Fungusfolk."
+  },
+  "id": 40,
+  "slug": "jinn",
+  "title": "Jinn",
+  "english": "Jinn · Mẫu Djinni",
+  "ref": "djinni",
+  "anatomy": "Proposed air-genie representative: two distinct mature humanoid upper bodies, two arms each, muted cool blue/gray skin, practical West-Asian-inspired opaque draped clothes; lower bodies dissolve into compact separate wind/mist forms. Not every Jinn is forced to be this elemental form. No mandatory lamp, servant pose or Wish lore.",
+  "life": "Dùng bữa tại hiên đón gió.<br>Cách dựng cảnh là đề xuất.",
+  "presence": "Air/mist visible only while present; no invented permanent glowing glyph, burn mark or physical footprint for hovering form.",
+  "sexPlan": "Male/female adult individuals; distinct face structure, proportions and clothes.",
+  "approvedLifePlan": "Two Jinn sharing magically prepared food at a wind-sheltered terrace. Food creation is supported by Djinni spellcasting; the shared-meal staging is an Ashborne proposal.",
+  "tags": "Linh thể khí · Biến hóa · Hai tay",
+  "hab": "Hiên đá giữa miền gió.<br>Sinh cảnh minh họa đề xuất.",
+  "powers": [
+    [
+      "Khí và biến hóa",
+      "Điều khiển luồng khí.<br>Ẩn mình trong sương."
+    ],
+    [
+      "Tạo vật và thực phẩm",
+      "Thực phẩm và vật dụng.<br>Hướng phép tham khảo."
+    ]
+  ],
+  "social": "Dùng bữa cùng nhau.<br>Cảnh dựng đề xuất.",
+  "common": "Chuyển tiếp cơ thể–khí.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Dạng khí"
+  ],
+  "tools": "Kiếm cong · khay · bình nước.",
+  "emblem": "Đường gió cuộn · đề xuất.",
+  "bioFoot": "Một dạng đại diện của Jinn.<br>Không áp cho toàn bộ họ.",
+  "layoutCss": ".powers{width:195px}.powers .label{font-size:20px}.powers h3{font-size:18px}.common{top:650px;font-size:13px}.social{top:1092px}.social p{font-size:16px}.social h3{font-size:19px}",
+  "subject": "TWO distinct mature Jinn as one AIR DJINNI representative, not all possible Jinn. Male left broad adult face, short strong nose, broad brows, short wavy black hair and small beard; female right long oval adult face, broad straight nose and pronounced cheekbones, tied black hair with two wind-swept locks. Cool muted slate-blue skin and slate-sage skin. BOTH clearly TWO humanlike arms/hands, upper bodies modestly clothed in opaque layered West-Asian-inspired practical wraps/vests and cloth trousers, male muted russet/slate with linen, female muted ochre/teal with linen; restrained dull brass clasps, no full armor, no jeweled crown. Below thighs their forms smoothly dissolve into separate compact painterly air/mist swirls ending inside x280–500 and x535–770 near y1080. Do not show solid feet, flames, snake tails, floating skulls or lamp attachment. Enough mass to read living intelligent adults, not two generic smoke blobs. Exactly two arms each, hands relaxed visible. Anatomy primary study lower garment/leg to subtle gas transition. Small studies eye, nose and atmospheric edge. Habitat windswept sheltered stone terrace on high rocky coast, not another plane mapped as canon. Bottom-left compact plain curved sword sheathed beside a serving tray and water jug, not a wish lamp. Wordless emblem a broad spiral wind stroke. Life scene SAME TWO recognizable Jinn sharing modest magically prepared fruit and flatbread at low table on sheltered airy terrace; one small concentrated air curl places fruit on dish, no particles everywhere. Food creation based on source, meal staging original proposal. No mandatory servitude, wish contracts or imported realm lore.",
+  "prompt": "Use case: stylized-concept. Create ONE original unlettered Ashborne race dossier art plate. Input image1 approved High Elf plate is GEOMETRY/NEGATIVE SPACE ONLY, not its characters, face, skin, clothing, tools or scene. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE. Input image3 species illustration is ANATOMY/IDENTITY reference only, not its paint style, detailed rendering, action pose, imported alignment/rules/origins. User-approved subject design below prevails.\nSTYLE: clean hand-painted fantasy 2D in broad shaped light/mid/shadow masses, organic living silhouettes, natural weight and volume, selective clean edges, matte surfaces, quiet details, layered cool background atmosphere with restrained warm accents. Same big-form language as master; no photorealism, glossy 3D, airbrushed toy look, anime, dense hair/scales/veins, blanket noise, scratch texture, uniform heavy black outlines, neon glow or particles.\nSTRICT 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 COMPLETELY BLANK for separately typeset real font. Main TWO full adult figures x270–778,y315–1090, LEFT male/A, RIGHT female/B as specified. Each separate silhouette, equal prominence, all actual limbs/crown/tips uncut and readable. Main positions x275–505 and x530–775. Keep ENTIRE x20–258,y650–1130 EMPTY for text, including no shadow, limb, wing or root. Quiet calm three-quarter views, adult distinct personal faces/body shapes, no identical face with gender hair swap. Habitat vignette ONLY x25–258,y390–635. Primary anatomy study x790–1000,y390–630; small studies x795–930,y670–755 / y798–883 / y925–1010, leave x940–1015 empty for text labels. Empty label bands y1098–1210. Bottom y1220–1460 contains left equipment/presence study x25–330; center wordless emblem x350–590; right daily-life scene x615–1000 with SAME TWO identities/materials/anatomy/clothing as main. y1470–1536 blank for captions. No borders, page boxes, letters, words, numbers, runes, glyphs, fake writing or watermark. Nonhuman natural bodies are biological and nonsexual; humanoids modestly clothed. Anatomy/culture examples are concept proposals, no numerical claims.\nSUBJECT:\nTWO distinct mature Jinn as one AIR DJINNI representative, not all possible Jinn. Male left broad adult face, short strong nose, broad brows, short wavy black hair and small beard; female right long oval adult face, broad straight nose and pronounced cheekbones, tied black hair with two wind-swept locks. Cool muted slate-blue skin and slate-sage skin. BOTH clearly TWO humanlike arms/hands, upper bodies modestly clothed in opaque layered West-Asian-inspired practical wraps/vests and cloth trousers, male muted russet/slate with linen, female muted ochre/teal with linen; restrained dull brass clasps, no full armor, no jeweled crown. Below thighs their forms smoothly dissolve into separate compact painterly air/mist swirls ending inside x280–500 and x535–770 near y1080. Do not show solid feet, flames, snake tails, floating skulls or lamp attachment. Enough mass to read living intelligent adults, not two generic smoke blobs. Exactly two arms each, hands relaxed visible. Anatomy primary study lower garment/leg to subtle gas transition. Small studies eye, nose and atmospheric edge. Habitat windswept sheltered stone terrace on high rocky coast, not another plane mapped as canon. Bottom-left compact plain curved sword sheathed beside a serving tray and water jug, not a wish lamp. Wordless emblem a broad spiral wind stroke. Life scene SAME TWO recognizable Jinn sharing modest magically prepared fruit and flatbread at low table on sheltered airy terrace; one small concentrated air curl places fruit on dish, no particles everywhere. Food creation based on source, meal staging original proposal. No mandatory servitude, wish contracts or imported realm lore.",
+  "referenceProvenance": {
+    "id": "djinni",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/897/1000/1000/638062023191330690.png",
+    "source": "https://www.dndbeyond.com/monsters/16842-djinni",
+    "role": "One air-genie representative of the broader Jinn family; body reference and gaseous/wind abilities only.",
+    "local": "djinni.png"
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared directly to global master and approved folio.",
+    "anatomy": "All five art plates visually inspected for individual identities, body structure and repeated scene.",
+    "scope": "Static concept proposal only; no gameplay implementation or project export.",
+    "typography": "Real Ashborne Veil v0.3 fonts; rendered full sheets visually checked.",
+    "layout": "Caption positions adjusted to actual artwork; no type over wing, branch, root or air silhouettes. Bottom headings raised where generated vignettes start early.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-f357f557-48b6-435a-8b32-062b734f8366.png",
+  "art": "jinn-art.png",
+  "typesetting": "jinn.html",
+  "preview": "jinn.png",
+  "sheetSha256": "fc7e8731b3c59b96f00c85a80b66a65b1bd842515937436711bf23454b4775ef",
+  "race": "Jinn — Tinh linh kiểu Tây Á",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "jinn-art.png",
+    "sheet": "jinn.png",
+    "typesetting": "jinn.html"
+  }
+}

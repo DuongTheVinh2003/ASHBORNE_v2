@@ -1,0 +1,87 @@
+{
+  "id": "sky-jelly",
+  "name": "Sứa trời",
+  "englishName": "Sky Jelly",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "sky-jelly-art.png",
+    "source": "sky-jelly-sheet.html",
+    "sheet": "sky-jelly-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Ashborne approved High Elf v04 creature dossier branch; one natural activity scene",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/flumph.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://www.dndbeyond.com/posts/1058-free-adventure-play-as-familiars-and-undo-a"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi bạn, after the four-row discussion of appearance, ecological presence and natural life scenes. Static concepts only.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "presence": "Cropped LOWER EDGE of a low cloud bank above a cliff: a few jade/teal bell undersides just concealed in mist, long thin condensation-beaded tentacles hanging visibly down out of the cloud like a little curtain. Two adjacent tentacles touch and show only one or two tiny restrained amber-white contact sparks. Dew droplets look like condensation held on tissue, not jewelry. No footprints, long trails, purple glow, lightning storm, metal wind chimes, text or huge magical effect.",
+    "scene": "THREE matching Sky Jellies descend slightly into a horizontal cool humid fog layer over a coastal valley. Closest bell has same four gas chambers, short oral arms spread to filter sparse airborne motes, condensation beads cling to its tentacles. Wind drifts them along; no swimming water scene, no human interaction, no magical healing."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "ONE mature floating jellyfish-like animal with a taut broad domed BELL and a thick scalloped lower rim, FOUR large internal gas chambers suggested by simple translucent overlap, TWO short frilled oral feeding arms under center, and a sparse ring of EIGHT long fine trailing tentacles. Rounded bell upper half and trailing tentacles form a vertical silhouette. Pale desaturated jade/ivory bell, blue-teal rim, subdued warm amber internal folds. Anatomically coherent living soft tissue; transparency conveyed by broad planes, not invisible glitter. No eyes, eyestalks, face, smile, humanoid organs, brain, bones or balloon strings. D&D input3 Flumph is only analogy for hovering jellyfish form and separate tentacles; DO NOT copy its eyes, face, spikes, stench attack, telepathy or Underdark lore. Whole bell and all tentacle tips entirely fit main column; no cropped strands, no heavy electricity aura.",
+    "style": "Broad matte painted planes and legible silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Distinct silhouette and readable large anatomical planes checked in reduced dossier preview. This is concept design, not runtime validation."
+  },
+  "notes": [
+    "Ecological presence, not generic footprints or aerial movement trails",
+    "Approved Ashborne biology/ecology takes precedence over D&D analogues",
+    "No animation, sprites, rig, turnarounds, new combat statistics or game-code integration"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "117a179e9485ff7b3501a49c33fd7c709beece322f924c2ad2f3fe2b7e405f73"
+  },
+  "reviewGallery": "../flying-creatures.html",
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "ee72356bb60115daf4520ed2a7fad0258ec8f9099f38047b8979c938a631f706",
+    "sourceSha256": "cd9d83d4b53dae4fea8ce6a6b3c15dc64fb499872ef1032997c39c9ac2181c50",
+    "visualInspection": "Reviewed full dossier at 700px and four-species overview: complete main silhouette, coherent repeated anatomy/portrait/details, ecological presence and one natural-life scene. Real Veil Vietnamese typography; no overlap/overflow, fonts and images loaded. Phoenix uses separate corrected thin ash-shroud recovery scene."
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "có vể ổn hơn rồi đó, Tiếp theo đến loài nào nè. Mấy bản phác này chốt nhá",
+    "scope": "Current complete static concept dossier. Thunderbird and Phoenix use latest simplified mythic-power revision; includes body, anatomy, presence, life-cycle panels and native text. No runtime or animation approval.",
+    "sha256": {
+      "art": "117a179e9485ff7b3501a49c33fd7c709beece322f924c2ad2f3fe2b7e405f73",
+      "source": "cd9d83d4b53dae4fea8ce6a6b3c15dc64fb499872ef1032997c39c9ac2181c50",
+      "sheet": "ee72356bb60115daf4520ed2a7fad0258ec8f9099f38047b8979c938a631f706"
+    }
+  }
+}

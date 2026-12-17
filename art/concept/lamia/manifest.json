@@ -1,0 +1,39 @@
+{
+  "id": 36,
+  "title": "Xà nhân",
+  "art": "xa-nhan-art.png",
+  "typesetting": "xa-nhan.html",
+  "preview": "xa-nhan.png",
+  "generatedSource": "C:/Users/Admin/.codex/generated_images/01a22cfa-a27a-74e1-a966-a3161bfe3a42/exec-54100924-91f3-4861-b6ee-065cbe76d433.png",
+  "prompt": "Use case: stylized-concept. Create one original illustrated Ashborne bestiary character dossier art plate by adapting image 1, its exact ivory portrait folio structure, as the visual template only. Image 2 sets the approved painterly 2D fantasy style: flat-brush large light/mid/shadow masses, organic clear silhouette and grounded feet, selective edges, matte surfaces, cool airy depth in vignettes and warm concentrated accents. Paint clean, substantial natural volumes, no uniform black outline, dense micro texture, bloom, glossy render or photorealism. Replace all Elf-specific subjects, props, scenes, insignia, faces and clothes. Canvas 1024×1536, 2:3 portrait. y0-299 entirely blank warm ivory for later typography. Central art x265-780, y315-1100: adult male and female fully shown, each visible and distinguished by silhouette, jaw/head structure, eyes, and plumage/hair or markings. Feet, horns, tails or wings in frame and individually readable. Anatomical traits may be shared, but make the pair visibly different individuals; same pair clearly identifiable with the same clothing and individual markings in the bottom right everyday scene. Upper left habitat x26-250 y390-635, underneath keep x22-250 y650-1130 completely ivory for separately typeset text. Upper right single primary anatomical study x790-997 y390-597; 3 smaller detail tiles x795-930 at y670–756, y797–883, y923–1010; leave x940-1013 blank for labels. Bottom x24-333 tools, x350-590 emblem, x615-1000 daily life, y1215-1460, with blank headings y1155-1210 and captions below y1470. Warm light ivory backing. No ornamental borders, frame or fake writing. No text, numbers, signs, letters, runes, captions or watermark.\nR36 Lamia / Xà nhân of Ashborne, use original Ashborne humanoid-and-snake body, no lion anatomy. Two adult full-body individuals, both anatomically humanlike upright torso, two arms and one long continuous serpent tail each beginning at the pelvis as a single body. Two separate body columns. Zero human legs or feet visible or implied. Keep entire compact coil and visible tapering tip for each within central x265-780 y320-1080, never crossing over each other or into side panels. Males and females are recognizable by individual facial structure, not animal versus human difference. Male dark warm brown skin, long narrow face and nose, wide eyes, dark short hair, slate olive scales with soft clay bands, fitted stone-gray travel tunic with muted roasted copper clasp. Female warm mid-brown skin, wide cheekbones, blunt brow and nose, side-tied straight black hair, deep patina scales with sand chevrons and gray-green sleeveless tunic protecting the full chest. Human-like eyes without bright glow, no fins or hood, no oversized fangs. Left shadowed dry sandstone cleft with mica planes and layered distance as proposed habitat, not a claim for all Lamia. Main right study overlapping side-scale to belly-scute joint. Three small tiles individual eye, nose, and closeup of a scale band. Bottom tools low bronze lamp, cloth satchel and short sheathed blade. Emblem curved bronze ribbon framing a flat sandstone pebble. Everyday scene same two check and refasten the two sides of a woven shade at a stone dwelling, maintain correct body and faces.",
+  "race": "Xà nhân",
+  "englishName": "Lamia",
+  "status": "concept_approved",
+  "date": "2026-11-30",
+  "tool": "Built-in ImageGen",
+  "files": {
+    "art": "xa-nhan-art.png",
+    "typesetting": "xa-nhan.html",
+    "sheet": "xa-nhan.png"
+  },
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3 TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Five beastfolk visual concept dossiers from P2; final corrected Minotaur included.",
+    "userStatement": "chốt 5 bản bản bán nhân đó nha.",
+    "sheetSha256": "171abcc863cfa76e7e78fba95986c2255760df54899f2588da35acd494f4dfdd"
+  },
+  "notes": [
+    "Approved existing artwork exported unchanged. Original proposal captions retained in the approved image.",
+    "Approval covers the illustrated concept; it does not establish all depicted lore, gameplay rules, sprites or animations."
+  ]
+}

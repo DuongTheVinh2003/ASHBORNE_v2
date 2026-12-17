@@ -1,0 +1,94 @@
+{
+  "id": "wyvern",
+  "name": "Phi long hai chân",
+  "englishName": "Wyvern",
+  "date": "2026-11-30",
+  "status": "approved",
+  "approvedLayout": "High Elf v04 creature dossier branch, with user-directed two-frame behavior footer (§23.11, 2026-12-01).",
+  "files": {
+    "art": "wyvern-art.png",
+    "source": "wyvern-sheet.html",
+    "sheet": "wyvern-sheet.png",
+    "behavior": "wyvern-behavior.png",
+    "prompt": "generation-prompt.json"
+  },
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "references": [
+    "art/style-reference/approved-scene-v2.png",
+    "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "art/concept/high-elf-v04-2026-11-27/references/approved-wireframe-v02.png",
+    "references/dnd-wyvern.jpg",
+    "../dragon/references/user-two-frame-layout.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "files": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "art/fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "notes": [
+    "Static concept dossier for Dex and future gameplay design; current output approved by user on 2026-12-01.",
+    "Two slanted frames show natural life without humans and combat cooperation with humans.",
+    "Only the two frame structures are taken from the user reference; Ashborne painting style and Veil v0.3 typography retained.",
+    "Toe plans and footprints are anatomical art proposals, not verified universal D&D tracks.",
+    "No sprites, animation, rig, gameplay prototype or game-code integration produced.",
+    "Mounted combat correction: Fast airborne combat mount, typically ridden by a skilled mage or archer to attack the enemy backline. Illustration depicts one skilled archer. User setting confirmed 2026-12-01; output approved by user on 2026-12-01."
+  ],
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "pairedFrames": 2,
+    "dimensions": [
+      2048,
+      3552
+    ],
+    "sha256": "28fc53cde5dcd91af3ccfb7bb3907b2770cf50a6dda907db7d89fb9aa1d5b753",
+    "visualInspection": "Complete dossier visually checked at 820px width: real Vietnamese Veil typography, two slanted frames, natural behavior retained, clearly seated mounted rider, species limb count preserved. Drake: low sturdy four-legged wingless mount with polearm rider facing shield front line. Wyvern: two hindlegs and wing forelimbs in forward flight with archer rider bypassing distant front line toward enemy ranged backline. Layout checks passed; static concept only."
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "b878796ad98e89304d715016e2b98952983f124ca6606b16951dce6e0f8f7ec3",
+    "behaviorSha256": "809deb82763d5f3814512fb2d6a45bf380e2ebef48ae353c2f4e4bff57990958"
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "structure": "Two hindlegs plus two wing forelimbs",
+    "feetAndTraces": "Scaled articulated feet and species-specific trace proposals checked together",
+    "style": "Large painted color planes and restrained detail",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Main silhouette and paired scenes inspected at 800–850px folio preview width; no runtime readiness claimed.",
+    "combatRole": "Fast airborne combat mount, typically ridden by a skilled mage or archer to attack the enemy backline. Illustration depicts one skilled archer."
+  },
+  "updated": "2026-12-01",
+  "revision": {
+    "date": "2026-12-01",
+    "naturalScene": "Brings fish to coastal cliff nest with no humans present.",
+    "humanScene": "Fast airborne combat mount, typically ridden by a skilled mage or archer to attack the enemy backline. Illustration depicts one skilled archer.",
+    "behaviorFrameCount": 2,
+    "footDesignProposal": "Three forward talons plus rear gripping hallux; claw gouges on rock rather than soft-soil bird footprint.",
+    "scope": "Static dossier only; no game-code changes."
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "28fc53cde5dcd91af3ccfb7bb3907b2770cf50a6dda907db7d89fb9aa1d5b753",
+    "artSha256": "b878796ad98e89304d715016e2b98952983f124ca6606b16951dce6e0f8f7ec3",
+    "sourceSha256": "8084263855db8deae9acc79ba00c5f7a68aa0ee534693e654e62a54d7f065cf8",
+    "behaviorSha256": "809deb82763d5f3814512fb2d6a45bf380e2ebef48ae353c2f4e4bff57990958"
+  }
+}

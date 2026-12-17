@@ -1,0 +1,145 @@
+{
+  "id": "lamp-fungus",
+  "name": "Nấm đèn",
+  "english": "Lamp Fungus",
+  "ref": "underdark-fungi.jpg",
+  "source": "https://www.dndbeyond.com/posts/1701-managing-travel-in-the-underdark-with-out-of-the",
+  "body": "ONE fixed living FUNGAL COLONY on a small dark organic substrate clump: FIVE uneven-height sturdy cream stalks topped by broad asymmetrical shallow umbrella/bell caps, largest two caps at different heights, three younger smaller caps. Muted slate-teal upper cap skin, warm ivory-amber luminous underside gills drawn as five to seven LARGE readable radial lamella masses, matte cream stems. Visible pale branching mycelial cords connect all stalk bases around decaying wood, contained entirely in main silhouette. Light is localized on gills, NOT bloom drowning out structure. No eyes, mouths, face, arms, legs, humanoid body, fairy creature, crystal cap or floating lamp; recognizably living mushrooms and mycelium. D&D third input supports cave-fungus habitat and biological light ONLY, not exact species identification or artwork style. Ashborne retains cap-growing fixed colony and substrate-disturbance light changes.",
+  "habitat": "A cool damp cave crevice with decaying wood, humus and water beads, a few separate small colonies illuminating nearby rock weakly. Darkness remains around pools of dim light.",
+  "portrait": "Close study of ONE same tall mushroom cap tilted to show thick rim, big radial luminous ivory-gold gills, cream stalk joining cap, blue-grey teal upper surface. No face.",
+  "details": [
+    "A few broad underside radial luminous gills under same slate-teal cap",
+    "Pale branching mycelial cords firmly gripping damp organic substrate",
+    "Young rolled mushroom cap emerging beside a taller mature stem, same biology"
+  ],
+  "presence": "View around a dark moist rocky crevice: faint warm reflected light reveals fungi hidden deeper inside, then an adjacent patch of SOIL newly shifted by a naturally displaced small root. Colony by disturbed soil is distinctly dimmer than an undisturbed glowing colony farther back; mycelium connects visible stalks. Same teal caps and ivory gills. No fake footprints, magic runes, light rays, arrows or humans.",
+  "surface": "Matte slate-teal cap surface transitions to warm ivory broad radial gills and stem skin; broad simple folds, no dense dot pattern or realistic wet sheen.",
+  "life": "ONE natural colony growing THROUGH and AROUND a rotting fallen root/log in a humid cave. A naturally broken decayed end reveals pale mycelial cords penetrating organic wood and humus; small emerging buds, young rolled caps and large mature caps coexist. Same caps, stalks, gill light. No magical energy tendrils, predation, people, or extra species assigned new abilities.",
+  "text": {
+    "description": "Cụm nấm bám nền · Phiến sáng · Mạng sợi liên kết",
+    "habitat": "Hang ẩm, khe đá và nền có mùn.<br>Vaelun · Eldavar · Rừng Hóa Thạch.",
+    "figure": "Tai nấm cao thấp nối bằng mạng sợi.<br>Ánh sáng nằm ở phiến dưới mũ.",
+    "powers": [
+      [
+        "Giữ và phát sáng",
+        "Tích một phần năng lượng<br>môi trường để phát sáng."
+      ],
+      [
+        "Phản ứng nền sống",
+        "Độ sáng thay đổi khi nền<br>có mạng sợi bị xáo trộn."
+      ]
+    ],
+    "limit": "Cần ẩm và nguồn hữu cơ.<br>Khô, cạn nguồn thì ánh sáng tắt.",
+    "behavior": "Phân giải hữu cơ trong nền hang.<br>Mọc cố định thành cụm.",
+    "anatomy": "Mũ, phiến sáng và cuống nấm.<br>Không có cơ thể hình người.",
+    "features": [
+      [
+        "Phiến sáng",
+        "Dưới mũ;<br>mảng sáng rõ."
+      ],
+      [
+        "Mạng sợi",
+        "Bám nền;<br>nối các tai."
+      ],
+      [
+        "Tai non",
+        "Mũ cuộn;<br>mọc cạnh gốc."
+      ]
+    ],
+    "biology": "Ánh sáng yếu, gắn với nền sống.<br>Không báo đúng mọi hiểm nguy.",
+    "presence": "Ánh hắt từ khe đá ẩm có cụm nấm.<br>Cụm sát nền xáo trộn đổi độ sáng.",
+    "surface": "Mũ xanh trầm, phiến ngà ấm.<br>Ánh sáng giữ rõ cấu trúc nấm.",
+    "life": "Tai non và tai trưởng thành trên gỗ mục.<br>Mạng sợi lan trong nguồn hữu cơ ẩm."
+  },
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: ONE fixed living FUNGAL COLONY on a small dark organic substrate clump: FIVE uneven-height sturdy cream stalks topped by broad asymmetrical shallow umbrella/bell caps, largest two caps at different heights, three younger smaller caps. Muted slate-teal upper cap skin, warm ivory-amber luminous underside gills drawn as five to seven LARGE readable radial lamella masses, matte cream stems. Visible pale branching mycelial cords connect all stalk bases around decaying wood, contained entirely in main silhouette. Light is localized on gills, NOT bloom drowning out structure. No eyes, mouths, face, arms, legs, humanoid body, fairy creature, crystal cap or floating lamp; recognizably living mushrooms and mycelium. D&D third input supports cave-fungus habitat and biological light ONLY, not exact species identification or artwork style. Ashborne retains cap-growing fixed colony and substrate-disturbance light changes.\nHABITAT TILE: A cool damp cave crevice with decaying wood, humus and water beads, a few separate small colonies illuminating nearby rock weakly. Darkness remains around pools of dim light.\nUPPER RIGHT BIOLOGY: Close study of ONE same tall mushroom cap tilted to show thick rim, big radial luminous ivory-gold gills, cream stalk joining cap, blue-grey teal upper surface. No face.\nTHREE ANATOMY TILES top to bottom: A few broad underside radial luminous gills under same slate-teal cap; Pale branching mycelial cords firmly gripping damp organic substrate; Young rolled mushroom cap emerging beside a taller mature stem, same biology\nBOTTOM LEFT PRESENCE: View around a dark moist rocky crevice: faint warm reflected light reveals fungi hidden deeper inside, then an adjacent patch of SOIL newly shifted by a naturally displaced small root. Colony by disturbed soil is distinctly dimmer than an undisturbed glowing colony farther back; mycelium connects visible stalks. Same teal caps and ivory gills. No fake footprints, magic runes, light rays, arrows or humans.\nBOTTOM CENTER SURFACE: Matte slate-teal cap surface transitions to warm ivory broad radial gills and stem skin; broad simple folds, no dense dot pattern or realistic wet sheen.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE natural colony growing THROUGH and AROUND a rotting fallen root/log in a humid cave. A naturally broken decayed end reveals pale mycelial cords penetrating organic wood and humus; small emerging buds, young rolled caps and large mature caps coexist. Same caps, stalks, gill light. No magical energy tendrils, predation, people, or extra species assigned new abilities.",
+  "refs": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+    "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/underdark-fungi.jpg"
+  ],
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-61a5d82d-0bd1-453e-9152-621afa9f8679.png",
+  "composition": {
+    "main": [
+      258,
+      415,
+      472,
+      641
+    ],
+    "mainClip": "polygon(8% 0,100% 0,100% 100%,0 100%,0 61%,8% 61%)",
+    "habitat": [
+      19,
+      421,
+      275,
+      374
+    ],
+    "portrait": [
+      739,
+      417,
+      270,
+      256
+    ],
+    "details": [
+      [
+        767,
+        678,
+        191,
+        138
+      ],
+      [
+        767,
+        829,
+        191,
+        127
+      ],
+      [
+        764,
+        972,
+        194,
+        144
+      ]
+    ],
+    "presence": [
+      18,
+      1209,
+      326,
+      300
+    ],
+    "surface": [
+      358,
+      1209,
+      218,
+      300
+    ],
+    "life": [
+      588,
+      1209,
+      419,
+      300
+    ]
+  },
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+  "status": "approved",
+  "referenceRoles": [
+    "Mandatory global Ashborne painted style",
+    "Approved creature dossier layout and finish only",
+    "D&D analogue restricted by Ashborne anatomy and ecology"
+  ],
+  "referenceImageUrl": "https://www.dndbeyond.com/attachments/11/293/underdark-fungi.jpg",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "00cd68cc86f3eaec6f08b6e9f94d79432bbcba0fc5e5215e56658fc3b55c7a4a",
+      "source": "e5eb4040be7751ca1c4fede899f12e3addcb59cf485ef047325fc01fcdd3b3f9",
+      "sheet": "c78cd3356096f5e3dc09e0a2ddc87fe90643ad8604579ab77fad53c18f18f71b"
+    }
+  },
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/underdark-fungi.jpg"
+  ]
+}

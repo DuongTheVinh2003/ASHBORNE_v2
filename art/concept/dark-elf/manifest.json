@@ -1,0 +1,99 @@
+{
+  "race": "Hắc tiên tộc",
+  "englishName": "Dark Elf",
+  "date": "2026-11-30",
+  "status": "concept_approved",
+  "tool": "built-in image_gen",
+  "files": {
+    "art": "hac-tien-toc-art.png",
+    "typesetting": "hac-tien-toc-sheet.html",
+    "sheet": "hac-tien-toc-sheet.png"
+  },
+  "sourceFiles": [
+    "Ashborne-Chung-toc-va-Binh-chung.md",
+    "worldbuilding/races-and-native-fauna-v01-2026-11-27/Nhanh-NPC-thieu-so.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png"
+  ],
+  "generatedSource": "C:/Users/Admin/.codex/generated_images/01a21d69-15f5-7843-a7a6-796b49d1a3d5/exec-68d8e479-f47d-4a7e-acec-09c519a78614.png",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "fontDirectory": "../../fonts/ashborne-veil-v03",
+    "faces": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "prompt": "Use case: stylized-concept.\nCreate ONE NEW portrait 2:3 racial concept dossier ART PLATE WITHOUT ANY TEXT for Ashborne: Dark Elf / Hắc tiên tộc, with both adult male and female.\n\nINPUT ROLES:\nImage 1 approved-scene-v2 is the BINDING game painting STYLE reference: hand-painted 2D, deliberate large light/mid/shadow color masses, organic clear silhouettes, restrained detail, matte materials, atmospheric depth, selective edge highlights. Match this painting language, NOT its landscape composition.\nImage 2 High Elf dossier is STRICTLY the approved PAGE LAYOUT and relative scale reference. Replace all race-specific subjects. Do not copy its faces, silver hairstyles, ivory academic clothing, arches/books emblem, or academic scene. No words copied from it.\n\nPAGE: same quiet clean warm ivory paper, almost no grain, no decorative frame, no grids. Top 0–18% completely empty for later typography. Full figures dominant in center. Left habitat panel and blank ability column; right one ear plus individual facial detail crops; bottom tools, proposed emblem, daily life vignette. ABSOLUTELY NO TEXT, LETTERS, NUMBERS, RUNES, MOCK WRITING OR CAPTIONS ANYWHERE. This includes books, map and emblem.\n\nSUBJECTS: two distinct adult Dark Elves, fully clothed, lean natural proportions, standing quietly side by side in three-quarter view, heads level, composed and alert faces. Equal visual importance. Entire bodies and boots visible with room below feet; no weapons blocking faces. Both have recognizable shared elongated pointed elf ear construction. Sharing ear anatomy DOES NOT mean identical faces or all other biological traits. Make distinct recognizable PEOPLE rather than a same-face pair.\nMale on left: adult male clearly readable, sturdy lean build, slate blue-gray skin, dark ash hair cut to jaw with top section tied back and an off-center part. Broad pentagonal face, high broad cheekbones, wider lower jaw and blunt chin, short broad straight nose, close-set narrow gray eyes, thick low brows, thin upper lip and fuller lower lip. Quiet intelligent expression, no raised chin/sneer.\nFemale on right: adult female clearly readable, slender but functional build, slightly warmer muted gray-mauve skin, pale ash long hair gathered in a low knot with loose swept fringe. Longer tapered face, narrower angular chin, elongated nose bridge with gently convex profile, wider-spaced large amber almond eyes, fine strongly angled eyebrows, defined full lips. Do not use male facial proportions with cosmetic changes. No sexualized costume.\nThese are two individual visual proposals, not a rigid whole-race biological rule. Do not recycle High/Wood Elf faces.\nCULTURE / COSTUME proposal: inhabitants of dim forest and stone caves, practical sophisticated layered dark blue-black and muted wine cloth, charcoal leather, restrained tarnished silver clasps, readable large folds. Male short split travel mantle, wrapped fitted tunic and layered waist panels; female asymmetric long shoulder drape over practical tunic, narrow sash and walking trousers. Both boots, compact belt equipment. Distinct garments with shared cultural construction. Keep enough midtone value to read on ivory. No spiky evil armor, skulls, horns, spider motif, glowing all-over magic, or D&D villain shorthand. Dark Elf is not a moral alignment.\nOne carries a slim sheathed blade; the other a small simple lantern and rolled blank map. Hands naturally resting, not theatrical spell posing.\n\nPRECISE LAYOUT normalized to portrait:\nHeader blank at x0–100 y0–18%.\nMain adult male x27–50%, female x52–75%; heads y22–25%, feet y71%. Keep center title slot at y18–20% empty.\nLeft habitat painting x3–25%, y25–41%: dim forest roots merging into a blue-gray cave settlement walkway, layered rock galleries, tiny restrained luminous fungi, small warm lanterns. Broad painterly masses, no characters foreground, no excessive glow.\nLeft x3–25%, y45–74% COMPLETELY EMPTY PAPER for later ability and behavior typography.\nRight single large ear anatomical crop x77–97%, y25–39%; one coherent ear sample of this pair's shared pointed-ear construction. Not two ears. Natural skin, light falling across planes, no jewelry concealing anatomy.\nRight below: isolated EYE detail crop x78–91%, y43–50% from female amber eye; isolated NOSE detail crop x78–91%, y52–58% from male shorter broad nose; FOREHEAD/HAIRLINE crop x78–91%, y60–66% from male dark ash hair. Keep x92–98% blank for labels. Each crop shows only that facial region, NOT complete faces or portraits. Detail crops are individual examples, not assertions that male and female match.\nBottom three separate panel paintings y79–94%: left tools x3–32%, center emblem x36–63%, right daily life x67–97%. Keep y76–79% and y95–100% empty caption space.\nTools panel: a slim stone-gray sword with simple silver guard and dark grip, rolled plain unlettered survey map, compact hooded lantern; arranged to read each silhouette.\nEmblem panel: original proposed community heraldry, a simple silver stone arch above interlacing roots and one small amber mineral inset on a dark slate shield; restrained broad shape; no writing, no runes, no spider, no books.\nDaily life panel: the SAME TWO INDIVIDUALS from the main figures, male dark hair and broad face, female pale hair and long face, surveying a cave route together by a stone work surface; male studies an unlettered map, female adjusts a hooded lantern. Clearly retain both separate face identities, skin tones and hair. This is a quiet community activity proposal, not evil ritual or battle.\n\nRender cohesive hand-painted 2D, clean large colored planes with selective soft transitions, restrained natural brushwork and believable anatomy. No photorealism, no 3D render, no glossy plastic, no uniform black comic outlines, no geometric low-poly anatomy, no excessive grain/hatching. No inset portrait busts, duplicate figures, extra fingers, clipped feet, page lettering or watermark.",
+  "scopeNotes": [
+    "Uses the approved racial dossier layout.",
+    "Distinct adult male and female individual faces; shared ear structure only.",
+    "Eye, nose and forehead crops are individual examples, not fixed whole-race anatomy.",
+    "Thạch Ảnh and sensory adaptations explicitly labeled NPC branches; not universal abilities.",
+    "Skin tones, clothing, lantern/map equipment, emblem, settlement and daily-life scene are visual proposals.",
+    "No blanket moral alignment assigned. No gameplay code, statistics or canonical faction changes."
+  ],
+  "verification": {
+    "visualInspection": "Passed: full bodies, distinct faces including daily-life scene, one ear panel, isolated facial features, text-only abilities, tools/heraldry/life bottom row, readable Vietnamese text without image overlap.",
+    "style": "Compared directly with binding approved-scene-v2 and dossier template; large matte painted color masses, restrained detail, atmospheric habitat.",
+    "font": "Real project TTF fonts used via HTML; no generated lettering.",
+    "canvas": {
+      "width": 2048,
+      "height": 3072
+    },
+    "sheetSha256": "0c3a3ca5fc610000fb9a964f40d22b6b4ac48ea429d7f3154b749ce977dfa9ef",
+    "status": "weapons_revised_for_user_review",
+    "layout": {
+      "overlaps": [],
+      "overflow": [],
+      "fonts": [
+        true,
+        true,
+        true
+      ]
+    },
+    "outputPixels": [
+      2048,
+      3072
+    ],
+    "renderedInspection": "Passed: final full sheet inspected. Slender adult male/female identities retained in main and daily-life figures; sword/bow/magic equipment follows this lineage. No heavy blunt weapon on any main figure or equipment panel. Actual Veil typography, full bodies, labels and captions checked."
+  },
+  "lastUpdatedDate": "2026-11-30",
+  "lastEdit": {
+    "date": "2026-11-30",
+    "mode": "built-in image_gen edit",
+    "prompt": "Use case: precise-object-edit. EDIT ONLY the first reference image, the existing ELF dossier art plate. Second reference is Ashborne binding painting STYLE ONLY: hand-painted 2D, controlled large light/mid/shadow masses, matte materials, selective edges, restrained detail. Do not copy warrior/lion subjects.\nKeep the source portrait 2:3 layout, blank warm ivory title band and left text column, two adult full bodies, habitat, emblem, biological column and daily-life vignette. Keep the male and female's DIFFERENT facial identities, skin/hair/ears, slim agile adult body proportions, clothing and quiet level-headed expressions. They are elves with ordinary humanoid scale, not bulky giants. Never give both people the same face. Retain separate identities in the daily-life scene. ONE shared ear sample, isolated facial crops, no portrait panels.\nONLY update carried weapons/magic cues and bottom-left equipment as specified. ABSOLUTELY NO MACE, CLUB, MAUL, WARHAMMER, GIANT SHIELD OR HEAVY BLUNT WEAPON. Wands have thin shafts and TINY crystal tips, NOT big round stone striking heads. Elf roles here are spellblade, mage, archer, with occasional light spear. Clear light elegant weapon silhouettes, not exaggerated heavy giant weapons.\nNo text, labels, numbers, runes, lettering, watermark or new frame. Keep every painting inside its existing slot; keep empty gaps for real font typography. Bottom paintings stay around y1220-1450 on a 1024x1536-equivalent canvas, captions band below remains blank. No all-body glow or excessive effects, no extra figures, no cropped feet, no duplicated limbs.\nDARK ELF target: slate blue-gray broad-faced dark-haired adult man and muted mauve-gray long-faced pale-haired adult woman, charcoal/wine travel clothes; keep the existing exact distinct faces, colors and costumes, no evil stereotype.\nMAIN MALE: retain a slim sheathed SWORD at belt and add a compact RECURVED BOW and small QUIVER carried on his back, arranged so head, ear and torso remain clearly readable. The bow is a functional slender ranged weapon.\nMAIN FEMALE: retain the small travel lantern, move the rolled map to belt if necessary and let free hand hold a THIN SHORT CRYSTAL-TIPPED WAND lowered naturally. One small restrained cool glimmer at tip suggests controlled magic, not an elemental glow blanket.\nBOTTOM LEFT: replace generic travel-only display with a SLENDER SWORD, COMPACT RECURVED BOW with a few arrows, and a THIN SHORT MAGIC WAND / small focus crystal. No heavy blunt weapons, no hammer, no mace-head shape. Keep silhouettes separated and light.\nBOTTOM RIGHT stays the same two distinct adults quietly surveying a cave route with a blank map and lantern; keep their face identities and original daily activity. Keep habitat, stone-root emblem and biological samples intact.",
+    "references": [
+      {
+        "path": "art/concept/dark-elf/hac-tien-toc-art.png",
+        "role": "edit target before in-place update",
+        "sha256BeforeEdit": "9a4d4ba16fa22029e96cbb495f4dc7f9ae3ff6c0aae7d830352812038ac6277d"
+      },
+      {
+        "path": "art/style-reference/approved-scene-v2.png",
+        "role": "binding painting style"
+      }
+    ],
+    "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d69-15f5-7843-a7a6-796b49d1a3d5\\exec-c6692607-e9e1-4e89-9bc2-d86b0068e726.png",
+    "roleDirection": "Kiếm sĩ ma pháp, pháp sư hoặc xạ thủ; kiếm mảnh, cung gọn và pháp khí.",
+    "researchReferences": [
+      "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/races#Elf",
+      "https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Elf"
+    ],
+    "status": "weapons_revised_for_user_review"
+  },
+  "roleDirection": "Kiếm sĩ ma pháp, pháp sư hoặc xạ thủ; kiếm mảnh, cung gọn và pháp khí.",
+  "weaponArtPolicy": "Slender swords, bows and magical weapons/foci; occasional light spear. No heavy blunt weapons or giant body proportions.",
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "P1 visual concept",
+    "sheetSha256": "0c3a3ca5fc610000fb9a964f40d22b6b4ac48ea429d7f3154b749ce977dfa9ef"
+  }
+}

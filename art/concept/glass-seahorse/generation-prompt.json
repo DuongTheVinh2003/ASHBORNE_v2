@@ -1,0 +1,134 @@
+{
+  "id": "glass-seahorse",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: Ashborne STATIC creature dossier art plate. PORTRAIT 1024x1536, opaque warm ivory.\nINPUTS: Image1 binding Ashborne GAME PAINT STYLE; Image2 approved creature dossier LAYOUT ONLY (ignore sea-dragon anatomy, labels and species); Image3 biological ANATOMY reference ONLY. Do not copy photographic rendering, microscopic texture, bright saturation, visible lettering or underwater lighting onto the main isolated figure. Ashborne features specified below are fictional approved designs, not claims about real marine animals or universal D&D creatures.\nSTYLE: hand-painted 2D fantasy, LARGE clean shaped light/midtone/shadow planes, organic silhouette and selective edges, matte broad surfaces and restrained detail, cool layered atmosphere in scenes and warm earth accents on subject. Match image1 lion mass treatment, NOT realistic photos. No glossy 3D, microtexture, dense dot/scale lattice, hatching, thick black outlines, mechanical low-poly facets, cute round toy proportions or ubiquitous glow.\nNO TEXT, pseudo-text, letters, numbers, labels, guide lines, borders, logos, watermarks, spell symbols or diagrams arrows. Real font labels added later. STATIC single specimen design, no animation strip, turnaround or motion montage.\nSTRICT PAGE LAYOUT:\nTop y0–265 EMPTY ivory for title. Center x275–770,y270–365 blank for heading.\nMain ONE complete specimen in x285–750,y390–1070. All extremities uncut; mature calm-alert three-quarter view, species-specific pose. ONLY a soft local grounding shadow if needed, NO rectangular background scene behind main subject. No art bleeding into left paragraph column or right studies.\nLEFT habitat vignette x28–255,y390–680. LEFT x0–270,y705–1155 EMPTY ivory reserved for paragraphs.\nRIGHT one enlarged biology/portrait study x785–995,y390–615. Right y625–695 blank for caption. Three SMALL detail tiles x785–910 at y715–810,840–935,965–1060. Right x925–1024,y700–1080 blank for text, and y1080–1155 empty.\nBOTTOM exactly THREE separate painted tiles y1220–1455: LEFT x30–325 presence signs, CENTER x355–600 body surface, RIGHT x620–995 ONE behavior scene. No split or human-combat second frame. Blank headings band y1160–1215; blank caption band y1470–1536.\nEach inset rough clean painted edges, preserve blank margins. SAME species and body plan/colors in all repeated instances. No random fantasy equipment, glowing powers or extra anatomy. Only the requested species, plus explicitly specified natural fish/prey or people IN BEHAVIOR SCENE ONLY.\n\nSPECIES IDENTITY: One small mature GLASS SEAHORSE, a living aquatic fish. Upright slender segmented torso with a curved neck, distinctly long tubular snout pointing diagonally downward, small realistic alert eye, low crown ridge, ONE fine rayed dorsal fin and small pectoral fin near gill, NO arms/legs or large wing fins. Long continuous prehensile ring-segmented tail makes one clear open coil. Outer armor consists of FEW LARGE translucent pale jade/ivory bony plate masses over a muted blue-teal living inner body, warm faint amber at fin/plate edges. Translucency conveyed with simple overlapping painted value/color planes and selective edges; head/torso/tail stay legible, not invisible or a glass sculpture, gemstone creature, faceted crystal, glowing ghost or glossy 3D toy. Low natural ridges, not dragon horns. Entire snout, dorsal fin, belly and curled tail uncut, calm mature posture.\nHABITAT: Healthy seagrass meadow in a clear sheltered coastal lagoon, layered teal water and broad grass blades, no bottles, houses or riders.\nUPPER RIGHT BIOLOGY: Same long tubular snout, small eye, low crown and semitranslucent cheek plates, clearly a living seahorse fish.\nTHREE DETAIL STUDIES top to bottom: overlapping large translucent armor plates showing a subdued darker living body behind, not jewelry; prehensile segmented tail wrapping ONE broad seagrass blade; fine small rayed dorsal fin with simple translucent membrane.\nBOTTOM LEFT PRESENCE: TWO small naturally shed translucent armor flakes caught on broad underwater seagrass leaves, pale jade/ivory with a recognizable plate edge. NO footprints, glitter trail, produced gemstones, broken whole animal or bright magical residue.\nBOTTOM CENTER SURFACE: A few overlapping translucent jade/ivory armor plates over a dark living teal layer, legible broad painted optical layers, no complex glass reflections.\nBOTTOM RIGHT SINGLE BEHAVIOR: The SAME small glass seahorse anchors its curled prehensile tail around a living seagrass blade and aims its tubular snout toward ONE tiny shrimp-like crustacean drifting in front. Clearly a quiet feeding scene and natural grip; a few broad light shapes reveal semitranslucent plates without making animal disappear. No people, saddle, giant mount, glass bottle or magical sparkles.",
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/smithsonian-seahorse.webp"
+  ],
+  "referenceRoles": [
+    "Binding Ashborne game painting style",
+    "Approved existing creature dossier layout only; not dragon anatomy",
+    "Primary biological body-structure reference only, not photographic rendering"
+  ],
+  "biologicalSource": "https://ocean.si.edu/ocean-life/fish/longsnout-seahorse",
+  "dndComparison": {
+    "source": "https://www.dndbeyond.com/monsters/16893-giant-sea-horse",
+    "scope": "Giant Sea Horse used only as broad seahorse archetype. Ashborne Glass Seahorse remains small; no giant mount size or Charge attack imported. Exact bell-ray/moving-coral/stitching-seastar variants were not identified in checked official D&D sources; their fantasy anatomy/abilities follow Ashborne and the discussed brief."
+  },
+  "decisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "scene": "The SAME small glass seahorse anchors its curled prehensile tail around a living seagrass blade and aims its tubular snout toward ONE tiny shrimp-like crustacean drifting in front. Clearly a quiet feeding scene and natural grip; a few broad light shapes reveal semitranslucent plates without making animal disappear. No people, saddle, giant mount, glass bottle or magical sparkles."
+  },
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-ce5066e7-2398-443f-8122-bb54ab52b114.png",
+  "composition": {
+    "main": [
+      330,
+      390,
+      340,
+      725
+    ],
+    "habitat": [
+      15,
+      395,
+      285,
+      335
+    ],
+    "portrait": [
+      710,
+      390,
+      300,
+      305
+    ],
+    "details": [
+      [
+        706,
+        708,
+        145,
+        132
+      ],
+      [
+        706,
+        853,
+        145,
+        130
+      ],
+      [
+        706,
+        995,
+        145,
+        129
+      ]
+    ],
+    "footer": [
+      [
+        35,
+        1225,
+        300,
+        260
+      ],
+      [
+        345,
+        1225,
+        245,
+        260
+      ],
+      [
+        595,
+        1225,
+        400,
+        260
+      ]
+    ]
+  },
+  "biologicalReferenceImage": {
+    "url": "https://ocean.si.edu/sites/default/files/styles/full_width_large/public/2023-11/SeahorseFS_1.jpg.webp?itok=DTn4UV5G",
+    "credit": "© 2004 Smithsonian Institution"
+  },
+  "presenceRevision": {
+    "date": "2026-12-01",
+    "tool": "built-in image_gen",
+    "authorization": "User accepted ecological-presence proposals and instructed: sửa lại bản phác đi.",
+    "scope": "Replace section 05 image/caption only; original body, biology, surface, habitat and activity unchanged.",
+    "prompt": "Use case: precise-object-edit. Asset: replacement presence-sign illustration tile for an existing Ashborne creature concept dossier.\nInput 1 is the existing creature artwork and exact creature identity reference; replace its old bottom-left footprint/trace idea with the scene below. Input 2 is the mandatory Ashborne overall painted style reference. Input 3 is the approved dossier reference for the simple finish and small illustration readability ONLY; do not copy any dragon.\nOUTPUT ONLY ONE self-contained landscape illustration tile, approximately 6:5 aspect ratio, full bleed, no dossier, no borders, no writing, symbols, captions, typography, logos or multiple frames. All text will be native typography outside the image. Keep important content inside central 85% to allow minor fitting.\nMatch the existing creature colors, anatomy and scale relationships. Fantasy 2D hand painting, broad shaped light/midtone/shadow planes, matte restrained surfaces, selective organic edges, cool teal blue layered water, earthy ochre/ivory accents. Clear at 300 pixels wide, no dense noise, photorealism, glossy 3D, neon bloom or thick uniform outlines.\nThis is ecological evidence of PRESENT creatures or their maintained shelter. Not a movement trail, footprints, furrows, lasting swirls, abandoned armor pile or generic magical glyph.\n\nReplacement scene: One quiet clear-water seagrass patch viewed fairly close. THREE small matching Glass Seahorses anchor their coiled prehensile tails to separate olive-green grass blades. They have long tubular snouts, curved upright necks and translucent pale jade/ivory broad bony plates over living dark-teal bodies matching input 1. Two bodies blend into grass and layered water, but their tail coils and a few body edges remain legible; a third nearest animal has a clear partial head/torso so the clue can be understood. FOUR to SIX short softly edged ivory/jade displaced light patches appear in water a small distance BESIDE their true bodies, implying a brief coordinated refractive defensive flash triggered by the diffuse shadow of a larger passing fish high in the distant background. Shadow is only a subdued partial silhouette near top edge, not an attacker focal point. Light effects are flat restrained painted patches without starbursts, magic particles, neon glow or crystal gems. Actual tails wrap grass correctly, no duplicate limbs. No shed armor fragments or track marks. Environmental clue is anomalous displaced refraction among ordinary swaying seagrass, not a shiny glass statue.",
+    "references": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-art.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/sea-dragon/sea-dragon-sheet.png"
+    ],
+    "referenceRoles": [
+      "Existing species identity and artwork",
+      "Mandatory global Ashborne style",
+      "Approved dossier finish/layout only, not species identity"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-1d2d0fb0-6d4b-47d6-8900-dcdcd9d3775e.png",
+    "workspaceImage": "glass-seahorse-presence.png",
+    "sha256": "9b2d0096653616341c75383b5e8489d56cbcc56be3e54cd06791401a61817d57",
+    "dimensions": [
+      1374,
+      1145
+    ],
+    "caption": "Cỏ biển lóe ánh ngà lệch vị trí đàn.<br>Đuôi quấn hé lộ những cá thể ẩn mình.",
+    "description": "Khi có bóng lớn đi ngang, đàn quấn cỏ biển tạo những chớp khúc xạ ngắn lệch vị trí thật. Một số đường thân và đuôi quấn vẫn hé lộ giữa cỏ.",
+    "composition": {
+      "target": [
+        30,
+        1215,
+        300,
+        245
+      ],
+      "fit": "cover centered"
+    },
+    "loreProvenance": "Ashborne behavior discussed and authorized by user, not standard D&D or real-world biology.",
+    "correction": {
+      "prompt": "Use case: precise-object-edit.\nImage 1 is the edit target: a seagrass scene with three jade/ivory Glass Seahorses and the shadow of a larger passing fish. Image 2 is mandatory Ashborne painted style. Image 3 is existing identity artwork.\nCorrect ONLY the five pale floating closed plate-shaped patches in the water around the seahorses. They currently look like detached armor scales, which is WRONG. Replace them with brief displaced LIGHT REFRACTION: three or four irregular narrow soft-edged ivory/cyan LIGHT STREAKS, each open and broken, fading at both ends directly into the water, like a local optical distortion. They must have NO closed silhouette, no dark outline, no internal armor facets, no thickness or physical surface, no floating solid objects. Make them adjacent to the bodies, not emitted projectiles. Restrained flat painted values, no neon bloom or sparkles. Some water behind the streaks stays visible. Keep all three seahorse bodies, snouts, tail grips, plants, rocks, water, passing fish silhouette, composition, colors and all other details unchanged. No text. Same 6:5 landscape tile.",
+      "editTarget": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-b7f97093-ff33-411c-921a-019e3354392e.png",
+      "reason": "Replace solid-looking scale patches with open fading optical streaks, keeping creature identity and scene."
+    }
+  }
+}

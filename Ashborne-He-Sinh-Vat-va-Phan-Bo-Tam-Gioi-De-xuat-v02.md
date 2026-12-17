@@ -1,5 +1,7 @@
 # Ashborne Hệ sinh vật và phân bố Tam Giới đề xuất v02
 
+**Hiệu lực bộ Ấn Thú cũ — 02/12/2026:** Tài liệu này thuộc bộ cũ, **chỉ dùng tham khảo, không dùng đưa vào game**. Những ghi nhận duyệt và quy định hiện hành ở phần lịch sử bên dưới không còn là phép kế thừa vào dàn Thủy Tổ mới. Nguồn mới đã chốt bốn dòng Cổ Căn, Sơn Cốt, Uyên Mẫu, Lôi Thai tại [concept thẻ combat](Ashborne-Concept-The-Combat.md#bốn-dòng-thủy-tổ-đã-chốt-nội-dung--02122026). Giữ tệp để tra cứu, không tự xóa hoặc sửa code.
+
 Ngày: **27/11/2026**. Phân bố và tên nhánh là đề xuất; mô-típ thủy tổ và thay đổi 2♥ ghi dưới đây là quyết định của người dùng.
 
 Bộ phân bố gồm **54 thủy tổ**: **28** ở Thế giới, **15** ở Linh giới và **11** ở Âm giới. Có **255 nhánh hậu duệ sinh vật được phác thảo**, cùng **7 cụm phân bố hậu duệ hình người của 2♥**. Nhánh sinh thái chưa tự động đồng nghĩa một loài sinh học độc lập.

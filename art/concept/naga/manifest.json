@@ -1,0 +1,139 @@
+{
+  "id": 35,
+  "revision": {
+    "date": "2026-12-01",
+    "status": "concept_preview_for_review",
+    "tool": "built-in ImageGen",
+    "originalSource": "C:/Users/Admin/.codex/generated_images/01a22d38-bcee-79c1-bfeb-c7e6143e0e98/exec-d57092d7-37d9-44f9-be9a-9eb15d5d02c1.png",
+    "prompt": "Use case: precise-object-edit. IMAGE1 is the existing Ashborne Naga / Xà linh unlettered dossier and sole edit target. IMAGE2 is approved global paint style; IMAGE3 is folio layout only. Keep exact 1024x1536 portrait frame, paper, header, heads, necks, faces, colors, hood shapes, collars, female entire figure, habitat, right studies, bottom objects, emblem, daily scene and original style. Artwork only, absolutely no words, labels, digits, glyphs, frames or writing.\n\nONLY FIX the lower coiled body and tail tip of the LEFT MALE serpent so it does NOT INTRUDE into the left text column. Currently his coil extends far left to x130 and the tail tip to x200, which occupies typography area. Redraw his entire LOW COIL into a compact natural approximately circular/oval resting coil occupying x275–493,y900–1075, with the same bottom baseline, continuous adult snake anatomy, belly scales, green scales and grounded shadow. His tall neck stays at the SAME placement/width/length. Connect the neck seamlessly into the compact coil. Preserve substantial believable snake body diameter, but use a tighter naturally overlapping coil rather than a wide sideways loop. His ONE tail tip must stay inside x280–495, not pointing left into text; it can curl subtly upward behind the neck at x290–345,y850–930. Remove every old tail/body/shadow remnant to the left of x270 below y650 and restore clean matching ivory paper there. Strictly keep x20–258,y650–1130 completely EMPTY, no marks, tails, shadow, extra decoration or stand. Do not shrink male head or whole figure, add limbs or clothing, move the female, intertwine serpents, change image scale or change the background. Keep two separate one-bodied snakes, no arms/legs/human torso. All other illustrations unchanged.\nProject painting: clean hand-painted 2D, broad shaped matte light/mid/shadow masses, restrained large scale grouping, selective edges, not photorealistic texture, not glossy/3D, no glow.",
+    "source": "C:/Users/Admin/.codex/generated_images/01a22d38-bcee-79c1-bfeb-c7e6143e0e98/exec-8ecb9129-c9ae-4866-85b6-51286dadc68d.png",
+    "scope": "Compact male lower coil to clear left typography area."
+  },
+  "slug": "xa-linh",
+  "title": "Xà linh",
+  "english": "Naga",
+  "ref": "guardian-naga",
+  "tags": "Tay bò sát · Một sừng đỉnh đầu · Thân rắn",
+  "hab": "Cửa nước giữa phế tích.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Cấu trúc chi",
+      "Hai tay có khớp, móng.<br>Thân dưới dạng rắn."
+    ],
+    [
+      "Pháp thuật bảo hộ",
+      "Hướng nền đề xuất.<br>Biểu hiện chờ chốt."
+    ]
+  ],
+  "social": "Hai cá thể cùng canh<br>một cửa nguồn nước.",
+  "common": "Tay bò sát · cấu trúc chung.",
+  "details": [
+    "Mắt",
+    "Sừng",
+    "Hoa văn"
+  ],
+  "tools": "Bát đá · hạt chuỗi · đá nhẵn.",
+  "toolHeading": "Vật dụng / pháp vật",
+  "emblem": "Vòng rắn và giọt nước · đề xuất.",
+  "life": "Cùng canh cửa nguồn nước.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R35 Naga — Xà linh. Image3 D&D Guardian Naga determines body architecture. Must be CLEARLY DIFFERENT from existing Ashborne Lamia/Xà nhân (human upper body plus two arms plus snake tail). Here each is a FULLY SERPENTINE intelligent being: one continuous scaled snake body with raised neck, a COBRA-LIKE HOOD flaring behind and framing a distinct near-human/serpent face, broad pale ventral scutes, and a single long tail smoothly coiled below. ZERO arms, ZERO hands, ZERO legs, ZERO shoulders, ZERO human torso, ZERO hair, no mammal ears or horns. Do not put a human bust on a snake. Face transitions directly into scaled hood/neck; pair of eyes, nose-like subtle flattened muzzle and small closed mouth as image3, not a separate human head mounted atop a cobra. Clearly two separate adult individuals, one LEFT and one RIGHT of equal prominence; each own raised neck and one complete low coil, coils do not interlock or merge and tail tips separately visible. Keep heads at about y355/390 and coiled bases near y1090, fit x275–500 and x530–775. Male muted olive jade body, cream throat, broad heavy cranial brow, wider nose and square lower face, larger rounded hood with simple dark patches; female muted slate-sage body, pale ochre belly, higher narrow cheek and longer nose, different small oval eye shape and slightly narrower distinct hood shape. Keep adult calm guardian-like expressions. Both unmistakably full snakes, no humanoid sexualized curves. One small plain bronze throat collar for male and a cream woven neck band with a single round dull bronze closure for female, otherwise biological scaled bodies, NO robe concealing nonexistent humanoid torso. Large scale groups, not individually rendered tiny snake scales; matte painterly natural skin.\nHabitat a quiet stone spring gateway with a low channel and mossy ruin in cool atmosphere. Main study cobra hood edge and ventral scute transition. Smaller individual eye, near-human-serpent face/nose area and broad scale patch. Bottom objects (not handheld weapons): shallow stone bowl, a loop of plain wooden beads and smooth river pebbles; no spear, shield, arms, magical script or religious symbol. Wordless emblem one coiled serpent curve around a water-drop shape. Daily same two serpents watch over a spring doorway, lower necks/coil positions natural on stone, NO hands doing chores. No imported D&D alignment, resurrection, fixed spells, poison abilities or human ancestry. Humanlike facial differences express two concept individuals, not a numerical dimorphism rule.",
+  "prompt": "Use case: stylized-concept. Produce ONE new original Ashborne race dossier artwork plate with NO TEXT. IMAGE1 is the approved High Elf folio GEOMETRY/NEGATIVE SPACE ONLY; replace ALL Elf people, costume, symbols, equipment and scenes. IMAGE2 approved-scene-v2.png is the sole PAINTING STYLE master, not subjects or scenery. IMAGE3 is subject identity/anatomical reference only; any IMAGE4 has the subject-specific role below. None of these refs imports full lore, rules, alignment or copyright text.\nClean hand-painted stylized fantasy 2D in large shaped light/midtone/shadow masses, organic silhouettes and genuine natural volume, matte materials, selective clean edges, quiet restrained detail, cool layered atmospheric backgrounds and modest warm accents. Match global master, not noisy tiny scales/fur, photo realism, glossy 3D, airbrushed blur, uniformly sharp faceting, dense scratches, thick uniform black outlines, purple magic glow, excessive bloom, particles or anime.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper. y0–265 ENTIRELY BLANK for later real-font typography. Main two full adult bodies x275–775,y315–1095: male LEFT and female RIGHT, equal prominence and relative scale; species-specific anatomy as specified overrides generic humanoid assumptions. Distinct faces, heads, muzzle/nose, brows, eyes and proportions, not mere recoloring. Calm slightly 3/4 poses, hands relaxed if hands exist. Show all actual body parts and tips fully uncut, no missing/extra anatomy, do not give legs to fish or arms to a full snake. Main silhouettes separated. Feet/contact shadows if grounded anatomy; aquatic subjects instead clearly buoyant. Keep x20–258,y650–1130 completely BLANK for abilities and social text. Habitat only x25–258,y390–635. Main biology study x790–1000,y390–630; small detail patches x795–930 at y670–755,y798–883,y925–1010, with x940–1015 blank for labels. y1098–1210 blank for sex labels and bottom headings. Bottom y1220–1460: left objects x25–330, center wordless emblem x350–590, everyday scene x615–1000 showing THE SAME TWO adults with same identities, personal faces, fur/scale colors, clothes and actual anatomy. y1470–1536 blank for captions. No frame, boxes, extra panels, text, names, letters, numbers, runes, glyphs, pseudo-writing or watermark. Fully modestly clothed adult humanoid upper bodies; nonhumanoid bodies retain their natural biological surface. Anatomy/culture in this original concept is for visual review, not official D&D canon.\n\nR35 Naga — Xà linh. Image3 D&D Guardian Naga determines body architecture. Must be CLEARLY DIFFERENT from existing Ashborne Lamia/Xà nhân (human upper body plus two arms plus snake tail). Here each is a FULLY SERPENTINE intelligent being: one continuous scaled snake body with raised neck, a COBRA-LIKE HOOD flaring behind and framing a distinct near-human/serpent face, broad pale ventral scutes, and a single long tail smoothly coiled below. ZERO arms, ZERO hands, ZERO legs, ZERO shoulders, ZERO human torso, ZERO hair, no mammal ears or horns. Do not put a human bust on a snake. Face transitions directly into scaled hood/neck; pair of eyes, nose-like subtle flattened muzzle and small closed mouth as image3, not a separate human head mounted atop a cobra. Clearly two separate adult individuals, one LEFT and one RIGHT of equal prominence; each own raised neck and one complete low coil, coils do not interlock or merge and tail tips separately visible. Keep heads at about y355/390 and coiled bases near y1090, fit x275–500 and x530–775. Male muted olive jade body, cream throat, broad heavy cranial brow, wider nose and square lower face, larger rounded hood with simple dark patches; female muted slate-sage body, pale ochre belly, higher narrow cheek and longer nose, different small oval eye shape and slightly narrower distinct hood shape. Keep adult calm guardian-like expressions. Both unmistakably full snakes, no humanoid sexualized curves. One small plain bronze throat collar for male and a cream woven neck band with a single round dull bronze closure for female, otherwise biological scaled bodies, NO robe concealing nonexistent humanoid torso. Large scale groups, not individually rendered tiny snake scales; matte painterly natural skin.\nHabitat a quiet stone spring gateway with a low channel and mossy ruin in cool atmosphere. Main study cobra hood edge and ventral scute transition. Smaller individual eye, near-human-serpent face/nose area and broad scale patch. Bottom objects (not handheld weapons): shallow stone bowl, a loop of plain wooden beads and smooth river pebbles; no spear, shield, arms, magical script or religious symbol. Wordless emblem one coiled serpent curve around a water-drop shape. Daily same two serpents watch over a spring doorway, lower necks/coil positions natural on stone, NO hands doing chores. No imported D&D alignment, resurrection, fixed spells, poison abilities or human ancestry. Humanlike facial differences express two concept individuals, not a numerical dimorphism rule.",
+  "layoutCss": ".common{top:658px;font-size:13px}.powers{width:185px;top:730px}.powers p{font-size:16px}.powers h3{margin-top:13px}.social{top:1092px;width:210px}.social p{font-size:16px}.social h3{font-size:19px;margin-bottom:3px}.male{left:222px}.bioFoot{top:1060px;font-size:14px}",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-36f7f628-176e-4c98-ae8b-9f17e7deb5fe.png",
+  "art": "xa-linh-art.png",
+  "typesetting": "xa-linh.html",
+  "preview": "xa-linh.png",
+  "sheetSha256": "e92c3591eb354052542f71410e15fec2e9c6ec8a427db67c1ffd6f417a5453df",
+  "status": "concept_approved",
+  "referenceProvenance": [
+    {
+      "id": "guardian-naga",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/30833/678/1000/1000/638063870254701844.png",
+      "source": "https://www.dndbeyond.com/monsters/16916-guardian-naga",
+      "local": "guardian-naga.png",
+      "role": "Historical D&D comparison for original draft; user-directed two reptilian arms, single crown horn and python face override its limbless anatomy."
+    }
+  ],
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared to approved global style and folio.",
+    "typography": "Veil v0.3 real TTF; final rendering visually checked.",
+    "identity": "Two reptilian arms and one midline crown horn each; python faces, male angular markings/long thick horn, female rounded loops/short slim horn; repeated daily scene checked.",
+    "layout": "Final rendered sheet inspected: text clear of main coils and arms; arm/eye/horn/pattern labels match studies; male-left female-right paired study captions.",
+    "scope": "Visual concept only; representative forms, culture and emblems remain proposals.",
+    "correction": "Male coil compacted to clear text area; full serpent body remains distinct from Lamia."
+  },
+  "anatomyRevision": {
+    "date": "2026-12-01",
+    "status": "concept_preview_for_review",
+    "tool": "built-in ImageGen",
+    "request": "Two reptilian arms, one horn on crown, python-like face; sexes distinguished by horn and skin pattern.",
+    "prompt": "Use case: precise-object-edit / stylized-concept.\nIMAGE1 is the current Ashborne Naga / Xà linh unlettered dossier, sole edit target, authority for paper, layout, scenes and palette. IMAGE2 is the global approved painterly style only. IMAGE3 is the APPROVED ASHBORNE LIZARDFOLK dossier, used ONLY to clarify the structure of a scaly reptilian shoulder, upper arm, elbow, forearm, wrist and grasping clawed hand; do NOT copy Lizardfolk's entire species, lizard face, crest, human-shaped standing legs, clothing or tail. IMAGE4 is folio layout only; no Elf identity.\nHIGH PRIORITY: implement the USER'S NEW ORIGINAL ASHBORNE NAGA ANATOMY, overriding the previous fully limbless D&D-inspired draft. Each adult must now have exactly TWO REPTILIAN ARMS, one SINGLE HORN at the TOP CENTER of the head, a true PYTHON-like snake face, a serpentine lower body and NO LEGS.\n\nMAIN PAIR:\n- Preserve male LEFT and female RIGHT, equally prominent, mature, full-body and separately coiled below. Develop a defined upright reptilian upper trunk/ribcage and compact shoulder girdle continuous with the snake belly/neck. It should visibly support two arms: one left and one right shoulder -> upper arm -> elbow -> forearm -> wrist -> grasping reptilian hand, each with FOUR total clearly articulated digits including a small opposable thumb and short curved dark claws. Scaly powerful functional arms, NOT human flesh hands, vestigial nubs, extra lower arms, raptor wings, legs used as arms or floating limbs. Calm natural arm pose, arms held near the trunk but separated, both hands visible at about y790–850. Ventral scutes cover chest and trunk continuously, not bare human skin or breasts. No mammalian human torso or human female body contours. Exactly 2 arms and 0 legs per person, ONE continuous coiled snake body/tail each. Do not turn them into Lamia with human faces, skin and torso.\n- Replace BOTH old humanlike cobra faces with unmistakable REAL PYTHON / GREAT CONSTRICTOR HEADS: broad low elongate snake skull, strong long blunt upper snout, wide flattened lower jaw, small nostrils on the snout sides, visible labial heat-pit indentations along upper lip margins, two lateral snake eyes with slit pupils and low scaly brow, clearly closed snake mouth line. No human nose, lips, ears, chin, cheekbones, hair, feminine eyelashes or human smile. The two heads share the same species architecture; let subtle jaw and eye-scale differences give personal identity, but DO NOT use human male/female facial anatomy as the main sex distinction. Retain a modest scaled neck flare behind the head if useful, but REDUCE the enormous original cobra hood so it can transition naturally into the upper trunk with shoulders and doesn't conceal the arms. These are fantasy Naga, not purely natural snakes.\n- Each skull has exactly ONE UNBRANCHED MIDLINE VERTEX/CROWN HORN emerging from the highest top center of the skull, aligned with the forehead-to-back axis. Not paired lateral horns, antlers, a rhino nose horn, cobra fangs mistaken for a horn, crown jewelry, forehead gem, or a fin crest. Show both full horns unobscured.\n- SEX DISTINCTION requested by user: use HORN SHAPE and NATURAL BODY MARKINGS. MALE: single thicker, longer dull ivory horn, broad base and slight backward curve, clear dark broad interlocking CHEVRON / angular saddle markings on the neck flare, shoulders, arms and outer coils. FEMALE: single shorter slender pale ivory horn with a smoother more pronounced backward hook, thinner base, a clearly different natural marking arrangement of paired PALE OCHRE OVAL LOOPS / linked rounded spots with gray-green boundaries on flare, shoulders, arms and outer coils. Keep base scales of both muted jade/olive and sage-gray, pale cream belly scutes, same basic anatomy. Large clean patterned masses visible at page size, not dense tiny tattoo decoration, rune lines, glowing tattoos, jewelry-only distinction or simply a color swap. Patterns follow the actual scale/body surfaces. Exact horn shapes and pattern motifs are proposals for this preview, not age/power rules.\n- Keep male plain bronze collar, female cream woven band with dull round bronze clasp, adjusted at neck base above/near shoulders. Biological bodies otherwise clothed in opaque scaly surface, no added ornate armor or large new costume.\n- Central shapes including arms, hands, horn and coil stay x270–778,y315–1090; keep x20–258,y650–1130 completely blank for text. Male coil remains compact at x270–510, female coil x525–778, both grounded and not intertwined. Full head, horn, hands and tail tips in frame; no silhouette crossing the right biology column.\n\nRIGHT BIOLOGY COLUMN — replace old studies to match new anatomy:\nUpper main study x790–1000,y390–630: ONE shared scaly arm showing elbow, wrist and FOUR-DIGIT grasping clawed hand with thumb, as common anatomy, no need to duplicate male and female arms. Small tile 1 x795–930,y670–755: actual PYTHON EYE with scales and labial pits only if edge visible. Small tile 2 x795–930,y798–883: TWO small horn side-profile examples within the same tile separated by a clean gap, male thicker/longer on LEFT, female smaller curved on RIGHT; no heads turned into matching horn crowns. Small tile 3 x795–930,y925–1010: TWO adjacent natural scale-pattern swatches, male broad dark chevrons LEFT and female pale linked ovals RIGHT. Make these examples agree with the actual main heads, arms and bodies. Leave label strip x940–1015 blank, no image overlap.\n\nBOTTOM-RIGHT DAILY SCENE: update BOTH Naga to the SAME new python faces, single central crown horns of the correct male/female forms, 2 proper reptilian arms EACH, matching chevron/oval body patterns and collars. Calmly watch the same spring doorway, hands resting naturally near the stone ledge, both arm roots coherent, no extra hidden hands sprouting from coils. Retain the same temple/spring background and composition.\n\nLOCK other elements: 1024x1536 portrait canvas and original framing, quiet warm ivory/peach paper, all blank typography zones including y0–265, left stone spring vignette, bottom stone bowl/beads/river pebbles, wordless serpent/drop emblem, basic daily-life setting and layout. No text, words, letters, labels, numerals, pseudo-writing, watermark, page borders, magical runes or extra pictures.\nPainting remains original Ashborne master: clean hand-painted fantasy 2D, broad light/midtone/shadow masses with clear natural volume, restrained large scales, organic silhouette, matte surfaces, selective hard edges; no photorealism, 3D gloss, neon glow, dense microtexture or mechanical polygon faceting.",
+    "editTarget": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-8ecb9129-c9ae-4866-85b6-51286dadc68d.png",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-36f7f628-176e-4c98-ae8b-9f17e7deb5fe.png",
+    "references": [
+      {
+        "path": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+        "role": "Global paint style"
+      },
+      {
+        "path": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/lizardfolk/tich-dich-nhan-art.png",
+        "role": "Reptilian arm structure only"
+      },
+      {
+        "path": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+        "role": "Folio layout only"
+      }
+    ],
+    "sexExamples": {
+      "male": "Longer thicker horn; angular chevron skin markings.",
+      "female": "Shorter slimmer horn; rounded loop skin markings."
+    }
+  },
+  "bioFoot": "Mẫu sừng và hoa văn:<br>nam bên trái · nữ bên phải.",
+  "race": "Xà linh",
+  "englishName": "Naga",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "xa-linh-art.png",
+    "typesetting": "xa-linh.html",
+    "sheet": "xa-linh.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved dossier geometry only"
+    },
+    {
+      "path": "references/guardian-naga.png",
+      "role": "Historical D&D comparison for original draft; user-directed two reptilian arms, single crown horn and python face override its limbless anatomy.",
+      "source": "https://www.dndbeyond.com/monsters/16916-guardian-naga"
+    },
+    {
+      "path": "art/concept/lizardfolk/tich-dich-nhan-art.png",
+      "role": "reptilian arm structure only"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Five visual dossiers 33,34,35,38,39; Naga uses the latest user-directed anatomy revision.",
+    "sheetSha256": "e92c3591eb354052542f71410e15fec2e9c6ec8a427db67c1ffd6f417a5453df"
+  },
+  "notes": [
+    "Approved concept art; illustrated culture, abilities and emblems do not automatically establish lore or gameplay.",
+    "No sprite, animation or gameplay integration implied."
+  ],
+  "currentAnatomy": "User-directed original Ashborne anatomy: python head, one midline crown horn, upright scaled trunk and exactly two reptilian arms; serpentine lower body without legs. Sex examples differ through horn and natural skin pattern. Supersedes original limbless D&D-based draft.",
+  "promptStatus": "Original prompt and layout revision retained as provenance; anatomyRevision is current."
+}

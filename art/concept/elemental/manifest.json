@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "tool": "built-in ImageGen",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+  "sourcePreviewDirectory": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\30\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\ashborne-nhan-tao-va-ngoai-gioi",
+  "approval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi"
+  },
+  "id": 57,
+  "title": "Nguyên tố thể",
+  "singleSpecimen": true,
+  "dossiers": [
+    {
+      "id": 57,
+      "slug": "nguyen-to-dat",
+      "title": "Nguyên tố đất",
+      "english": "Earth Elemental",
+      "elementalForm": "earth",
+      "ref": "earth-elemental",
+      "source": "https://www.dndbeyond.com/monsters/16853-earth-elemental",
+      "anatomy": "Natural uncarved earth/boulder body, broad club-like stone arms; distinguish from carved Golem.",
+      "presence": "Ground contact if standing, no carved toe or paw print; during Earth Glide no disturbed tunnel/material.",
+      "approvedLifePlan": "A single body partly emerging through unworked rock without excavated debris, based on Earth Glide.",
+      "tags": "Đất và đá tự nhiên · Thân nặng · Xuyên đá",
+      "hab": "Vách đá tự nhiên ven khe.<br>Sinh cảnh minh họa.",
+      "powers": [
+        [
+          "Khối đất–đá sống",
+          "Đá thô cùng đất.<br>Hai chi dạng chùy."
+        ],
+        [
+          "Lướt xuyên đá",
+          "Xuyên đất, đá thô.<br>Không phá vách."
+        ]
+      ],
+      "social": "Một trong bốn dạng cơ bản.<br>Không chia giới.",
+      "common": "Khối đất–đá ở chi.",
+      "details": [
+        "Hốc mặt",
+        "Đất–đá",
+        "Khoáng"
+      ],
+      "tools": "Khối đá tì nền · suy từ hình thể.",
+      "emblem": "Ba khối đá · đề xuất.",
+      "life": "Lướt qua vách đá còn nguyên.<br>Tham khảo Earth Glide.",
+      "bioFoot": "Một hình thể đại diện.<br>Cơ thể luôn vận động.",
+      "singleSpecimen": true,
+      "pairHeading": "Hình thể đại diện · không chia giới",
+      "toolHeading": "Dấu hiện diện",
+      "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{font-size:12px}.social p{font-size:16px}.powers{width:160px}.powers .label{font-size:19px}.habCaption{width:180px;font-size:16px}.common{top:642px}.powers .label{font-size:17px;width:195px}",
+      "prompt": "Use case: stylized-concept. One original UNLETTERED Ashborne elemental dossier art plate. Image1 is approved High Elf dossier GEOMETRY/NEGATIVE SPACE ONLY, replace all people/ears/clothes/equipment/emblem/scenes. Image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Image3 is the specific D&D ELEMENTAL ANATOMY and material reference, not render style, action pose or imported alignment/planes/rules.\nAshborne clean hand-painted 2D fantasy in broad shaped light/midtone/shadow masses, substantial organic volume, clear living silhouette, selective edges and restrained sparse detail, material readability and layered cool atmospheric secondary scenes. No glossy 3D, photo realism, airbrushed toy surface, dense scratches/noise, heavy black outline, neon bloom or particles. Each elemental has its OWN material structure, not a recolored human or same glowing core.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper, top y0–265 completely BLANK for separate real-font typesetting. Main central area x300–760,y325–1090 contains exactly ONE complete UNGENDERED elemental representative with no male/female pair or duplicated second main body. Subject-specific anatomy below overrides humanoid defaults. No standardized human skin, clothes, sex anatomy or human face unless naturally part of elemental identity; keep all actual parts/tips visible. Main remains clear at small size. Entire x20–258,y650–1130 BLANK for text including no shadow/particle/limb. Habitat vignette only x25–258,y390–635. Primary material/anatomy study x790–1000,y390–630. Three small studies x795–930 at y670–755 / y798–883 / y925–1010, right strip x940–1015 empty for labels. y1098–1210 blank for labels/headings. Bottom y1220–1460: left presence/contact study x25–330, center simple WORDLESS emblem x350–590, right behavioral vignette x615–1000 showing THE SAME ONE entity and material in relevant environment. Keep y1470–1536 blank captions. Do not add unrelated people/jobs/pets. No text, labels, digits, glyphs, runes, pseudo-writing, borders, panel boxes or watermark anywhere. These are static material-based concept proposals, no game numerical claims.\nSUBJECT:\nEARTH ELEMENTAL: one whole heavy natural living body of dirt and UNCARVED boulders, like a walking hill. Very broad low jagged torso and thick shoulder masses, small head merged into upper rock crags with two subtle deep non-glowing recesses suggesting attention, blunt natural stone mouth fissure, no carved human nose/lips/crown or sculptural armor. Two thick club-like ROCK ARMS with three blunt irregular finger/crag lobes each, two massive rough supporting rock LEG/FOOT masses shaped from uneven slabs, no human toe pads, cut stone sandals, articulated fabricated joints, metal plates, gender anatomy, body clothes, mechanical/power core, gem heart or lava cracks. Earth and rock material is gray-brown/ochre with a few muted mineral facets but no glowing crystal. Sparse natural boulder planes, organic broken contours not uniform smooth polygon robot, not Ashborne Stone Golem statue. Body visually natural rough geology; no face identical to Treant/human/Orc. Weight grounded at two irregular rock supports. Calm massive three-quarter stance centered, fists held low with complete arms/supports inside main area, no attack debris explosion.\nHabitat rocky bank and natural cave mouth in cool layered geology, no built castle. Primary right study one natural rock arm/forearm join with dirt packed between stone masses, no fabricated hinge. Three small studies face/eye depression in crags, earth/stone boundary, muted mineral inclusion. Bottom-left PRESENCE actual irregular rock support pressing bare soil with weight-contact shadow and slight local compression; NO carved five-toe/animal paw icon or universal footprint. Center wordless emblem three simple irregular stone masses. Bottom-right behavior SAME ONE earth entity PARTLY PHASING THROUGH an UNWORKED natural rock wall: torso/one arm visibly emerge seamlessly from intact rock and another shoulder still merges into it. Surrounding rock remains INTACT, no tunneled hole, excavated mound, shattered debris, magically carved gate or dust explosion, based on Earth Glide. Do not imply every ordinary step leaves no mark; only this rock-passage action leaves material undisturbed. No new humanoid spectator or labor scene.",
+      "referenceProvenance": {
+        "id": "earth-elemental",
+        "source": "https://www.dndbeyond.com/monsters/16853-earth-elemental",
+        "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/692/1000/1000/638062015664899420.png",
+        "local": "earth-elemental.png",
+        "role": "D&D elemental anatomy/material and relevant behavior, not Ashborne painting style or imported lore/rules."
+      },
+      "visualReview": {
+        "status": "concept_approved",
+        "date": "2026-12-01",
+        "identity": "One ungendered central specimen. Secondary community scenes do not imply sex pairs.",
+        "style": "Directly compared with approved painting master and folio references.",
+        "anatomy": "Stone carving, fabricated wood-metal body, living stone wings/claws, earth-rock mass, water flow, flame body and air vortex remain distinct.",
+        "presence": "Subject-matched contact or active material effects; no shared generic footprint.",
+        "layout": "All seven full sheets inspected; earth/air copy shortened and fire bottom headings moved clear of art; four-element overview inspected.",
+        "typography": "Real Ashborne Veil v0.3 TTF. Full sheets 1024×1536; source-art hashes matched.",
+        "scope": "Static preview only; four elements share parent race ID57."
+      },
+      "status": "concept_approved",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-3a1ec460-a613-495b-8ea6-889e454975df.png",
+      "art": "nguyen-to-dat-art.png",
+      "typesetting": "nguyen-to-dat.html",
+      "preview": "nguyen-to-dat.png",
+      "sheetSha256": "6236bbe7f5b3b7252af5b0de22f8e1fe066ba36f88f68a253cfa8e64c9081017",
+      "subject": "Current single-specimen art is specified by prompt; previous pair prompt retained only in singleSpecimenRevision where applicable.",
+      "approval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+        "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+        "approvedSheetSha256": "6236bbe7f5b3b7252af5b0de22f8e1fe066ba36f88f68a253cfa8e64c9081017",
+        "approvedArtSha256": "d35603477a46ba3de03b18ec2e0c3018b7f4fa7239ce1f716ae3b2d5cbdd8f30",
+        "typesettingSha256": "9614f9158259867c94ad9c434e25b0d0464b554c615343ebc036d5dccf96615d"
+      },
+      "projectDirectory": "art/concept/elemental",
+      "files": {
+        "art": "nguyen-to-dat-art.png",
+        "typesetting": "nguyen-to-dat.html",
+        "sheet": "nguyen-to-dat.png"
+      }
+    },
+    {
+      "id": 57,
+      "slug": "nguyen-to-the",
+      "title": "Nguyên tố nước",
+      "english": "Water Elemental",
+      "ref": "water-elemental",
+      "anatomy": "One ungendered water-wave representative, continuous body of layered water with lateral flowing branches and spreading wave base; no fixed feet, flesh, clothing or human sexual anatomy.",
+      "life": "Luồn dòng thân qua khe đá.<br>Tham khảo Water Form.",
+      "presence": "Ripples and disturbed water only at the body's active contact with the stream, no humanoid footprint or presumed persistent magical residue.",
+      "source": "https://www.dndbeyond.com/monsters/17051-water-elemental",
+      "approvedLifePlan": "Flow through a narrow gap among stream rocks, reshaping liquid body while remaining one coherent being. Directly based on Water Form narrow-space movement and aquatic movement; quiet stream staging proposed, no domestic job or forced attack.",
+      "tags": "Cơ thể nước · Biến dạng · Dòng chảy",
+      "hab": "Khe suối giữa đá.<br>Sinh cảnh minh họa.",
+      "powers": [
+        [
+          "Thể nước biến dạng",
+          "Luồn qua khe hẹp.<br>Giữ khối nước liên tục."
+        ],
+        [
+          "Vận động thủy vực",
+          "Cơ thể cùng dòng chảy.<br>Khối sóng thay đổi."
+        ]
+      ],
+      "social": "Một trong bốn dạng cơ bản.<br>Không chia giới.",
+      "common": "Nhánh sóng và lớp nước.",
+      "details": [
+        "Mép sóng",
+        "Dòng cuộn",
+        "Lớp nước"
+      ],
+      "tools": "Gợn nước ở điểm tiếp xúc khi hiện diện.",
+      "emblem": "Sóng và dòng cuộn · đề xuất.",
+      "bioFoot": "Thân nước luôn biến đổi.<br>Một mẫu hình thể đại diện.",
+      "pairHeading": "Hình thể đại diện · không chia giới",
+      "toolHeading": "Dấu hiện diện",
+      "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{font-size:12px}.social p{font-size:16px}.common{top:642px}",
+      "subject": "Current single-specimen art is specified by prompt; previous pair prompt retained only in singleSpecimenRevision where applicable.",
+      "prompt": "Use case: precise-object-edit. Image1 is the current Ashborne unlettered race dossier and sole EDIT TARGET; image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. USER CORRECTION: this species is not divided into male/female. Replace the main two-specimen display with exactly ONE single UNGENDERED representative, no gender pair, comparison pair, second main individual, or turn-around duplicate.\nCanvas stays exactly 1024x1536. ONLY change central main figure area x270–778,y315–1090. Keep every other page part unchanged: pale paper, blank header, left habitat, all right primary anatomy and three detail studies, bottom-left contact study, bottom-center emblem, bottom-right APPROVED daily-life scene including its existing social participants. Two individuals in a secondary social scene are community/context, NOT gender counterparts; don't recast life scene as a gender diagram. All subjects in small studies must still match species and primary individual where relevant.\nRemove the old RIGHT central individual completely, including its shadow, and restore matching clean paper. Retain the old LEFT individual's recognizable head/material/clothing and primary anatomy, reposition it to center x520, make ONE clear full-body calm three-quarter display with all tips inside x300–760,y325–1090, bottom contact at about y1080. It may grow moderately in width/height to use the central space, natural body proportions stay the same; no stretching, clipping, broadening into unrelated anatomy, or new sexual features. Keep x20–258,y650–1130 EMPTY, no shadow/limbs there. Keep right studies x790–1000 unobstructed. No new setting, pedestal, partners, clothes or props added to main figure.\nDo not use human sex cues (breasts, feminine waist, beard, eyelash gender styling) or add male/female variant. Subject is one original material-based entity. Preserve exactly original Ashborne broad clean hand-painted matte shaped planes, weight and selective edges; not a photoreal or 3D render, dense texture/noise or glossy surface. NO text, names, letters, digits, glyphs, runes, labels, borders or watermark anywhere.\nSUBJECT-SPECIFIC INVARIANTS:\nWATER ELEMENTAL: keep existing LEFT broad wave-crested water entity's recognizable flowing mass and head/arm-like surges, all continuous actual WATER, no flesh/clothes/eyes made of meat, rigid feet/legs, fish tail, glowing core or anatomy sex cues. Exactly one complete central living wave entity, two coherent fluid arm-like branches, lower body continuous into a single water support at the floor. Center inside x300–760,y335–1090, watery edges clean and broad, no splash in text columns. Keep all four surrounding material studies/active-ripple inset/emblem and approved narrow-stream-rock passage scene unchanged. Any two transient forms visible in the secondary stream are NOT sexes. This becomes the WATER page within four ungendered elemental pages; don't add fire/earth/air to this one page.",
+      "referenceProvenance": {
+        "id": "water-elemental",
+        "source": "https://www.dndbeyond.com/monsters/17051-water-elemental",
+        "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/698/1000/1000/638062015886859442.png",
+        "local": "water-elemental.png",
+        "role": "D&D representative identity/anatomy reference only; Ashborne style and decisions take precedence."
+      },
+      "visualReview": {
+        "status": "concept_approved",
+        "date": "2026-12-01",
+        "identity": "One ungendered central specimen. Secondary community scenes do not imply sex pairs.",
+        "style": "Directly compared with approved painting master and folio references.",
+        "anatomy": "Stone carving, fabricated wood-metal body, living stone wings/claws, earth-rock mass, water flow, flame body and air vortex remain distinct.",
+        "presence": "Subject-matched contact or active material effects; no shared generic footprint.",
+        "layout": "All seven full sheets inspected; earth/air copy shortened and fire bottom headings moved clear of art; four-element overview inspected.",
+        "typography": "Real Ashborne Veil v0.3 TTF. Full sheets 1024×1536; source-art hashes matched.",
+        "scope": "Static preview only; four elements share parent race ID57."
+      },
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-29510a3c-d114-44ec-b26f-268edc554b30.png",
+      "art": "nguyen-to-the-art.png",
+      "typesetting": "nguyen-to-the.html",
+      "preview": "nguyen-to-the.png",
+      "sheetSha256": "f14de5976a9ba70df5c1e40f4bf7dd5ac016b1ebf24528b74f179df0aa15272b",
+      "status": "concept_approved",
+      "singleSpecimenRevision": {
+        "date": "2026-12-01",
+        "userInstruction": "Các chủng này không cần làm hai giới.",
+        "previousGeneratedSource": "C:/Users/Admin/.codex/generated_images/01a22d38-bcee-79c1-bfeb-c7e6143e0e98/exec-fb946169-4a92-468c-950a-1fca22eb980d.png",
+        "previousPrompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED fantasy race dossier artwork plate.\nInput image1 approved High Elf plate is PAGE GEOMETRY/NEGATIVE SPACE ONLY, replace ALL its elf faces/ears/clothes/tools/scenes. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3 subject illustration is ANATOMY/IDENTITY reference only, not its paint finish, exact costume/action pose, origin, alignment or game rules. User-agreed original form below prevails.\nStyle: clean hand-painted 2D fantasy using broad SHAPED light/mid/shadow color masses, substantial organic living volume and readable silhouette, natural material weight and selective clean edges, matte restrained surfaces, sparse purposeful details, layered cool background atmosphere with quiet warm accents. Same project master language, not photorealism, 3D gloss, toy/plastic look, mechanical polygon faceting everywhere, dense scratches/feathers/pores, blanket noise, black outline, neon glow or particles. Main figures stronger than secondary scenes.\nStrict 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 entirely BLANK for real-font typography later. Main TWO complete adult individuals x275–775,y315–1090, A/male LEFT x275–505 and B/female RIGHT x530–775 as specified; equal prominence/relative scale, different personal face/head/body designs, not a clone with hair change. All actual limbs/crowns/wings/tails fully contained, separate silhouettes, calm neutral three-quarter presentation. Species-specific body count prevails over humanoid template. Grounded contact where actual feet exist, water contact for Water Elemental. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, no limb/wing/shadow/cloth there. Habitat vignette ONLY x25–258,y390–635. Shared primary anatomy study x790–1000,y390–630; three small details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 empty for labels. Blank y1098–1210 for figure labels and section titles. Bottom pictures ONLY y1220–1460: left actual-contact PRESENCE study x25–330, center wordless emblem x350–590, right daily behavior x615–1000 showing SAME TWO identities/materials/clothing/anatomy. y1470–1536 blank for captions. No borders, frames, boxes, text, names, words, labels, digits, glyphs, runes, fake writing or watermark. Humanlike bodies modestly clothed; nonhuman natural bodies nonsexual. No gameplay/animation assets or numerical claims.\nSUBJECT:\nR57 ELEMENTAL, WATER representative. TWO distinct living liquid elemental bodies A left and B right, NOT people made of blue skin. Entire coherent body is clear moving stream WATER in broad teal/gray-cyan translucent masses with sparse matte pale foam-edge accents; no flesh, clothing, fish scales, bones, organs, rigid stone, shiny transparent plastic 3D, dense spray noise, slime gel core or glowing eye/heart. Main body A broad heavy rising wave front with TWO thick arm-like fluid surges, rounded breaking crest head suggestion, small dark current hollows suggesting perception but no literal human eyeballs/nose/lips. B slightly taller narrow curving wave body with TWO distinct sweeping arm-like water branches, different crest/eddying hollows, same water material. Do NOT create standard male/female bodies, breasts, human hands or anatomical five-digit fingers. Lower body flows into ONE continuous low liquid support surface each, NO rigid human legs/feet, fishtail, snake coils or Jinn cloud funnel, NO detached water puddle separate from body. Both rise in complete self-contained forms with separate small basal water contact areas, never merge/interlock. Keep all water including side splash inside own lane x275–505 and x530–775,y330–1090, no spreading across left text or right studies. Silhouette has meaningful internal water flow and directed attention, reads alive not just two identical empty waterfalls. All water edges purposeful broad flowing shapes, few droplets only. Nothing held.\nHabitat quiet stream between boulders, cool atmosphere. Main right biology/material study ONE wave-arm fluid branch showing clear continuous layered water volume, not a skeleton cross-section. Smaller integrated crest/head-wave detail, thin breaking wave edge and inner current eddy. Bottom LEFT ACTIVE presence study base of same water body contacting stream surface, concentric/curving ripples only around actual contact and disturbed water while present, NO foot, permanent wet footprint, glyph, stain or magical residue. Wordless emblem two broad wave arcs. Life SAME TWO distinctive liquid crests in a small rocky stream; one reshapes part of its still-continuous liquid body through a NARROW natural gap between rocks and emerges on the other side, second flows beside rocks, continuity of ONE body through the opening unambiguous, not spawning clones or disconnected puddles. Illustrates Water Form, no human job, fountain labor, violent drowning or new lore. All materials large painterly planes, no photoreal foam.",
+        "communityScene": "Secondary scene may contain several individuals without gender attribution."
+      },
+      "singleSpecimen": true,
+      "elementalForm": "water",
+      "approval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+        "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+        "approvedSheetSha256": "f14de5976a9ba70df5c1e40f4bf7dd5ac016b1ebf24528b74f179df0aa15272b",
+        "approvedArtSha256": "26ce56b46f6d1073222e70716cd575367d9c9f84d6142f206f126a3a9c772e50",
+        "typesettingSha256": "5c1035822983ee0cde84942d78a04a97720d831b83826f38914714fce1ee2bd1"
+      },
+      "projectDirectory": "art/concept/elemental",
+      "files": {
+        "art": "nguyen-to-the-art.png",
+        "typesetting": "nguyen-to-the.html",
+        "sheet": "nguyen-to-the.png"
+      }
+    },
+    {
+      "id": 57,
+      "slug": "nguyen-to-lua",
+      "title": "Nguyên tố lửa",
+      "english": "Fire Elemental",
+      "elementalForm": "fire",
+      "ref": "fire-elemental",
+      "source": "https://www.dndbeyond.com/monsters/16861-fire-elemental",
+      "anatomy": "Whole self-moving fire body, flame-lobe head/arm shapes; no charred-rock armor, glowing orb, human flesh or rigid feet.",
+      "presence": "Local illumination and burning dry twig only at actual flame contact; not permanent magical glyph or obligatory human footprints.",
+      "approvedLifePlan": "Single fire form slipping through a narrow natural stone fissure, a contacted dry twig burns; no human victim or job.",
+      "tags": "Thân ngọn lửa · Nhiệt · Biến dạng",
+      "hab": "Khe đá khô trong hẻm núi.<br>Sinh cảnh minh họa.",
+      "powers": [
+        [
+          "Cơ thể lửa",
+          "Các dải lửa liền mạch.<br>Không có chân cố định."
+        ],
+        [
+          "Len khe, truyền nhiệt",
+          "Luồn qua khe đá hẹp.<br>Làm cháy cành chạm thân."
+        ]
+      ],
+      "social": "Một trong bốn dạng cơ bản.<br>Không chia giới.",
+      "common": "Các dải lửa ở nhánh chi.",
+      "details": [
+        "Đỉnh lửa",
+        "Mép lửa",
+        "Ánh hắt"
+      ],
+      "tools": "Cành khô cháy tại điểm lửa chạm.",
+      "emblem": "Ngọn lửa · đề xuất.",
+      "life": "Len qua khe đá, chạm cành khô.<br>Tham khảo Fire Form.",
+      "bioFoot": "Một hình thể đại diện.<br>Cơ thể luôn vận động.",
+      "singleSpecimen": true,
+      "pairHeading": "Hình thể đại diện · không chia giới",
+      "toolHeading": "Dấu hiện diện",
+      "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{font-size:12px}.social p{font-size:16px}.powers{width:190px}.habCaption{width:220px;font-size:16px}.common{top:642px}.eye{top:707px}.nose{top:830px}.jaw{top:956px}.footLabel{top:1136px}",
+      "prompt": "Use case: stylized-concept. One original UNLETTERED Ashborne elemental dossier art plate. Image1 is approved High Elf dossier GEOMETRY/NEGATIVE SPACE ONLY, replace all people/ears/clothes/equipment/emblem/scenes. Image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Image3 is the specific D&D ELEMENTAL ANATOMY and material reference, not render style, action pose or imported alignment/planes/rules.\nAshborne clean hand-painted 2D fantasy in broad shaped light/midtone/shadow masses, substantial organic volume, clear living silhouette, selective edges and restrained sparse detail, material readability and layered cool atmospheric secondary scenes. No glossy 3D, photo realism, airbrushed toy surface, dense scratches/noise, heavy black outline, neon bloom or particles. Each elemental has its OWN material structure, not a recolored human or same glowing core.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper, top y0–265 completely BLANK for separate real-font typesetting. Main central area x300–760,y325–1090 contains exactly ONE complete UNGENDERED elemental representative with no male/female pair or duplicated second main body. Subject-specific anatomy below overrides humanoid defaults. No standardized human skin, clothes, sex anatomy or human face unless naturally part of elemental identity; keep all actual parts/tips visible. Main remains clear at small size. Entire x20–258,y650–1130 BLANK for text including no shadow/particle/limb. Habitat vignette only x25–258,y390–635. Primary material/anatomy study x790–1000,y390–630. Three small studies x795–930 at y670–755 / y798–883 / y925–1010, right strip x940–1015 empty for labels. y1098–1210 blank for labels/headings. Bottom y1220–1460: left presence/contact study x25–330, center simple WORDLESS emblem x350–590, right behavioral vignette x615–1000 showing THE SAME ONE entity and material in relevant environment. Keep y1470–1536 blank captions. Do not add unrelated people/jobs/pets. No text, labels, digits, glyphs, runes, pseudo-writing, borders, panel boxes or watermark anywhere. These are static material-based concept proposals, no game numerical claims.\nSUBJECT:\nFIRE ELEMENTAL: exactly ONE living entity made ENTIRELY OF FLAME, upright coiling combustion plume with a coherent broad body, two arm-like tongues/branches of fire curving to either side, flame crest/head with a few shadowed hot-color hollows suggesting attention. No human face/eyeballs/skin, rigid human legs or feet, charred rock armor/skeleton, steel, lava golem, clothing, horns/crown, wings, external torch, campfire pile as a substitute for an alive form, floating orb/heart or standardized magical core. Base is one continuous low curling bed of flame joining body, NOT smoke genie funnel or water waves recolored; flame tongues taper sharply upward with concave breaks and branching flame tips, hot saffron/ochre/amber interior, muted russet deeper planes, restrained pale bright highlights only in hottest thin tongues. Material reads luminous fire through a few shaped color bands and local reflected warm light, still clean Ashborne painterly large masses, NO overwhelming bloom, white blown-out subject, ember blizzard, dense noisy flicker, glossy plastic or photoreal flame. Genderless with no human chest/hips/sexual curves. Calm alert three-quarter full silhouette, both flame branches and whole base contained, no sparks across paper/labels.\nHabitat shaded dry rocky fissure with local warm light from entity, cool distance; no imported plane/lava palace or burning village. Primary right material study split tapering flame branch with broad luminous layers. Small studies crest flame, flame edge, reflected warm light on stone. Bottom-left presence shows actual low flame edge contacting ONE small dry twig on otherwise bare stone, twig locally starts burning, nearby rock catches warm illumination, no humanoid foot/footprint, universal scorch sigil or explosion. Center wordless emblem one large branching flame shape. Bottom-right behavior SAME ONE coherent fire entity reshaping its narrower flame body through a NATURAL NARROW STONE FISSURE, clear continuous flame visible in the gap and emerging into a single crest; small contacted dry twig burns at the edge, flame confined, no human/animal victims, forest fire, forge work or lighting service. Shows fire form and contact ignition, not deliberate malice or job.",
+      "referenceProvenance": {
+        "id": "fire-elemental",
+        "source": "https://www.dndbeyond.com/monsters/16861-fire-elemental",
+        "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/695/1000/1000/638062015772259390.png",
+        "local": "fire-elemental.png",
+        "role": "D&D elemental anatomy/material and relevant behavior, not Ashborne painting style or imported lore/rules."
+      },
+      "visualReview": {
+        "status": "concept_approved",
+        "date": "2026-12-01",
+        "identity": "One ungendered central specimen. Secondary community scenes do not imply sex pairs.",
+        "style": "Directly compared with approved painting master and folio references.",
+        "anatomy": "Stone carving, fabricated wood-metal body, living stone wings/claws, earth-rock mass, water flow, flame body and air vortex remain distinct.",
+        "presence": "Subject-matched contact or active material effects; no shared generic footprint.",
+        "layout": "All seven full sheets inspected; earth/air copy shortened and fire bottom headings moved clear of art; four-element overview inspected.",
+        "typography": "Real Ashborne Veil v0.3 TTF. Full sheets 1024×1536; source-art hashes matched.",
+        "scope": "Static preview only; four elements share parent race ID57."
+      },
+      "status": "concept_approved",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-aaf0bad0-50f3-469d-88f7-b0ab0556a802.png",
+      "art": "nguyen-to-lua-art.png",
+      "typesetting": "nguyen-to-lua.html",
+      "preview": "nguyen-to-lua.png",
+      "sheetSha256": "020ec75fd9bc0fc4c8053fb40e7b9699c3cb3a1419f3b8e25454d49770989685",
+      "subject": "Current single-specimen art is specified by prompt; previous pair prompt retained only in singleSpecimenRevision where applicable.",
+      "approval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+        "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+        "approvedSheetSha256": "020ec75fd9bc0fc4c8053fb40e7b9699c3cb3a1419f3b8e25454d49770989685",
+        "approvedArtSha256": "3edbddb6e8269fb948cd0fa2c3ee1c6ed4f367c63d2791e9a02ee9e76b6e2eb6",
+        "typesettingSha256": "854892fca23bc3fffa4b138b1eea787cfb4c0be8dba3f65199be8ec4694ee45f"
+      },
+      "projectDirectory": "art/concept/elemental",
+      "files": {
+        "art": "nguyen-to-lua-art.png",
+        "typesetting": "nguyen-to-lua.html",
+        "sheet": "nguyen-to-lua.png"
+      }
+    },
+    {
+      "id": 57,
+      "slug": "nguyen-to-khi",
+      "title": "Nguyên tố khí",
+      "english": "Air Elemental",
+      "elementalForm": "air",
+      "ref": "air-elemental",
+      "source": "https://www.dndbeyond.com/monsters/16774-air-elemental",
+      "anatomy": "Whirling air funnel/cloud with vague face, not Jinn with human torso/clothes.",
+      "presence": "Dust/leaves drawn into actual airflow only while present, no feet, soot or glowing marks.",
+      "approvedLifePlan": "Single vortex passing between rocks on a windy ridge, visibly moving loose dust and leaves; scene inferred from Air Form/Whirlwind.",
+      "tags": "Thân gió xoáy · Mây mỏng · Luồng khí",
+      "hab": "Gờ núi đón gió.<br>Sinh cảnh minh họa.",
+      "powers": [
+        [
+          "Thể khí biến dạng",
+          "Thân gió xoáy.<br>Mép mây mỏng."
+        ],
+        [
+          "Dòng khí chuyển động",
+          "Luồn qua kẽ đá.<br>Cuốn lá và bụi."
+        ]
+      ],
+      "social": "Một dạng của họ Nguyên tố.<br>Không chia giới.",
+      "common": "Luồng khí cuốn lá và bụi.",
+      "details": [
+        "Hốc xoáy",
+        "Mép mây",
+        "Tầng khí"
+      ],
+      "tools": "Lá và bụi dịch chuyển theo luồng khí.",
+      "emblem": "Ba vòng gió · đề xuất.",
+      "life": "Lướt qua kẽ đá trên gờ núi.<br>Cảnh suy từ Air Form và Whirlwind.",
+      "bioFoot": "Một hình thể đại diện.<br>Cơ thể luôn vận động.",
+      "singleSpecimen": true,
+      "pairHeading": "Hình thể đại diện · không chia giới",
+      "toolHeading": "Dấu hiện diện",
+      "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{font-size:12px}.social p{font-size:16px}.habLabel{top:398px}.habCaption{top:702px;width:180px;font-size:16px}.powers{top:765px;width:155px}.powers .label{font-size:19px}.powers p{font-size:15px}.social{top:1055px;width:180px}.bio{top:398px}.common{top:680px;font-size:11px}.eye{top:747px}.nose{top:871px}.jaw{top:997px}.bioFoot{top:1102px;font-size:12px}.duo{top:278px}.powers .label{font-size:17px;width:195px}.powers h3{font-size:17px}.social{width:190px}.social p{font-size:15px}",
+      "prompt": "Use case: stylized-concept. One original UNLETTERED Ashborne elemental dossier art plate. Image1 is approved High Elf dossier GEOMETRY/NEGATIVE SPACE ONLY, replace all people/ears/clothes/equipment/emblem/scenes. Image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Image3 is the specific D&D ELEMENTAL ANATOMY and material reference, not render style, action pose or imported alignment/planes/rules.\nAshborne clean hand-painted 2D fantasy in broad shaped light/midtone/shadow masses, substantial organic volume, clear living silhouette, selective edges and restrained sparse detail, material readability and layered cool atmospheric secondary scenes. No glossy 3D, photo realism, airbrushed toy surface, dense scratches/noise, heavy black outline, neon bloom or particles. Each elemental has its OWN material structure, not a recolored human or same glowing core.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper, top y0–265 completely BLANK for separate real-font typesetting. Main central area x300–760,y325–1090 contains exactly ONE complete UNGENDERED elemental representative with no male/female pair or duplicated second main body. Subject-specific anatomy below overrides humanoid defaults. No standardized human skin, clothes, sex anatomy or human face unless naturally part of elemental identity; keep all actual parts/tips visible. Main remains clear at small size. Entire x20–258,y650–1130 BLANK for text including no shadow/particle/limb. Habitat vignette only x25–258,y390–635. Primary material/anatomy study x790–1000,y390–630. Three small studies x795–930 at y670–755 / y798–883 / y925–1010, right strip x940–1015 empty for labels. y1098–1210 blank for labels/headings. Bottom y1220–1460: left presence/contact study x25–330, center simple WORDLESS emblem x350–590, right behavioral vignette x615–1000 showing THE SAME ONE entity and material in relevant environment. Keep y1470–1536 blank captions. Do not add unrelated people/jobs/pets. No text, labels, digits, glyphs, runes, pseudo-writing, borders, panel boxes or watermark anywhere. These are static material-based concept proposals, no game numerical claims.\nSUBJECT:\nAIR ELEMENTAL: exactly ONE living vortex of AIR and thin CLOUD, a tall tapered funnel with broad sweeping wind ribbons/eddies and vague face-like hollow suggestions in the upper cloud, no distinct human skull/nose/lips/eyeballs/skin, no humanoid upper torso/clothing, no human gender features, no rigid arms/hands/feet/legs, no angel feathers or horns. Two broad lateral flowing air currents may suggest gesture but remain vapor, no fixed hand digit counts. Shape visibly AIR: pale gray-blue/sage wind ribbons semi-transparent around a clear open inner swirl, broad delicate light/mid/shadow bands, a few loose ochre leaves and a small amount of normal dust caught along active airflow to make motion legible. Not a solid blue Water Elemental, no foam/splash/droplets, not Jinn person with vapor lower body, not Ghost person in robes, not fire smoke from burned material or universal glowing orb/power core. No oily toxic gas or purple magic aura. Living directed vortex with distinct large flow topology and clean organic edge; three-quarter view center, no all-over blurry cloud blob, no dense particles or excessive bloom. Entire funnel tapered lower end hovers just over dusty ground with airflow interaction, no anchored human foot shadows or permanent footprint.\nHabitat windy mountain ridge between natural boulders, cool layered air. Primary right study one broad air ribbon sweeping loose leaf and dust, no anatomical arm or skeletal cross-section. Three small studies upper vortex/face hollow, thin vapor edge, whirling air layers. Bottom-left presence closeup shows loose dry leaves and a small arc of dust displaced ONLY by actual passing airflow above rocky ground, no foot, soot, burn, carved groove, glowing rune or permanent magical residue. Center wordless emblem three broad spiral wind arcs. Bottom-right behavior SAME ONE air vortex flowing through a narrow gap between ridge rocks; a handful of loose leaves and dust swirl around it and emerge on the far side, no excavated hole, shattered rocks, lifted person, violent storm destruction, household sweeping or delivery task. Movement/inference based on Air Form and Whirlwind; natural neutral scene.",
+      "referenceProvenance": {
+        "id": "air-elemental",
+        "source": "https://www.dndbeyond.com/monsters/16774-air-elemental",
+        "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/689/1000/1000/638062015555039371.png",
+        "local": "air-elemental.png",
+        "role": "D&D elemental anatomy/material and relevant behavior, not Ashborne painting style or imported lore/rules."
+      },
+      "visualReview": {
+        "status": "concept_approved",
+        "date": "2026-12-01",
+        "identity": "One ungendered central specimen. Secondary community scenes do not imply sex pairs.",
+        "style": "Directly compared with approved painting master and folio references.",
+        "anatomy": "Stone carving, fabricated wood-metal body, living stone wings/claws, earth-rock mass, water flow, flame body and air vortex remain distinct.",
+        "presence": "Subject-matched contact or active material effects; no shared generic footprint.",
+        "layout": "All seven full sheets inspected; earth/air copy shortened and fire bottom headings moved clear of art; four-element overview inspected.",
+        "typography": "Real Ashborne Veil v0.3 TTF. Full sheets 1024×1536; source-art hashes matched.",
+        "scope": "Static preview only; four elements share parent race ID57."
+      },
+      "status": "concept_approved",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-644b5334-cb23-4d28-9eb9-6eff50cc96fb.png",
+      "art": "nguyen-to-khi-art.png",
+      "typesetting": "nguyen-to-khi.html",
+      "preview": "nguyen-to-khi.png",
+      "sheetSha256": "328ab67cb8782568d5fe8c8a0caff1bfcc262a17561bec890c185262513115de",
+      "subject": "Current single-specimen art is specified by prompt; previous pair prompt retained only in singleSpecimenRevision where applicable.",
+      "approval": {
+        "date": "2026-12-01",
+        "by": "user",
+        "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+        "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+        "approvedSheetSha256": "328ab67cb8782568d5fe8c8a0caff1bfcc262a17561bec890c185262513115de",
+        "approvedArtSha256": "a29bc5a71ce92d94714c91c3f0a8378b1b061324c031f9c5d1d9e386f0a7ba23",
+        "typesettingSha256": "32048d9bb4c05666afedfd34f255972db03f2f0d4d7b68be0ff3e8c60cfdd3b5"
+      },
+      "projectDirectory": "art/concept/elemental",
+      "files": {
+        "art": "nguyen-to-khi-art.png",
+        "typesetting": "nguyen-to-khi.html",
+        "sheet": "nguyen-to-khi.png"
+      }
+    }
+  ],
+  "elementalExpansionAgreement": {
+    "status": "authorized_for_generation",
+    "elements": [
+      "earth",
+      "water",
+      "fire",
+      "air"
+    ],
+    "pagePlan": "Four ungendered single-specimen dossiers under race ID57; separate elemental forms, not four biological races.",
+    "earth": {
+      "source": "https://www.dndbeyond.com/monsters/16853-earth-elemental",
+      "anatomy": "Natural uncarved earth/boulder body, broad club-like stone arms; distinguish from carved Golem.",
+      "presence": "Ground contact if standing, no carved toe or paw print; during Earth Glide no disturbed tunnel/material.",
+      "life": "A single body partly emerging through unworked rock without excavated debris, based on Earth Glide."
+    },
+    "water": {
+      "source": "https://www.dndbeyond.com/monsters/17051-water-elemental",
+      "anatomy": "Existing approved water-wave design retained, one representative rather than pair.",
+      "presence": "Active ripples at contact, no feet/trail.",
+      "life": "Keep previously agreed narrow stream-rock passage scene with one body."
+    },
+    "fire": {
+      "source": "https://www.dndbeyond.com/monsters/16861-fire-elemental",
+      "anatomy": "Whole self-moving fire body, flame-lobe head/arm shapes; no charred-rock armor, glowing orb, human flesh or rigid feet.",
+      "presence": "Local illumination and burning dry twig only at actual flame contact; not permanent magical glyph or obligatory human footprints.",
+      "life": "Single fire form slipping through a narrow natural stone fissure, a contacted dry twig burns; no human victim or job."
+    },
+    "air": {
+      "source": "https://www.dndbeyond.com/monsters/16774-air-elemental",
+      "anatomy": "Whirling air funnel/cloud with vague face, not Jinn with human torso/clothes.",
+      "presence": "Dust/leaves drawn into actual airflow only while present, no feet, soot or glowing marks.",
+      "life": "Single vortex passing between rocks on a windy ridge, visibly moving loose dust and leaves; scene inferred from Air Form/Whirlwind."
+    },
+    "userInstruction": "bạn cứ dựng đi, chưa ưng ở đâu tôi báo sửa sau"
+  },
+  "gallery": "nguyen-to-tong-quan.html",
+  "contactSheet": "nguyen-to-tong-quan.png"
+}

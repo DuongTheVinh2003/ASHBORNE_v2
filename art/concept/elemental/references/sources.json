@@ -1,0 +1,30 @@
+[
+  {
+    "id": "water-elemental",
+    "source": "https://www.dndbeyond.com/monsters/17051-water-elemental",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/698/1000/1000/638062015886859442.png",
+    "local": "water-elemental.png",
+    "role": "D&D representative identity/anatomy reference only; Ashborne style and decisions take precedence."
+  },
+  {
+    "id": "earth-elemental",
+    "source": "https://www.dndbeyond.com/monsters/16853-earth-elemental",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/692/1000/1000/638062015664899420.png",
+    "local": "earth-elemental.png",
+    "role": "D&D elemental anatomy/material and relevant behavior, not Ashborne painting style or imported lore/rules."
+  },
+  {
+    "id": "air-elemental",
+    "source": "https://www.dndbeyond.com/monsters/16774-air-elemental",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/689/1000/1000/638062015555039371.png",
+    "local": "air-elemental.png",
+    "role": "D&D elemental anatomy/material and relevant behavior, not Ashborne painting style or imported lore/rules."
+  },
+  {
+    "id": "fire-elemental",
+    "source": "https://www.dndbeyond.com/monsters/16861-fire-elemental",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30783/695/1000/1000/638062015772259390.png",
+    "local": "fire-elemental.png",
+    "role": "D&D elemental anatomy/material and relevant behavior, not Ashborne painting style or imported lore/rules."
+  }
+]

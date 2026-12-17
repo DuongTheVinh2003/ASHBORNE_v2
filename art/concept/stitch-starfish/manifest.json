@@ -1,0 +1,101 @@
+{
+  "id": "stitch-starfish",
+  "name": "Sao biển khâu thương",
+  "englishName": "Stitching Sea Star",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "stitch-starfish-art.png",
+    "source": "stitch-starfish-sheet.html",
+    "sheet": "stitch-starfish-sheet.png",
+    "prompt": "generation-prompt.json",
+    "presence": "stitch-starfish-presence.png"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; one behavior scene as authorized after discussion.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/noaa-seastar.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201116/"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "first_aid_with_resident",
+    "scene": "One NON-GRAPHIC FANTASY FIRST-AID scene at a coastal healer table, close composition on two adult human hands, a resting forearm and the SAME FIVE-armed sea star. A healer gently places the moist sea star on the edge of a very shallow thin pink skin cut on the forearm. Two or three clearly visible PALE BIOLOGICAL ADHESIVE FILAMENTS bridge the small cut edges from the sea star underside. This specific natural creature action must be legible, not a star-shaped sticker covering everything. One shallow saltwater bowl immediately beside it keeps the moisture context clear. No blood, open flesh, needles, medical cross, real modern tools, glowing spell aura or text. Only forearm/hands of people; no busy room or additional panel. Creature remains alive and anatomically FIVE arms.",
+    "presenceRevision": {
+      "date": "2026-12-01",
+      "authorization": "User accepted ecological-presence proposals and instructed: sửa lại bản phác đi.",
+      "description": "Dùng ít sợi keo sống gắn rong và vỏ vụn quanh miệng khe đá thành hốc trú. Các mối nối ngà bám vào vật liệu và đá là dấu hiệu nơi trú được duy trì.",
+      "scope": "Replace section 05 image/caption only; original body, biology, surface, habitat and activity unchanged."
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "One mature ASHBORNE STITCHING SEA STAR: EXACTLY FIVE thick flexible tapering arms continuously joining a single low central disc, asymmetrical natural living posture rather than perfect geometric icon. Matte pale sand-ochre upper skin with muted rusty copper arm tips and subdued blue-grey bands around arm bases, warm ivory underside. Broad grouped low soft tubercles, not dense spikes. One foreground arm gently curls upward to expose its ventral groove containing TWO clear rows of short flexible TUBE FEET and a distinct soft adhesive-filament secreting strip. Very few translucent pale biological adhesive strands at that raised underside, clearly secretion not glowing magic. ALL FIVE arm tips uncut and countable. No eyes, smile, head, fish tail, limbs attached to arms, ornate jewels, healing cross emblem, sparkles or cute toy look.",
+    "style": "Broad matte painted planes, distinct body structure and legible functional anatomy",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Hình thể gốc giữ nguyên. Dấu hiện diện qua môi trường và sinh vật: Dùng ít sợi keo sống gắn rong và vỏ vụn quanh miệng khe đá thành hốc trú. Các mối nối ngà bám vào vật liệu và đá là dấu hiệu nơi trú được duy trì. Static concept only; runtime not validated.",
+    "presenceSign": "Dùng ít sợi keo sống gắn rong và vỏ vụn quanh miệng khe đá thành hốc trú. Các mối nối ngà bám vào vật liệu và đá là dấu hiệu nơi trú được duy trì."
+  },
+  "notes": [
+    "One behavior scene only; no split combat/cooperation footer.",
+    "Special abilities follow Ashborne documents; not imported as universal D&D or real-world biology.",
+    "No sprites, animation, rig, numerical balance or game-code integration.",
+    "Section 05 uses separate ecological-presence artwork; old trace tile embedded in the original art plate is not displayed in current dossier."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "6448c52d19f6e20e882b326bb53b85d7ab9b12312771a57cd783f4b4c44c215a",
+    "presenceImageSha256": "82781cca1dbd51d62fe593b6c43b62ad9b15173ad483f27f57dbe87619f12147"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "e2d964a851acfc3ba8595fe81304cf48df8bd396e081e9d5bc05d3112cbfdc83",
+    "visualInspection": "Reviewed each ecological-presence tile and final four-tile overview. At dossier size the ray school and ventral organs, fish shelter, attached adhesive joins and seahorse tails/refractive streaks remain legible. Sound is explained by native text. Other illustration sections preserved exactly in HTML and original art SHA-256. No text overlap/overflow; all fonts/images loaded.",
+    "sourceSha256": "46cb751f61816bb07321b7900cd6237c2238eb022626d147e261db8c252acf4c",
+    "originalArtUnchanged": true,
+    "presencePanelCount": 1,
+    "presenceImageSha256": "82781cca1dbd51d62fe593b6c43b62ad9b15173ad483f27f57dbe87619f12147"
+  },
+  "reviewGallery": "../aquatic-creatures.html",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok đẹp rồi á <3. Tiếp theo là đến các loài nào",
+    "scope": "Current four complete static dossiers, including revised ecological-presence panels and captions. No runtime/animation approval.",
+    "sha256": {
+      "art": "6448c52d19f6e20e882b326bb53b85d7ab9b12312771a57cd783f4b4c44c215a",
+      "source": "46cb751f61816bb07321b7900cd6237c2238eb022626d147e261db8c252acf4c",
+      "sheet": "e2d964a851acfc3ba8595fe81304cf48df8bd396e081e9d5bc05d3112cbfdc83",
+      "presence": "82781cca1dbd51d62fe593b6c43b62ad9b15173ad483f27f57dbe87619f12147"
+    }
+  }
+}

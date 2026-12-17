@@ -1,0 +1,46 @@
+{
+  "id": "tang-am-loai-01",
+  "lineage": "Tàng Âm",
+  "rootTier": 4,
+  "speciesIndex": 1,
+  "speciesName": null,
+  "date": "2026-12-07",
+  "status": "approved_static_creature_concept",
+  "files": {
+    "art": "tang-am-loai-01-art.png"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "userDecision": "Loài 1 của dòng tàng âm có vẻ ổn á, chốt v nha.",
+    "scope": "Một ảnh phác tĩnh toàn thân của loài 1 thuộc dòng Tàng Âm; không áp tạo hình này lên mọi loài trong dòng.",
+    "approvedArtSha256": "f6b4d03fd27f2650341cf9f7888579390d5628de1836bd0445daf322ce62b7b5",
+    "speciesNameApproved": false
+  },
+  "references": [
+    {
+      "role": "Ashborne art style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Avian anatomy only; no skull/death symbolism or source rendering style",
+      "url": "https://www.dndbeyond.com/avatars/thumbnails/16/555/1000/1000/636376341743427326.jpeg",
+      "sourcePage": "https://www.dndbeyond.com/monsters/17033-swarm-of-ravens"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "sourceImage": "exec-6e9ae829-5b4b-4c18-8f70-8b0501cc0a37.png",
+    "promptRecord": "Original image_gen prompt in the source chat, immediately preceding user approval."
+  },
+  "notes": [
+    "Two wings and two legs; smoky blue-black feathers, aged-ivory throat/chest plates and dark burgundy living membranes.",
+    "Lineage power and limits follow Ashborne-Concept-The-Combat.md. No additional powers inferred from the image.",
+    "Species name, other species, dossier layout, behavior and presence-sign illustrations remain outside this approval.",
+    "No animation, sprite, rig, runtime verification or game-code integration."
+  ],
+  "verification": {
+    "sha256": "f6b4d03fd27f2650341cf9f7888579390d5628de1836bd0445daf322ce62b7b5",
+    "visualInspection": "Single readable full-body birdlike creature; throat/chest organ visible; whole head, wings, feet and tail present; broad stylized light/shadow masses; no typography."
+  }
+}

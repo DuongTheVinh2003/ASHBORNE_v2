@@ -1165,7 +1165,7 @@
     },
     {
       "id": 9,
-      "baseName": "Halfling — Tiểu nhân",
+      "baseName": "Halfling — An cư tộc",
       "sourceDescription": "Thôn quê, nhanh nhẹn, kín đáo, gan dạ dù vóc dáng nhỏ.",
       "npcVariantRefs": [],
       "proposedWorldInterpretation": null
@@ -1419,7 +1419,7 @@
     },
     {
       "id": 37,
-      "baseName": "Harpy — Điểu yêu",
+      "baseName": "Harpy — Dực nhân",
       "sourceDescription": "Thân lai chim, móng vuốt, vách đá, tiếng kêu và tập kích từ không trung.",
       "npcVariantRefs": [],
       "proposedWorldInterpretation": null
@@ -1458,7 +1458,7 @@
     },
     {
       "id": 42,
-      "baseName": "Fairy hoặc Pixie — Tiểu tiên",
+      "baseName": "Fairy hoặc Pixie — Tinh linh",
       "sourceDescription": "Nhỏ, có cánh, đẹp nhưng khó lường, mê hoặc và trò đùa.",
       "npcVariantRefs": [],
       "proposedWorldInterpretation": null

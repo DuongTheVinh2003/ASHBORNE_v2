@@ -43,9 +43,9 @@ Khi xây dựng thế giới mới, cần dành vị trí thực sự cho nhữn
 
 Đây là gợi ý tham khảo, chưa chốt tên hội, mục đích, lịch sử, cơ cấu hoặc quan hệ của hội với hoàng gia. Không mặc định sao chép một tổ chức từ tác phẩm tham khảo vào Ashborne.
 
-## 5 Các sinh vật gắn với Ấn Thú
+## 5 Các sinh vật gắn với Thủy Tổ
 
-- Không phải toàn bộ các sinh vật gắn với Ấn Thú đều từng bị phong ấn.
+- Không phải toàn bộ các sinh vật gắn với Thủy Tổ đều từng bị phong ấn.
 - Có những sinh vật sống tự do và hỗ trợ người dân trong thế giới này.
 - Khi sự cố xảy ra, các sinh vật đang bị phong ấn được giải phóng.
 - Sức mạnh phát ra khi phong ấn vỡ còn ảnh hưởng đến những sinh vật vốn không bị phong ấn.
@@ -56,7 +56,7 @@ Khi viết lại lịch sử, phải sửa tiền đề cũ cho rằng cả 54 s
 
 ## 6 Những sinh vật khác được giải phóng
 
-Việc phá phong ấn còn giải phóng những sinh vật khác, bí ẩn và mạnh mẽ hơn nhiều so với các sinh vật gắn với Ấn Thú.
+Việc phá phong ấn còn giải phóng những sinh vật khác, bí ẩn và mạnh mẽ hơn nhiều so với các sinh vật gắn với Thủy Tổ.
 
 Chưa chốt tên gọi, nguồn gốc, số lượng hoặc vai trò của nhóm này. Chưa xác định chúng có thể thu phục, trở thành Ấn, hoặc liên quan tới hai Joker như thế nào. Không tự gộp nhóm này vào bộ sưu tập 54 Ấn.
 

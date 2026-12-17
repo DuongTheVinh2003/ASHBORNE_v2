@@ -1,0 +1,101 @@
+{
+  "id": "phoenix",
+  "name": "Phượng hoàng",
+  "englishName": "Phoenix",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "phoenix-art.png",
+    "source": "phoenix-sheet.html",
+    "sheet": "phoenix-sheet.png",
+    "prompt": "generation-prompt.json",
+    "life": "phoenix-life.png"
+  },
+  "approvedLayout": "Ashborne approved High Elf v04 creature dossier branch; one natural activity scene",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../cloud-fish/cloud-fish-art.png",
+    "references/phoenix.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://wizkids.com/dd-icons-of-the-realms-elder-elemental-phoenix/",
+    "https://www.audubon.org/magazine/rulers-of-upper-realm-thunderbirds-are-powerful-native-spirits",
+    "https://www.aidedd.org/dnd/monstres.php?vo=phoenix"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User approved revised power, presence and life scenes: làm chúng đi. Then flagged render as too realistic; same approved content simplified.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "presence": "The same Phoenix is a small but clear radiant bird passing high above a landscape: its sweeping GOLDEN DAWN-LIKE LIGHT opens a broad corridor through dense supernatural dark blue/black mist. Below the light, a few formerly withered grass and low plant clumps regain green color and upright living posture; plants still under darkness at one edge remain dry and drooping, a single continuous scene not a split comparison chart. Clear interaction between spreading light, retreating darkness and restored life. No humans, healing crosses, spell runes or automatic forest burning in this benevolent scene.",
+    "scene": "ONE unhatched luminous ivory-gold Phoenix EGG sits in a shallow ash depression in the foreground of a WIDE DEVASTATED LANDSCAPE after the adult Phoenix died in a catastrophic fireburst. Everything around the surviving egg is charred: blackened tree stumps, shattered dark rock and sweeping ash, with enormous receding curtains/rings of orange fire still burning FARTHER BACK across the horizon. The egg is clearly readable, whole and waiting to hatch, not a jewel, dragon egg pile, regenerating adult in a cocoon or baby emerging. Egg and surrounding aftermath communicate DEATH -> total self-immolation -> egg left in ash for rebirth through one static aftermath scene; no arrows, symbols, extra mini-panels or text. Destructive scale must be obvious from terrain, not just a tiny ember in a cave."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "Phoenix is a majestic and DANGEROUS MYTHIC SOLAR FIRE BIRD bringing auspicious light, rebirth and healing, and capable of deliberately devastating fire. Retain elongated elegant neck, swept-back feather crest, pointed hooked dark beak, alert fierce golden eye, powerful slender torso, TWO long tapered wings, TWO strong taloned legs and long flowing separated tail plumes. Upgrade to RADIANT SCARLET/COPPER RED primary masses, GOLD and WHITE-GOLD inner wing/chest/crest planes, deep red/charcoal shadow planes. HEAD RAISED in commanding three-quarter posture with one foot braced forward and wings swept upward in a compact strong arc. The crest and selected long feather edges flare as actual sculpted LIVING FLAME shapes, and heat surrounds its lower body as a few large warm air shapes. Powerful solar presence and dangerous heat; physical feathered anatomy stays dominant and readable, not an opaque blob of bloom. No exposed chest gem, life-core, pale weak heat-retaining feather theme, egg surrounding the adult, resurrection cocoon or tame decorative pet. Input4 licensed D&D Phoenix supports forceful fiery bird recognition; ignore miniature plastic/base, microscopic sculpted texture and printed watermark.",
+    "style": "Large grouped feather masses, three main value planes, simplified painted lightning/flame shapes",
+    "runtimeValidation": false
+  },
+  "notes": [
+    "Mythic power follows new user direction; old weak storm limits and life-core/cocoon cycle superseded",
+    "Rendering simplified after explicit user feedback; no runtime gameplay validation claimed",
+    "No animation, rig, sprite sheets, new combat statistics or game-code changes"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "82b987ee95f2299136e0453c29822bc2e1e63f72575639bb30df3b0573e77511",
+    "lifeSha256": "82920998041058fc25aa0f5f1e5094e064b755a97795537f2080c75f31ec18d5"
+  },
+  "reviewGallery": "../flying-creatures.html",
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "bff207fec2987ecb07cc53ec2ce394775c9c1730bc078a84d3b1c3afe1283711",
+    "sourceSha256": "c424331eb3c57697bfbac525b934810a2b68a98a5156ea9ad9833e8fadc0b881",
+    "reducedVisualReview": "Reviewed whole-body thumbnails approximately 200–230px wide and complete dossier at 600px. Head, wings, talons and tail remain separable; grouped feathers and flat shaped lightning/flame values replace realistic microdetail and bloom. These are static concept checks, not runtime/gameplay testing.",
+    "visualInspection": "Full dossier visually reviewed after typography/name correction. No cut limbs, no mismatched repeated anatomy, correct ecological presence and life scene, real Vietnamese Veil typography, no overflow/overlap. Power and simple rendering reviewed together.",
+    "otherCreatureFilesUnchanged": 10
+  },
+  "requestedRevision": {
+    "date": "2026-12-01",
+    "reason": "User requests mythic power and danger, storm dominion and Phoenix death/rebirth/healing; old weak limits superseded.",
+    "spec": "Ashborne-Dac-Ta-Art-Ingame.md §23.18",
+    "artUpdated": true,
+    "styleCorrection": "Simplified after user rejected realistic feather/glow rendering",
+    "resolvedByApproval": "2026-12-01"
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "có vể ổn hơn rồi đó, Tiếp theo đến loài nào nè. Mấy bản phác này chốt nhá",
+    "scope": "Current complete static concept dossier. Thunderbird and Phoenix use latest simplified mythic-power revision; includes body, anatomy, presence, life-cycle panels and native text. No runtime or animation approval.",
+    "sha256": {
+      "art": "82b987ee95f2299136e0453c29822bc2e1e63f72575639bb30df3b0573e77511",
+      "source": "c424331eb3c57697bfbac525b934810a2b68a98a5156ea9ad9833e8fadc0b881",
+      "sheet": "bff207fec2987ecb07cc53ec2ce394775c9c1730bc078a84d3b1c3afe1283711",
+      "life": "82920998041058fc25aa0f5f1e5094e064b755a97795537f2080c75f31ec18d5"
+    }
+  }
+}

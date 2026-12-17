@@ -1,3 +1,6 @@
+TRANG THAI THAM KHAO - 02/12/2026
+Bộ Ấn Thú cũ trong thư mục này chỉ dùng tham khảo, không dùng đưa vào game. Trạng thái duyệt hoặc nhãn hiện hành cũ bên dưới là lịch sử. Không tự nhập JSON, chạy script sinh dữ liệu hoặc tích hợp art của bộ cũ cho dàn Thủy Tổ mới.
+
 ASHBORNE — FOUR ACES / ART REVIEW v01
 
 A-spades.png — A♠ Giáp Dực Phong / Gió

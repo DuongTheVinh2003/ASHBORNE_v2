@@ -1,0 +1,67 @@
+{
+  "id": 8,
+  "race": "Hobgoblin",
+  "englishName": "Hobgoblin",
+  "date": "2026-11-30",
+  "status": "concept_approved",
+  "tool": "built-in image_gen",
+  "files": {
+    "art": "hobgoblin-art.png",
+    "typesetting": "hobgoblin-sheet.html",
+    "sheet": "hobgoblin-sheet.png"
+  },
+  "sourceFiles": [
+    "Ashborne-Chung-toc-va-Binh-chung.md",
+    "art/concept/humanoid-races-preparation-v01-2026-11-27/race-manifest.json",
+    "worldbuilding/races-and-native-fauna-v01-2026-11-27/Nhanh-NPC-thieu-so.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png"
+  ],
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d69-15f5-7843-a7a6-796b49d1a3d5\\exec-4ba1c5cc-1121-493b-9140-cc440dd7aa18.png",
+  "prompt": "Use case: stylized-concept. Create ONE NEW portrait 2:3 art plate for an Ashborne racial dossier. NO TEXT anywhere.\nINPUT ROLES: Image1 approved-scene-v2 is the binding PAINTING STYLE: hand-painted 2D with large shaped light/mid/shadow masses, matte materials, organic clear silhouettes, selective clean edges and restrained detail. Image2 is LAYOUT ONLY from the approved High Elf dossier; replace every race-specific subject, do not copy faces, elf ears, silver hair, academic clothing or books emblem. If Image3 supplied, it establishes mountain giant identity only.\nPAGE LAYOUT at 1024x1536 equivalent: quiet warm ivory paper, no border. Top y0-300 entirely blank for typography.\nCENTER two full adult figures male LEFT x28-50%, female RIGHT x52-75%, heads y325-390, feet y1080. Equal prominence, natural quiet standing 3/4, level heads, full feet with grounded shadows. Do not crop bodies. Species scale shown by internal proportions, not by a declared height. Both visibly adult, both fully clothed; no sexualization. They must be distinct individuals through eye shape/spacing, brows, nose, cheek/jaw/chin/lips/forehead, NOT same face with different hair. Face identity MUST repeat correctly in bottom daily-life scene. Shared traits don't imply all appearances identical.\nLEFT habitat painting x25-260 y390-640. LEFT x25-260 y680-1160 must be completely BLANK PAPER for later text-only abilities.\nRIGHT major biological detail x790-995 y390-600, one example only, not paired male/female duplicate. Below, three isolated small facial detail crops x790-930: top y670-750, middle y800-880, lower y930-1010. Leave x940-1015 blank for labels. By default these are eye, nose, forehead/hairline. No full portrait/bust panels. These crops are INDIVIDUAL examples, not fixed traits of the whole race.\nBOTTOM three distinct paintings y1220-1450: tools x30-325; proposed emblem x360-625; life x675-995. Keep y1160-1210 and y1460-1536 entirely blank for headings/captions. These positions matter because real font typography is composited later.\nCohesive hand-painted 2D fantasy language, structured large colored planes, selective soft transitions, low-noise surface. Atmospheric layered habitat. No photorealism, no 3D render, no glossy plastic, no all-over glow, no uniform black outlines, no mechanical polygonal anatomy, no dense ornament/hatching/grain. NO text, letters, numbers, runes, mock writing, captions or watermark anywhere. Emblem, map and equipment unlettered. No extra people except the TWO repeated individuals in daily-life. No animal hybrid features. Anatomy, fingers and objects coherent.\nRACE: Hobgoblin / Hobgoblin.\nBIOLOGY AND TWO INDIVIDUALS: Adult humanoid hobgoblins with straight upright posture, long balanced legs, wide ribcage, strong jaws and medium swept-back ears; NOT a scaled-up small Goblin and NOT a green Orc. Skin proposal muted burnt-clay rust. Male: long square face, heavy straight brows, broad low nose, dark narrow eyes, black hair cut close on sides and tied behind, faint cheek scar. Female: shorter oval face with angular high cheekbones, high thin nose, curved brows, amber eyes, thick black hair in a tightly bound bun. Different facial planes and personal features.\nCOSTUME proposals: slate-blue disciplined practical tunics, brick-red sashes, bronze rank clasps without writing, limited lamellar vest panels, legs and body silhouette visible rather than full military armor.\nHABITAT: an orderly fortified camp with stone parade yard, barracks and covered supply stores.\nTOP RIGHT biological detail: a medium swept-back hobgoblin ear example, not huge goblin ears.\nRIGHT THREE SMALL CROPS: isolated eye from female; isolated nose from male; isolated forehead/hairline from male.\nBOTTOM TOOLS: a long spear, a rectangular field shield and a plain signal baton.\nBOTTOM EMBLEM: three upright bronze spearheads above a single horizontal line on blue shield; original community heraldry proposal, not established canon.\nBOTTOM LIFE: the same man and woman calmly checking spears and supply crates in an orderly camp, no extra people. Retain each face's separate identity.\nAll unseen anatomy, costumes and culture shown here are concept proposals, not a claim of universal biological canon.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "faces": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "notes": [
+    "Two distinct adult individual identities, also repeated in daily-life.",
+    "Single biological study is an individual example unless species feature explicitly fixed; no assumption of identical faces.",
+    "Unsettled anatomy, clothing, settlement, tools, heraldry and daily-life are visual proposals.",
+    "NPC adaptations are explicitly labeled and not universally assigned.",
+    "No game runtime changes, statistics, heights or genealogies established."
+  ],
+  "verification": {
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "actualFontFiles": true,
+    "layout": {
+      "overlaps": [],
+      "overflow": [],
+      "fonts": [
+        true,
+        true,
+        true
+      ]
+    },
+    "visualInspection": "Passed: generated subjects inspected against style and identity references; final sheets and 16-sheet gallery reviewed. Full bodies, distinct adult faces retained in daily-life, anatomy panels, tools, emblem, text-only abilities and Vietnamese typography checked.",
+    "sheetSha256": "1c7f072e3e2fc2bf820429585e7df580a119e0f0ee93814c8db8b05ec76818fb"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "P1 visual concept",
+    "sheetSha256": "1c7f072e3e2fc2bf820429585e7df580a119e0f0ee93814c8db8b05ec76818fb"
+  }
+}

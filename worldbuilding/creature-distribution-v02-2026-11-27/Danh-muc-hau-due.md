@@ -1,5 +1,7 @@
 # Ashborne Danh mục các nhánh hậu duệ đề xuất
 
+**Hiệu lực bộ Ấn Thú cũ — 02/12/2026:** Tài liệu này thuộc bộ cũ, **chỉ dùng tham khảo, không dùng đưa vào game**. Những ghi nhận duyệt và quy định hiện hành ở phần lịch sử bên dưới không còn là phép kế thừa vào dàn Thủy Tổ mới. Nguồn mới đã chốt bốn dòng Cổ Căn, Sơn Cốt, Uyên Mẫu, Lôi Thai tại [concept thẻ combat](../../Ashborne-Concept-The-Combat.md#bốn-dòng-thủy-tổ-đã-chốt-nội-dung--02122026). Giữ tệp để tra cứu, không tự xóa hoặc sửa code.
+
 Ngày: 27/11/2026. Mọi nhánh dưới đây nhỏ hơn và yếu hơn thủy tổ; tên, hình thái và phân bố là thiết kế đề xuất. Quy luật thủy tổ do người dùng xác định. Các dòng qua cõi là fantasy, không phải kết quả khoa học.
 
 “Không có” nghĩa là không còn năng lực nguyên thủy từ Ấn gốc; mỗi nhánh có thêm một nguồn thích nghi được mô tả riêng, kể cả khi nguồn nguyên thủy đã mất. Các cụm 2♥ chưa phải các loài mới.

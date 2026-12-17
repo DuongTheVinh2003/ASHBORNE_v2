@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "asset": "Thượng tiên tộc — sửa nhận diện cá thể",
+  "status": "concept_approved",
+  "layout": "Approved dossier format retained",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit.\nInput 1 is the EXACT EXISTING TEXT-FREE DOSSIER ART TO EDIT. Input 2 is the binding Ashborne painting style.\nThe user rejects the near-identical male/female faces. Their request for a shared ELF EAR STRUCTURE never meant identical faces, hair, eyes, noses, jaws or entire bodies. Shared racial identity must coexist with individual variation. Revise ONLY the MAIN DUO's HEAD/FACE/LOCAL HAIR and the SAME PEOPLE'S faces in the LOWER-RIGHT everyday-life vignette. Keep layout, central body placement/scale, clothes, body pose, books/weapons, ear TYPE, all other panels, plain paper and all blank typography bands unchanged as closely as possible.\nABSOLUTE REQUIREMENT: two clearly different adult identities, not twins and not the same androgynous face with a changed braid. Distinguish at least brow shape, eye shape/spacing, nose length/bridge, cheek mass, lower-face length, jaw and chin. Use controlled adult sexual dimorphism AND individual-specific differences, not caricature or hypersexualization. Both are equally dignified and adult, with calm neutral reserved expressions, heads level, no sneer, haughty raised chin or contempt. Identity difference must remain obvious when hair is ignored.\nThe shared pointed fleshy ear STRUCTURE is the only part explicitly fixed for both; preserve the ONE ear study, not duplicate male/female ear panels. The right eye/nose/forehead studies are examples of an individual's anatomy, NOT immutable traits of the whole people. Keep them as representative crops, not full portraits, and compatible with one of the revised adults.\nAll repeated people in the lower-right vignette must visibly retain their own new face proportions, noses, brows and hairstyles, even at small scale. Do not leave the life-vignette pair as the old same-face twins.\nMaintain binding approved-scene rendering: organic large 2D hand-painted light/midtone/shadow masses, matte surfaces, selective edges, restrained detail. No photorealism, anime, 3D, linework-heavy makeover, extra portraits, figures, widgets, text, labels, glyphs, logos or watermark.\nNo other changes. This is a precise identity correction to two distinct adults, not a new page design or a change to racial lore. No baked-in text.\nHIGH ELF specifics: Keep the silver hair and ivory/deep-teal scholarly outfits.\nMale: mature adult with a distinctly longer rectangular face, broader angular lower jaw, firm squared chin, flatter heavier straight brows, narrower deep-set blue-gray eyes, a longer pronounced straight nose with a slightly stronger bridge, and thinner closed lips. Keep his long tied-back silver hair but give a clearer off-center part.\nFemale: different adult identity with a shorter heart/oval face, fuller upper cheeks, narrower softly tapered jaw and rounded small chin, gently arched lighter brows, wider almond hazel-green eyes set differently from the male, a shorter finer nose with a softly rounded tip, and fuller relaxed closed lips. Preserve her silver half-braid but allow a distinct hairline. Her face must be unmistakably different, not merely smaller or prettier versions of the male.\nIn the lower-right scholarly scene, the male reader and female writer have these same distinct identities. Keep their behavior and all objects.",
+  "inputTargetSha256BeforeEdit": "EF4C2A1C3A47D6434C6EB798933196892737673D3CCF1486BABC43526873CC66",
+  "referenced_image_paths": [
+    "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png (input before in-place update)",
+    "art/style-reference/approved-scene-v2.png"
+  ],
+  "typography": {
+    "family": "Actual Ashborne Veil v0.3 TTF",
+    "method": "existing HTML typesetting source"
+  },
+  "correction": "Shared ear structure does not imply identical faces. Male/female adults have separate identities maintained in main figures and everyday-life scene. Anatomy crops are individual examples. Variation also exists within a sex.",
+  "filePolicy": "Updated existing files; no new version or backup created.",
+  "lastUpdatedDate": "2026-11-30",
+  "lastEdit": {
+    "date": "2026-11-30",
+    "mode": "built-in image_gen edit",
+    "prompt": "Use case: precise-object-edit. EDIT ONLY the first reference image, the existing ELF dossier art plate. Second reference is Ashborne binding painting STYLE ONLY: hand-painted 2D, controlled large light/mid/shadow masses, matte materials, selective edges, restrained detail. Do not copy warrior/lion subjects.\nKeep the source portrait 2:3 layout, blank warm ivory title band and left text column, two adult full bodies, habitat, emblem, biological column and daily-life vignette. Keep the male and female's DIFFERENT facial identities, skin/hair/ears, slim agile adult body proportions, clothing and quiet level-headed expressions. They are elves with ordinary humanoid scale, not bulky giants. Never give both people the same face. Retain separate identities in the daily-life scene. ONE shared ear sample, isolated facial crops, no portrait panels.\nONLY update carried weapons/magic cues and bottom-left equipment as specified. ABSOLUTELY NO MACE, CLUB, MAUL, WARHAMMER, GIANT SHIELD OR HEAVY BLUNT WEAPON. Wands have thin shafts and TINY crystal tips, NOT big round stone striking heads. Elf roles here are spellblade, mage, archer, with occasional light spear. Clear light elegant weapon silhouettes, not exaggerated heavy giant weapons.\nNo text, labels, numbers, runes, lettering, watermark or new frame. Keep every painting inside its existing slot; keep empty gaps for real font typography. Bottom paintings stay around y1220-1450 on a 1024x1536-equivalent canvas, captions band below remains blank. No all-body glow or excessive effects, no extra figures, no cropped feet, no duplicated limbs.\nHIGH ELF specific target: silver-haired man with long squared adult face and silver-haired woman with shorter oval/heart adult face, ivory/deep teal scholarly clothing. Preserve these exact two identities.\nMAIN MALE: retain the closed book in one hand and add a THIN SHORT ARCANE WAND in his free hand, lowered naturally; a tiny restrained teal magical glimmer at its small crystal tip suggests precise ranged magic. Do not change him into a staff-carrying warrior.\nMAIN FEMALE: add a slender sheathed LONGSWORD at belt, slim blade proportions and fine simple crossguard; keep her book and natural pose. A small restrained pale-gold magic trace close to the free hand may suggest a spellblade, without hiding fingers.\nBOTTOM LEFT: clearly arranged SLENDER LONGSWORD, THIN CRYSTAL-TIPPED WAND, CLOSED SPELLBOOK. Blade long and narrow, wand light and precise, book modest. Remove any heavy mace/club or bulbous head if present. Do not add all other weapons to fill space.\nKeep the scholarly daily-life scene reading/writing and all other art exactly as source; carried weapon details remain coherent where visible.",
+    "references": [
+      {
+        "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+        "role": "edit target before in-place update",
+        "sha256BeforeEdit": "fea7c43c18238c3d427ea420322c6609581415853e71845bfa05dcf38a8dff72"
+      },
+      {
+        "path": "art/style-reference/approved-scene-v2.png",
+        "role": "binding painting style"
+      }
+    ],
+    "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d69-15f5-7843-a7a6-796b49d1a3d5\\exec-e2dfd794-df14-41ee-bbe2-491738b7276f.png",
+    "roleDirection": "Kiếm sĩ ma pháp và pháp sư; kiếm thanh, đũa phép/pháp khí, cổ thư.",
+    "researchReferences": [
+      "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/races#Elf",
+      "https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Elf"
+    ],
+    "status": "weapons_revised_for_user_review"
+  },
+  "roleDirection": "Kiếm sĩ ma pháp và pháp sư; kiếm thanh, đũa phép/pháp khí, cổ thư.",
+  "weaponArtPolicy": "Slender swords, bows and magical weapons/foci; occasional light spear. No heavy blunt weapons or giant body proportions.",
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "P1 visual concept",
+    "sheetSha256": "a82a9b7f5b6a50050825baf3f9abe4133a77ff8241da89d36dc75569905a3d9d"
+  }
+}

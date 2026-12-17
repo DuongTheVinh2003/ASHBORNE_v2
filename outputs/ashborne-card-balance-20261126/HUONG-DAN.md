@@ -2,6 +2,8 @@
 
 Ngày 26 tháng 11 năm 2026. Bộ này cung cấp số khởi điểm cho toàn bộ danh mục card hiện có và một bộ sinh để cân lại theo số nền. **Tất cả trị số mới, tên ba phẩm vũ khí, hệ số chủng tộc, tải Ấn và giới hạn bổ sung là đề xuất để playtest.** Không thay hồ sơ gameplay đã chốt hoặc mã prototype đang chạy.
 
+**Cập nhật đã chốt ngày 01/12/2026:** ATK là mức sát thương chung của chủng tộc/đơn vị, dùng cho cả ma pháp và vật lý. Phase 1 giữ bốn chỉ số HP, ATK, DEF, SPD; không tách công phép, công vật lý hoặc kháng theo loại sát thương. Tạm thời khóa ghép để nâng bậc chủng tộc. Bước ghép lá Binh chủng để nâng bậc đã bỏ theo quyết định 24/11 và tiếp tục không dùng. Ghép Chủng tộc + Binh chủng để tạo quân và dung hợp là các cơ chế riêng, không bị đồng nhất với ghép nâng bậc.
+
 ## 1 Mở và sử dụng
 
 - `Ashborne-Bo-Chi-So-v01.xlsx`: tra cứu, lọc card và thử sửa thông số bằng Excel. Bắt đầu ở sheet `BatDau`, sửa số nền tại `ThamSo`.
@@ -86,7 +88,7 @@ Tương thích chỉ nhân ATK trong bản thử này. Nhờ vậy, ngoài sở 
 
 Rất kém hiện gồm Cự nhân núi + Pháp, Ogre + Pháp và Hoạt thi + Pháp. Cặp Cự nhân núi + Pháp giữ ví dụ bất lợi trong concept; hai cặp sau là đề xuất mới, chỉnh tại `severePairs`. Mọi cặp vẫn tạo quân được.
 
-Chủng không tự nhận tái sinh, bay, hút máu hoặc miễn sát thương vì tên gọi. Những nội tại đó cần đặc tả riêng. Mộc tinh linh + Cung giữ tầm từ Cung, không được cộng tầm miễn phí chỉ vì là tinh linh.
+Chủng không tự nhận tái sinh, bay, hút máu hoặc miễn sát thương vì tên gọi. Những nội tại đó cần đặc tả riêng. Mộc tiên tộc + Cung giữ tầm từ Cung, không được cộng tầm miễn phí chỉ vì là Tiên tộc.
 
 ### 5.2 Tầm, phòng ngự và thiệt hại
 

@@ -1,0 +1,94 @@
+{
+  "id": 38,
+  "slug": "ho-ly",
+  "title": "Hồ ly",
+  "english": "Kitsune",
+  "ref": "vulpin",
+  "tags": "Đầu cáo · Đuôi xù · Dáng thanh gọn",
+  "hab": "Nhà gỗ bên rừng sương.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Khéo léo",
+      "Thân gọn, tay khéo.<br>Thao tác tinh tế."
+    ],
+    [
+      "Nhánh NPC",
+      "Ảnh và hương cảm giác.<br>Chỉ ở nhánh thích nghi."
+    ]
+  ],
+  "social": "Cùng sắp đồ dùng<br>trước chuyến đi rừng.",
+  "common": "Đuôi cáo, lông cụm · đề xuất.",
+  "details": [
+    "Mắt",
+    "Mõm cáo",
+    "Tai"
+  ],
+  "tools": "Kiếm nhẹ · pháp khí gỗ · túi.",
+  "emblem": "Đuôi cáo ôm chiếc lá · đề xuất.",
+  "life": "Sắp đồ đi đường bên nhà gỗ.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R38 Kitsune / Hồ ly — an original Ashborne concept proposal. Image3 is VULPIN from Humblewood, D&D 5e PARTNER content, used ONLY for foxfolk body/head anatomy. Do NOT claim Vulpin is officially Kitsune or copy its costume, alignment or innate powers. Chosen representative form for visual review: adult FOX-HEADED BIPEDAL people with a single large fox tail per illustrated individual, not ordinary human faces with stuck-on fox ears. No fixed tail count/age/power lore implied by this sheet. Both genuine narrow wedge FOX SKULLS, slim sharp pointed snouts with small black triangular nose, very tall wide-based upright triangular ears, pale cheek ruffs, alert narrow eyes, thick soft SINGLE BUSHY FOX TAIL with large pale tip, lean adult lightweight torsos, articulate furred hands, digitigrade slender fox hindfeet. Distinguish from Wolfkin by much narrower skull and snout, oversized triangular ears, compact slim frame and huge plume-shaped tail; not wolf or domestic dog. Male muted copper-red fur with ivory cheek/bib and dark brown limbs, long pointed face with shallow brow and amber eye, slate-cream long-sleeved work tunic, russet broad sash and brown trousers; woman ash-red/sand fur, pale gray-cream muzzle and broad triangular ears, slightly shorter pointed snout and angular cheek, different eye shape, moss flax wrap tunic with dull ochre fastening and cream trousers. Both adult, no baby face, feminine human face, anime eyes, human hair wig, sexualized body, bikini or nine-tail fan. Main tails each curve behind their own person, wide but confined to x275–775, tips visible; two arms/two legs each. Fully modest practical clothes, no copied Earth sacred uniform or shrine icons. Main hands relaxed, one small sheathed light sword and belt pouch if visible.\nHabitat small timber wayside dwelling at edge of misty temperate forest, cool atmospheric foliage and a warm small lamp. Main biology study one full fox tail with broad clustered fur and pale end; smaller actual fox eye, pointed fox muzzle and tall fox ear. Bottom tools light straight sheathed sword, simple wooden focus wand with plain seed-shaped tip, travel pouch. No compulsory fire magic or general glow. Wordless emblem single curving fox plume cradling a leaf. Daily same pair at outdoor bench sorting travel bags and provisions; individual coat patches, muzzle, ears and outfit identities consistent. Magical illusion/scent references in later text apply to proposed local NPC branches, not a baked universal racial rule.",
+  "prompt": "Use case: stylized-concept. Produce ONE new original Ashborne race dossier artwork plate with NO TEXT. IMAGE1 is the approved High Elf folio GEOMETRY/NEGATIVE SPACE ONLY; replace ALL Elf people, costume, symbols, equipment and scenes. IMAGE2 approved-scene-v2.png is the sole PAINTING STYLE master, not subjects or scenery. IMAGE3 is subject identity/anatomical reference only; any IMAGE4 has the subject-specific role below. None of these refs imports full lore, rules, alignment or copyright text.\nClean hand-painted stylized fantasy 2D in large shaped light/midtone/shadow masses, organic silhouettes and genuine natural volume, matte materials, selective clean edges, quiet restrained detail, cool layered atmospheric backgrounds and modest warm accents. Match global master, not noisy tiny scales/fur, photo realism, glossy 3D, airbrushed blur, uniformly sharp faceting, dense scratches, thick uniform black outlines, purple magic glow, excessive bloom, particles or anime.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper. y0–265 ENTIRELY BLANK for later real-font typography. Main two full adult bodies x275–775,y315–1095: male LEFT and female RIGHT, equal prominence and relative scale; species-specific anatomy as specified overrides generic humanoid assumptions. Distinct faces, heads, muzzle/nose, brows, eyes and proportions, not mere recoloring. Calm slightly 3/4 poses, hands relaxed if hands exist. Show all actual body parts and tips fully uncut, no missing/extra anatomy, do not give legs to fish or arms to a full snake. Main silhouettes separated. Feet/contact shadows if grounded anatomy; aquatic subjects instead clearly buoyant. Keep x20–258,y650–1130 completely BLANK for abilities and social text. Habitat only x25–258,y390–635. Main biology study x790–1000,y390–630; small detail patches x795–930 at y670–755,y798–883,y925–1010, with x940–1015 blank for labels. y1098–1210 blank for sex labels and bottom headings. Bottom y1220–1460: left objects x25–330, center wordless emblem x350–590, everyday scene x615–1000 showing THE SAME TWO adults with same identities, personal faces, fur/scale colors, clothes and actual anatomy. y1470–1536 blank for captions. No frame, boxes, extra panels, text, names, letters, numbers, runes, glyphs, pseudo-writing or watermark. Fully modestly clothed adult humanoid upper bodies; nonhumanoid bodies retain their natural biological surface. Anatomy/culture in this original concept is for visual review, not official D&D canon.\n\nR38 Kitsune / Hồ ly — an original Ashborne concept proposal. Image3 is VULPIN from Humblewood, D&D 5e PARTNER content, used ONLY for foxfolk body/head anatomy. Do NOT claim Vulpin is officially Kitsune or copy its costume, alignment or innate powers. Chosen representative form for visual review: adult FOX-HEADED BIPEDAL people with a single large fox tail per illustrated individual, not ordinary human faces with stuck-on fox ears. No fixed tail count/age/power lore implied by this sheet. Both genuine narrow wedge FOX SKULLS, slim sharp pointed snouts with small black triangular nose, very tall wide-based upright triangular ears, pale cheek ruffs, alert narrow eyes, thick soft SINGLE BUSHY FOX TAIL with large pale tip, lean adult lightweight torsos, articulate furred hands, digitigrade slender fox hindfeet. Distinguish from Wolfkin by much narrower skull and snout, oversized triangular ears, compact slim frame and huge plume-shaped tail; not wolf or domestic dog. Male muted copper-red fur with ivory cheek/bib and dark brown limbs, long pointed face with shallow brow and amber eye, slate-cream long-sleeved work tunic, russet broad sash and brown trousers; woman ash-red/sand fur, pale gray-cream muzzle and broad triangular ears, slightly shorter pointed snout and angular cheek, different eye shape, moss flax wrap tunic with dull ochre fastening and cream trousers. Both adult, no baby face, feminine human face, anime eyes, human hair wig, sexualized body, bikini or nine-tail fan. Main tails each curve behind their own person, wide but confined to x275–775, tips visible; two arms/two legs each. Fully modest practical clothes, no copied Earth sacred uniform or shrine icons. Main hands relaxed, one small sheathed light sword and belt pouch if visible.\nHabitat small timber wayside dwelling at edge of misty temperate forest, cool atmospheric foliage and a warm small lamp. Main biology study one full fox tail with broad clustered fur and pale end; smaller actual fox eye, pointed fox muzzle and tall fox ear. Bottom tools light straight sheathed sword, simple wooden focus wand with plain seed-shaped tip, travel pouch. No compulsory fire magic or general glow. Wordless emblem single curving fox plume cradling a leaf. Daily same pair at outdoor bench sorting travel bags and provisions; individual coat patches, muzzle, ears and outfit identities consistent. Magical illusion/scent references in later text apply to proposed local NPC branches, not a baked universal racial rule.",
+  "layoutCss": ".duo{top:262px}.powers{width:168px}.powers .label{font-size:20px}.social{width:168px}.bioFoot{top:1080px;font-size:13px}",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-d89c5975-758b-4ddf-a58b-ef369e792792.png",
+  "art": "ho-ly-art.png",
+  "typesetting": "ho-ly.html",
+  "preview": "ho-ly.png",
+  "sheetSha256": "56f75cc7d771c36f1bdd6e7ab7fabaf7d52fe0a90f73f0a2265bd0545fb2563c",
+  "status": "concept_approved",
+  "referenceProvenance": [
+    {
+      "id": "vulpin",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/39918/860/340/340/638433706665227630.png",
+      "source": "https://www.dndbeyond.com/species/1592474-vulpin",
+      "role": "Humblewood partner content for D&D 5e; foxfolk anatomy only, not proof that Vulpin equals Kitsune",
+      "local": "vulpin.png"
+    }
+  ],
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared to approved global style and folio.",
+    "typography": "Veil v0.3 real TTF; final rendering visually checked.",
+    "identity": "Adult pair, anatomy and repeated daily scene checked.",
+    "layout": "Labels match actual biological studies; no text over main figures or tail/wing silhouettes.",
+    "scope": "Visual concept only; representative forms, culture and emblems remain proposals."
+  },
+  "race": "Hồ ly",
+  "englishName": "Kitsune",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "ho-ly-art.png",
+    "typesetting": "ho-ly.html",
+    "sheet": "ho-ly.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved dossier geometry only"
+    },
+    {
+      "path": "references/vulpin.png",
+      "role": "Humblewood partner content for D&D 5e; foxfolk anatomy only, not proof that Vulpin equals Kitsune",
+      "source": "https://www.dndbeyond.com/species/1592474-vulpin"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Five visual dossiers 33,34,35,38,39; Naga uses the latest user-directed anatomy revision.",
+    "sheetSha256": "56f75cc7d771c36f1bdd6e7ab7fabaf7d52fe0a90f73f0a2265bd0545fb2563c"
+  },
+  "notes": [
+    "Approved concept art; illustrated culture, abilities and emblems do not automatically establish lore or gameplay.",
+    "No sprite, animation or gameplay integration implied."
+  ]
+}

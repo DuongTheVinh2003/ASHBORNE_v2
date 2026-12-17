@@ -1,0 +1,64 @@
+{
+  "id": "hoan-hai",
+  "lineage": "Hoàn Hài",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Hoàn Hạch",
+      "form": "Ốc cổ thân cơ bắp thấp rộng, một đôi tua mắt và đôi tua cảm giác thấp, vỏ xoắn dày với các gờ lớn; vỏ do chính cơ thể sinh ra.",
+      "anchor": "Một hạch sống duy nhất ở sâu trong tâm vỏ giữ bản ngã và cho phép dựng lại thân khi đủ điều kiện.",
+      "ecology": "Đề xuất đã trình bày: nơi ẩm có khe đá, ăn nấm và chất hữu cơ; vệt dịch và nấm bị cạo là dấu hiện diện dự kiến."
+    },
+    {
+      "index": 2,
+      "name": "Tàng Nụ",
+      "form": "Thực vật săn mồi thấp tỏa rộng, rễ chịu lực và di chuyển, hai dây leo khỏe, đài lá dày bao quanh một nụ đặc khép kín.",
+      "anchor": "Một nụ sống duy nhất giữ bản ngã, đâm rễ thu dưỡng chất để dựng lại thân khi đủ điều kiện.",
+      "ecology": "Đề xuất đã trình bày: phục kích ở nền rừng ẩm, giữ mồi bằng dây leo; vòng lá mục kéo gom quanh nơi trú là dấu hiện diện dự kiến."
+    }
+  ],
+  "power": "Quy Hài: sau khi thân hoạt động chết, cùng bản ngã được giữ ở một phần neo duy nhất, có thể dựng lại thân vào kỳ phù hợp khi có vật chất và thời gian. Hủy phần neo thì chết hẳn. Không chiếm xác khác, nhân bản bản ngã hoặc mặc định trở lại tức thì/mạnh hơn.",
+  "files": {
+    "art": "hoan-hai-hoan-hach-tang-nu-art.png"
+  },
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "đẹp á chốt nha",
+    "scope": "Chốt hai loài Hoàn Hạch và Tàng Nụ theo bản xem thử đã trình bày, gồm tên, tạo hình và cách biểu hiện Quy Hài qua hạch trong vỏ/nụ được lá bao bọc. Phác tĩnh, chưa có cảnh đời sống/dấu hiện diện riêng hoặc kiểm chứng runtime.",
+    "artSha256": "a1373b61bc2165fa82c2523e7f3600d3daf5490f86a4aa42789e25cda7427846"
+  },
+  "references": [
+    {
+      "role": "Approved global painting style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "D&D Mummy Lord's protected surviving heart as conceptual reference only for rebuilding the same individual; no mummy form, undead alignment or fixed D&D timing imported",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16962-mummy-lord"
+    },
+    {
+      "role": "D&D Flail Snail gastropod and shell anatomy only, without flail clubs, antimagic powers or rainbow shell",
+      "sourcePage": "https://www.dndbeyond.com/monsters/2560813-flail-snail",
+      "image": "https://www.dndbeyond.com/avatars/70/355/636463359044291020.png"
+    },
+    {
+      "role": "D&D Shambling Mound vegetation-body and tendril reference only; exclude humanoid form, trapped person, lightning healing and copied face",
+      "sourcePage": "https://www.dndbeyond.com/monsters/17011-shambling-mound",
+      "image": "https://5e.tools/img/bestiary/MM/Shambling%20Mound.webp"
+    },
+    {
+      "role": "Natural regrowth from protected buds only; identity retention and whole-body reconstitution are Ashborne fiction",
+      "sourcePage": "https://www.nps.gov/places/000/fire-followers.htm"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "approvedSourceImage": "exec-ef767a5e-6be6-43b0-a8d8-dd0ea23b6e78.png",
+    "prompt": "Use case: stylized-concept.\nCreate ONE wide landscape creature comparison painting for Ashborne, with exactly TWO original fantasy species of the HOAN HAI lineage. HOAN HACH on the LEFT and TANG NU on the RIGHT. Give both equal visual presence and clear separation. Whole silhouettes fit within frame with generous margins. Static anatomy/design preview, no inset panels, no cutaways, no text, no labels, no UI, border or watermark.\n\nREFERENCE ROLES:\nImage 1 is the authoritative Ashborne PAINTING STYLE ONLY: strong hand-painted 2D broad shaped color masses, dimensional substantial forms, organic clear silhouettes, clean selected edges, matte surfaces, restrained detail, cool atmospheric background with modest warm accents. Do not copy lion, human, armor or exact composition.\nImage 2, D&D Flail Snail, supplies only the basic weight-bearing gastropod structure: one muscular ventral foot, soft body, substantial organically grown shell, mobile tentacles. Make a NEW original creature. DO NOT copy flail clubs, five tall flails, bright rainbow shell, glossy surface, antimagic effects or realistic skin detail.\nImage 3, D&D Shambling Mound, supplies only the idea of a coherent living predatory body built from vegetation with strong flexible root/tendril anatomy. DO NOT copy its humanoid silhouette, tree-man form, giant face, teeth, human corpse, trapped person, dense mass of tiny vines, mushrooms or swamp debris. The RIGHT creature must be a low radial plant with a protected central bud, entirely different silhouette from the reference and the snail.\n\nLINEAGE IDEA:\nBoth have a SINGLE protected living anchor preserving the same individual's identity and allowing a new body to grow after the active body dies, when conditions are right. Show healthy complete living creatures. Protectiveness of anatomy conveys this idea; no gore, corpse, decapitation, resurrection animation, duplicate body, magical core or glowing gem is needed. Their anchors are not two copies of a shared organ. Left has an internal compact hach deep within its own shell; right has its own single living bud enclosed by plant anatomy.\n\nLEFT HOAN HACH:\nAn imposing ancient FANTASY SNAIL with a LOW WIDE HEAVY SPIRAL SHELL and a powerful elongated muscular foot. Head faces slightly toward center/right in low three-quarter view. Body broad dark muted plum-brown, ventral foot paler warm taupe with one clean thick muscular margin; a few large supple skin folds convey strength, not a glossy puddle, horror slime or human flesh. Correct gastropod anatomy, NO legs or claws. One pair of sturdy upper eye tentacles with small amber eyes at tips, one shorter pair of thick lower sensory/feeding tentacles reaching forward. FOUR tentacles total, not a cluster of spiked maces. Head's central mouth area subtle, no mammal nose, smile or humanoid face.\nThe shell is a permanent part of its own organically grown anatomy, with a thick mantle firmly meeting the opening. Large squat spiral with a BROAD FLATTENED COILED PROFILE, a few LARGE overlapping growth ridges, thick reinforced lip and weighty layered inner whorl. Muted slate-green outer shell with warm aged ivory/ochre growth rims and charcoal recesses. No ornament, metal, runes, crystalline chunks or borrowed pottery. The compact protected hach is hidden deep in inner shell, not exposed as an easy-to-hit glowing chest jewel. The shell's reinforced central whorl and thick lip visually express its protective role. Small deliberate wear marks only, do not cover it in cracks. Make it unmistakably a powerful original fantasy mollusc, with its center of gravity low and stable, not a comical garden snail, hermit crab or slug carrying an unrelated object.\nSet its full ventral foot naturally on damp slate earth with only one subtle matte mucus trail behind and a few large background mushrooms kept small and quiet.\n\nRIGHT TANG NU:\nA LOW BROAD RADIALLY BUILT PREDATORY PLANT creature, NOT humanoid, not a flower in a pot, and no animal head, eyes or mouth. Its central load-bearing body is a short compact woody root-crown/bulb, lifting a large whorl of SIX OR SEVEN broad thick curved protective leaves above the ground. Leaves overlap in a sturdy rosette, dark desaturated olive and slate-green upper surfaces, muted burgundy undersides and a few warm ochre edges. Render each leaf as ONE strong shaped mass with at most one main vein; no vein mesh, little thorns, frilly flowers or hundreds of vines.\nIn the center, protected below the leaf tips but still visible, is ONE dense CLOSED UPRIGHT LIVING BUD, slightly elongated like a compact tightly closed seed-cone/artichoke. Broad wine-red/ochre scales overlap toward the apex, coherent living plant material, no glowing gem, eye or exposed flesh. Thick leaf sheaths and the woody root-crown wrap its base so the bud reads as the protected anchor of this entire creature, not a flower stuck on a random bush. No second bud or offspring.\nBeneath the rosette, FOUR broad woody root supports branch naturally onto the ground, with a few thick secondary rootlets for grip; they are botanically shaped ROOTS, not mammal legs, insect jointed feet or human hands. TWO additional long muscular plant tendrils grow from lower side nodes and curve outward/upward in a watchful grasping pose, tips rolled naturally like young shoots. Keep them well separated from the central bud and plant silhouette. Suggest the ability to move by hauling its root-crown and to seize prey using these tendrils; do not show prey or invent an animal face. It should feel dangerous, old and self-contained, not friendly decorative foliage.\nAround its base is a small quiet ring of gathered fallen leaves, not a heap of rubbish. Fully readable botanical structure and rooted contact shadows.\n\nCOMMON SCENE:\nSimple humid ancient stone clearing with a little earth, moss, and distant cool blue mist. Quiet low-contrast broken stone pillars in the far background, no scenic clutter. Both creatures dominate frame with common soft upper-left directional light; warm shell ridges and bud accents draw attention but NO self-emission or bloom. Paint with broad clear light/midtone/shadow planes, 3-5 major values per material like image 1, no photorealism, microtexture, wet glossy 3D, individual tiny scales, scribbly hatching or thick uniform outline. Clear substantial body forms readable when reduced to a card thumbnail. Exactly two subjects, snail left, radial plant right."
+  },
+  "scope": "Static creature concepts only; no sprites, animation, rig, code integration or runtime validation. No quantitative card rules introduced."
+}

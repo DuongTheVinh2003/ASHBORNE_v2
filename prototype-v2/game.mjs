@@ -82,6 +82,19 @@ export function queueCard(s,uid,targetKey){
   if(shouldResolveCast(s,outcome))resolveCast(s);
   return true;
 }
+// Shared drop policy: self effects are free to raise; attacks need a target only with multiple living enemies.
+export function cardTarget(id){return ['slash','counter','thrust','raise','pin','returnThrust','keep'].includes(id)?'enemy':'self';}
+export function raisedTarget(s,uid,targetKey=null,raised=true){
+ if(s.phase!=='combat'||!raised)return null;const b=s.battle,c=b.hand.find(c=>c.uid===uid),alive=b.enemies.filter(e=>e.hp>0);if(!c||!alive.length)return null;
+ if(targetKey&&alive.some(e=>e.key===targetKey))return targetKey;
+ if(cardTarget(c.id)==='self')return b.cast?.target||alive.find(e=>e.key===b.target)?.key||alive[0].key;
+ return alive.length===1?alive[0].key:null;
+}
+export function queueRaisedCard(s,uid,targetKey=null,raised=true){
+ const key=raisedTarget(s,uid,targetKey,raised);if(!key)return false;const b=s.battle,old=b.cast?.target,oldTarget=b.target;
+ const selfPrefix=b.cast&&b.selected.every(uid=>cardTarget(b.hand.find(c=>c.uid===uid)?.id)==='self');
+ if(selfPrefix){b.cast.target=key;b.target=key;}const accepted=queueCard(s,uid,key);if(!accepted&&selfPrefix){b.cast.target=old;b.target=oldTarget;}return accepted;
+}
 export function reservedMana(s){return s.battle?.cast?preview(s).cost:0;}
 function recipeContinuation(s){const ids=s.battle.selected.map(uid=>s.battle.hand.find(c=>c.uid===uid)?.id);const recipe=[['slash','slash','fire']].find(full=>ids.length<full.length&&ids.every((id,i)=>id===full[i]));return recipe?.slice(ids.length)||null;}
 function shouldResolveCast(s,outcome=preview(s)){return s.battle.selected.length>=3||outcome.kind==='invalid'&&!recipeContinuation(s);}
@@ -128,13 +141,13 @@ export function useSeal(s,id){if(s.phase!=='combat'||s.battle.pending||s.battle.
 export function intentDamage(s,e){return e.intent.type==='attack'?(e.intent.name==='Absolute Zero'&&e.zeroWeakened?12:e.intent.value)+(s.overloaded.includes('wind')?2:0):0;}
 export function endTurn(s){if(s.phase!=='combat'||s.battle.pending||s.battle.cast)return false;const b=s.battle;if(b.returnWind>0&&b.hand.some(c=>CARDS[c.id].kind==='weapon')){b.pending={kind:'retain'};return true;}finishTurn(s);return true;}
 export function resolveRetain(s,uid){const b=s.battle;if(b.pending?.kind!=='retain')return false;if(uid){const i=b.hand.findIndex(c=>c.uid===uid&&CARDS[c.id].kind==='weapon');if(i<0)return false;b.draw.push(b.hand.splice(i,1)[0]);}b.pending=null;finishTurn(s);return true;}
-function finishTurn(s){const b=s.battle;b.selected=[];b.pendingElement=null;const before=s.hp;let first=true,reduceNext=0;let nextCounter=0,nextSpear=0;
+function finishTurn(s){const b=s.battle;b.selected=[];b.pendingElement=null;const before=s.hp;b.lastEnemyActions=[];let first=true,reduceNext=0;let nextCounter=0,nextSpear=0;
   for(const e of b.enemies){e.blockedLast=false;if(e.hp<=0)continue;e.shield=0;
     if(e.intent.type==='attack'){
-      if(e.spacing&&e.intent.melee){e.spacing=0;e.exposed=2;b.spacingBlocked=true;if(b.spearStance)nextSpear=6;note(s,`${e.name}: đòn cận chiến bị Giữ Khoảng Cách hủy; Hở Thế đến hết lượt sau.`);}
-      else {let dmg=Math.max(0,intentDamage(s,e)-b.parry-reduceNext);b.parry=0;reduceNext=0;const blocked=Math.min(b.shield,dmg);b.shield-=blocked;s.hp=Math.max(0,s.hp-dmg+blocked);e.blockedLast=blocked>0;if(b.stance&&blocked===dmg&&dmg>0)nextCounter=6;if(first&&b.hold>0&&b.shield>0)reduceNext=4;first=false;note(s,`${e.name}: ${e.intent.name} ${dmg}, mất ${dmg-blocked} HP.`);}
-    }else if(e.intent.type==='shield'){if(e.noShield){e.noShield=0;note(s,`${e.name} không dựng được Khiên do Nứt Thành.`);}else e.shield+=e.intent.value;}
-    else if(e.intent.type==='charge'){e.zeroWeakened=b.damageThisTurn>=15;note(s,`${e.name} tụ lực. ${e.id==='dragon'?`Sát thương HP ${b.damageThisTurn}/15; Absolute Zero ${e.zeroWeakened?12:24}.`:''}`);}
+      if(e.spacing&&e.intent.melee){e.spacing=0;e.exposed=2;b.spacingBlocked=true;b.lastEnemyActions.push({key:e.key,name:e.name,type:'blocked',label:e.intent.name,value:0,hp:s.hp,shield:b.shield});if(b.spearStance)nextSpear=6;note(s,`${e.name}: đòn cận chiến bị Giữ Khoảng Cách hủy; Hở Thế đến hết lượt sau.`);}
+      else {let dmg=Math.max(0,intentDamage(s,e)-b.parry-reduceNext);b.parry=0;reduceNext=0;const blocked=Math.min(b.shield,dmg);b.shield-=blocked;s.hp=Math.max(0,s.hp-dmg+blocked);e.blockedLast=blocked>0;b.lastEnemyActions.push({key:e.key,name:e.name,type:'attack',label:e.intent.name,value:dmg,hpLoss:dmg-blocked,blocked,hp:s.hp,shield:b.shield});if(b.stance&&blocked===dmg&&dmg>0)nextCounter=6;if(first&&b.hold>0&&b.shield>0)reduceNext=4;first=false;note(s,`${e.name}: ${e.intent.name} ${dmg}, mất ${dmg-blocked} HP.`);}
+    }else if(e.intent.type==='shield'){if(e.noShield){e.noShield=0;note(s,`${e.name} không dựng được Khiên do Nứt Thành.`);}else e.shield+=e.intent.value;b.lastEnemyActions.push({key:e.key,name:e.name,type:'shield',label:e.intent.name,value:e.shield,hp:s.hp,shield:b.shield});}
+    else if(e.intent.type==='charge'){e.zeroWeakened=b.damageThisTurn>=15;b.lastEnemyActions.push({key:e.key,name:e.name,type:'charge',label:e.intent.name,value:0,hp:s.hp,shield:b.shield});note(s,`${e.name} tụ lực. ${e.id==='dragon'?`Sát thương HP ${b.damageThisTurn}/15; Absolute Zero ${e.zeroWeakened?12:24}.`:''}`);}
     e.noShield=0;e.spacing=0;e.ember=Math.max(0,e.ember-1);e.royal=Math.max(0,e.royal-1);e.exposed=Math.max(0,e.exposed-1);
     if(checkResult(s))return;
   }

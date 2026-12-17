@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "status": "layout_and_visual_concept_approved",
+  "asset": "Thượng tiên tộc — High Elf v04",
+  "selectedAsset": "thuong-tien-toc-approved-layout-v04.png",
+  "sha256": "a82a9b7f5b6a50050825baf3f9abe4133a77ff8241da89d36dc75569905a3d9d",
+  "userDecision": "chốt như này nhá, các chủng tộc sau và loài sinh vật sắp tới cũng làm như này nha. Ghi nhớ nhá",
+  "scope": [
+    "Dossier format approved 2026-11-27.",
+    "User-requested face revision applied 2026-11-30 in the existing file under current project rules.",
+    "Shared ear structure does not imply identical faces or all other traits."
+  ],
+  "productionRules": "Ashborne-Dac-Ta-Art-Ingame.md §23",
+  "styleReference": "Ashborne-Style-Art-Chung.md §12",
+  "canonicalRenderingReference": "art/style-reference/approved-scene-v2.png",
+  "font": "Actual Ashborne Veil v0.3 TTF",
+  "backupBeforeDocumentationUpdate": ".backups/species-dossier-before-approval-record-2026-11-27/",
+  "limits": "Concept approval is not sprite/animation/game integration completion. Sample props and cultural scene do not automatically establish all social structures, gameplay numbers or universal racial equipment.",
+  "previousApprovedSha256": "37AF09D20D4C72D44305489E937C52E4AAE7A5F8B104A21647BECA28E54DBBD5",
+  "lastUpdatedDate": "2026-11-30",
+  "faceCorrection": "User requested distinct male/female faces and individual variation. Corrected main and repeated scene identities; the resulting visual concept was approved in the P1 review.",
+  "weaponCorrection": "Kiếm sĩ ma pháp và pháp sư; kiếm thanh, đũa phép/pháp khí, cổ thư.",
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "P1 visual concept",
+    "sheetSha256": "a82a9b7f5b6a50050825baf3f9abe4133a77ff8241da89d36dc75569905a3d9d"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-01",
+  "scope": "Static dossier revision of signs, behavior and matching lore text. Preserve approved main creature design.",
+  "prompt": "Use case: precise-object-edit. Static Ashborne creature dossier art plate, 1024x1536. Image1 is the edit target. Preserve its entire page layout, ivory background, all blank text zones, centerpiece creature identity, habitat and biological studies EXACTLY. Edit ONLY the bottom vignettes explicitly listed below, keep their existing bounds. Image2 is binding GAME PAINT STYLE: broad clean hand-painted 2D light/mid/shadow planes, organic contours and restrained detail; no realism, gloss, 3D, thick black outlines or dense microtexture. Image3 approved folio controls layout only, NO elf content copied. Image4 D&D is anatomical archetype only; Ashborne user decisions below override D&D behavior or universal powers. Keep matched color masses and style across main and small illustrations.\nNO text, letters, numbers, arrows, panel borders, labels or watermarks. No sprites, animation or extra studies. Preserve empty top and side columns for real-font typesetting.\nIMPORTANT: The large CENTRAL and RIGHT spaces in image1 are intentionally EMPTY because existing clean creature drawings will be added there in HTML. KEEP THOSE AREAS COMPLETELY EMPTY ivory; do not invent a new centerpiece or fill the blanks.\nEDIT BOTTOM LEFT trace vignette only (x28–330,y1220–1460): remove the large pink tongue/solid tentacle currently lying on the floor. Show an uneven broad drag disturbance in dust over stone, with two or three tiny stretched tacky threads at a recently contacted edge. NOT a shed pink body part, NOT footprints, NOT a long opaque mucus worm. Subtle enough that the camouflaged animal is not always advertised.\nEDIT BOTTOM RIGHT behavior vignette only (x615–1000,y1220–1460): SAME chest-shaped Mimic, brown curved wooden lid, dark metal straps and central keyhole, purple-pink inner flesh, sparse large ivory teeth, NO extra eyes. One ADULT humanlike traveler has JUST lifted/opened its lid by hand, triggering the mimic's defensive response. Clear contact: one hand still on the raised rear lid edge, torso recoiling in surprise, other hand drawing back. The lid reveals teeth and one thick tongue curls toward the opener's wrist preparing to seize; freeze before a bite, NO injury or gore. Make the causal event 'opening the chest -> response' obvious, not chasing a passerby. Remove the beetle. D&D-like humanoid adult in plain muted tunic and small satchel, no ornate extra weapons. Readable few big shapes, environment old cool stone storage room. Creature matches chest design in original vignette.",
+  "references": [
+    {
+      "path": "mimic-art.png",
+      "role": "Current creature dossier / edit target identity"
+    },
+    {
+      "path": "../../style-reference/approved-scene-v2.png",
+      "role": "Binding Ashborne painting style"
+    },
+    {
+      "path": "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+      "role": "Approved dossier layout only"
+    },
+    {
+      "path": "references/dnd-mimic.jpg",
+      "role": "D&D creature archetype only; user Ashborne decisions override"
+    }
+  ],
+  "source": {
+    "officialDnd": "https://www.dndbeyond.com/monsters/16957-mimic",
+    "userOverride": "Opening the disguised chest is an interaction that triggers retaliation; not unprovoked pursuit of passersby."
+  },
+  "decisions": [
+    "Disguise primarily attracts humans and humanoid peoples.",
+    "User confirmed that opening the chest is an interaction triggering retaliation; no unprovoked pursuit of passersby."
+  ],
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-e7eb446d-3409-4157-ab6b-2c1afab377cb.png",
+  "priorGenerationProvenance": {}
+}

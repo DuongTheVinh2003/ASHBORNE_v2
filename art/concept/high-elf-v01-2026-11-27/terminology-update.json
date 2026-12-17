@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-27",
+  "decision": "Elf = Tiên tộc; Tinh linh = nhóm Fairy/Pixie nhỏ có cánh, bay được.",
+  "names": {
+    "High Elf": "Thượng tiên tộc",
+    "Wood Elf": "Mộc tiên tộc",
+    "Dark Elf": "Hắc tiên tộc"
+  },
+  "changes": [
+    {
+      "path": "Ashborne-Chung-toc-va-Binh-chung.md",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\Ashborne-Chung-toc-va-Binh-chung.md",
+      "beforeSha256": "2f1b0ee8b380bdaefbc370a726c2ce46b6a576c2101760ad72f27158a09b2cfa",
+      "afterSha256": "929a92804b8a9aff58c1575b4c249a66e0ec32292048dfb5dc8ded022392aa14"
+    },
+    {
+      "path": "Ashborne-Chung-Toc-Thich-Nghi-va-Sinh-Vat-Ban-Dia-De-xuat-v01.md",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\Ashborne-Chung-Toc-Thich-Nghi-va-Sinh-Vat-Ban-Dia-De-xuat-v01.md",
+      "beforeSha256": "f20f760688347f2bdacef440cc09e58a6c1b1db32c1b1775ca1ee68cdc6d0072",
+      "afterSha256": "2b167170c3371dd0e4a76856ba3ade1cdb08abf5ef5f268efa20ec47781d7445"
+    },
+    {
+      "path": "Ashborne-Cot-truyen-Ban-ke-bien-tap-v03.md",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\Ashborne-Cot-truyen-Ban-ke-bien-tap-v03.md",
+      "beforeSha256": "26508f25b78cf1608820a861ddab972ba79518171e17df39b998c2121f378467",
+      "afterSha256": "54be0648681810bec38f18f41307ee4a220da88945bb6fb0ea91564ae3cfd3e4"
+    },
+    {
+      "path": "Ashborne-Cot-truyen-va-The-gioi-De-xuat-v01.md",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\Ashborne-Cot-truyen-va-The-gioi-De-xuat-v01.md",
+      "beforeSha256": "d6f5ee96d20535afb3a027eca52083063d763c939b9cf3463bf50d35cf628d15",
+      "afterSha256": "26cce3831edfb8bef804f72acc49e28e01aa30213a7ef2077f60a57b3e40eb76"
+    },
+    {
+      "path": "worldbuilding/races-and-native-fauna-v01-2026-11-27/Nhanh-NPC-thieu-so.md",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\worldbuilding\\races-and-native-fauna-v01-2026-11-27\\Nhanh-NPC-thieu-so.md",
+      "beforeSha256": "5bd175ea7603ddf68e230aeb224179c36aa9a8a2bd191101701ce9db89163f08",
+      "afterSha256": "c112e18ecf29ffca0814ebaa1e1ddefdcd5701acedb59d0876e106f428a68709"
+    },
+    {
+      "path": "worldbuilding/races-and-native-fauna-v01-2026-11-27/people-index.json",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\worldbuilding\\races-and-native-fauna-v01-2026-11-27\\people-index.json",
+      "beforeSha256": "2c279a3fd8f70b25a6d74e6d8338126341fce7f2153f09f9fba1774a8a200f99",
+      "afterSha256": "dc52ddabb16434ca62e76d7346cf39e0723dbaf696687e75512a2985e65c124c"
+    },
+    {
+      "path": "worldbuilding/races-and-native-fauna-v01-2026-11-27/world-populations.json",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\worldbuilding\\races-and-native-fauna-v01-2026-11-27\\world-populations.json",
+      "beforeSha256": "7a00585dcad6b7d100219073a26e644428ebd0c07e0c06eeae95f22fd62ca3dc",
+      "afterSha256": "76812d09d11c71d91ed543a050ff0827cb92fd7001b03aac69406c1ecf7e23d8"
+    },
+    {
+      "path": "worldbuilding/races-and-native-fauna-v01-2026-11-27/design-input.json",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\worldbuilding\\races-and-native-fauna-v01-2026-11-27\\design-input.json",
+      "beforeSha256": "d6fd6b38c6a76a46f3cfcb9208e7c1100be86472a40c558f9837717ea2b9dd41",
+      "afterSha256": "47a0c34d69171528c1690bd3878659faa97df1ba8069961d46d64cd303e5242f"
+    },
+    {
+      "path": "worldbuilding/races-and-native-fauna-v01-2026-11-27/build_populations.py",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\worldbuilding\\races-and-native-fauna-v01-2026-11-27\\build_populations.py",
+      "beforeSha256": "8139ac31e637001ed4e9fca285174180132633155447eecf2f86524fca20768e",
+      "afterSha256": "22faec43efc953ab7b89a9c5dc0e59b2251c032f6f02710ef9ff15ed52040e50"
+    },
+    {
+      "path": "art/concept/humanoid-races-preparation-v01-2026-11-27/race-manifest.json",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\art\\concept\\humanoid-races-preparation-v01-2026-11-27\\race-manifest.json",
+      "beforeSha256": "a4ab41f31f43b9885dfd8bc0b3272f27d1696892e300a731da03273e2ffe9e99",
+      "afterSha256": "1c68b93ec199a9c4cbdbbd263ad0235ce7c0dd3d6926fb4a319dd008088c43a2"
+    },
+    {
+      "path": "art/concept/humanoid-races-preparation-v01-2026-11-27/BRIEF.txt",
+      "backup": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\.backups\\elf-naming-before-tien-toc-2026-11-27\\art\\concept\\humanoid-races-preparation-v01-2026-11-27\\BRIEF.txt",
+      "beforeSha256": "c8153389a941db72ae7262b46dc9a5b1a3661c8900d886287dbe417436a5fc35",
+      "afterSha256": "c004aebeb29e3f915ba00fc2ca875d1cb196b97075603fec5672123740708967"
+    }
+  ],
+  "scope": "Worldbuilding and art source terminology. Runtime game code, historical prompt logs, Word/Excel snapshots and numerical balance outputs are preserved.",
+  "baseProfiles": 60,
+  "npcBranches": 99,
+  "unchangedIdsAndNumbers": true
+}

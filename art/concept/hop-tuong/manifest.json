@@ -1,0 +1,70 @@
+{
+  "id": "hop-tuong",
+  "lineage": "Hợp Tướng",
+  "rootTier": 4,
+  "date": "2026-12-17",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Hiệp Nha",
+      "form": "Cổ thú săn mồi thân dài gợi báo, bốn chân đi, một đuôi và hai chi mềm mọc sau vai, đầu chi có ngón móc.",
+      "specialty": "Phối hợp chạy, giữ thăng bằng, ghì/kéo và cắn con mồi."
+    },
+    {
+      "index": 2,
+      "name": "Du Hợp",
+      "form": "Sinh vật gợi ếch cây cổ, bốn chi với bàn chân bám có màng, màng lượn nối thân–chi và một đuôi khỏe; đuôi là cấu tạo fantasy Ashborne.",
+      "specialty": "Phối hợp bật, lượn, bám và di chuyển trong nước."
+    },
+    {
+      "index": 3,
+      "name": "Thính Quan",
+      "form": "Cổ thú đào hang gợi chuột chũi, bốn chân, chân trước đào rộng, một đuôi, vành tua quanh mõm và hai phiến cảm giác xòe sau đầu.",
+      "specialty": "Phối hợp xúc giác, khứu giác và cảm nhận rung để dò mục tiêu."
+    }
+  ],
+  "power": "Hợp Thể: tự phát triển từ mô của mình và phối hợp các bộ phận đã học cách vận hành, trong giới hạn vật chất, nguồn nuôi và tương thích. Cần thời gian đổi cấu trúc; học cơ quan không tự lấy quyền năng nguyên thủy, tri thức hoặc phép của đối tượng. Cả ba cùng năng lực; săn mồi, vận động và cảm nhận là sở trường/tổ hợp ưa dùng, không ba quyền năng độc quyền.",
+  "files": {
+    "art": "hop-tuong-hiep-nha-du-hop-thinh-quan-art.png"
+  },
+  "approval": {
+    "date": "2026-12-17",
+    "userDecision": "chốt nhá, dòng tiếp theo",
+    "scope": "Chốt ba loài và bản phác chung đã trình bày. Phác tĩnh theo style Ashborne, chưa có hồ sơ Dex dàn trang, cảnh sinh hoạt/dấu hiện diện riêng, sprite, animation, rig hoặc kiểm chứng runtime.",
+    "artSha256": "6689c82f353c2ae74e9a64934dcdce039a11b70919e1b93aea469c43a030d51e"
+  },
+  "references": [
+    {
+      "role": "Approved global style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "D&D Displacer Beast shoulder appendage anatomy only; no displacement magic or six walking legs",
+      "sourcePage": "https://roll20.net/compendium/dnd5e/Monsters:Displacer%20Beast?expansion=34653",
+      "image": "https://5e.tools/img/bestiary/MM/Displacer%20Beast.webp"
+    },
+    {
+      "role": "D&D Chimera functional anatomical combination comparison; not copied heads/body or powers",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16823-chimera",
+      "image": "https://5e.tools/img/bestiary/MM/Chimera.webp"
+    },
+    {
+      "role": "Natural flying-frog limb, foot and gliding membrane anatomy",
+      "sourcePage": "https://publications.australian.museum/blog-archive/science/aerodynamic-amphibians/",
+      "image": "https://media.australian.museum/media/dd/images/Flying_Frogs.615d8cd.width-1600.51d7026.jpg"
+    },
+    {
+      "role": "Natural star-nosed mole nasal rays and digging forefoot anatomy; additional sensory pinnae are Ashborne invention",
+      "sourcePage": "https://animaldiversity.org/accounts/Condylura_cristata/",
+      "image": "https://animaldiversity.org/collections/contributors/graham_hickman/41.mr2/medium.jpg"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "approvedSourceImage": "exec-e4fac844-e2ca-4e60-b254-4c58d7140e24.png",
+    "prompt": "Use case: stylized-concept.\nAsset type: static fantasy creature concept preview for Ashborne, a single wide landscape painting.\nPrimary request: show EXACTLY THREE original creatures of the HOP TUONG lineage together with clearly different full-body silhouettes: HIEP NHA LEFT, DU HOP CENTER, THINH QUAN RIGHT. Equal visual importance. One individual per species, separated readable silhouettes and generous margins around every tail, claw and appendage. No text, labels, UI, border, watermark, inset diagrams, duplicate stages or extra animals.\n\nINPUT IMAGE ROLES:\n1. APPROVED ASHBORNE MASTER STYLE ONLY. Match its dimensional hand-painted 2D fantasy, broad deliberately shaped light/mid/shadow planes, clean organic silhouettes, matte materials, restrained detail and atmospheric depth. Do not copy lion, warrior or armor.\n2. D&D Displacer Beast: supporting anatomical reference for a feline with integrated SHOULDER APPENDAGES only. Hiep Nha must have FOUR walking legs, not the reference's six. Do not copy light displacement magic, barbed tentacle clubs, identical face or jet black coloring.\n3. D&D Chimera: conceptual reference for FUNCTIONALLY COHERENT living anatomy combining different functions. Do not copy three heads, goat, lion, dragon, bat wings, fire breath or a patchwork body.\n4. Australian Museum flying frogs: natural anatomy reference ONLY for Du Hop's long folded hindlimbs, broad webbed grasping feet, lateral skin membranes. Ignore photographic texture, collaged layout and human fingers.\n5. Natural star-nosed mole: anatomical reference ONLY for Thinh Quan's short cylindrical mammal body, broad digging forefeet, small eyes and radial soft tactile nasal appendages. Ignore photo lighting, fine fur and exact colors.\n\nSHARED CONCEPT:\nAll three can grow and coordinate learned functional organs from THEIR OWN living tissue. The painting shows one coherent settled functional combination for each animal. All attachments continuous with its body, no stitched skin, graft seams, harvested body parts, equipment, exposed muscle, gore, mechanical joints or magic disguising connections. Their powers are shared; the three anatomical combinations emphasize hunting, locomotion and sensing respectively.\n\nLEFT — HIEP NHA:\nA powerful sleek ancient feline predator with an elongated panther-like torso, a SINGLE feline head, exactly FOUR digitigrade walking legs with substantial clawed paws, and ONE long balancing tail curved within its own third of frame. Low alert stalking stance, shoulders and chest supported, face three-quarter toward viewer/center, clear restrained fangs in slightly parted jaws.\nSignature: exactly TWO additional muscular FLEXIBLE GRASPING LIMBS grow from distinct fleshy support roots just behind the shoulder blades, one each side. They are moderately long, tapering and jointlessly flexible, with a coherent end splitting into THREE short curved gripping fingers/claws, a living grasping organ, not a second animal head or weapon. One unfolds in a loose forward arch above/along the flank with its three-finger grip partly open, the other curves outward to the opposite side so both can be counted. Keep main walking forelegs separate from grasping limbs. Their roots are physically integrated with shoulder muscles, not hovering, not sprouting from ears or attached to the tail.\nDeep muted plum/charcoal short coat in broad shapes, warm taupe throat/belly, sparse ochre marks at shoulder roots; muted burgundy bare skin on graspers, ivory dark-tipped claws. Fur forms sparse large grouped tufts, no fine hairs or ordinary spotted leopard pattern. Dangerous substantial animal, not humanoid/cute pet. Only four walking legs plus two graspers.\n\nCENTER — DU HOP:\nA large athletic original fantasy TREE-FROG-derived amphibian with a broad single wedge-like frog head, TWO alert eyes, a short sturdy but not spherical body, exactly FOUR limbs: two long grasping front limbs and two very muscular folded springing hindlegs. Broad toes with clear biological adhesive tips and dark webbing between them.\nSignature: TWO broad LATERAL GLIDING MEMBRANES extend from the sides of its own trunk to its limbs, softly pleated where folded, stretched enough in this grounded pose to clearly show gliding surfaces. One forelimb reaches laterally/up onto a low slanting root, the opposite forefoot braces a stone, exposing an opened membrane. Hindlegs crouched in a plausible stable launch-ready posture. These are continuous skin sheets supported by the limbs, NOT a separate extra pair of wings, insect wings, bat arms, feather wings or gills.\nONE strong tapering fantasy swimming/balancing TAIL grows from its pelvis, curves beside the body without hiding feet; distinct from the membranes. This tail is an intentional Ashborne fantasy adaptation, not a statement about natural adult frog anatomy.\nMuted moss/jade dorsal skin, warm ochre underside, broad dark blue/plum membranes with restrained copper-red margins. Smooth matte amphibian planes, very few large skin folds, no shiny slime, tiny warts, axolotl frills or decorative glowing marks. Mature watchful animal. Make its long-legged high-sided triangular membrane silhouette strongly distinct from left feline and right squat mammal.\n\nRIGHT — THINH QUAN:\nAn imposing ancient burrowing MAMMAL, low stout cylindrical mole-derived body, short neck, a SINGLE low wedge head and TWO small visible dark amber eyes. Exactly FOUR legs: two very broad muscular outward-turned digging forefeet with FIVE robust long curved claws each, and two smaller sturdy hindfeet. ONE stout moderately long tapering tail curves backward inside the frame. Clearly animal anatomy, no human hands.\nSignature facial organ: a RADIAL WREATH of about TWELVE broad soft blunt fleshy tactile rays around the nose, bilaterally arranged and connected to the snout. A clear central nostril/nose region; rays are short enough to preserve a readable mammal head and leave mouth below visible. Rays appear pliable, not fangs, long octopus arms, petals of a flower, antlers, tentacle beard or a giant circular open mouth.\nBehind the head exactly TWO large flexible SENSORY PINNAE, one on each side of the upper neck, unfold as shallow pleated fan-shaped living membranes facing partly forward/laterally. Each has one continuous rooted fold and a few broad supporting ridges. They are modified sensory organs, not wings, horns, mushrooms or an external shell. Keep both distinct from nasal rays.\nBroad grouped charcoal/umber fur shapes, pale warm gray muzzle/forefeet, subdued dusty-rose nasal rays and copper/ochre sensory fans. Restrained thick fur clumps on back, not a hair-by-hair render, no armored bear silhouette. Head angled slightly toward viewer so nasal wreath, small eyes, two pinnae and digging feet all read clearly. Quiet scanning pose on a low patch of damp earth, no prey or attack.\n\nSCENE / RENDERING:\nOne unified quiet ancient damp forest-stone clearing, cool blue-gray mist and a few low-contrast ruined stone shapes in the background. Simple low root under center animal, shallow wet earth near right, level stone under left. No detailed activity scene, footprints inset, terrain destruction or dramatic spell effects. Camera low three-quarter, creatures prominent and fully in frame with complete paws/tails, no overlap between species.\nConsistent soft warm upper-left lighting and clear contact shadows, muted cool receding background. Match reference 1's clean broad shaped paint and substantial organic volume; approximately 3-5 major values per material. Strong large-scale silhouettes readable when small. Sparse detail around heads and functional organ roots.\nAvoid photorealism, glossy 3D, microtexture, dense fur strands, grain, hatching, uniform heavy black outlines, airbrush-only gradients, excessive bloom, glowing cracks, transparent bodies, floating organs or decorative armor. Exactly three living creatures: four-legged feline with two shoulder graspers LEFT; four-limbed frog with integrated gliding membranes and one tail CENTER; four-legged sensory mole with nasal rays and two pleated sensory fans RIGHT."
+  },
+  "scope": "Static creature concepts and qualitative power design; no game-code integration."
+}

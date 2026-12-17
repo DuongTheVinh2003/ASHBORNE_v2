@@ -1,0 +1,58 @@
+{
+  "id": "du-ca",
+  "lineage": "Dụ Ca",
+  "rootTier": 4,
+  "date": "2026-12-07",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Ngân Vĩ",
+      "form": "Bọ cạp; tám chân đi, hai càng và một đuôi cong có các phiến giáp phát âm.",
+      "soundProduction": "Gờ cứng dưới phiến cọ vào bề mặt có rãnh ở đốt đuôi liền kề; phiến rung khuếch đại âm, co–duỗi đuôi điều chỉnh nhịp và khoảng âm. Cấu tạo fantasy Ashborne."
+    },
+    {
+      "index": 2,
+      "name": "Uyên Ca",
+      "form": "Nền sư tử biển, cổ vươn với gờ da mềm hai bên, tai thành thùy nhọn; hai vây trước, hai vây sau.",
+      "soundProduction": "Phát tiếng gọi nối thành thanh điệu; khi gọi trên mặt biển nhô đầu và cổ khỏi nước. Cơ quan và hiệu lực mê hoặc là thiết kế Ashborne."
+    }
+  ],
+  "power": "Nhiếp Thanh; quyền năng và giới hạn theo Ashborne-Concept-The-Combat.md, không thêm năng lực từ hình minh họa.",
+  "files": {
+    "art": "du-ca-ngan-vi-uyen-ca-art.png"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "userDecision": "ok rồi á chốt 2 loài này nha. Đến dòng tiếp theo",
+    "scope": "Hai loài, tên, hình tượng trong ảnh chung và cơ chế phát âm đã thảo luận; ảnh phác tĩnh ngoại hình.",
+    "approvedArtSha256": "213b66f05c92c988fa0a8c290382e649625b61bc2a754b68358b116a183d594a"
+  },
+  "references": [
+    {
+      "role": "Global painting style only",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Scorpion anatomy only; not magical sound power",
+      "sourcePage": "https://www.dndbeyond.com/monsters/5195026-giant-scorpion",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/58417/123/1000/1000/639226714851940076.jpeg"
+    },
+    {
+      "role": "California sea lion natural anatomy only; not magical sound power",
+      "sourcePage": "https://www.fisheries.noaa.gov/species/california-sea-lion",
+      "image": "https://www.fisheries.noaa.gov/s3/styles/original/s3/dam-migration/640x427-california-sea-lion.png?itok=o0Ui5Hsk"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "sourceImage": "exec-9498a0d2-9a28-4966-85d1-7f46b9c5b5a6.png",
+    "promptRecord": "Full original image_gen prompt in source chat immediately before the Ngân Vĩ sound-production discussion and final approval."
+  },
+  "notes": [
+    "One comparison image: Ngân Vĩ left, Uyên Ca right. Species do not share a mandatory anatomical motif.",
+    "Bọ Cạp Mỏ Quặng belongs to old reference-only Ấn Thú set and does not block this scorpion concept.",
+    "No new approval of a complete Dex layout, presence-sign or daily-life illustrations, sprite, animation, rig, runtime verification or game code integration."
+  ]
+}

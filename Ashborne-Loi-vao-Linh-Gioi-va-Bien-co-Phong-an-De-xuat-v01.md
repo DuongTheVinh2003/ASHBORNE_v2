@@ -34,7 +34,7 @@ Hội che giấu tọa độ, cách tác động và nội dung nguy hiểm củ
 
 ## 4 Phương án biến cố nên ưu tiên
 
-> **Bổ sung theo ý tưởng và câu trả lời mới của người dùng ngày 27/11/2026:** Kẻ mang huyết thống của một Ấn Thú bị phong ấn là người đứng sau; hắn sửa tài liệu và dẫn một hội viên khác ra tay. Xem [phương án phát triển huyết thống và biến cố](Ashborne-Bien-co-Phong-an-Ke-mang-Huyet-thong-De-xuat-v01.md). Phần cũ dưới đây lưu tiền đề ban đầu; không diễn giải kẻ mang huyết thống thành người bị một chủ mưu thứ ba điều khiển.
+> **Bổ sung theo ý tưởng và câu trả lời mới của người dùng ngày 27/11/2026:** Kẻ mang huyết thống của một Thủy Tổ bị phong ấn là người đứng sau; hắn sửa tài liệu và dẫn một hội viên khác ra tay. Xem [phương án phát triển huyết thống và biến cố](Ashborne-Bien-co-Phong-an-Ke-mang-Huyet-thong-De-xuat-v01.md). Phần cũ dưới đây lưu tiền đề ban đầu; không diễn giải kẻ mang huyết thống thành người bị một chủ mưu thứ ba điều khiển.
 
 Một thành viên nắm kỹ thuật bảo trì tin rằng hội đã giữ lại những phong ấn sai trái hoặc che giấu một hậu quả nghiêm trọng. Người này chủ động sửa một nghi thức, định giải phóng một đối tượng cụ thể. Một cá nhân hoặc nhóm khác cung cấp tài liệu đã bị sửa để dẫn việc can thiệp tới mục tiêu lớn hơn.
 

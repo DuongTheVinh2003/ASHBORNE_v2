@@ -1,0 +1,97 @@
+{
+  "id": 30,
+  "slug": "trung-nhan",
+  "title": "Trùng nhân",
+  "english": "Insectfolk",
+  "ref": "thri-kreen",
+  "tags": "Giáp ngoài · Bốn tay · Hai chân",
+  "hab": "Trại đá nơi đồng khô.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Phối hợp chi",
+      "Hai tay chính và<br>hai tay phụ nhỏ hơn."
+    ],
+    [
+      "Giáp ngoài",
+      "Các phiến giáp chitin<br>bảo vệ khối cơ thể."
+    ]
+  ],
+  "social": "Cùng xoắn dây và<br>đan tấm chắn nắng.",
+  "common": "Đầu, mắt kép và hàm · ví dụ.",
+  "details": [
+    "Mắt kép",
+    "Hàm",
+    "Khớp tay"
+  ],
+  "tools": "Giáo gọn · khiên · dao.",
+  "emblem": "Khớp chi và phiến giáp · đề xuất.",
+  "life": "Xoắn dây, đan tấm chắn nắng.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R30 Insectfolk / Trùng nhân. Representative anatomy D&D Thri-kreen: bipedal mantis-like insectoids, each exactly SIX total limbs: TWO large primary ARMS attached upper thorax, TWO slightly smaller secondary ARMS attached below them on lower thorax, TWO strong jointed hind LEGS supporting the standing body. Exactly FOUR HANDS readable per individual in main full-body view, all four arms separated cleanly. NO human extra shoulders, human skin face, mammal ears, hair, breasts, horns, spider abdomen, wings or giant additional legs. Triangular mantis head, TWO elongated compound eyes, mandibles at mouth, TWO long thin antennae clear and uncut; segmented neck/thorax, hard matte chitin plate carapace, articulated insect hands with useful pincered fingers, strong digitigrade-looking insect hindlegs with pointed toe structures. Male muted ochre/umber chitin, longer angular face and higher narrow thoracic plate; female muted sage with warm brown joint plates, wider head and larger separated eye shape, different antenna sweep and broad solid thorax. Differences through actual shape as well as colors, both mature same species. Practical short sleeveless dark slate/olive cloth mantle adapted around all FOUR arm roots and simple waist sash/tool belt, modest layered under-tunic panels on thorax and hips, NO human torso reshaped under costume, preserve exoskeleton. Four hands can be relaxed at varying low heights, no oversized carried weapon blocking arm count. Habitat low stone windbreak with woven canopy on dry grassland, no alien sci-fi technology. Main anatomy one lower-thorax attachment with two arm roots and clearly articulated chitin elbow; smaller compound eye, mandibles and antenna root. Equipment plain compact spear, light shield, utility knife. Emblem four joint-like short curves surrounding single scute. Same pair in everyday scene twisting cords and weaving a shade mat, all anatomical limbs plausible, four arms each, no forced psychic glow. Anatomical choice is concept proposal, not granting extra attacks or rules.",
+  "prompt": "Use case: stylized-concept. Make ONE original unlettered illustrated Ashborne race dossier, no multi-page collage. Input image1: approved High Elf folio is LAYOUT/NEGATIVE-SPACE template only. Replace all its subjects, costume, scenes, emblem and equipment with the specified race. Input image2: approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3: D&D illustration is SPECIES ANATOMY reference only, NOT action pose, texture, specific armor, origin, rules or alignment.\nSTYLE: clean hand-painted stylized 2D fantasy with shaped large light/midtone/shadow masses, natural organic substantial volume and silhouettes, selective edges, soft layered atmospheric backgrounds, matte materials and restrained surface details. Match project master, NOT photorealistic scaled/fur texture, 3D gloss, dense scratches, uniform black outlines, neon glow, bloom, or monotonous mechanical polygon faceting. Subject materials and anatomy must be readable at whole-page size. Ordinary practical modest adapted clothing, no ornate full armor.\nLAYOUT STRICT: 1024x1536 portrait, quiet pale ivory/peach paper; y0–265 COMPLETELY BLANK for later real font. Center x275–775,y315–1095 contains two full-body ADULT male left and female right at equal prominence and similar relative scale unless subject-specific override says otherwise. BOTH different identities through head, face/skull, brow, muzzle/beak, eye and proportions, not mere recoloring, no generic female human face on animal species. Species limb count STRICT as specified, do not assume all are two-armed or human-legged. Ears/horns/antennae/tails/wings/feet all contained; grounded feet/contact shadows; main poses calm 3/4, hands relaxed and visible. Left habitat ONLY x25–258,y390–635; keep x20–258,y650–1130 ENTIRELY EMPTY for separately typeset abilities. Right main biology study x790–1000,y390–630; smaller detail patches x795–930 at y670–755,y798–883,y925–1010; keep x940–1015 empty for labels. y1098–1210 blank for labels and bottom section headings. Bottom y1220–1460: equipment x25–330, wordless emblem x350–590, everyday scene x615–1000 showing the SAME TWO characters with identical personal faces, colors, clothing and species anatomy. Keep y1470–1536 blank caption area. No boxes, page frames or ornamental borders. Absolutely NO TEXT, titles, labels, digits, runes, glyphs, pseudo-writing or watermark anywhere. These are concept proposals, no numeric/gameplay claims.\n\nR30 Insectfolk / Trùng nhân. Representative anatomy D&D Thri-kreen: bipedal mantis-like insectoids, each exactly SIX total limbs: TWO large primary ARMS attached upper thorax, TWO slightly smaller secondary ARMS attached below them on lower thorax, TWO strong jointed hind LEGS supporting the standing body. Exactly FOUR HANDS readable per individual in main full-body view, all four arms separated cleanly. NO human extra shoulders, human skin face, mammal ears, hair, breasts, horns, spider abdomen, wings or giant additional legs. Triangular mantis head, TWO elongated compound eyes, mandibles at mouth, TWO long thin antennae clear and uncut; segmented neck/thorax, hard matte chitin plate carapace, articulated insect hands with useful pincered fingers, strong digitigrade-looking insect hindlegs with pointed toe structures. Male muted ochre/umber chitin, longer angular face and higher narrow thoracic plate; female muted sage with warm brown joint plates, wider head and larger separated eye shape, different antenna sweep and broad solid thorax. Differences through actual shape as well as colors, both mature same species. Practical short sleeveless dark slate/olive cloth mantle adapted around all FOUR arm roots and simple waist sash/tool belt, modest layered under-tunic panels on thorax and hips, NO human torso reshaped under costume, preserve exoskeleton. Four hands can be relaxed at varying low heights, no oversized carried weapon blocking arm count. Habitat low stone windbreak with woven canopy on dry grassland, no alien sci-fi technology. Main anatomy one lower-thorax attachment with two arm roots and clearly articulated chitin elbow; smaller compound eye, mandibles and antenna root. Equipment plain compact spear, light shield, utility knife. Emblem four joint-like short curves surrounding single scute. Same pair in everyday scene twisting cords and weaving a shade mat, all anatomical limbs plausible, four arms each, no forced psychic glow. Anatomical choice is concept proposal, not granting extra attacks or rules.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-b525ddbe-65be-4966-b997-fd7491ea09a9.png",
+  "art": "trung-nhan-art.png",
+  "typesetting": "trung-nhan.html",
+  "preview": "trung-nhan.png",
+  "sheetSha256": "70b8a0722fed57a1537ad458a0e9cc3f9edbbd94f9eac0284e3e7a6834234b5a",
+  "status": "concept_approved",
+  "referenceProvenance": {
+    "id": "thri-kreen",
+    "source": "https://www.dndbeyond.com/species/1121699-thri-kreen",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/28079/990/340/340/637961801065660697.png",
+    "local": "thri-kreen.png",
+    "role": "D&D anatomy only"
+  },
+  "review": {
+    "status": "concept_approved",
+    "paintingAndLayout": "Compared against project style and approved folio.",
+    "typography": "Veil v0.3 real TTF; rendered labels visually checked.",
+    "identity": "Main individuals and repeated everyday scene checked.",
+    "anatomy": "Species silhouette and shown limbs checked.",
+    "scope": "Concept only; cultural elements and broad-category representative forms are proposals.",
+    "limbCheck": "Four arms, two legs and two antennae per main individual."
+  },
+  "race": "Trùng nhân",
+  "englishName": "Insectfolk",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "trung-nhan-art.png",
+    "typesetting": "trung-nhan.html",
+    "sheet": "trung-nhan.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved folio geometry only"
+    },
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "references/thri-kreen.png",
+      "role": "D&D anatomical comparison only",
+      "source": "https://www.dndbeyond.com/species/1121699-thri-kreen"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Visual concepts for dossiers 25-31, including the proposed representative anatomy and adapted layout shown.",
+    "sheetSha256": "70b8a0722fed57a1537ad458a0e9cc3f9edbbd94f9eac0284e3e7a6834234b5a"
+  },
+  "notes": [
+    "Approved visual concept; cultural details and emblems do not automatically establish lore or gameplay rules.",
+    "No sprite, animation or gameplay integration implied."
+  ],
+  "representativeForm": {
+    "reference": "thri-kreen",
+    "status": "visual_concept_approved",
+    "scope": "Depicted anatomy only; D&D origin, alignment and full rules are not adopted."
+  }
+}

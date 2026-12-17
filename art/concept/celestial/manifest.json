@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "tool": "built-in ImageGen",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+  "sourcePreviewDirectory": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\30\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\ashborne-nhan-tao-va-ngoai-gioi",
+  "approval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+    "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+    "approvedSheetSha256": "a95a79f438d42a48bb992d49c545832419258f7219b195fd849c27e8e8e4db12",
+    "approvedArtSha256": "758e0ef86311bf695e7198a55f5e2648f661b2cb5e499e0c9bd35d3b5cef645b",
+    "typesettingSha256": "8da7cad4897dd0478e18a1b5a33975857ebd8dbb25873fbfbb57bcde250f1522"
+  },
+  "id": 58,
+  "slug": "thien-gioi-toc",
+  "title": "Thiên giới tộc",
+  "english": "Celestial · Mẫu Deva",
+  "ref": "deva",
+  "anatomy": "Choose DEVA-like representative: near-human mature faces, two arms, two legs and one separate pair of feathered wings from back, cool pale gray/silver skin and restrained warm accents. Two distinct adult identities in practical modest layered clothes, no full-body halo/bloom or human face copied from Elf; no wings replacing arms. This does not define all Celestials.",
+  "life": "Chữa thương cho người lữ hành.<br>Cách dựng cảnh là đề xuất.",
+  "presence": "Grounded sandal/boot contact if standing, no glowing permanent footprints, mandatory falling feathers or holy rune trail.",
+  "source": "https://www.dndbeyond.com/monsters/16840-deva",
+  "approvedLifePlan": "One individual uses a restrained healing touch on an injured traveler while another watches nearby. Healing capability directly sourced, particular aid scene proposed. No claim every Celestial has identical morality, deity, mission or spell list; no import of Mount Celestia.",
+  "tags": "Dáng người · Cánh lông vũ · Bảo hộ",
+  "hab": "Hiên đá trên đường núi.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Cánh lông vũ",
+      "Hai cánh mọc riêng ở lưng.<br>Tay và chân giữ hình người."
+    ],
+    [
+      "Chữa lành",
+      "Chạm tay chữa thương.<br>Tham khảo Healing Touch."
+    ]
+  ],
+  "social": "Giúp người gặp nạn.<br>Cảnh bảo hộ minh họa.",
+  "common": "Gốc cánh và cụm lông.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Lông cánh"
+  ],
+  "tools": "Dép tì nền bụi · suy từ hình thể.",
+  "emblem": "Cánh và bàn tay · đề xuất.",
+  "bioFoot": "Một dạng đại diện Celestial.<br>Cá thể và văn hóa còn đề xuất.",
+  "labels": [
+    "Nam",
+    "Nữ"
+  ],
+  "pairHeading": "Hình thể nam & nữ",
+  "layoutCss": "h1{font-size:65px;top:55px}.powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{top:642px;font-size:12px}",
+  "toolHeading": "Dấu hiện diện",
+  "subject": "R58 CELESTIAL, DEVA-like representative. Two distinct fully MATURE humanoid adults, male LEFT female RIGHT. Each exactly TWO normal humanlike ARMS and TWO humanlike LEGS PLUS TWO FEATHERED WINGS with separate paired roots from shoulder blades, no arm-to-wing replacement, no extra wing pair, no tail/horns. Wings folded slightly upward and tight behind each own body to fit x275–505 or x530–775, clearly visible all tips. Natural layered broad clusters of ivory/gray feathers with restrained warm ochre shadow, no individually inked hundreds of feather barbs. Skin muted pale silver/gray with subtle warmth, solid living material not glowing or translucent Ghost. Male broad mature angular face, wide straight nose, heavy brows and square chin, short pale ash-blond loosely swept hair. Female distinct adult broad cheekbones/longer curved nose/soft square chin/different eye shape, long pale silver hair simply tied back. Calm approachable solemnity, no haughty chin, glowing blank eyes, compulsory halo/crown or generic face copied from Elf; no pointed elf ears. Fully modest practical layered adapted linen/sage clothes: male ochre/flax high-neck sleeveless over-tunic with elbow sleeves beneath and gray trousers, female cool sage/cream wrapped over-tunic and charcoal ankle trousers; simple dull bronze clasps, no ornate full plate armor, bikini or naked chest. Humanlike HANDS FIVE fingers, feet in simple brown leather SANDALS with visible five human toes and sole straps. Main hands empty/relaxed, no held mace across body. Grounded sandal feet, no full-body bloom or dust magic.\nHabitat sheltered stone terrace by mountain road, no imported D&D divine plane or deity symbol. Main right study ONE feathered wing root and layered feather planes. Small individual eye, nose, feather grouping. Bottom LEFT matching leather sandal and human toes at contact on dusty stone with direct low local shadow, NO bare paw print, glowing permanent footprint, fallen feathers or religious rune. Wordless emblem simple feathered wings enclosing an open hand. Life SAME TWO distinctive Deva-like individuals aid ONE ordinary adult injured traveler seated on stone: female gently rests one hand at a bandaged forearm with one small restrained warm light at contact only, male stands nearby watching/steadying cloth, clear hands and no extra fingers, same faces/clothes/wings. Injury non-graphic, healing-touch inspiration, not claim all Celestials identical goodness, mission, bloodline or immortality.",
+  "prompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED fantasy race dossier artwork plate.\nInput image1 approved High Elf plate is PAGE GEOMETRY/NEGATIVE SPACE ONLY, replace ALL its elf faces/ears/clothes/tools/scenes. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3 subject illustration is ANATOMY/IDENTITY reference only, not its paint finish, exact costume/action pose, origin, alignment or game rules. User-agreed original form below prevails.\nStyle: clean hand-painted 2D fantasy using broad SHAPED light/mid/shadow color masses, substantial organic living volume and readable silhouette, natural material weight and selective clean edges, matte restrained surfaces, sparse purposeful details, layered cool background atmosphere with quiet warm accents. Same project master language, not photorealism, 3D gloss, toy/plastic look, mechanical polygon faceting everywhere, dense scratches/feathers/pores, blanket noise, black outline, neon glow or particles. Main figures stronger than secondary scenes.\nStrict 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 entirely BLANK for real-font typography later. Main TWO complete adult individuals x275–775,y315–1090, A/male LEFT x275–505 and B/female RIGHT x530–775 as specified; equal prominence/relative scale, different personal face/head/body designs, not a clone with hair change. All actual limbs/crowns/wings/tails fully contained, separate silhouettes, calm neutral three-quarter presentation. Species-specific body count prevails over humanoid template. Grounded contact where actual feet exist, water contact for Water Elemental. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, no limb/wing/shadow/cloth there. Habitat vignette ONLY x25–258,y390–635. Shared primary anatomy study x790–1000,y390–630; three small details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 empty for labels. Blank y1098–1210 for figure labels and section titles. Bottom pictures ONLY y1220–1460: left actual-contact PRESENCE study x25–330, center wordless emblem x350–590, right daily behavior x615–1000 showing SAME TWO identities/materials/clothing/anatomy. y1470–1536 blank for captions. No borders, frames, boxes, text, names, words, labels, digits, glyphs, runes, fake writing or watermark. Humanlike bodies modestly clothed; nonhuman natural bodies nonsexual. No gameplay/animation assets or numerical claims.\nSUBJECT:\nR58 CELESTIAL, DEVA-like representative. Two distinct fully MATURE humanoid adults, male LEFT female RIGHT. Each exactly TWO normal humanlike ARMS and TWO humanlike LEGS PLUS TWO FEATHERED WINGS with separate paired roots from shoulder blades, no arm-to-wing replacement, no extra wing pair, no tail/horns. Wings folded slightly upward and tight behind each own body to fit x275–505 or x530–775, clearly visible all tips. Natural layered broad clusters of ivory/gray feathers with restrained warm ochre shadow, no individually inked hundreds of feather barbs. Skin muted pale silver/gray with subtle warmth, solid living material not glowing or translucent Ghost. Male broad mature angular face, wide straight nose, heavy brows and square chin, short pale ash-blond loosely swept hair. Female distinct adult broad cheekbones/longer curved nose/soft square chin/different eye shape, long pale silver hair simply tied back. Calm approachable solemnity, no haughty chin, glowing blank eyes, compulsory halo/crown or generic face copied from Elf; no pointed elf ears. Fully modest practical layered adapted linen/sage clothes: male ochre/flax high-neck sleeveless over-tunic with elbow sleeves beneath and gray trousers, female cool sage/cream wrapped over-tunic and charcoal ankle trousers; simple dull bronze clasps, no ornate full plate armor, bikini or naked chest. Humanlike HANDS FIVE fingers, feet in simple brown leather SANDALS with visible five human toes and sole straps. Main hands empty/relaxed, no held mace across body. Grounded sandal feet, no full-body bloom or dust magic.\nHabitat sheltered stone terrace by mountain road, no imported D&D divine plane or deity symbol. Main right study ONE feathered wing root and layered feather planes. Small individual eye, nose, feather grouping. Bottom LEFT matching leather sandal and human toes at contact on dusty stone with direct low local shadow, NO bare paw print, glowing permanent footprint, fallen feathers or religious rune. Wordless emblem simple feathered wings enclosing an open hand. Life SAME TWO distinctive Deva-like individuals aid ONE ordinary adult injured traveler seated on stone: female gently rests one hand at a bandaged forearm with one small restrained warm light at contact only, male stands nearby watching/steadying cloth, clear hands and no extra fingers, same faces/clothes/wings. Injury non-graphic, healing-touch inspiration, not claim all Celestials identical goodness, mission, bloodline or immortality.",
+  "referenceProvenance": {
+    "id": "deva",
+    "source": "https://www.dndbeyond.com/monsters/16840-deva",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30761/784/1000/1000/638061093601900776.png",
+    "local": "deva.png",
+    "role": "D&D representative identity/anatomy reference only; Ashborne style and decisions take precedence."
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Global painting master and approved folio directly compared.",
+    "identity": "Two distinct adult examples and repeated life scene inspected.",
+    "anatomy": "Subject-specific materials, separate limbs/wings/tails and supporting feet checked. Gargoyle feet corrected consistently.",
+    "presence": "Contact studies match actual carved/fabricated/clawed/sandaled/booted anatomy; water shows active ripples only, no feet.",
+    "scope": "Static concept preview only; representative forms do not establish full lore, D&D ancestry, planes, morality or numerical rules.",
+    "typography": "Real Ashborne Veil v0.3 TTF, final full sheets visually inspected.",
+    "layout": "All six full-page renders reviewed. Text clear of main figures, wings, tails and water; labels aligned to actual closeups. Separate figure labels for representative individuals and male/female only where used."
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-dfc9afca-c37b-4b93-9710-9cd7a7df9d48.png",
+  "art": "thien-gioi-toc-art.png",
+  "typesetting": "thien-gioi-toc.html",
+  "preview": "thien-gioi-toc.png",
+  "sheetSha256": "a95a79f438d42a48bb992d49c545832419258f7219b195fd849c27e8e8e4db12",
+  "projectDirectory": "art/concept/celestial",
+  "files": {
+    "art": "thien-gioi-toc-art.png",
+    "typesetting": "thien-gioi-toc.html",
+    "sheet": "thien-gioi-toc.png"
+  }
+}

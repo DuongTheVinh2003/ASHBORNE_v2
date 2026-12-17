@@ -50,16 +50,16 @@ Các cách gọi như Quang Mạch, Thạch Ảnh, Băng Nham, Tro Đảo, Hải
 
 | Họ | Phạm vi | Vai trò | Nhận diện cần giữ |
 | --- | --- | --- | --- |
-| Niêm thể hoang — Slime | 58/58 vùng — 58 biến thể | Phân giải mùn, vật hữu cơ và khoáng; làm tầng sinh vật nền. | Lõi gel và màng thân biến dạng; bản địa độc lập với 54 dòng Ấn. |
+| Niêm thể hoang — Slime | 58/58 vùng — 58 biến thể | Theo làm rõ 01/12/2026: phân hủy mọi loại vật chất; phác bằng hữu cơ, kim loại và đá. Tốc độ/cơ chế chưa chốt. | Lõi gel và màng thân biến dạng; bản địa độc lập với 54 dòng Ấn. |
 | Tiểu long — Drake | 58/58 vùng — 58 biến thể | Thú săn mồi cỡ nhỏ đến vừa, bắt cá và động vật nhỏ; một số được thuần dưỡng. | Sinh vật bò sát trưởng thành bốn chi, không mặc định có cánh; không phải rồng con hoặc Long nhân. |
-| Ngụy vật — Mimic | 58/58 vùng — 58 biến thể | Ngụy trang phục kích sinh vật nhỏ và ăn xác; không mặc định thù địch mọi cư dân. | Thân mềm có lõi và mặt dính, sao dáng vật thể/vật liệu địa phương; không chỉ giả rương. |
-| Linh hỏa — Wisp | 58/58 vùng — 58 biến thể | Tích và trao linh lực môi trường, báo đường và cộng sinh; không mặc định là hồn người chết. | Hạch sống nhỏ được bao bằng linh quang, không mang hình người cố định; khác cơ thể nguyên tố thuần của hồ sơ 57. Dạng dưới nước có bọt/màng linh. |
+| Ngụy vật — Mimic | 58/58 vùng — 58 biến thể | Theo làm rõ 01/12/2026: dụ người/chủng hình người tương tác với vật ngụy trang; mở rương kích hoạt phản kích, không tự truy đuổi mọi người đi ngang. | Thân mềm có lõi và mặt dính, sao dáng vật thể/vật liệu địa phương; không chỉ giả rương. |
+| Linh hỏa — Wisp | 58/58 vùng — 58 biến thể | Theo làm rõ 01/12/2026: sinh từ linh hồn, ăn cảm xúc tiêu cực, không tự săn; ký sinh theo vật chủ mạnh, ăn cảm xúc của nạn nhân bị vật chủ uy hiếp. | Hạch được bao bằng linh quang, không mang hình người cố định; giữ tạo hình đã duyệt. Thiết lập mới thay mô tả chỉ nạp linh lực môi trường/cộng sinh cũ. |
 
-Đây là nhóm sinh vật nền thường gặp hơn hậu duệ Ấn Thú, có mật độ định tính riêng. Không hiểu phổ biến là mỗi bãi đất đều có cả bốn loài hoặc mọi vùng có số cá thể bằng nhau. Tại địa điểm có sinh cảnh phù hợp, cư dân quen thuộc với các biến thể này; hậu duệ Ấn Thú vẫn có phạm vi cục bộ và tính đặc hữu rõ hơn.
+Đây là nhóm sinh vật nền thường gặp hơn hậu duệ Thủy Tổ, có mật độ định tính riêng. Không hiểu phổ biến là mỗi bãi đất đều có cả bốn loài hoặc mọi vùng có số cá thể bằng nhau. Tại địa điểm có sinh cảnh phù hợp, cư dân quen thuộc với các biến thể này; hậu duệ Thủy Tổ vẫn có phạm vi cục bộ và tính đặc hữu rõ hơn.
 
 Khả năng thích nghi/biến đổi của bốn họ cao hơn các dòng hậu duệ Ấn theo quy luật fantasy. Các dạng vùng sống ổn định qua quần thể, không mặc định một cá thể đổi ngay mọi cơ quan khi sang vùng khác. Mỗi dạng có công dụng, nguồn nạp và giới hạn. Năng lực mạnh hơn về biến đổi không đồng nghĩa mạnh hơn các thủy tổ Ấn.
 
-Niêm thể ở hồ sơ 60 và Slime bản địa là cùng một họ: các dạng hoang sống như động vật, một số dòng có ý thức có thể làm NPC. Không tạo họ Niêm thể thứ hai để tăng số lượng. Tiểu long và Long nhân có thể có hình nét tương tự nhưng không tự được gộp phả hệ. Linh hỏa bản địa không tự thuộc dòng U linh hoặc nguồn gốc hình người.
+Niêm thể ở hồ sơ 60 và Slime bản địa là cùng một họ: các dạng hoang sống như động vật, một số dòng có ý thức có thể làm NPC. Không tạo họ Niêm thể thứ hai để tăng số lượng. Tiểu long và Long nhân có thể có hình nét tương tự nhưng không tự được gộp phả hệ. Linh hỏa sinh từ linh hồn theo làm rõ 01/12/2026, nhưng không tự thuộc dòng U linh hoặc chỉ sinh từ linh hồn hình người. Các bảng biến thể lịch sử chưa được duyệt lại theo thay đổi này; dùng [Dex hiện hành](worldbuilding/races-and-native-fauna-v01-2026-11-27/Dex-sinh-vat-ban-dia.md) để đối chiếu thiết lập nền.
 
 ## 4 Thống kê từng vùng
 
@@ -159,4 +159,4 @@ Bộ hậu duệ Ấn cũ đang có nhiều vị trí theo lục địa. Chưa g
 - [D&D Beyond Species catalog](https://www.dndbeyond.com/species): Có Eladrin, Sea Elf, Shadar-kai và Duergar, cho thấy các họ Elf/Dwarf có nhiều hướng thích nghi và biến đổi. Không đếm lại bản Legacy/2024 hoặc tên đồng nghĩa thành nhánh mới. Có cơ sở chọn Elf, Dwarf cùng Long nhân/cự nhân làm các họ ưu tiên trong phạm vi khảo sát, không chứng minh đứng đầu mọi IP.
 - [D&D Beyond Oozes](https://www.dndbeyond.com/posts/949-how-to-play-oozes-like-body-devouring-terrors): Nêu Gray Ooze, Ochre Jelly, Black Pudding và Gelatinous Cube như các hình tượng chất keo quen thuộc. Ashborne dùng Niêm thể bản địa riêng; không sao chép stat block hoặc công thức kết hợp.
 - [D&D Basic Rules 2014 Mimic](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-m): Mimic là sinh vật đổi hình vật thể và có đặc tính bám dính. Mở mô-típ sang vật liệu bản địa, cấu trúc sinh thái và thủy sinh bằng thiết kế riêng.
-- [D&D Basic Rules 2014 Will-o-wisp](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-w): Có hình tượng will-o-wisp; phiên bản D&D thuộc nhóm undead. Linh hỏa Ashborne là sinh vật bản địa kết từ môi trường linh lực, không mặc định là linh hồn người chết.
+- [D&D Basic Rules 2014 Will-o-wisp](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-w): Tham khảo hình tượng linh hồn phát quang và cách lơ lửng. Thiết lập Ashborne theo người dùng ngày 01/12/2026: sinh từ linh hồn, ăn cảm xúc tiêu cực của nạn nhân do vật chủ mạnh uy hiếp, không tự săn. Không coi toàn bộ giới hạn này là luật D&D đã xác minh hoặc tự nhập đạo đức/chỉ số D&D.

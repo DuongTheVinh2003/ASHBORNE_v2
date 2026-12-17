@@ -1,0 +1,86 @@
+{
+  "id": "long",
+  "name": "Rồng bay không cánh",
+  "englishName": "Long",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "long-art.png",
+    "source": "long-sheet.html",
+    "sheet": "long-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same FOUR-legged wingless Long glides low over a misty mountain lake, bending its long neck toward one fish just beneath surface. Four clawed legs visibly distinct, no wings, no riders, no rainstorm, no spell symbols. Small local ripples only."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature LONG / wingless eastern dragon: ONE long continuous serpentine body, EXACTLY FOUR short but strong clawed legs, absolutely NO wings or wing buds. Muted jade-green large scale masses, warm ivory belly, long dignified angular muzzle with restrained pair of flowing whiskers, two branched antler-like horns and sparse dark mane clumps. Each foot has FOUR distinct articulated scaled toes/claws without mammal pawpads. Graceful open S-shaped floating pose, all four legs separate and visible, full tail fit. No ornate jewelry or divine crown, no magical rings or glowing effects.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Bốn chân, không cánh; dấu tại bờ hồ khi đáp; lượn sát hồ bắt cá. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "c0c2c1f49c73f43b26bc757dd5af9f6a8b470577428bb72f737eeaebf13b3faf"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "b8901f1fedb2b76b499cb30845f18953dbc0f1b444240b7c1b45637f6d428cd9",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "b8901f1fedb2b76b499cb30845f18953dbc0f1b444240b7c1b45637f6d428cd9",
+    "artSha256": "c0c2c1f49c73f43b26bc757dd5af9f6a8b470577428bb72f737eeaebf13b3faf",
+    "sourceSha256": "40c88b6c8be87a6e66c97619fce308d46a387f30589ae2389ea1aeae69df7a47"
+  }
+}

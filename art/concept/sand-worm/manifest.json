@@ -1,0 +1,104 @@
+{
+  "id": "sand-worm",
+  "name": "Giun cát",
+  "englishName": "Sand Worm",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "sand-worm-art.png",
+    "source": "sand-worm-sheet.html",
+    "sheet": "sand-worm-sheet.png",
+    "prompt": "generation-prompt.json",
+    "presence": "sand-worm-presence.png"
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/purple-worm.png"
+  ],
+  "sources": [
+    "https://www.dndbeyond.com/monsters/5195174-purple-worm",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "userDecisions": {
+    "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+    "body": "A mature powerful SOFT-BODIED segmented sand worm, warm sandstone-ochre upper rings and muted umber belly. Limbless eyeless cylindrical body forms a tall loose S-curve; show entire tapered tail curled low behind with no stinger. Massive circular muscular mouth points three-quarter toward viewer, lined with a single clear outer ring of blunt ivory grinding teeth plus a few broad internal grinding plates. Menacing living heavy animal, no eyes or cute face. Big smooth flexible annular folds, NO DRAGON SCALES, hard armored plates, dorsal spikes, horns, fins or limbs. D&D worm supports radial mouth, burrowing body and bodily menace ONLY; do not copy purple plated armor, giant dorsal spikes, venom stinger, universal stone-tunneling or mandatory colossal scale.",
+    "presence": "A concealed sand worm creates a concave inward-draining sand whirlpool at its hiding place. Sand spirals and slides DOWN into a shaded central depression below surrounding ground level; the worm remains hidden. This replaces the raised traveling ridge and is the user-defined Ashborne behavior, not an official D&D track pattern.",
+    "scene": "ONE matching adult sand worm bursts obliquely out of loose sand toward a SMALL desert lizard at the edge of sparse rooted plants. Lizard recoils on sand ahead of open ring mouth. Worm body continues into sand so ambush and vibration-guided hunting are legible. No humans, bloody wounds, dragon head, or gigantic scale implied for every individual.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "presenceCorrection": {
+      "date": "2026-12-01",
+      "instruction": "User requested only sand-worm presence corrected to a subsiding sand vortex at its hiding place; other three dossiers unchanged.",
+      "caption": "Cát xoáy, lún thành phễu ở chỗ ẩn.<br>Hạt cát trượt vào tâm lõm."
+    }
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "413c92a948c811c90ce1a53e2041b9f8061deabc5e5702b3d85b82adbe04d0e4",
+    "presence": {
+      "tool": "built-in image_gen",
+      "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-97daaae3-09ae-4702-9baa-83bfbea5ac2e.png",
+      "sha256": "0649e17b208af23bc56c938a679999e341f4579ff5ac6efd0f99e34117ea78ba"
+    }
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "9b02bf758eab9a0c442461c094eafc4026d1cb1e16ea3b834ef99b3b0c7f3efd",
+    "sourceSha256": "27884153213e720b66275ce4f1d2fa41c2b39a719ebac176c7d6f0967a864bf1",
+    "visualInspection": "Revised presence has concave sand funnel and inward spiral at concealed worm hiding place. Native sheet uses separate corrected presence tile; unused old base-plate presence superseded. Other artwork, native text and three other dossiers remain unchanged.",
+    "presenceFile": "sand-worm-presence.png",
+    "presenceCorrectionCheck": {
+      "outsideChangedPixels": 0,
+      "changedPixelsWithinPresenceAndCaption": 304657,
+      "otherDossiersUnchanged": true,
+      "verifiedOtherFiles": 15,
+      "originalBasePlateUnchanged": true
+    },
+    "exportCheck": {
+      "images": true,
+      "fonts": [
+        true,
+        true,
+        true
+      ],
+      "missingText": false,
+      "matchesApprovedPixels": true,
+      "date": "2026-12-01"
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "runtimeValidation": false,
+    "style": "Broad painted value planes, restrained surface detail; reduced-size visual review before delivery"
+  },
+  "reviewGallery": "../underground-creatures.html",
+  "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/47139/182/1000/1000/638741964554588188.png",
+  "referenceComparison": "D&D source is analogue only: Ashborne body, powers and ecology take precedence. Presence signs and natural scenes are design inference approved for this trial, not standard D&D tracks.",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "413c92a948c811c90ce1a53e2041b9f8061deabc5e5702b3d85b82adbe04d0e4",
+      "source": "27884153213e720b66275ce4f1d2fa41c2b39a719ebac176c7d6f0967a864bf1",
+      "sheet": "9b02bf758eab9a0c442461c094eafc4026d1cb1e16ea3b834ef99b3b0c7f3efd",
+      "presence": "0649e17b208af23bc56c938a679999e341f4579ff5ac6efd0f99e34117ea78ba"
+    }
+  }
+}

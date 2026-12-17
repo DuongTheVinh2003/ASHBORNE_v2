@@ -1,0 +1,159 @@
+{
+  "id": "sand-worm",
+  "name": "Giun cát",
+  "english": "Sand Worm",
+  "ref": "purple-worm.png",
+  "source": "https://www.dndbeyond.com/monsters/5195174-purple-worm",
+  "body": "A mature powerful SOFT-BODIED segmented sand worm, warm sandstone-ochre upper rings and muted umber belly. Limbless eyeless cylindrical body forms a tall loose S-curve; show entire tapered tail curled low behind with no stinger. Massive circular muscular mouth points three-quarter toward viewer, lined with a single clear outer ring of blunt ivory grinding teeth plus a few broad internal grinding plates. Menacing living heavy animal, no eyes or cute face. Big smooth flexible annular folds, NO DRAGON SCALES, hard armored plates, dorsal spikes, horns, fins or limbs. D&D worm supports radial mouth, burrowing body and bodily menace ONLY; do not copy purple plated armor, giant dorsal spikes, venom stinger, universal stone-tunneling or mandatory colossal scale.",
+  "habitat": "A deep warm sand basin with distant cool layered cliffs, sparse tough plants around a low moist depression and exposed roots. No surface lake required, no buildings.",
+  "portrait": "Same soft ring mouth from three-quarter angle, obvious muscular lip and broad ivory grinding teeth rather than dragon jaw. Keep ring teeth simple and countable.",
+  "details": [
+    "Circular grinding teeth and soft muscular mouth rim, no second jaw",
+    "Two broad soft overlapping annular skin folds bending, no scales",
+    "A narrow glistening secretion film between body fold and slipping sand grains; no acid bubbling"
+  ],
+  "presence": "A concealed sand worm creates a concave inward-draining sand whirlpool at its hiding place. Sand spirals and slides DOWN into a shaded central depression below surrounding ground level; the worm remains hidden. This replaces the raised traveling ridge and is the user-defined Ashborne behavior, not an official D&D track pattern.",
+  "surface": "Close crop of soft ochre annular folds turning from lit sand color into umber shadow, broad matte skin planes with a few clinging sand grains, no armor.",
+  "life": "ONE matching adult sand worm bursts obliquely out of loose sand toward a SMALL desert lizard at the edge of sparse rooted plants. Lizard recoils on sand ahead of open ring mouth. Worm body continues into sand so ambush and vibration-guided hunting are legible. No humans, bloody wounds, dragon head, or gigantic scale implied for every individual.",
+  "text": {
+    "description": "Thân mềm nhiều đốt · Miệng nghiền · Cảm rung",
+    "habitat": "Bồn cát sâu, rìa mạch nước.<br>Sarqesh · nơi có nguồn thức ăn.",
+    "figure": "Thân mềm, vòng miệng nghiền khỏe.<br>Không cùng họ Wyrm.",
+    "powers": [
+      [
+        "Cảm rung",
+        "Dò chuyển động của con mồi<br>qua lớp cát quanh thân."
+      ],
+      [
+        "Đào cát nhanh",
+        "Dịch tiết làm cát trượt đi,<br>giúp thân lách qua nền rời."
+      ]
+    ],
+    "limit": "Đá đặc và nền kết chặt cản trở.<br>Di chuyển dài cần nguồn thức ăn.",
+    "behavior": "Ăn hữu cơ, rễ và động vật cát.<br>Cá thể lớn có thể săn mồi.",
+    "anatomy": "Vòng miệng cơ khỏe, răng nghiền.<br>Cận cảnh cùng cấu tạo hình chính.",
+    "features": [
+      [
+        "Miệng",
+        "Vòng răng;<br>nghiền thức ăn."
+      ],
+      [
+        "Đốt thân",
+        "Nếp mềm;<br>co uốn liên tiếp."
+      ],
+      [
+        "Dịch tiết",
+        "Giúp cát trượt<br>sát cơ thể."
+      ]
+    ],
+    "biology": "Kích thước thay đổi theo cá thể.<br>Thân mềm, không có vảy rồng.",
+    "presence": "Cát xoáy, lún thành phễu ở chỗ ẩn.<br>Hạt cát trượt vào tâm lõm.",
+    "surface": "Nếp da mềm chia thành đốt.<br>Màu cát ấm, bóng nâu trầm.",
+    "life": "Cá thể lớn trồi cát bắt mồi ở rìa cây.<br>Không mặc định mọi cá thể khổng lồ."
+  },
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: A mature powerful SOFT-BODIED segmented sand worm, warm sandstone-ochre upper rings and muted umber belly. Limbless eyeless cylindrical body forms a tall loose S-curve; show entire tapered tail curled low behind with no stinger. Massive circular muscular mouth points three-quarter toward viewer, lined with a single clear outer ring of blunt ivory grinding teeth plus a few broad internal grinding plates. Menacing living heavy animal, no eyes or cute face. Big smooth flexible annular folds, NO DRAGON SCALES, hard armored plates, dorsal spikes, horns, fins or limbs. D&D worm supports radial mouth, burrowing body and bodily menace ONLY; do not copy purple plated armor, giant dorsal spikes, venom stinger, universal stone-tunneling or mandatory colossal scale.\nHABITAT TILE: A deep warm sand basin with distant cool layered cliffs, sparse tough plants around a low moist depression and exposed roots. No surface lake required, no buildings.\nUPPER RIGHT BIOLOGY: Same soft ring mouth from three-quarter angle, obvious muscular lip and broad ivory grinding teeth rather than dragon jaw. Keep ring teeth simple and countable.\nTHREE ANATOMY TILES top to bottom: Circular grinding teeth and soft muscular mouth rim, no second jaw; Two broad soft overlapping annular skin folds bending, no scales; A narrow glistening secretion film between body fold and slipping sand grains; no acid bubbling\nBOTTOM LEFT PRESENCE: A concealed sand worm creates a concave inward-draining sand whirlpool at its hiding place. Sand spirals and slides DOWN into a shaded central depression below surrounding ground level; the worm remains hidden. This replaces the raised traveling ridge and is the user-defined Ashborne behavior, not an official D&D track pattern.\nBOTTOM CENTER SURFACE: Close crop of soft ochre annular folds turning from lit sand color into umber shadow, broad matte skin planes with a few clinging sand grains, no armor.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE matching adult sand worm bursts obliquely out of loose sand toward a SMALL desert lizard at the edge of sparse rooted plants. Lizard recoils on sand ahead of open ring mouth. Worm body continues into sand so ambush and vibration-guided hunting are legible. No humans, bloody wounds, dragon head, or gigantic scale implied for every individual.",
+  "refs": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+    "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/purple-worm.png"
+  ],
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-571e3e2a-3f21-42fb-b245-50c8bd3ad543.png",
+  "composition": {
+    "main": [
+      273,
+      411,
+      415,
+      675
+    ],
+    "habitat": [
+      29,
+      420,
+      236,
+      358
+    ],
+    "portrait": [
+      714,
+      413,
+      287,
+      264
+    ],
+    "details": [
+      [
+        729,
+        703,
+        147,
+        117
+      ],
+      [
+        729,
+        829,
+        147,
+        114
+      ],
+      [
+        729,
+        952,
+        147,
+        121
+      ]
+    ],
+    "presence": [
+      25,
+      1217,
+      308,
+      279
+    ],
+    "surface": [
+      346,
+      1217,
+      227,
+      279
+    ],
+    "life": [
+      585,
+      1217,
+      416,
+      279
+    ]
+  },
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+  "status": "approved",
+  "referenceRoles": [
+    "Mandatory global Ashborne painted style",
+    "Approved creature dossier layout and finish only",
+    "D&D analogue restricted by Ashborne anatomy and ecology"
+  ],
+  "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/47139/182/1000/1000/638741964554588188.png",
+  "presenceImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-97daaae3-09ae-4702-9baa-83bfbea5ac2e.png",
+  "presenceEdit": {
+    "date": "2026-12-01",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: precise-object-edit.\nAsset type: replacement ecological-presence vignette for the existing Ashborne sand-worm static concept dossier.\nREFERENCE ROLES: input1 mandatory global Ashborne hand-painted 2D style. Input2 existing sand-worm art-only plate EDIT TARGET; change the CONTENT of its BOTTOM-LEFT ecological-presence tile only, but deliver that replacement tile as ONE STANDALONE LANDSCAPE IMAGE, not a whole dossier. Input3 current finished dossier is layout/finish reference ONLY, no text to copy. Main worm anatomy, portrait, other anatomical studies, habitat and hunting scene remain outside this edit.\nPRIMARY REQUEST / AUTHORITATIVE ASHBORNE CORRECTION: a concealed sand worm makes the ground at its hiding place SINK INTO A SAND WHIRLPOOL. Replace the raised traveling sand ridge with a clearly CONCAVE, INWARD-DRAINING SAND FUNNEL at rest over its hiding place.\nCOMPOSITION: ONE near-square landscape 5:4 painted scene, edge-to-edge, slightly elevated oblique viewpoint so we clearly see INTO the hollow. A broad circular/elliptical depression occupies the lower-middle two-thirds of scene; its level falls BELOW the surrounding flat sand. Three or four asymmetric curved bands of golden sand spiral DOWN AND IN toward a small umber shaded central dimple. Loose grains and thin sheets slide down the inside walls; low natural rim follows existing ground level. This is a SUNKEN BOWL / FUNNEL in the desert ground, NOT a mound, upward coil, raised dune, whirlwind, tornado, open monster mouth or opaque black portal. Worm stays entirely hidden below; no eyes, teeth, tentacles or exposed body. No invented magical light, smoke, flying dust plume, rippling water, compass, arrows, labels or symbols.\nKeep same environment as original presence tile: warm ochre sand basin, restrained cool layered rocky cliffs in distant upper background, sparse tough plant/root at OUTER edge of depression to clarify stable surrounding ground. Shaded inner wall makes depth unambiguous, no raised central peak. Surrounding desert reads as ground above the funnel.\nSTYLE: exactly input1/2 simple broad hand-painted shapes, 3 major value groups, matte surfaces, selective organic edges, quiet cool distant layers and warm sand. LARGE readable inward spiral and concavity at 250px. No realistic micrograins or airbrushed realism, glossy 3D, dense detail, uniform dark outlines or excessive particles. No typography, caption, title, watermark, frame, gutters or other panels.\nDeliver ONLY the revised presence scene. This is the user's fictional creature ecology, not a claim of an official D&D track pattern.",
+    "refs": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-concepts/sand-worm/sand-worm-art.png",
+      "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-concepts/sand-worm/sand-worm-sheet.png"
+    ],
+    "caption": "Cát xoáy, lún thành phễu ở chỗ ẩn.<br>Hạt cát trượt vào tâm lõm.",
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-97daaae3-09ae-4702-9baa-83bfbea5ac2e.png",
+    "authorization": "User requested only sand-worm presence corrected to a subsiding sand vortex at its hiding place; other three dossiers unchanged."
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "413c92a948c811c90ce1a53e2041b9f8061deabc5e5702b3d85b82adbe04d0e4",
+      "source": "27884153213e720b66275ce4f1d2fa41c2b39a719ebac176c7d6f0967a864bf1",
+      "sheet": "9b02bf758eab9a0c442461c094eafc4026d1cb1e16ea3b834ef99b3b0c7f3efd",
+      "presence": "0649e17b208af23bc56c938a679999e341f4579ff5ac6efd0f99e34117ea78ba"
+    }
+  },
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/purple-worm.png"
+  ]
+}

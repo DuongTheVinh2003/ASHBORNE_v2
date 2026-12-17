@@ -1,5 +1,7 @@
 # Ashborne Hệ sinh vật và phân bố Tam Giới đề xuất v01
 
+**Hiệu lực bộ Ấn Thú cũ — 02/12/2026:** Tài liệu này thuộc bộ cũ, **chỉ dùng tham khảo, không dùng đưa vào game**. Những ghi nhận duyệt và quy định hiện hành ở phần lịch sử bên dưới không còn là phép kế thừa vào dàn Thủy Tổ mới. Nguồn mới đã chốt bốn dòng Cổ Căn, Sơn Cốt, Uyên Mẫu, Lôi Thai tại [concept thẻ combat](Ashborne-Concept-The-Combat.md#bốn-dòng-thủy-tổ-đã-chốt-nội-dung--02122026). Giữ tệp để tra cứu, không tự xóa hoặc sửa code.
+
 **Bản lịch sử.** Phần sức mạnh hậu duệ đã được thay bằng [v02 có hai nguồn sức mạnh](Ashborne-He-Sinh-Vat-va-Phan-Bo-Tam-Gioi-De-xuat-v02.md).
 
 Ngày: **27/11/2026**. Phân bố và tên nhánh là đề xuất; mô-típ thủy tổ và thay đổi 2♥ ghi dưới đây là quyết định của người dùng.

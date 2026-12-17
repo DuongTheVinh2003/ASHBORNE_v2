@@ -1,0 +1,123 @@
+{
+  "id": "cloud-fish",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Produce ONE portrait 1024x1536 art-only creature dossier plate, for Ashborne static creature concept design serving both Dex and later gameplay design.\nREFERENCE ROLES: input 1 mandatory global Ashborne 2D painted art style; input 2 approved creature dossier layout/finish ONLY, do not copy the seahorse or any sea elements; input 3 D&D recognition reference ONLY as limited below. Render the new Ashborne identity and agreed ecology, not a copy of D&D lore or realism.\nSTYLE: clean broad hand-painted shaped light/midtone/shadow masses, matte restrained texture, selective organic edges, large readable anatomical forms. Cool layered atmosphere in scenes, earthy warm accents. Warm ivory plain paper elsewhere. NO photography, glossy 3D, dense texture, heavy black outlines, dense particles, airbrush blur, text, titles, labels, lettering, watermarks, symbols, diagrams with arrows, panel numbers or UI. All Vietnamese typography will be composed separately.\nLAYOUT EXACTLY: top 0-330 blank ivory for native text. Main WHOLE mature creature on ivory, largest and fully contained x280-735 y400-1080 with clear air around its silhouette. A single habitat tile x20-265 y400-710. Large head or important biology close-up x760-1000 y400-650. Three independent anatomy detail tiles x760-890 at y710-820,835-945,960-1070. Bottom row y1220-1470: left ecological presence tile x20-330; center surface detail x350-600; right ONE natural behavior scene x620-1000. Separate all studies with clean blank ivory gutters. Blank bands y1100-1210 and1475-1536 for native labels/captions. Never let main creature touch sidebar pictures. No duplicated main body, no montage mixing species, no humans, harness, saddles or equipment.\nThe exact same species anatomy, coloration and identifying features must recur consistently in all studies. Ecological presence uses an observable relation with environment/body properties; no generic footprints, lasting aerial movement trails, icons or magical glyphs. Effects restrained and do not hide anatomy.\n\nSPECIES IDENTITY: ONE slender fusiform living aerial FISH with a clear fish head, TWO normal lateral eyes, small terminal mouth, gill cover, elongated narrow body and forked tail. ONE PAIR of large long flexible PECTORAL SAIL FINS grows from the shoulders, with a few broad structural rays; modest small dorsal/ventral median fins, no extra wings or limbs. Muted blue-grey dorsal body, ivory belly, broad amber-edged pale blue sail membranes. The fish curves gently upward diagonally so its ENTIRE body, both sail fins and forked tail fit the main portrait column. Long lateral body not diamond ray, no seahorse snout/coil, shark maw or Scavver single eye. Mature natural animal, not smiling pet. D&D input3 supports fish-body-in-air idea only: DO NOT copy one-eyed predatory scavvers, huge teeth, poisonous gas or starfield.\nHABITAT: A floating rocky island edge high within a cool layered cloud sea, sparse hardy wind-bent plants on the rock, calm aerial current corridor, sky visibly NOT underwater.\nUPPER RIGHT BIOLOGY: Fish head in three-quarter view, clear normal lateral eye, gill cover and root of the sail fin; same face/colors as main.\nTHREE DETAIL TILES top to bottom: One large shoulder sail-fin membrane with three broad supporting rays and thin amber edge; Normal lateral eye and simple sensory ridge near gill cover, no floating magical sensor; Forked tail base and two long tapering tail lobes; actual skin not feathers\nBOTTOM LEFT ECOLOGICAL PRESENCE: View from BELOW the rim of a thick cloud bank: FIVE muted fish-shaped shadows with their sail-fin silhouettes become visible within the cloud underside, all banking together along one corridor. Bodies remain partly obscured by cloud, rhythmic grouped shadows are the clue. A few clean negative sky gaps separate the sail silhouettes. No long contrails, wakes, sonar symbols, literal music notes or text; membrane rustling is explained later by a native caption.\nBOTTOM CENTER SURFACE: Large close view of muted blue-grey fish skin transitioning to ivory belly and a pale blue amber-edged fin membrane, broad clean living surfaces, no dense individual scale noise.\nBOTTOM RIGHT SINGLE NATURAL BEHAVIOR: A small school of FIVE matching cloudfish circles the EDGE of a floating island and feeds on a sparse cluster of tiny airborne insects/organic morsels carried by the current. Nearest fish has a slightly open small mouth toward one insect, same sail fins and fork tail. Layered clouds below and open pale sky above make aerial feeding unambiguous. No water, corals, boats or new portal.",
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-4a061dd0-f7b2-4abb-80e3-450cf46784ac.png",
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+    "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/flying-references/scavvers.jpg"
+  ],
+  "referenceRoles": [
+    "Mandatory global Ashborne style",
+    "Approved creature dossier layout and finish only",
+    "D&D recognition analogy only; approved Ashborne anatomy/behavior takes precedence"
+  ],
+  "source": {
+    "page": "https://www.dndbeyond.com/posts/1303-space-hamsters-and-other-curious-creatures-youll",
+    "image": "https://www.dndbeyond.com/attachments/9/994/scavvers.jpg",
+    "comparison": "Scavvers establish a D&D fish-shaped aerial/space creature analogy. Cloudfish remains Ashborne with normal paired lateral eyes, sail fins, group sensing and cloud ecology; no Scavver one eye, predator mouth, poison gas or Spelljammer air-envelope rules imported."
+  },
+  "composition": {
+    "main": [
+      132,
+      388,
+      596,
+      718
+    ],
+    "mainClip": "polygon(25% 0,100% 0,100% 100%,0 100%,0 64%,25% 64%)",
+    "habitat": [
+      21,
+      417,
+      258,
+      418
+    ],
+    "portrait": [
+      737,
+      411,
+      265,
+      223
+    ],
+    "details": [
+      [
+        737,
+        653,
+        266,
+        151
+      ],
+      [
+        737,
+        823,
+        266,
+        110
+      ],
+      [
+        737,
+        953,
+        266,
+        147
+      ]
+    ],
+    "presence": [
+      20,
+      1160,
+      322,
+      302
+    ],
+    "surface": [
+      362,
+      1160,
+      230,
+      302
+    ],
+    "life": [
+      611,
+      1160,
+      392,
+      302
+    ]
+  },
+  "nativeText": {
+    "description": "Thân thon · Vây buồm · Đuôi chẻ",
+    "habitat": "Rìa đảo mây, hành lang khí lưu.<br>Quần thể cư trú tại Linh giới.",
+    "figure": "Thân cá và vây buồm tách rõ.<br>Đuôi chẻ, chuyển hướng cùng đàn.",
+    "powers": [
+      [
+        "Liên kết cảm nhận",
+        "Cả đàn phối hợp định hướng<br>và tránh kẻ săn tầng cao."
+      ],
+      [
+        "Điều chỉnh khí sát vây",
+        "Đón luồng khí quanh màng vây<br>để giữ đội hình di chuyển."
+      ]
+    ],
+    "limit": "Tách đàn lâu dễ mất phương hướng.<br>Không chống được mọi cơn bão.",
+    "behavior": "Ăn sinh vật nhỏ, hữu cơ theo gió.<br>Không tự mở cổng giữa các cõi.",
+    "anatomy": "Đầu cá, mắt bên và gốc vây buồm.<br>Mẫu tạo hình riêng của Ashborne.",
+    "features": [
+      [
+        "Vây buồm",
+        "Màng rộng;<br>có tia đỡ."
+      ],
+      [
+        "Cảm nhận",
+        "Vùng đầu;<br>phối hợp đàn."
+      ],
+      [
+        "Đuôi chẻ",
+        "Hai thùy;<br>chuyển hướng."
+      ]
+    ],
+    "biology": "Không phải cá đuối hay cá ngựa.<br>Không nhập đặc tính Scavver.",
+    "presence": "Bóng vây đổi hướng dưới rìa mây.<br>Tiếng màng vây rì rào báo đàn ở gần.",
+    "surface": "Da thân và màng vây tách chất.<br>Mảng lớn, chi tiết có tiết chế.",
+    "life": "Đàn đón thức ăn quanh rìa đảo mây.<br>Kiếm ăn theo khí lưu, không bơi trong nước."
+  },
+  "authorization": "User: làm đi bạn, after the four-row discussion of appearance, ecological presence and natural life scenes. Static concepts only.",
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/scavvers.jpg"
+  ]
+}

@@ -3,9 +3,33 @@ import assert from 'node:assert/strict';
 import * as G from '../game.mjs';
 import * as Siege from '../siege.mjs';
 import {campaign} from './policy.mjs';
+import {World} from '../world.mjs';
 function siege(s,trial=false){assert.ok(G.startSiege(s,trial));for(let n=0;n<800&&s.phase==='siege';n++)G.siegeTick(s);return s.siege;}
 function combat(seed=1,style='shield'){const s=G.createGame(seed);s.deckStyle=style;siege(s);assert.equal(s.phase,'breach');G.startEncounter(s);return s;}
 function hand(s,ids){s.battle.hand=ids.map((id,i)=>({id,uid:'test-'+i}));s.battle.selected=s.battle.hand.map(c=>c.uid);}
+
+test('2.5D camera keeps every living sprite and its status above the card dock at both orbit limits',()=>{
+ const s=combat();s.battle.enemies.push({...JSON.parse(JSON.stringify(s.battle.enemies[0])),key:'second',id:'iceguard'});s.battle.enemies[0].id='dragon';
+ for(const [w,h] of [[1920,870],[1366,768],[900,650]])for(const yaw of [-.45,-.2,.45]){
+  const view=Object.create(World.prototype);Object.assign(view,{state:s,w,h,yaw,viewport:{left:w*.1,right:w*.9,top:185,bottom:h-305}});view.fit();
+  for(const a of view.combatActors()){const p=view.project(a.x,a.z),size=a.worldSize*p.scale,head=p.y-size*1.25*(a.role==='turtle'?.43:.83);assert.ok(head-55>=160,'status clipped by header');assert.ok(p.y<view.viewport.bottom,'sprite covered by dock');assert.ok(p.x-size/2>0&&p.x+size/2<w,'sprite outside screen');}
+ }
+});
+
+test('raised cards auto-target one survivor; self cards raise freely among several enemies',()=>{
+ const s=combat();hand(s,['slash']);s.battle.selected=[];assert.equal(G.raisedTarget(s,'test-0'),s.battle.enemies[0].key);assert.equal(G.raisedTarget(s,'test-0',null,false),null);
+ const second={...JSON.parse(JSON.stringify(s.battle.enemies[0])),key:'second'};s.battle.enemies.push(second);assert.equal(G.raisedTarget(s,'test-0'),null);assert.equal(G.queueRaisedCard(s,'test-0'),false);assert.equal(s.battle.mana,5);
+ assert.equal(G.raisedTarget(s,'test-0','second'),'second');hand(s,['guard']);s.battle.selected=[];assert.ok(G.queueRaisedCard(s,'test-0'));G.advanceCast(s,4000);assert.equal(s.battle.shield,9);assert.equal(second.hp,45);
+ second.hp=0;hand(s,['slash']);s.battle.selected=[];assert.ok(G.raisedTarget(s,'test-0'));assert.equal(G.cardTarget('raise'),'enemy');
+});
+test('a self-effect prefix can take its first explicit attack target; attacks cannot switch an existing target',()=>{
+ const s=combat();s.battle.enemies.push({...JSON.parse(JSON.stringify(s.battle.enemies[0])),key:'second'});hand(s,['fire','slash','counter']);s.battle.selected=[];
+ assert.ok(G.queueRaisedCard(s,'test-0'));assert.ok(G.queueRaisedCard(s,'test-1','second'));assert.equal(s.battle.cast.target,'second');assert.equal(G.queueRaisedCard(s,'test-2','enemy-0'),false);G.advanceCast(s,4000);assert.equal(s.battle.enemies[0].hp,45);assert.equal(s.battle.enemies[1].hp,33);
+});
+test('enemy turns expose shield and damage events while applying their declared intent exactly once',()=>{
+ const s=combat(),b=s.battle;G.endTurn(s);assert.equal(b.turn,2);assert.equal(s.hp,45);assert.equal(b.lastEnemyActions[0].type,'shield');assert.equal(b.lastEnemyActions[0].value,8);assert.equal(b.enemies[0].shield,8);
+ b.shield=3;G.endTurn(s);assert.equal(b.turn,3);assert.equal(s.hp,39);assert.equal(b.lastEnemyActions[0].type,'attack');assert.equal(b.lastEnemyActions[0].hpLoss,6);assert.equal(b.lastEnemyActions[0].blocked,3);
+});
 
 test('20 deployment cells accept independent same-type armies; occupied drops do not swap',()=>{const s=G.createGame();assert.equal(s.formation.length,20);assert.ok(s.formation.includes('shield-a')&&s.formation.includes('shield-b'));const old=s.formation.slice();assert.equal(G.setFormation(s,3,'shield-a'),false);assert.deepEqual(s.formation,old);assert.ok(G.setFormation(s,4,'shield-a'));assert.equal(s.formation.filter(id=>id==='shield-a').length,1);assert.equal(s.formation[1],null);});
 test('same troops have multiple winning spatial deployments with distinct outcomes',()=>{const ids=['shield-a','shield-b','spear-a','archer-a','archer-b','mage-a'];const results=[];for(const slots of [[1,3,7,11,13,17],[3,4,8,13,14,18]]){const s=G.createGame(1);s.formation=Array(20).fill(null);slots.forEach((cell,i)=>s.formation[cell]=ids[i]);const b=siege(s);assert.equal(b.result,'won');results.push([b.tick,b.losses]);}assert.notDeepEqual(results[0],results[1]);});

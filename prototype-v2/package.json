@@ -5,8 +5,10 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "build": "node build.mjs",
+    "build": "node prepare-ui.mjs && node build.mjs",
     "test": "node tests/game.test.mjs"
   },
-  "dependencies": { "three": "0.170.0" }
+  "dependencies": {
+    "three": "0.170.0"
+  }
 }

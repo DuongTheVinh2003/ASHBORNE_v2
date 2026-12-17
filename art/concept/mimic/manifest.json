@@ -1,0 +1,83 @@
+{
+  "id": "mimic",
+  "name": "Ngụy vật",
+  "englishName": "Mimic",
+  "date": "2026-11-30",
+  "status": "approved_static_concept",
+  "approvedLayout": "high-elf-v04 / approved-wireframe-v02, creature branch",
+  "files": {
+    "art": "mimic-art.png",
+    "source": "mimic-sheet.html",
+    "sheet": "mimic-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23",
+    "Ashborne-Chung-Toc-Thich-Nghi-va-Sinh-Vat-Ban-Dia-De-xuat-v01.md",
+    "worldbuilding/races-and-native-fauna-v01-2026-11-27/Dex-sinh-vat-ban-dia.md",
+    "Ashborne-Ra-soat-Nen-tang-The-gioi-2026-11-27.md"
+  ],
+  "references": [
+    "art/style-reference/approved-scene-v2.png",
+    "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "art/concept/high-elf-v04-2026-11-27/references/approved-wireframe-v02.png",
+    "references/dnd-mimic.jpg"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "files": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "art/fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "notes": [
+    "Static concept art for Dex and future gameplay design; no sprites, animation, rig or gameplay integration.",
+    "Shared Ashborne style and real Ashborne Veil v0.3 TTF preserved.",
+    "D&D references inform archetype; user-defined Ashborne behavior is recorded separately."
+  ],
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "c6258fdaeddf22fbc3c8b0fdb6bc90edb8b350dbd83e2613f4cfb43058f0650d",
+    "visualInspection": "Main embedded identity studies retained; dust drag trace replaces body-part-like trail; adult humanoid is lifting the lid while the Mimic reveals jaws and prepares a response."
+  },
+  "deliveryScope": "Static concept sketch / Dex dossier",
+  "decisions": [
+    "Current and future creature tasks are static concept sketches only until separately requested.",
+    "Slime is amorphous mucus; no obligatory cube, sphere or permanent geometric body.",
+    "D&D supplies species identity; Ashborne approved-scene-v2 supplies style."
+  ],
+  "updated": "2026-12-01",
+  "designStatus": "User approved current static dossier including revised signs, behavior and lore text on 2026-12-01. No runtime asset or animation approval implied.",
+  "revision": {
+    "date": "2026-12-01",
+    "scope": "Static concept dossier only",
+    "decisions": [
+      "Disguise primarily attracts humans and humanoid peoples.",
+      "User confirmed that opening the chest is an interaction triggering retaliation; no unprovoked pursuit of passersby."
+    ],
+    "prompt": "generation-prompt.json",
+    "runtimeChanges": false,
+    "status": "approved_by_user"
+  },
+  "temperament": "Opening the disguised chest triggers retaliation; does not automatically pursue passersby.",
+  "approval": {
+    "date": "2026-12-01",
+    "userDecision": "chốt 3 loài đầu như này nha",
+    "scope": "Current static creature dossier, main identity, revised signs, behavior illustrations and related text",
+    "approvedSheetSha256": "c6258fdaeddf22fbc3c8b0fdb6bc90edb8b350dbd83e2613f4cfb43058f0650d"
+  }
+}

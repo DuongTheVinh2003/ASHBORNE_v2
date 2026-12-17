@@ -1,0 +1,101 @@
+{
+  "id": "bell-ray",
+  "name": "Cá đuối chuông",
+  "englishName": "Bell Ray",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "bell-ray-art.png",
+    "source": "bell-ray-sheet.html",
+    "sheet": "bell-ray-sheet.png",
+    "prompt": "generation-prompt.json",
+    "presence": "bell-ray-presence.png"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; one behavior scene as authorized after discussion.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/noaa-manta.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://www.fisheries.noaa.gov/species/giant-manta-ray"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "scene": "A small group of THREE matching Bell Rays glides calmly around a natural reef; the nearest banks to reveal the same THREE ventral organic resonance pockets, the two distant rays faint and simplified. No people or predators, no battle, no glowing sonar circles.",
+    "presenceRevision": {
+      "date": "2026-12-01",
+      "authorization": "User accepted the ecological-presence proposals, asked about static readability, then instructed: sửa lại bản phác đi.",
+      "description": "Đàn thường tụ tại nơi hai luồng nước giao nhau, giàu phù du. Khi dò đường, các khoang bụng cộng hưởng thành tiếng ngân chồng lớp như dàn chuông xa dưới nước; âm thanh báo đàn đang hiện diện.",
+      "scope": "Replace section 05 image and caption only; original creature/body/biology/surface/activity images unchanged."
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "One mature BELL RAY, an Ashborne aquatic ray. Flattened muscular diamond body, EXACTLY TWO broad winglike pectoral fins, short paired cephalic lobes at the terminal mouth, small lateral eyes, and ONE long slender flexible tail. No legs, hands, dragon wings, stinger, horns or human face. Dark muted ocean-teal dorsal surface, warm pale ivory belly and restrained bronze tissue accents. The distinctive Ashborne feature is THREE large biological BELL-SHAPED RESONANCE POCKETS integrated into the ventral midline BETWEEN the gill rows: organic flared cup-like muscle folds with tapered roots, readable at reduced size, neither literal metal bells, jewelry, mechanical speakers nor exposed organs. Every repeated ray has the same three pockets. Main pose gently BANKS toward viewer so whole broad fins and long tail fit in central column and the underside pockets are clearly visible. Mature natural proportions, no smiling cartoon face.",
+    "style": "Broad matte painted planes, distinct body structure and legible functional anatomy",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Hình thể gốc giữ nguyên. Dấu hiện diện thể hiện qua đặc tính môi trường và sinh vật: Đàn thường tụ tại nơi hai luồng nước giao nhau, giàu phù du. Khi dò đường, các khoang bụng cộng hưởng thành tiếng ngân chồng lớp như dàn chuông xa dưới nước; âm thanh báo đàn đang hiện diện. Static concept only; runtime not validated.",
+    "presenceSign": "Đàn thường tụ tại nơi hai luồng nước giao nhau, giàu phù du. Khi dò đường, các khoang bụng cộng hưởng thành tiếng ngân chồng lớp như dàn chuông xa dưới nước; âm thanh báo đàn đang hiện diện."
+  },
+  "notes": [
+    "One behavior scene only; no split combat/cooperation footer.",
+    "Special abilities follow Ashborne documents; not imported as universal D&D or real-world biology.",
+    "No sprites, animation, rig, numerical balance or game-code integration.",
+    "Section 05 now uses separate ecological-presence artwork; the old trace tile embedded in the original art plate is not displayed in the current dossier."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "a406532d7d52b3cf89ffffa719d3b101422253d0c34af64501b9f6a0a31671fc",
+    "presenceImageSha256": "49868e93a568543bc309f3e1816676aba9e0f245bb3dc44ab97dad9e848ed866"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "5af75d9c6ab4a30b9e340a261216d45a7ed84174bac156d73a810fe3724b2918",
+    "visualInspection": "Reviewed each ecological-presence tile and final four-tile overview. At dossier size the ray school and ventral organs, fish shelter, attached adhesive joins and seahorse tails/refractive streaks remain legible. Sound is explained by native text. Other illustration sections preserved exactly in HTML and original art SHA-256. No text overlap/overflow; all fonts/images loaded.",
+    "sourceSha256": "f21fcb11df4bce042ed1ec17890caeb8df3239a3ac99b70ff6a742cc82e9189a",
+    "originalArtUnchanged": true,
+    "presencePanelCount": 1,
+    "presenceImageSha256": "49868e93a568543bc309f3e1816676aba9e0f245bb3dc44ab97dad9e848ed866"
+  },
+  "reviewGallery": "../aquatic-creatures.html",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok đẹp rồi á <3. Tiếp theo là đến các loài nào",
+    "scope": "Current four complete static dossiers, including revised ecological-presence panels and captions. No runtime/animation approval.",
+    "sha256": {
+      "art": "a406532d7d52b3cf89ffffa719d3b101422253d0c34af64501b9f6a0a31671fc",
+      "source": "f21fcb11df4bce042ed1ec17890caeb8df3239a3ac99b70ff6a742cc82e9189a",
+      "sheet": "5af75d9c6ab4a30b9e340a261216d45a7ed84174bac156d73a810fe3724b2918",
+      "presence": "49868e93a568543bc309f3e1816676aba9e0f245bb3dc44ab97dad9e848ed866"
+    }
+  }
+}

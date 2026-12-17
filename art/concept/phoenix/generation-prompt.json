@@ -1,0 +1,169 @@
+{
+  "id": "phoenix",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. STYLE CORRECTION of the existing Ashborne creature plate. Input1 is the edit target; input2 is the APPROVED GAMEPLAY ART STYLE and is the dominant rendering authority; input3 is the approved Cloudfish creature plate supporting simplified large color planes ONLY, never copy its fish anatomy or blue palette.\nThe user rejected input1 because it is TOO REALISTIC and too detailed for gameplay-oriented concept design. Repaint EVERY illustration on the plate to the markedly SIMPLER level of input2. This is a CLEAN PAINTED SHAPE BLOCK-IN, not a polished realistic bestiary illustration. Retain exact species identity, mythic strength, new palette, poses, environmental clues, anatomy and dossier arrangement, but simplify rendering substantially.\nUse large intentional hand-painted color shapes: each material has THREE main values (light, midtone, shadow), few broad soft transitions, crisp organic silhouette edges. Wings built from only FIVE TO SEVEN LARGE OVERLAPPING FEATHER GROUPS per visible wing, not dozens of individually modeled feather rows. Chest and neck use THREE OR FOUR broad interlocking masses total, no scales of tiny feathers. Crest = THREE TO FIVE dominant swept shapes. Tail = a few solid flowing shapes. Biological joins are clear. Adult powerful proportions retained, small serious eyes; no cute chibi/cartoony baby.\nIMPORTANT: no smoothly airbrushed volumetric gradients, no micro-feather barbs, repeated tiny feathers, dense texture, glossy surfaces, metallic photoreal highlights, cinematic fog rendering, realistic fire simulation or high bloom. This is simplified fantasy GAME ART, not photo/3D/polished realism, not a black-outline cartoon, and not vector clipart. Use the SAME broad shape grammar and painterly edge handling as the lion in input2.\nPower remains HUGE, but light is rendered as a FEW SOLID GOLD/IVORY SHAPES and 2-3 clear large lightning branches or flame shapes. Do not use many hairline sparks or layered glow to imply power. Environment scenes use broad layered cloud/rock/forest silhouettes, restrained details; small scenes readable at 250px wide.\nKEEP opaque warm ivory page and exact 1024x1536 portrait layout. Blank top0-330. Main whole bird centered x275-740,y390-1080, all tips/talons intact with blank gutters. Habitat x20-265,y400-710; head portrait x760-1000,y400-650; three anatomy detail tiles x760-900,y710-820/835-945/960-1070. Bottom presence x20-330,y1220-1470, surface x350-600,y1220-1470, life x620-1000,y1220-1470. No text, labels, numbers, watermark, UI or new panels. Important isolated main silhouette must fit its column; side studies never merge into it.\n\nPreserve the radiant scarlet/copper-red Phoenix with GOLD/WHITE-GOLD inner feather blocks, slender powerful torso, elongated curved neck, fierce dark beak and golden eye, THREE TO FIVE sweeping crest shapes, TWO wings, TWO taloned legs and a few long solid flowing tail plumes. Retain dangerous fiery aura via only three or four large flame forms along crest and tail, not detailed fire or blooming glints. Main bird stands commandingly with head raised and braced foot; clearly separated large red/gold/white-gold wing planes, whole adult body readable. Presence tile remains a small radiant Phoenix opening a golden corridor through blue-black darkness with green recovering plants below. Life tile remains ONE whole glowing ivory-gold EGG amid an enormous burnt landscape, distant fire wall and ash. Three details: crest/eye, glowing wing feather GROUP, egg in ash. No living-core gem, cocoon recovery or tame decorative bird. Strong mythic presence must come from silhouette, body proportions and environment-scale scenes.",
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-41fa83d3-ba10-482e-92d5-1873e5f16dc0.png",
+  "references": [
+    "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-03ccea48-3b08-4617-8784-8d001a30fe2c.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/cloud-fish/cloud-fish-art.png"
+  ],
+  "referenceRoles": [
+    "Mythic redesign edit target, rendering rejected as too realistic",
+    "Mandatory global painted gameplay style",
+    "Approved creature simplification, no fish anatomy"
+  ],
+  "powerRevision": {
+    "authorization": "User approved revised power, presence and life scenes: làm chúng đi. Then flagged render as too realistic; same approved content simplified.",
+    "prompt": "Use case: precise-object-edit. Revise this existing Ashborne static creature dossier artwork to the newly user-approved MYTHIC POWER level.\nInput 1 is the old creature art being replaced: retain species recognition and the dossier study arrangement, but old weak powers and muted palette are superseded as below. Input 2 is mandatory Ashborne painted style. Input 3 is the approved dossier composition/finish reference only, NOT its seahorse subject. Input 4, when present, is D&D creature recognition only, NOT rendering style or a mandatory lore limit.\nONE portrait 1024x1536 ART-ONLY plate on plain warm ivory. NO words, labels, letters, numbers, captions, watermark or logos. Native Vietnamese text will be added separately.\nSTYLE: Fantasy 2D HAND PAINTED with large clearly shaped light/midtone/shadow masses, organic selective edges, grouped feathers and restrained surface detail, matching input 2. Mythic force shown through commanding anatomy, pose, atmosphere and environment-scale consequences. Power may be luminous and intense, but physical head/chest/wings/feet must stay coherent and readable at reduced size. No photorealism, 3D plastic, dense microfeathers, opaque VFX hiding the body, giant ornamental magic circles, jewelry, crowns, armor, humanoid face or new equipment.\nLAYOUT: leave top y0-330 entirely blank ivory. One whole adult MAIN BIRD, fully contained x275-740,y390-1080; use compact raised/swept wings and perspective to fit all tips and talons, no cropping into sidebars. Habitat tile x20-265,y400-710. Portrait x760-1000,y400-650. Three separate anatomy studies x760-900 at y710-820,835-945,960-1070. Bottom row y1220-1470: ecological presence x20-330; surface detail x350-600; ONE natural-life scene x620-1000. Keep blank gutters and caption bands y1100-1210,y1480-1536. No diagram arrows, extra panels, battle UI, people or riders.\nSame new colors and anatomy in main body, head portrait, detail studies and repeated birds in scenes. These are dangerous mythical creatures whose presence transforms a region; do not depict only shed feathers, minor sparks or small warm patches as the main presence sign.\n\nMAIN IDENTITY AND POWER: Phoenix is a majestic and DANGEROUS MYTHIC SOLAR FIRE BIRD bringing auspicious light, rebirth and healing, and capable of deliberately devastating fire. Retain elongated elegant neck, swept-back feather crest, pointed hooked dark beak, alert fierce golden eye, powerful slender torso, TWO long tapered wings, TWO strong taloned legs and long flowing separated tail plumes. Upgrade to RADIANT SCARLET/COPPER RED primary masses, GOLD and WHITE-GOLD inner wing/chest/crest planes, deep red/charcoal shadow planes. HEAD RAISED in commanding three-quarter posture with one foot braced forward and wings swept upward in a compact strong arc. The crest and selected long feather edges flare as actual sculpted LIVING FLAME shapes, and heat surrounds its lower body as a few large warm air shapes. Powerful solar presence and dangerous heat; physical feathered anatomy stays dominant and readable, not an opaque blob of bloom. No exposed chest gem, life-core, pale weak heat-retaining feather theme, egg surrounding the adult, resurrection cocoon or tame decorative pet. Input4 licensed D&D Phoenix supports forceful fiery bird recognition; ignore miniature plastic/base, microscopic sculpted texture and printed watermark.\nHABITAT: Imposing high dark volcanic crags with a sheltered high eyrie, radiant warm dawn breaking through smoky cloud layers, localized golden light on rock, broad quiet masses; no buildings, altar or modest warm-feather cache as the focus.\nPORTRAIT: The SAME fierce Phoenix head raised, long swept-back GOLD/WHITE-GOLD FLAME-FEATHER crest, sharply readable dark beak and golden eye with dark red brow. Feather and living flame edges distinct, no horned dragon head or crown.\nTHREE DETAIL STUDIES: 1: Swept-back flame-feather crest and intense golden eye; 2: red-gold wing feather group with white-gold solar inner light, still visibly solid feathers and clear physical structure; 3: ONE unhatched ivory-gold PHOENIX EGG resting in grey ash with ember-red seams/light inside shell, no gem socket, heart or cracked stone cocoon.\nBOTTOM LEFT PRESENCE: The same Phoenix is a small but clear radiant bird passing high above a landscape: its sweeping GOLDEN DAWN-LIKE LIGHT opens a broad corridor through dense supernatural dark blue/black mist. Below the light, a few formerly withered grass and low plant clumps regain green color and upright living posture; plants still under darkness at one edge remain dry and drooping, a single continuous scene not a split comparison chart. Clear interaction between spreading light, retreating darkness and restored life. No humans, healing crosses, spell runes or automatic forest burning in this benevolent scene.\nBOTTOM CENTER SURFACE: Large scarlet/copper feathers transitioning to gold and white-gold near hot shafts and inner vane edges, a few vivid living flame tips and dark red bases; broad painted planes, no metal or plastic gloss.\nBOTTOM RIGHT NATURAL LIFE: ONE unhatched luminous ivory-gold Phoenix EGG sits in a shallow ash depression in the foreground of a WIDE DEVASTATED LANDSCAPE after the adult Phoenix died in a catastrophic fireburst. Everything around the surviving egg is charred: blackened tree stumps, shattered dark rock and sweeping ash, with enormous receding curtains/rings of orange fire still burning FARTHER BACK across the horizon. The egg is clearly readable, whole and waiting to hatch, not a jewel, dragon egg pile, regenerating adult in a cocoon or baby emerging. Egg and surrounding aftermath communicate DEATH -> total self-immolation -> egg left in ash for rebirth through one static aftermath scene; no arrows, symbols, extra mini-panels or text. Destructive scale must be obvious from terrain, not just a tiny ember in a cave.",
+    "references": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/phoenix/phoenix-art.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/phoenix/references/phoenix.jpg"
+    ],
+    "palette": "scarlet / copper / gold / ivory",
+    "body": "Phoenix is a majestic and DANGEROUS MYTHIC SOLAR FIRE BIRD bringing auspicious light, rebirth and healing, and capable of deliberately devastating fire. Retain elongated elegant neck, swept-back feather crest, pointed hooked dark beak, alert fierce golden eye, powerful slender torso, TWO long tapered wings, TWO strong taloned legs and long flowing separated tail plumes. Upgrade to RADIANT SCARLET/COPPER RED primary masses, GOLD and WHITE-GOLD inner wing/chest/crest planes, deep red/charcoal shadow planes. HEAD RAISED in commanding three-quarter posture with one foot braced forward and wings swept upward in a compact strong arc. The crest and selected long feather edges flare as actual sculpted LIVING FLAME shapes, and heat surrounds its lower body as a few large warm air shapes. Powerful solar presence and dangerous heat; physical feathered anatomy stays dominant and readable, not an opaque blob of bloom. No exposed chest gem, life-core, pale weak heat-retaining feather theme, egg surrounding the adult, resurrection cocoon or tame decorative pet. Input4 licensed D&D Phoenix supports forceful fiery bird recognition; ignore miniature plastic/base, microscopic sculpted texture and printed watermark.",
+    "presence": "The same Phoenix is a small but clear radiant bird passing high above a landscape: its sweeping GOLDEN DAWN-LIKE LIGHT opens a broad corridor through dense supernatural dark blue/black mist. Below the light, a few formerly withered grass and low plant clumps regain green color and upright living posture; plants still under darkness at one edge remain dry and drooping, a single continuous scene not a split comparison chart. Clear interaction between spreading light, retreating darkness and restored life. No humans, healing crosses, spell runes or automatic forest burning in this benevolent scene.",
+    "life": "ONE unhatched luminous ivory-gold Phoenix EGG sits in a shallow ash depression in the foreground of a WIDE DEVASTATED LANDSCAPE after the adult Phoenix died in a catastrophic fireburst. Everything around the surviving egg is charred: blackened tree stumps, shattered dark rock and sweeping ash, with enormous receding curtains/rings of orange fire still burning FARTHER BACK across the horizon. The egg is clearly readable, whole and waiting to hatch, not a jewel, dragon egg pile, regenerating adult in a cocoon or baby emerging. Egg and surrounding aftermath communicate DEATH -> total self-immolation -> egg left in ash for rebirth through one static aftermath scene; no arrows, symbols, extra mini-panels or text. Destructive scale must be obvious from terrain, not just a tiny ember in a cave.",
+    "sourceComparison": {
+      "page": "https://wizkids.com/dd-icons-of-the-realms-elder-elemental-phoenix/",
+      "image": "https://eadn-wc03-13179282.nxedge.io/wp-content/uploads/2022/03/phoenix5-330084-LWwYPBda.jpg",
+      "comparison": "Licensed D&D Elder Elemental Phoenix is a fiery destructive elemental; image used only for bird/crest/long-feather recognition. Ashborne is the approved living heat-retaining bird with a protected life core, limited ash-cocoon regeneration, food/time/heat requirements; no destructive elemental aura or soul resurrection imported."
+    },
+    "originalInputArt": {
+      "path": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-bb4fac4b-b2ff-4105-b2cb-446b3a422fd0.png",
+      "sha256": "4bae5f6394b1ebcf2b1665a1c50e1bceeab32c01ee0807b85c5a39bfeeb64435"
+    }
+  },
+  "composition": {
+    "main": [
+      44,
+      338,
+      726,
+      806
+    ],
+    "mainClip": "polygon(27% 0,100% 0,100% 100%,0 100%,0 62%,27% 62%)",
+    "habitat": [
+      18,
+      487,
+      218,
+      302
+    ],
+    "portrait": [
+      778,
+      347,
+      234,
+      306
+    ],
+    "details": [
+      [
+        783,
+        672,
+        215,
+        123
+      ],
+      [
+        784,
+        808,
+        214,
+        133
+      ],
+      [
+        784,
+        949,
+        215,
+        167
+      ]
+    ],
+    "presence": [
+      17,
+      1181,
+      320,
+      295
+    ],
+    "surface": [
+      351,
+      1198,
+      226,
+      221
+    ],
+    "life": [
+      590,
+      1180,
+      415,
+      297
+    ]
+  },
+  "nativeText": {
+    "description": "Ánh sáng · Chữa lành · Hỏa lực · Tái sinh",
+    "habitat": "Vách đá cao và vùng địa nhiệt.<br>Ánh sáng rực xuyên qua tầng mây.",
+    "figure": "Đỏ rực, vàng trắng, cánh vươn mạnh.<br>Lửa sống nhấn mào và mép lông.",
+    "powers": [
+      [
+        "Ánh sáng & chữa lành",
+        "Xua hắc ám, phục hồi sự sống."
+      ],
+      [
+        "Hỏa lực chủ động",
+        "Có thể thiêu rụi nơi bay qua."
+      ],
+      [
+        "Chết & tái sinh",
+        "Đại hỏa hóa tro, để lại trứng."
+      ]
+    ],
+    "behavior": "Mang điềm lành và sự tái sinh.<br>Sức hủy diệt vẫn rất lớn.",
+    "anatomy": "Mào lửa, mắt sắc và cổ vươn cao.<br>Quyền năng bộc lộ, hình thể vẫn rõ.",
+    "features": [
+      [
+        "Mào lửa",
+        "Lông vàng;<br>lửa sống."
+      ],
+      [
+        "Cánh sáng",
+        "Đỏ–vàng;<br>mảng sáng."
+      ],
+      [
+        "Trứng",
+        "Giữa tro;<br>chờ tái sinh."
+      ]
+    ],
+    "biology": "Khi chết, thân hóa tro trong đại hỏa.<br>Trứng còn lại chờ ngày nở.",
+    "presence": "Ánh sáng mở lối xuyên qua hắc ám.<br>Cây cỏ hồi xanh trên đường bay.",
+    "surface": "Lông đỏ–vàng và các mép lửa sống.<br>Giữ rõ mảng khối và cấu trúc cánh.",
+    "life": "Trứng chờ nở giữa tro sau đại hỏa.<br>Vùng xung quanh bị thiêu rụi khi nó chết.",
+    "name": "Phượng hoàng",
+    "english": "Phoenix"
+  },
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../cloud-fish/cloud-fish-art.png",
+    "references/phoenix.jpg"
+  ],
+  "lifeRevision": {
+    "tool": "built-in image_gen",
+    "powerPrompt": "Use case: precise-object-edit. Input1 is the old Ashborne Phoenix recovery scene to REPLACE ENTIRELY; input2 is mandatory Ashborne broad 2D painted style, input3 approved dossier finish only. Output ONLY ONE landscape 3:2 illustration, full bleed with no text, watermark or frame.\nNew approved Phoenix cycle is catastrophic DEATH, total self-immolation and then an EGG left in ash to hatch later. Show ONE whole ivory-gold Phoenix EGG with a few warm ember seams, clearly egg shaped, resting in grey ash in foreground. Beyond it is a WIDE landscape utterly devastated by an enormous fireburst: blackened leafless tree stumps, scorched broken basalt, large sweeping ash drifts, huge distant orange-white fire curtains receding around the horizon under dark smoke. The visible fire boundary must feel region-scale, not a small campfire or a warm cave. The egg is the only intact living object at center of the burnt hollow. NO ADULT BIRD, feathers shaped into a bird, living-core gem, recovery cocoon, baby hatching, multiple eggs, people, gore, symbols, labels or arrows. One static aftermath scene; no comic sequence. Match Ashborne broad readable painted planes, matte surfaces and selective organic edges, cool black/blue charcoal and warm gold/orange; no photoreal smoke, dense noise, glossy 3D or neon bloom. Keep egg and key terrain inside central 90% for dossier fitting.",
+    "stylePrompt": "Use case: precise-object-edit. Input1 is the Phoenix egg/fireburst aftermath tile to simplify; input2 is the mandatory Ashborne gameplay painted style, input3 approved creature concept simplification. Repaint SAME composition and story as a clean game-art SHAPE STUDY. One ivory-gold Phoenix egg in grey ash amid a vast devastated landscape, blackened tree stumps and giant distant fire curtains. Egg: one simple rounded silhouette, THREE broad value planes and only TWO open warm ember seams; remove scale-like repeated facets and fine hatch texture. Ground: four to six broad rock/ash masses, not hundreds of cracks or particles. Background: several broad dark smoke silhouettes and three or four LARGE simple orange/ivory flame shapes, not realistic fire simulation or hundreds of tiny flames. Clear powerful destruction at landscape scale. Hand-painted selective organic edges, large clean light/midtone/shadow masses at the simplicity of input2, no 3D lighting, smooth realistic gradients, dense details, bloom, fine material texture or thick cartoon outlines. Whole egg readable at 200px. Keep landscape3:2 full bleed, no text, adult bird, live core, cocoon, hatching baby or additional panels.",
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-cb6912af-a292-4afb-b300-454297799154.png",
+    "workspaceImage": "phoenix-life.png",
+    "sourceComposition": [
+      620,
+      1215,
+      380,
+      245
+    ],
+    "sha256": "82920998041058fc25aa0f5f1e5094e064b755a97795537f2080c75f31ec18d5",
+    "powerReferences": [
+      "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-8c9695fa-3319-4de4-b23e-249f7fcbe3ed.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png"
+    ],
+    "styleReferences": [
+      "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-30e0b183-52ec-435f-805e-9c68cec26523.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/cloud-fish/cloud-fish-art.png"
+    ]
+  }
+}

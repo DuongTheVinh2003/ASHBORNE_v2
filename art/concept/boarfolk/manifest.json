@@ -1,0 +1,90 @@
+{
+  "id": 22,
+  "slug": "tru-nhan",
+  "title": "Trư nhân",
+  "english": "Boarfolk",
+  "ref": "wereboar",
+  "source": "https://www.dndbeyond.com/monsters/17054-wereboar",
+  "tags": "Đầu lợn rừng · Nanh cong · Dáng chắc",
+  "hab": "Nhà đất bên rừng sồi.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Dồn lực",
+      "Cổ và vai chắc giúp<br>dồn sức khi tiến lên."
+    ],
+    [
+      "Bền bỉ",
+      "Giữ nhịp lao động<br>và mang vác dài hơi."
+    ]
+  ],
+  "social": "Cùng chuẩn bị giỏ<br>củ và hạt dự trữ.",
+  "common": "Đầu lợn rừng · ví dụ cá thể.",
+  "details": [
+    "Mắt",
+    "Mõm lợn",
+    "Móng chẻ"
+  ],
+  "tools": "Chày nặng · khiên gỗ · cuốc.",
+  "emblem": "Hạt sồi và hai nanh · đề xuất.",
+  "life": "Thu gom củ và phân loại hạt dự trữ.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R22 Boarfolk / Trư nhân. Use image3 Wereboar as anatomical cues only, no curse, transformations, full moon, evil alignment or aggressive pose copied. BOTH have ENTIRE REAL WILD BOAR HEADS (not human face with pig nose): long forward heavy wedge skull, strong broad snout ending in flat dark oval two-nostril pig disc, small narrowed side eyes, triangular leaf-shaped bristly ears, clearly paired lower tusks curving outward and upward, compact powerful neck, sloping bristly head-to-nape ridge, stocky low-centred chest, thick forearms and wide pelvis, two legs with clearly CLOVEN HOOVES. Not cow horns, deer, pink domestic pig or goblin. Male coarse charcoal umber fur in broad clusters, broad flat brow, heavier thick curved tusks, gray-tan muzzle, dark olive sleeveless work over-tunic on cream long sleeve, slate trousers. Female russet dark bristle coat, visibly distinct broader cheek and shorter snout, robust muscular arms and neck, two slightly shorter BUT substantial curved tusks, moss work apron over russet/cream layered clothes, no human face or delicate snout. Short thin tails where visible, not rat tails. Simple tools at belt, both main hands free. Habitat clay/stone low house near oak forest, split-rail field boundary. Primary anatomy sturdy cloven hoof, small actual boar eye, flat pig snout, tusk profile. Bottom heavy round-head wooden maul, solid wood shield and short farm hoe. Simple emblem acorn between two tusk curves. Everyday scene same pair sorting root vegetables and acorns into baskets near oak shelter, calm, not eating raw flesh.",
+  "prompt": "Use case: stylized-concept. Produce ONE ORIGINAL Ashborne race dossier unlettered artwork plate, not a collage of multiple pages. Reference image1 is the approved dossier's GEOMETRY/NEGATIVE SPACE template ONLY. Replace ALL Elf people, objects, culture, emblem and scenes. Reference image2 is the approved global PAINTING STYLE. Reference image3 is D&D SUBJECT ANATOMY ONLY; use its species structure, do NOT copy its action pose, violence, texture, armor, background, rules or lore. Clean hand-painted stylized fantasy 2D. Broad shaped light/midtone/shadow masses, organic substantial silhouettes, selective clean edges, matte surfaces and restrained detail, no photorealistic fur, noisy microtexture, plastic, heavy black outlines, mechanical polygon faceting, bloom or glow. Original proposed Ashborne clothing and scenes, not official canon.\n\nSTRICT 1024x1536 portrait canvas, exact template folio geometry with quiet very pale warm ivory paper. Header y0-265 COMPLETELY EMPTY for later real-font text, no decorative borders or writing. Central hero art x275-775,y315-1098: TWO fully clothed distinct ADULT individuals, male LEFT and female RIGHT, equal prominence and similar relative scale; whole body each, ears and tail if any, both hands and both feet fully in frame, grounded short shadows, calm natural slightly three-quarter stance, both silhouettes separated. Each exactly two arms, two legs, two ears, one normal species tail if applicable. Keep heads no higher than y310, no lower than y380; feet at y1085. Different skull/muzzle/brow/eye/ear proportions as individual identity, same biological species, not same face pasted with different color or clothing. No woman with human face and ears only. Ordinary practical modest clothes reveal body silhouette, no massive armor. DO NOT reuse outfits of Elf template.\n\nLeft habitat panel confined x25-258,y390-635. LEAVE x20-260,y650-1130 ENTIRELY BLANK IVORY for ability/social text. Right one primary BIOLOGICAL study x790-1000,y390-630; three smaller face-detail patches x795-930 at y670-755, y798-883,y925-1010; leave x940-1015 blank for detail labels. Right anatomy studies are ONE shared example or distinct individuals, no paired redundant samples. Keep y1098-1210 empty ivory for sex labels and bottom section headings. Bottom row y1220-1460: left tools x25-330, middle simple wordless emblem x350-590, right everyday life x615-1000 featuring THE SAME TWO main adults with same personal faces, fur markings, outfit colors and accessories. Leave y1470-1536 empty for captions. Quiet background around each vignette, no boxes/grid, no additional illustrations. NO LETTERS, TEXT, NUMBERS, PSEUDO-WRITING, WATERMARK, magical glyphs or title anywhere. Avoid invented racial rules or biologic measurements.\n\nR22 Boarfolk / Trư nhân. Use image3 Wereboar as anatomical cues only, no curse, transformations, full moon, evil alignment or aggressive pose copied. BOTH have ENTIRE REAL WILD BOAR HEADS (not human face with pig nose): long forward heavy wedge skull, strong broad snout ending in flat dark oval two-nostril pig disc, small narrowed side eyes, triangular leaf-shaped bristly ears, clearly paired lower tusks curving outward and upward, compact powerful neck, sloping bristly head-to-nape ridge, stocky low-centred chest, thick forearms and wide pelvis, two legs with clearly CLOVEN HOOVES. Not cow horns, deer, pink domestic pig or goblin. Male coarse charcoal umber fur in broad clusters, broad flat brow, heavier thick curved tusks, gray-tan muzzle, dark olive sleeveless work over-tunic on cream long sleeve, slate trousers. Female russet dark bristle coat, visibly distinct broader cheek and shorter snout, robust muscular arms and neck, two slightly shorter BUT substantial curved tusks, moss work apron over russet/cream layered clothes, no human face or delicate snout. Short thin tails where visible, not rat tails. Simple tools at belt, both main hands free. Habitat clay/stone low house near oak forest, split-rail field boundary. Primary anatomy sturdy cloven hoof, small actual boar eye, flat pig snout, tusk profile. Bottom heavy round-head wooden maul, solid wood shield and short farm hoe. Simple emblem acorn between two tusk curves. Everyday scene same pair sorting root vegetables and acorns into baskets near oak shelter, calm, not eating raw flesh.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-924b87ab-8b48-4918-bf8a-f6f2ef331bc1.png",
+  "art": "tru-nhan-art.png",
+  "typesetting": "tru-nhan.html",
+  "preview": "tru-nhan.png",
+  "sheetSha256": "2a3a5cd8b8e79f0ba53c4f0619706ed57ed961a2de01312a6069cf0992acbbe2",
+  "status": "concept_approved",
+  "referenceRoles": [
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved folio geometry only"
+    },
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "references/wereboar.png",
+      "role": "D&D anatomical comparison only",
+      "source": "https://www.dndbeyond.com/monsters/17054-wereboar"
+    }
+  ],
+  "visualReview": {
+    "allFiguresInFrame": true,
+    "individualIdentityAndRepeatedSceneChecked": true,
+    "anatomicalLabelsMatchedToGeneratedPanels": true,
+    "typography": "Ashborne Veil v0.3 real TTF, visually checked after rendering",
+    "scope": "concept only; cultural details and emblem are proposals"
+  },
+  "race": "Trư nhân",
+  "englishName": "Boarfolk",
+  "date": "2026-11-30",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "tru-nhan-art.png",
+    "typesetting": "tru-nhan.html",
+    "sheet": "tru-nhan.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceProvenance": {
+    "id": "wereboar",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30832/513/1000/1000/638063840378621476.png",
+    "page": "https://www.dndbeyond.com/monsters/17054-wereboar",
+    "role": "anatomical reference only; no lore, curse, mechanics or alignment imported"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Six P3 visual concept dossiers; Lionfolk includes the corrected stronger male body in the main and everyday figures.",
+    "sheetSha256": "2a3a5cd8b8e79f0ba53c4f0619706ed57ed961a2de01312a6069cf0992acbbe2"
+  },
+  "notes": [
+    "Approved visual concept. Depicted culture and emblems do not automatically establish lore or gameplay rules.",
+    "No sprite, animation or gameplay integration implied."
+  ]
+}

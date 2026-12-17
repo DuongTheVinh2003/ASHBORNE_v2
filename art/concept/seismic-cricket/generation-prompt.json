@@ -1,0 +1,145 @@
+{
+  "id": "seismic-cricket",
+  "name": "Dế địa chấn",
+  "english": "Seismic Cricket",
+  "ref": "ankheg.png",
+  "source": "https://www.dndbeyond.com/monsters/16787-ankheg",
+  "body": "ONE mature burrowing CRICKET with EXACTLY SIX LEGS attached to thorax: one pair wide short shovel-shaped digging forelegs, one pair smaller middle walking legs, one pair thick bent folded cricket hindlegs. TWO long tapering antennae arch above head, visible endpoints within central area; compact low oval head, modest grinding mouth, long tapering segmented abdomen with three broad paired lateral vibration-sensitive plates. Dusty olive-brown thorax, warm copper digging forelimbs and abdominal plate accents, pale umber underside. Three-quarter side view with leg pairs separated and readable, abdomen angled slightly down, NO broad beetle elytra, no tail weapon. Preserve cricket silhouette, not mantis, beetle, spider or cute mascot. D&D Ankheg input is burrowing insect / tremor-awareness analogy ONLY; do not copy its high horn crest, huge scythe mandibles, acid spray, upright pose or plated monster body.",
+  "habitat": "Moist layered soil bordering a cool rocky cave, small roots and patches of fungi, freshly loosened earth beside a burrow entry. No human mine props.",
+  "portrait": "Same cricket head, long antenna bases, low protective thoracic collar and compact natural insect mouth. No extra eyes or horns.",
+  "details": [
+    "One broad shovel foreleg with a few stout digging teeth along the edge, distinguish from a foot or claw hand",
+    "Long flexible antenna and its root on compact head, same olive and copper color",
+    "Broad external vibration-sensing plates along abdominal side, attached anatomical plates not levitating magic crystals"
+  ],
+  "presence": "A low fresh earth burrow entrance, fan of moist excavated crumbs. Several TINY pebbles directly at entrance are lifted a few millimeters and falling from a vibration pulse inside. No visible sonic rings or literal waves, text, music notes, footprints or explosion. Vibration conveyed by physical displaced grains and caption later.",
+  "surface": "Olive chitin of thorax transitions to copper-edged abdominal plates and darker flexible joints, large matte painted shapes, no microscopic hairs.",
+  "life": "ONE SINGLE coherent NATURAL SOIL CUTAWAY scene, shallow two-branch burrow sharing continuous compact damp soil. TWO matching crickets in separate chambers, clearly six-legged: LEFT cricket presses its lower abdomen against soil to transmit a pulse; RIGHT cricket pauses with forelegs braced and antennae extended receiving ground vibration. Natural earthy exposed section, not xray see-through body or tech blueprint. No arrows, radiating circles or written labels.",
+  "text": {
+    "description": "Chân đào rộng · Râu dài · Truyền rung qua đất",
+    "habitat": "Đất ẩm, bìa mỏ và hốc ven hang.<br>Eldavar · Vaelun · Orvath.",
+    "figure": "Dáng dế thấp, ba đôi chân tách rõ.<br>Chân trước đào, bụng cảm rung.",
+    "powers": [
+      [
+        "Dò khoảng rỗng",
+        "Phát nhịp rung để cảm nhận<br>khoang gần trong nền đất."
+      ],
+      [
+        "Liên lạc qua nền",
+        "Truyền và nhận nhịp rung<br>giữa các cá thể trong ổ."
+      ]
+    ],
+    "limit": "Rung mạnh, nước chảy gây nhiễu.<br>Chỉ dò vùng nền ở gần.",
+    "behavior": "Ăn nấm, rễ và động vật đất nhỏ.<br>Thường gặp thành ổ.",
+    "anatomy": "Đầu thấp, râu dài, chân đào khỏe.<br>Cấu trúc giữ nhận diện loài dế.",
+    "features": [
+      [
+        "Chân đào",
+        "Bản rộng;<br>mép xúc đất."
+      ],
+      [
+        "Râu",
+        "Dài, linh hoạt;<br>dò môi trường."
+      ],
+      [
+        "Mảng bụng",
+        "Tiếp nhận rung<br>qua nền đất."
+      ]
+    ],
+    "biology": "Sáu chân gắn ở phần ngực.<br>Các mảng cảm rung nằm ở bụng.",
+    "presence": "Đất mới đùn quanh cửa hang.<br>Sỏi nhỏ nảy khi ổ phát nhịp rung.",
+    "surface": "Giáp kitin lì, khớp mềm tối.<br>Mảng bụng lớn, dễ phân biệt.",
+    "life": "Một con áp bụng truyền rung qua đất.<br>Con ở nhánh hang bên cạnh dừng lại nhận."
+  },
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: ONE mature burrowing CRICKET with EXACTLY SIX LEGS attached to thorax: one pair wide short shovel-shaped digging forelegs, one pair smaller middle walking legs, one pair thick bent folded cricket hindlegs. TWO long tapering antennae arch above head, visible endpoints within central area; compact low oval head, modest grinding mouth, long tapering segmented abdomen with three broad paired lateral vibration-sensitive plates. Dusty olive-brown thorax, warm copper digging forelimbs and abdominal plate accents, pale umber underside. Three-quarter side view with leg pairs separated and readable, abdomen angled slightly down, NO broad beetle elytra, no tail weapon. Preserve cricket silhouette, not mantis, beetle, spider or cute mascot. D&D Ankheg input is burrowing insect / tremor-awareness analogy ONLY; do not copy its high horn crest, huge scythe mandibles, acid spray, upright pose or plated monster body.\nHABITAT TILE: Moist layered soil bordering a cool rocky cave, small roots and patches of fungi, freshly loosened earth beside a burrow entry. No human mine props.\nUPPER RIGHT BIOLOGY: Same cricket head, long antenna bases, low protective thoracic collar and compact natural insect mouth. No extra eyes or horns.\nTHREE ANATOMY TILES top to bottom: One broad shovel foreleg with a few stout digging teeth along the edge, distinguish from a foot or claw hand; Long flexible antenna and its root on compact head, same olive and copper color; Broad external vibration-sensing plates along abdominal side, attached anatomical plates not levitating magic crystals\nBOTTOM LEFT PRESENCE: A low fresh earth burrow entrance, fan of moist excavated crumbs. Several TINY pebbles directly at entrance are lifted a few millimeters and falling from a vibration pulse inside. No visible sonic rings or literal waves, text, music notes, footprints or explosion. Vibration conveyed by physical displaced grains and caption later.\nBOTTOM CENTER SURFACE: Olive chitin of thorax transitions to copper-edged abdominal plates and darker flexible joints, large matte painted shapes, no microscopic hairs.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE SINGLE coherent NATURAL SOIL CUTAWAY scene, shallow two-branch burrow sharing continuous compact damp soil. TWO matching crickets in separate chambers, clearly six-legged: LEFT cricket presses its lower abdomen against soil to transmit a pulse; RIGHT cricket pauses with forelegs braced and antennae extended receiving ground vibration. Natural earthy exposed section, not xray see-through body or tech blueprint. No arrows, radiating circles or written labels.",
+  "refs": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+    "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/ankheg.png"
+  ],
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-feafbca1-bc05-449c-8a29-668307b1ddfb.png",
+  "composition": {
+    "main": [
+      125,
+      451,
+      625,
+      601
+    ],
+    "mainClip": "polygon(24% 0,97% 0,97% 58%,100% 58%,100% 100%,0 100%,0 52%,24% 52%)",
+    "habitat": [
+      17,
+      419,
+      257,
+      332
+    ],
+    "portrait": [
+      745,
+      401,
+      263,
+      244
+    ],
+    "details": [
+      [
+        774,
+        656,
+        233,
+        139
+      ],
+      [
+        774,
+        806,
+        233,
+        120
+      ],
+      [
+        774,
+        938,
+        233,
+        148
+      ]
+    ],
+    "presence": [
+      17,
+      1215,
+      291,
+      290
+    ],
+    "surface": [
+      318,
+      1215,
+      224,
+      290
+    ],
+    "life": [
+      553,
+      1215,
+      454,
+      290
+    ]
+  },
+  "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/30761/865/1000/1000/638061096692582271.png",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+  "status": "approved",
+  "referenceRoles": [
+    "Mandatory global Ashborne painted style",
+    "Approved creature dossier layout and finish only",
+    "D&D analogue restricted by Ashborne anatomy and ecology"
+  ],
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "06fdd61bc285b6ef9619eb310e7ad867fda7b798b492c657c6874eab1c11bea6",
+      "source": "e8bda02e59e9b8dad3b8ca8303c9f5d15b12e3ce1f0064e4549f244a18d70333",
+      "sheet": "d33015d56659451bdb2a94bf196d0f0099252da6a83f6928dbb9e3f5be57bb20"
+    }
+  },
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/ankheg.png"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "walking-coral",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: Ashborne STATIC creature dossier art plate. PORTRAIT 1024x1536, opaque warm ivory.\nINPUTS: Image1 binding Ashborne GAME PAINT STYLE; Image2 approved creature dossier LAYOUT ONLY (ignore sea-dragon anatomy, labels and species); Image3 biological ANATOMY reference ONLY. Do not copy photographic rendering, microscopic texture, bright saturation, visible lettering or underwater lighting onto the main isolated figure. Ashborne features specified below are fictional approved designs, not claims about real marine animals or universal D&D creatures.\nSTYLE: hand-painted 2D fantasy, LARGE clean shaped light/midtone/shadow planes, organic silhouette and selective edges, matte broad surfaces and restrained detail, cool layered atmosphere in scenes and warm earth accents on subject. Match image1 lion mass treatment, NOT realistic photos. No glossy 3D, microtexture, dense dot/scale lattice, hatching, thick black outlines, mechanical low-poly facets, cute round toy proportions or ubiquitous glow.\nNO TEXT, pseudo-text, letters, numbers, labels, guide lines, borders, logos, watermarks, spell symbols or diagrams arrows. Real font labels added later. STATIC single specimen design, no animation strip, turnaround or motion montage.\nSTRICT PAGE LAYOUT:\nTop y0–265 EMPTY ivory for title. Center x275–770,y270–365 blank for heading.\nMain ONE complete specimen in x285–750,y390–1070. All extremities uncut; mature calm-alert three-quarter view, species-specific pose. ONLY a soft local grounding shadow if needed, NO rectangular background scene behind main subject. No art bleeding into left paragraph column or right studies.\nLEFT habitat vignette x28–255,y390–680. LEFT x0–270,y705–1155 EMPTY ivory reserved for paragraphs.\nRIGHT one enlarged biology/portrait study x785–995,y390–615. Right y625–695 blank for caption. Three SMALL detail tiles x785–910 at y715–810,840–935,965–1060. Right x925–1024,y700–1080 blank for text, and y1080–1155 empty.\nBOTTOM exactly THREE separate painted tiles y1220–1455: LEFT x30–325 presence signs, CENTER x355–600 body surface, RIGHT x620–995 ONE behavior scene. No split or human-combat second frame. Blank headings band y1160–1215; blank caption band y1470–1536.\nEach inset rough clean painted edges, preserve blank margins. SAME species and body plan/colors in all repeated instances. No random fantasy equipment, glowing powers or extra anatomy. Only the requested species, plus explicitly specified natural fish/prey or people IN BEHAVIOR SCENE ONLY.\n\nSPECIES IDENTITY: One LIVING MOBILE CORAL COLONY, not a plant or a single humanoid monster. A compact mass of five major uneven branching coral stalks with a few strong secondary forks, warm muted ochre/copper and dusty red coral tissue with pale cream growing tips. Branches rise from ONE wide dark slate-teal SOFT MUSCULAR BASAL MAT, whose near edge curls upward slightly to reveal fleshy contact folds used for extremely slow creeping. Several large readable polyp rosettes open on selected branch surfaces, many polyps implied through a few grouped forms rather than hundreds of dots. No face, eyes, mouth in a trunk, leaves, tree roots, crab legs, claws, arms, rock golem or walking skeleton. Branch forms robust, organically irregular and clearly coral; base visibly living soft tissue, not a stone plinth or slime puddle. Main entire colony and soft base fully visible in calm three-quarter view.\nHABITAT: Warm shallow lagoon reef and sandy channels with low coral colonies, quiet clear teal water, no structures.\nUPPER RIGHT BIOLOGY: An enlarged CORAL BRANCH AND POLYPS, NOT a head. Show an open broad polyp rosette extending from a hard branch cup; grouped tentacles and living tissue make the colony readable.\nTHREE DETAIL STUDIES top to bottom: one simplified open polyp with short tentacle ring at a branch surface, no labels; curled front edge of the soft creeping basal mat touching sand, no feet; transition from living soft base to branching hard support.\nBOTTOM LEFT PRESENCE: A broad shallow continuous creeping smear/furrow across fine sand, with a few low soft transverse contact ridges at the latest edge. NO footprints, pawpads, crab tracks or giant claw gouges. A faint older impression fades under settled sand; biological base contact, not magic.\nBOTTOM CENTER SURFACE: Hard branching coral cup/tissue texture shown as a FEW broad pits and rounded masses beside smooth soft dark basal flesh, no dense microtexture.\nBOTTOM RIGHT SINGLE BEHAVIOR: The SAME colony creeps slowly across a short sandy channel toward a clear gently flowing patch of reef; near edge of the soft base lifts slightly, broad shallow trail behind it. THREE tiny fish shelter between its living branches. No people, transport harness or crab legs. One static natural scene.",
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/noaa-coral.jpg"
+  ],
+  "referenceRoles": [
+    "Binding Ashborne game painting style",
+    "Approved existing creature dossier layout only; not dragon anatomy",
+    "Primary biological body-structure reference only, not photographic rendering"
+  ],
+  "biologicalSource": "https://oceanservice.noaa.gov/facts/coral.html",
+  "dndComparison": {
+    "source": "https://www.dndbeyond.com/monsters/16893-giant-sea-horse",
+    "scope": "Giant Sea Horse used only as broad seahorse archetype. Ashborne Glass Seahorse remains small; no giant mount size or Charge attack imported. Exact bell-ray/moving-coral/stitching-seastar variants were not identified in checked official D&D sources; their fantasy anatomy/abilities follow Ashborne and the discussed brief."
+  },
+  "decisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "scene": "The SAME colony creeps slowly across a short sandy channel toward a clear gently flowing patch of reef; near edge of the soft base lifts slightly, broad shallow trail behind it. THREE tiny fish shelter between its living branches. No people, transport harness or crab legs. One static natural scene."
+  },
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-c1b67260-550b-4973-ba33-a74e84c3875c.png",
+  "composition": {
+    "main": [
+      200,
+      380,
+      540,
+      725
+    ],
+    "habitat": [
+      20,
+      390,
+      240,
+      325
+    ],
+    "portrait": [
+      760,
+      395,
+      245,
+      265
+    ],
+    "details": [
+      [
+        760,
+        716,
+        145,
+        103
+      ],
+      [
+        760,
+        834,
+        145,
+        104
+      ],
+      [
+        760,
+        954,
+        145,
+        108
+      ]
+    ],
+    "footer": [
+      [
+        25,
+        1225,
+        310,
+        245
+      ],
+      [
+        340,
+        1225,
+        225,
+        245
+      ],
+      [
+        570,
+        1225,
+        430,
+        245
+      ]
+    ]
+  },
+  "biologicalReferenceImage": {
+    "url": "https://oceanservice.noaa.gov/facts/coral-animals.jpg",
+    "credit": "NOAA National Ocean Service reference page"
+  },
+  "presenceRevision": {
+    "date": "2026-12-01",
+    "tool": "built-in image_gen",
+    "authorization": "User accepted ecological-presence proposals and instructed: sửa lại bản phác đi.",
+    "scope": "Replace section 05 image/caption only; original body, biology, surface, habitat and activity unchanged.",
+    "prompt": "Use case: precise-object-edit. Asset: replacement presence-sign illustration tile for an existing Ashborne creature concept dossier.\nInput 1 is the existing creature artwork and exact creature identity reference; replace its old bottom-left footprint/trace idea with the scene below. Input 2 is the mandatory Ashborne overall painted style reference. Input 3 is the approved dossier reference for the simple finish and small illustration readability ONLY; do not copy any dragon.\nOUTPUT ONLY ONE self-contained landscape illustration tile, approximately 6:5 aspect ratio, full bleed, no dossier, no borders, no writing, symbols, captions, typography, logos or multiple frames. All text will be native typography outside the image. Keep important content inside central 85% to allow minor fitting.\nMatch the existing creature colors, anatomy and scale relationships. Fantasy 2D hand painting, broad shaped light/midtone/shadow planes, matte restrained surfaces, selective organic edges, cool teal blue layered water, earthy ochre/ivory accents. Clear at 300 pixels wide, no dense noise, photorealism, glossy 3D, neon bloom or thick uniform outlines.\nThis is ecological evidence of PRESENT creatures or their maintained shelter. Not a movement trail, footprints, furrows, lasting swirls, abandoned armor pile or generic magical glyph.\n\nReplacement scene: One compact orange-ochre living mobile coral colony with dark slate-teal soft fleshy basal mat matching input 1, partly obscured by a tightly gathered school of about TWELVE small silver/ochre fish. Its thick irregular coral branches and several readable polyp rosettes peek through the fish. This little fish refuge is conspicuously isolated in an open smooth sandy underwater clearing, with sparse distant fixed reef only at far edges. Show the unusual concentration of fish faithfully sheltering closely among and around that living colony. Fish at varied facing angles, natural not arranged in geometric rings. Broad soft shifting natural sand without ANY trail, road, wheel rut, grooves, footprints or long wake. Colony has no face, limbs or crab legs. One quiet composition making fish + shelter relationship immediately readable.",
+    "references": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/walking-coral/walking-coral-art.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/sea-dragon/sea-dragon-sheet.png"
+    ],
+    "referenceRoles": [
+      "Existing species identity and artwork",
+      "Mandatory global Ashborne style",
+      "Approved dossier finish/layout only, not species identity"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-93120915-aa75-4d8b-abcc-f6616bbe9642.png",
+    "workspaceImage": "walking-coral-presence.png",
+    "sha256": "b07d6d02b02870c009eedeb9938a947cd2c1af78fde332d04adcb0f8519400fd",
+    "dimensions": [
+      1374,
+      1145
+    ],
+    "caption": "Đàn cá nhỏ tụ giữa khoảng đáy trống.<br>Cụm san hô là nơi trú di chuyển cùng đàn.",
+    "description": "Cá nhỏ trú sát giữa các nhánh và chuyển theo khi cụm đổi chỗ, tạo một cụm cá tập trung nổi bật giữa khoảng đáy trống.",
+    "composition": {
+      "target": [
+        30,
+        1215,
+        300,
+        245
+      ],
+      "fit": "cover centered"
+    },
+    "loreProvenance": "Ashborne behavior discussed and authorized by user, not standard D&D or real-world biology."
+  }
+}

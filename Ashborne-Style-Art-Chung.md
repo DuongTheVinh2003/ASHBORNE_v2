@@ -139,3 +139,19 @@ Các ảnh/mockup cũ giữ vai trò lịch sử và tham chiếu bố cục. Kh
 Bổ sung theo yêu cầu người dùng ngày **27/11/2026**: dùng [bảng chữ Vāryan](art/script-reference/varyan/varyan-script-reference.png) để phát triển ký tự cho pháp trận, cổ thư, văn khắc và các thành phần cổ xưa, huyền bí. Đọc [ghi chú và quy ước Vāryan](Ashborne-Varyan-Chu-Co-va-Quy-uoc-Su-dung-v01.md) khi sản xuất nhóm art có chữ cổ.
 
 Vāryan bổ sung văn tự trong thế giới; Ashborne Veil v0.3 tiếp tục dùng cho giao diện, tên, mô tả luật, hội thoại và bản dịch. Hình chữ tham chiếu được áp dụng cùng chất vẽ của approved-scene-v2.png; poster Vāryan không thay chuẩn màu, vật liệu, kiến trúc hoặc độ chi tiết của toàn game. Ảnh hiện là tham chiếu, chưa phải bộ font/glyph đã sản xuất.
+
+## 12. Mẫu hồ sơ chủng tộc và sinh vật đã duyệt
+
+Ngày **27/11/2026**, người dùng chốt [hồ sơ Thượng tiên tộc v04](art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png) làm mẫu triển khai cho các hồ sơ chủng tộc và loài sinh vật tiếp theo. Trước khi dựng hồ sơ mới, xem trực tiếp ảnh này và tuân thủ [Đặc tả sản xuất art ingame §23](Ashborne-Dac-Ta-Art-Ingame.md#23-mẫu-hồ-sơ-chủng-tộc-và-sinh-vật-đã-duyệt).
+
+Giữ cách tổ chức hồ sơ, chất tranh và typography của mẫu; thay hình thể, năng lực, sinh cảnh, công cụ, dấu vết và biểu trưng theo từng chủng hoặc loài. Ảnh `approved-scene-v2.png` tiếp tục là chuẩn style chung của toàn game. Hồ sơ High Elf v04 là mẫu áp dụng đã duyệt, không khiến mọi chủng hoặc sinh vật dùng tóc, trang phục, màu da hay văn hóa của High Elf.
+
+Phần chữ phải dàn bằng **file TTF Ashborne Veil v0.3 thật**. Khi chỉnh hồ sơ, tuân thủ quy định hiện hành về dùng lại file, sao lưu và bảo vệ code trong `QUY_TAC_LAM_VIEC.md` (cập nhật 30/11/2026); không tự nhân phiên bản hoặc sao lưu. [Ghi nhận duyệt và trạng thái tệp hiện hành](art/concept/high-elf-v04-2026-11-27/approval-2026-11-27.json).
+
+**Làm rõ ngày 30/11/2026:** nhận diện chung của chủng không làm mọi cá thể giống nhau. Cấu trúc tai chung của Elf không đồng nghĩa nam và nữ có cùng mặt; cần phân biệt tổ hợp mắt, mũi, trán, gò má, hàm, cằm, môi và các nét riêng. Hình toàn thân và cảnh sinh hoạt phải giữ nhận diện riêng của từng người. Chỉ dùng một mẫu chung cho đúng bộ phận đã xác định là cố định; xem §23.2 của đặc tả art.
+
+
+**Bổ sung hồ sơ ngày 30/11/2026:** Cyclops mạnh nhưng thường chậm hiểu; một mắt duy nhất ở mọi hình, kể cả cảnh phụ, và sinh hoạt đại diện phải phù hợp mức tư duy. Goblin và Quỷ sừng có thiên phú ma pháp mạnh. Nhóm thân hình lớn ưu tiên vũ khí to, tày (chùy/chày/búa), có thể dùng kiếm/khiên; không mặc định giáo. Halfling dùng tên **An cư tộc**, xác nhận đồng bộ ngày 01/12/2026. Xem đặc tả art §23.5.
+
+
+**Vũ khí Tiên tộc — 30/11/2026:** vai trò kiếm sĩ ma pháp, pháp sư và cung thủ; dáng thanh gọn, linh hoạt. Dùng kiếm, cung, pháp khí/vũ khí phép và đôi khi giáo nhẹ; không áp vũ khí tày nặng của nhóm thân hình to lớn. High chỉ địa vị. Xem đặc tả art §23.6.

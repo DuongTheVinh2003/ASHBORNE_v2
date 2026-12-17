@@ -1,0 +1,39 @@
+{
+  "id": 18,
+  "title": "Lang nhân",
+  "art": "lang-nhan-art.png",
+  "typesetting": "lang-nhan.html",
+  "preview": "lang-nhan.png",
+  "generatedSource": "C:/Users/Admin/.codex/generated_images/01a22cfa-a27a-74e1-a966-a3161bfe3a42/exec-5dc22ea8-544c-40a9-ba7e-fddda3ffa177.png",
+  "prompt": "Use case: stylized-concept. Create one original illustrated Ashborne bestiary character dossier art plate by adapting image 1, its exact ivory portrait folio structure, as the visual template only. Image 2 sets the approved painterly 2D fantasy style: flat-brush large light/mid/shadow masses, organic clear silhouette and grounded feet, selective edges, matte surfaces, cool airy depth in vignettes and warm concentrated accents. Paint clean, substantial natural volumes, no uniform black outline, dense micro texture, bloom, glossy render or photorealism. Replace all Elf-specific subjects, props, scenes, insignia, faces and clothes. Canvas 1024×1536, 2:3 portrait. y0-299 entirely blank warm ivory for later typography. Central art x265-780, y315-1100: adult male and female fully shown, each visible and distinguished by silhouette, jaw/head structure, eyes, and plumage/hair or markings. Feet, horns, tails or wings in frame and individually readable. Anatomical traits may be shared, but make the pair visibly different individuals; same pair clearly identifiable with the same clothing and individual markings in the bottom right everyday scene. Upper left habitat x26-250 y390-635, underneath keep x22-250 y650-1130 completely ivory for separately typeset text. Upper right single primary anatomical study x790-997 y390-597; 3 smaller detail tiles x795-930 at y670–756, y797–883, y923–1010; leave x940-1013 blank for labels. Bottom x24-333 tools, x350-590 emblem, x615-1000 daily life, y1215-1460, with blank headings y1155-1210 and captions below y1470. Warm light ivory backing. No ornamental borders, frame or fake writing. No text, numbers, signs, letters, runes, captions or watermark.\nR18 Wolfkin / Lang nhân, established beast people. Both unambiguously upright wolves, not humans with wolf accessories, not transformation scene. Lean, light forward balance, functional canine muzzles, distinct wolf head planes, triangular upright ears, fur in clean clumps, two human-function hands, two furred digitigrade legs ending in wolflike paw pads, each single long wolf tail readable. Male charcoal grey with low broad head and long blunt dark muzzle, amber eyes, slate canvas sleeveless jacket with a pomegranate neck strip and broad ochre belt. Female warm ash grey with short light narrower muzzle, tall ears and pale eyebrow patches, long muted russet fitted field tunic with asymmetric gray shoulder wrap; long stride shape. Both fully dressed, calm alert pack scouts, no wide shoulders or humped hyena anatomy. Left misty pine valley and low wooden watch platform. Main right anatomy crop a clear raised heel and strong ground-contact toes. Small tiles amber eye, actual wolf muzzle and triangular furred ear. Bottom simple wrapped spear, sheathed knife and leather field pouch; emblem two crossing pine paths under a moon, no text; everyday vignette the same two kneel beside old animal tracks, preparing supplies for a group outing, faces muzzle lengths and fabric colors faithfully repeated.",
+  "race": "Lang nhân",
+  "englishName": "Wolfkin",
+  "status": "concept_approved",
+  "date": "2026-11-30",
+  "tool": "Built-in ImageGen",
+  "files": {
+    "art": "lang-nhan-art.png",
+    "typesetting": "lang-nhan.html",
+    "sheet": "lang-nhan.png"
+  },
+  "references": [
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3 TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "Five beastfolk visual concept dossiers from P2; final corrected Minotaur included.",
+    "userStatement": "chốt 5 bản bản bán nhân đó nha.",
+    "sheetSha256": "a7bce0f6cd10e602f891f78e221d21599a8d1dbdd51756170ce89ab14ab71512"
+  },
+  "notes": [
+    "Approved existing artwork exported unchanged. Original proposal captions retained in the approved image.",
+    "Approval covers the illustrated concept; it does not establish all depicted lore, gameplay rules, sprites or animations."
+  ]
+}

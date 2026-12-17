@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-27",
+  "summary": {
+    "primaryProfiles": 24,
+    "dragonAndDragonkinGroups": 12,
+    "commonDragonGroups": 3,
+    "rareDragonGroups": 9,
+    "waterSpecies": 4,
+    "skySpecies": 4,
+    "undergroundSpecies": 4,
+    "commonDragonVariants": 26,
+    "variantsByGroup": {
+      "Dragon": 8,
+      "Drake": 10,
+      "Wyvern": 8
+    },
+    "dexDesignRecords": 50,
+    "additionalPrimaryGroupsSinceV02": 4,
+    "reusedDrakeFamily": 1,
+    "globalOfficialSpeciesCount": null
+  },
+  "checks": {
+    "groupCountsAndHabitatCaps": true,
+    "threeCommonNineRareDragonGroups": true,
+    "all26VariantsHaveUniquePowersAndLimits": true,
+    "all50IndexIdsResolve": true,
+    "prior20ProfilesPreservedApartFromStatusAndClassificationMetadata": true,
+    "existingDrakeFamilyReused": true,
+    "namedArcticAndFeyVariantsIncluded": true,
+    "noSealCardsOrStatsAdded": true,
+    "legacyMimicWispWithdrawalsPreserved": true,
+    "allLinksAndCurrentPointersResolve": true,
+    "fourBackupsExist": true,
+    "referenceImagesUnchanged": true
+  },
+  "globalOfficialSpeciesCount": null
+}

@@ -1,0 +1,93 @@
+{
+  "id": 33,
+  "slug": "duong-nhan",
+  "title": "Dương nhân",
+  "english": "Satyr / Faun",
+  "ref": "satyr",
+  "tags": "Sừng dê · Chân móng chẻ · Âm nhạc",
+  "hab": "Xóm nhỏ ven rừng sồi.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Linh hoạt",
+      "Chân dê và thế đứng<br>thuận địa hình gồ ghề."
+    ],
+    [
+      "Âm nhạc",
+      "Nhạc cụ, nhịp điệu<br>gắn với đời sống minh họa."
+    ]
+  ],
+  "social": "Cùng sửa nhạc cụ<br>và chuẩn bị buổi gặp.",
+  "common": "Tai và sừng · ví dụ cá thể.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Sừng"
+  ],
+  "tools": "Sáo ống · cung gọn · túi vải.",
+  "emblem": "Sừng cong và lá sồi · đề xuất.",
+  "life": "Sửa sáo và buộc dây nhạc cụ.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R33 Satyr / Faun — Dương nhân. D&D Satyr anatomical basis. BOTH clearly mature HUMANLIKE faces and upper torso, TWO curved GOAT HORNS growing from forehead sides, long lateral goat ears, and TWO REAL GOAT HIND LEGS from hips down with fur-covered digitigrade hocks and CLOVEN HOOVES; no human lower legs or goat-shaped shoes. Exactly two human arms/hands, two goat legs, two horns, two ears, one short goat tail if visible, NO wings. Not goat-headed animal people and not horned elves. Male adult warm tan skin, broad rounded nose, wide brows, long square jaw and short dark chestnut curls, broad short backward curling ram-like horns; woman adult golden-beige skin, wide cheekbones, long distinctive nose and broad chin, thick auburn curls in a low loose braid, two shorter outward/backward curving horns. Individual different faces not same face recolored. Strong comfortable adult limbs and calm lively demeanor, no leering drunken stereotype. Male slate/flax modest collared shirt, moss short vest, rust waist sash and cropped brown shorts ending above furred goat lower legs; female moss/flax layered wrap blouse with russet short apron/shorts and a broad belt, functional modest coverage, no revealing outfit or nudity. Goat leg fur male umber, female muted chestnut, hoof structure same species. Main hands relaxed, small belt pouch, no held long weapon. Habitat oak grove village with stone hearth and simple timber benches in cool atmospheric depth. Main anatomy one lower goat leg including hock and cloven hoof; smaller individual eye, humanlike nose and horn root. Equipment wooden panpipes, small bow and cloth carrying satchel. Wordless emblem two horn curves enclosing an oak leaf. Same two individuals in lower-right scene repairing a panpipe binding at a forest bench, same horns/faces/costumes and goat lower bodies where visible. Quiet social scene, no mandatory drunkenness or dancing.",
+  "prompt": "Use case: stylized-concept. Produce ONE new original Ashborne race dossier artwork plate with NO TEXT. IMAGE1 is the approved High Elf folio GEOMETRY/NEGATIVE SPACE ONLY; replace ALL Elf people, costume, symbols, equipment and scenes. IMAGE2 approved-scene-v2.png is the sole PAINTING STYLE master, not subjects or scenery. IMAGE3 is subject identity/anatomical reference only; any IMAGE4 has the subject-specific role below. None of these refs imports full lore, rules, alignment or copyright text.\nClean hand-painted stylized fantasy 2D in large shaped light/midtone/shadow masses, organic silhouettes and genuine natural volume, matte materials, selective clean edges, quiet restrained detail, cool layered atmospheric backgrounds and modest warm accents. Match global master, not noisy tiny scales/fur, photo realism, glossy 3D, airbrushed blur, uniformly sharp faceting, dense scratches, thick uniform black outlines, purple magic glow, excessive bloom, particles or anime.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper. y0–265 ENTIRELY BLANK for later real-font typography. Main two full adult bodies x275–775,y315–1095: male LEFT and female RIGHT, equal prominence and relative scale; species-specific anatomy as specified overrides generic humanoid assumptions. Distinct faces, heads, muzzle/nose, brows, eyes and proportions, not mere recoloring. Calm slightly 3/4 poses, hands relaxed if hands exist. Show all actual body parts and tips fully uncut, no missing/extra anatomy, do not give legs to fish or arms to a full snake. Main silhouettes separated. Feet/contact shadows if grounded anatomy; aquatic subjects instead clearly buoyant. Keep x20–258,y650–1130 completely BLANK for abilities and social text. Habitat only x25–258,y390–635. Main biology study x790–1000,y390–630; small detail patches x795–930 at y670–755,y798–883,y925–1010, with x940–1015 blank for labels. y1098–1210 blank for sex labels and bottom headings. Bottom y1220–1460: left objects x25–330, center wordless emblem x350–590, everyday scene x615–1000 showing THE SAME TWO adults with same identities, personal faces, fur/scale colors, clothes and actual anatomy. y1470–1536 blank for captions. No frame, boxes, extra panels, text, names, letters, numbers, runes, glyphs, pseudo-writing or watermark. Fully modestly clothed adult humanoid upper bodies; nonhumanoid bodies retain their natural biological surface. Anatomy/culture in this original concept is for visual review, not official D&D canon.\n\nR33 Satyr / Faun — Dương nhân. D&D Satyr anatomical basis. BOTH clearly mature HUMANLIKE faces and upper torso, TWO curved GOAT HORNS growing from forehead sides, long lateral goat ears, and TWO REAL GOAT HIND LEGS from hips down with fur-covered digitigrade hocks and CLOVEN HOOVES; no human lower legs or goat-shaped shoes. Exactly two human arms/hands, two goat legs, two horns, two ears, one short goat tail if visible, NO wings. Not goat-headed animal people and not horned elves. Male adult warm tan skin, broad rounded nose, wide brows, long square jaw and short dark chestnut curls, broad short backward curling ram-like horns; woman adult golden-beige skin, wide cheekbones, long distinctive nose and broad chin, thick auburn curls in a low loose braid, two shorter outward/backward curving horns. Individual different faces not same face recolored. Strong comfortable adult limbs and calm lively demeanor, no leering drunken stereotype. Male slate/flax modest collared shirt, moss short vest, rust waist sash and cropped brown shorts ending above furred goat lower legs; female moss/flax layered wrap blouse with russet short apron/shorts and a broad belt, functional modest coverage, no revealing outfit or nudity. Goat leg fur male umber, female muted chestnut, hoof structure same species. Main hands relaxed, small belt pouch, no held long weapon. Habitat oak grove village with stone hearth and simple timber benches in cool atmospheric depth. Main anatomy one lower goat leg including hock and cloven hoof; smaller individual eye, humanlike nose and horn root. Equipment wooden panpipes, small bow and cloth carrying satchel. Wordless emblem two horn curves enclosing an oak leaf. Same two individuals in lower-right scene repairing a panpipe binding at a forest bench, same horns/faces/costumes and goat lower bodies where visible. Quiet social scene, no mandatory drunkenness or dancing.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-30202647-8621-4e67-b44a-ba1621637603.png",
+  "art": "duong-nhan-art.png",
+  "typesetting": "duong-nhan.html",
+  "preview": "duong-nhan.png",
+  "sheetSha256": "b452354cc9ac27cda8056190194dca9219b1b93c932dce5c03949ccfee8d11fe",
+  "status": "concept_approved",
+  "referenceProvenance": [
+    {
+      "id": "satyr",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/25746/872/340/340/637880558345964024.png",
+      "source": "https://www.dndbeyond.com/species/1026399-satyr",
+      "role": "D&D Satyr anatomical reference",
+      "local": "satyr.png"
+    }
+  ],
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared to approved global style and folio.",
+    "typography": "Veil v0.3 real TTF; final rendering visually checked.",
+    "identity": "Adult pair, anatomy and repeated daily scene checked.",
+    "layout": "Labels match actual biological studies; no text over main figures or tail/wing silhouettes.",
+    "scope": "Visual concept only; representative forms, culture and emblems remain proposals."
+  },
+  "race": "Dương nhân",
+  "englishName": "Satyr / Faun",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "duong-nhan-art.png",
+    "typesetting": "duong-nhan.html",
+    "sheet": "duong-nhan.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved dossier geometry only"
+    },
+    {
+      "path": "references/satyr.png",
+      "role": "D&D Satyr anatomical reference",
+      "source": "https://www.dndbeyond.com/species/1026399-satyr"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Five visual dossiers 33,34,35,38,39; Naga uses the latest user-directed anatomy revision.",
+    "sheetSha256": "b452354cc9ac27cda8056190194dca9219b1b93c932dce5c03949ccfee8d11fe"
+  },
+  "notes": [
+    "Approved concept art; illustrated culture, abilities and emblems do not automatically establish lore or gameplay.",
+    "No sprite, animation or gameplay integration implied."
+  ]
+}

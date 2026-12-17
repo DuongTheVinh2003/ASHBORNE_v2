@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "tool": "built-in ImageGen",
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "discussionRequirement": "Completed: sources, anatomy, presence and life scene presented; user authorized sketch generation.",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "bạn làm bản phác đi",
+    "scope": "Five proposed forms and life scenes from the preceding discussion, including two unsexed adult individuals for Treant and Fungusfolk."
+  },
+  "id": 44,
+  "slug": "thu-nhan-cay",
+  "title": "Thụ nhân",
+  "english": "Treant",
+  "ref": "treant",
+  "anatomy": "Two individual whole living trees: heavy trunk body, branch arms, root feet and canopy crowns; faces emerge from knots/bark, not human heads wearing trees. No human breasts/waists or tight clothing. Distinct trunk/crown silhouettes without asserted biological sex.",
+  "life": "Hai cá thể nghỉ yên trong rừng.<br>Tham khảo đặc tính hòa vào cây.",
+  "presence": "Root contact depressions and displaced soil only if illustrated; explicitly inferred from depicted anatomy, not a published canonical D&D footprint.",
+  "sexPlan": "Propose two adult individuals rather than invented male/female dimorphism.",
+  "approvedLifePlan": "Two Treants resting motionless among forest trees; this uses documented tree-like stillness rather than assigning a human job.",
+  "tags": "Cơ thể cây sống · Cành tay · Chân rễ",
+  "hab": "Rừng già nhiều tầng.<br>Sinh cảnh Treant.",
+  "powers": [
+    [
+      "Hòa vào rừng",
+      "Đứng yên giống cây.<br>Đặc tính từ nguồn D&D."
+    ],
+    [
+      "Cơ thể gỗ lớn",
+      "Khối gỗ chịu lực.<br>Cành tay vươn rộng."
+    ]
+  ],
+  "social": "Nghỉ yên giữa rừng.<br>Hòa vào các tán cây.",
+  "common": "Khớp cành tay · mẫu chung.",
+  "details": [
+    "Mắt",
+    "Mấu gỗ",
+    "Vỏ cây"
+  ],
+  "toolHeading": "Dấu hiện diện",
+  "tools": "Rễ tì đất · dấu suy từ hình thể.",
+  "emblem": "Tán cây và rễ · đề xuất.",
+  "bioFoot": "Hai cá thể trưởng thành.<br>Chưa xác định khác biệt giới.",
+  "pairHeading": "Hai cá thể trưởng thành",
+  "labels": [
+    "Cá thể A",
+    "Cá thể B"
+  ],
+  "layoutCss": ".powers{width:191px}.powers .label{font-size:20px}.powers h3{font-size:18px}.sex{font-size:23px}.bioFoot{font-size:13px}.common{top:620px;font-size:12px;line-height:1}.powers{width:165px}.powers .label{font-size:19px}.social{top:1080px}.social p{font-size:16px}.social h3{font-size:19px}.footLabel{top:1142px}.sex{top:1080px}.social{top:1046px}",
+  "subject": "TWO adult TREANTS, unsexed individual A left/B right, each a WHOLE LIVING TREE. Distinct mature heavy trunk torsos with irregular broad branch shoulders and TWO main branch ARMS, TWO massive lower trunk/root LEG supports ending in several thick natural branching root contact points. Full tree canopy crowns, organic irregular silhouettes, no human heads atop trunk, no human flesh, breasts, waist, clothing or armor. Faces subtly formed from bark knots and hollow-like eyes on upper trunk, distinct expressive nonhuman adult identities; no glowing eyes. Left broader dark umber oak-like trunk with stout fork at crown and compact asymmetrical sage canopy. Right slightly taller pale gray-brown twisted trunk with offset branch shoulder and narrower rising crown, different knot eyes and split bark mouth. BOTH visibly same living-tree kind, not one man-tree and woman-tree and not sapling juveniles. Maintain substantial heavy trunk volumes; sparse very broad bark plates, not dense wrinkles. All branches/crowns inside x270–505 and x525–778,y325–1090, main root tips within lanes; crowns can be tall narrow to fit, no spread into left typography or right studies. Lower roots grounded contact shadow, not boots/human toes or animal paw pads. Main biology study one large branch-arm fork/joint; small knot eye, face knot/mouth and bark surface. Habitat deep layered old forest. Bottom LEFT instead of tools shows a CLOSE view of a few matching thick roots pressing damp leaf-litter soil with irregular depressions and displaced earth, no five-toed foot icon/paw print, no plank tools. This is an inferred presence example, not a canon D&D footprint. Wordless emblem simplified broad canopy and roots. Daily SAME TWO individually recognizable trees resting motionless among ordinary forest trees, arms held low blending with branches, still living faces faintly readable, no human-style farming, watering can, house, work crew or travel saddle. Don't imply tree animation in normal rest scene.",
+  "prompt": "Use case: stylized-concept. Create ONE original unlettered Ashborne race dossier art plate. Input image1 approved High Elf plate is GEOMETRY/NEGATIVE SPACE ONLY, not its characters, face, skin, clothing, tools or scene. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE. Input image3 species illustration is ANATOMY/IDENTITY reference only, not its paint style, detailed rendering, action pose, imported alignment/rules/origins. User-approved subject design below prevails.\nSTYLE: clean hand-painted fantasy 2D in broad shaped light/mid/shadow masses, organic living silhouettes, natural weight and volume, selective clean edges, matte surfaces, quiet details, layered cool background atmosphere with restrained warm accents. Same big-form language as master; no photorealism, glossy 3D, airbrushed toy look, anime, dense hair/scales/veins, blanket noise, scratch texture, uniform heavy black outlines, neon glow or particles.\nSTRICT 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 COMPLETELY BLANK for separately typeset real font. Main TWO full adult figures x270–778,y315–1090, LEFT male/A, RIGHT female/B as specified. Each separate silhouette, equal prominence, all actual limbs/crown/tips uncut and readable. Main positions x275–505 and x530–775. Keep ENTIRE x20–258,y650–1130 EMPTY for text, including no shadow, limb, wing or root. Quiet calm three-quarter views, adult distinct personal faces/body shapes, no identical face with gender hair swap. Habitat vignette ONLY x25–258,y390–635. Primary anatomy study x790–1000,y390–630; small studies x795–930,y670–755 / y798–883 / y925–1010, leave x940–1015 empty for text labels. Empty label bands y1098–1210. Bottom y1220–1460 contains left equipment/presence study x25–330; center wordless emblem x350–590; right daily-life scene x615–1000 with SAME TWO identities/materials/anatomy/clothing as main. y1470–1536 blank for captions. No borders, page boxes, letters, words, numbers, runes, glyphs, fake writing or watermark. Nonhuman natural bodies are biological and nonsexual; humanoids modestly clothed. Anatomy/culture examples are concept proposals, no numerical claims.\nSUBJECT:\nTWO adult TREANTS, unsexed individual A left/B right, each a WHOLE LIVING TREE. Distinct mature heavy trunk torsos with irregular broad branch shoulders and TWO main branch ARMS, TWO massive lower trunk/root LEG supports ending in several thick natural branching root contact points. Full tree canopy crowns, organic irregular silhouettes, no human heads atop trunk, no human flesh, breasts, waist, clothing or armor. Faces subtly formed from bark knots and hollow-like eyes on upper trunk, distinct expressive nonhuman adult identities; no glowing eyes. Left broader dark umber oak-like trunk with stout fork at crown and compact asymmetrical sage canopy. Right slightly taller pale gray-brown twisted trunk with offset branch shoulder and narrower rising crown, different knot eyes and split bark mouth. BOTH visibly same living-tree kind, not one man-tree and woman-tree and not sapling juveniles. Maintain substantial heavy trunk volumes; sparse very broad bark plates, not dense wrinkles. All branches/crowns inside x270–505 and x525–778,y325–1090, main root tips within lanes; crowns can be tall narrow to fit, no spread into left typography or right studies. Lower roots grounded contact shadow, not boots/human toes or animal paw pads. Main biology study one large branch-arm fork/joint; small knot eye, face knot/mouth and bark surface. Habitat deep layered old forest. Bottom LEFT instead of tools shows a CLOSE view of a few matching thick roots pressing damp leaf-litter soil with irregular depressions and displaced earth, no five-toed foot icon/paw print, no plank tools. This is an inferred presence example, not a canon D&D footprint. Wordless emblem simplified broad canopy and roots. Daily SAME TWO individually recognizable trees resting motionless among ordinary forest trees, arms held low blending with branches, still living faces faintly readable, no human-style farming, watering can, house, work crew or travel saddle. Don't imply tree animation in normal rest scene.",
+  "referenceProvenance": {
+    "id": "treant",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30836/130/1000/1000/638063929302059775.png",
+    "source": "https://www.dndbeyond.com/monsters/17037-treant",
+    "role": "Whole living tree anatomy; forest habitat, tree-like stillness and tree animation.",
+    "local": "treant.png"
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared directly to global master and approved folio.",
+    "anatomy": "All five art plates visually inspected for individual identities, body structure and repeated scene.",
+    "scope": "Static concept proposal only; no gameplay implementation or project export.",
+    "typography": "Real Ashborne Veil v0.3 fonts; rendered full sheets visually checked.",
+    "layout": "Caption positions adjusted to actual artwork; no type over wing, branch, root or air silhouettes. Bottom headings raised where generated vignettes start early.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-b546b687-10e7-4de4-a3c7-d504383b2333.png",
+  "art": "thu-nhan-cay-art.png",
+  "typesetting": "thu-nhan-cay.html",
+  "preview": "thu-nhan-cay.png",
+  "sheetSha256": "5521a6262635b4ce13c2c3563ecba064d27ca8a46c6d99018ea6441e792fcc35",
+  "race": "Treant — Thụ nhân",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "thu-nhan-cay-art.png",
+    "sheet": "thu-nhan-cay.png",
+    "typesetting": "thu-nhan-cay.html"
+  }
+}

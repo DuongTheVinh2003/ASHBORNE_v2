@@ -1,10 +1,12 @@
 # Ashborne — Bộ bốn lá A đã duyệt
 
+**Hiệu lực bộ Ấn Thú cũ — 02/12/2026:** Tài liệu này thuộc bộ cũ, **chỉ dùng tham khảo, không dùng đưa vào game**. Những ghi nhận duyệt và quy định hiện hành ở phần lịch sử bên dưới không còn là phép kế thừa vào dàn Thủy Tổ mới. Nguồn mới đã chốt bốn dòng Cổ Căn, Sơn Cốt, Uyên Mẫu, Lôi Thai tại [concept thẻ combat](Ashborne-Concept-The-Combat.md#bốn-dòng-thủy-tổ-đã-chốt-nội-dung--02122026). Giữ tệp để tra cứu, không tự xóa hoặc sửa code.
+
 **Bản art v01 · Được người dùng duyệt ngày 18/11/2026**
 
 ## 1. Trạng thái và phạm vi
 
-Người dùng đã chấp nhận hình ảnh bộ bốn lá A sau khi xem các bản tạo thử. Lưu bộ này làm **mẫu art mặt thẻ Ấn Thú đã duyệt**, dùng để đối chiếu khi sản xuất tiếp.
+Người dùng đã chấp nhận hình ảnh bộ bốn lá A sau khi xem các bản tạo thử. Lưu bộ này làm **mẫu art mặt thẻ Thủy Tổ đã duyệt**, dùng để đối chiếu khi sản xuất tiếp.
 
 Phần được ghi nhận gồm cách thể hiện bốn sinh vật, cách phối màu theo chất–nguyên tố, chất tranh, vật liệu khung và tổ chức thông tin trên mặt thẻ. Công dụng lấy từ danh mục concept hiện hành, không phát sinh thêm thông số cân bằng.
 
@@ -12,7 +14,7 @@ Phần được ghi nhận gồm cách thể hiện bốn sinh vật, cách ph�
 
 ## 2. Danh mục và file ảnh
 
-| Lá | Chất · Nguyên tố | Tên Ấn Thú | Hình tượng | File |
+| Lá | Chất · Nguyên tố | Tên Thủy Tổ | Hình tượng | File |
 | --- | --- | --- | --- | --- |
 | A♠ | Bích · Gió | **Giáp Dực Phong** | Bọ tê giác. | [A-spades.png](art/aces/v01/A-spades.png) |
 | A♥ | Cơ · Lửa | **Đường Lang Lưỡi Hồng** | Bọ ngựa. | [A-hearts.png](art/aces/v01/A-hearts.png) |
@@ -135,12 +137,12 @@ Chữ trong bốn PNG là chữ raster do ImageGen tạo theo ảnh mẫu font, 
 - Kiểm tra ở kích thước thư viện, xem chi tiết và khay ấn; nội dung đầy đủ phải tra được khi cần.
 - Trạng thái chưa dùng/đã dùng và điểm ấn thuộc UI gameplay, không vẽ cố định vào tranh.
 
-Không thêm mana, điểm kích hoạt, HP hoặc chỉ số sát thương tùy ý vào bộ mẫu này. Chi phí Ấn Thú và các giá trị cụ thể tiếp tục theo đặc tả gameplay khi được chốt.
+Không thêm mana, điểm kích hoạt, HP hoặc chỉ số sát thương tùy ý vào bộ mẫu này. Chi phí Thủy Tổ và các giá trị cụ thể tiếp tục theo đặc tả gameplay khi được chốt.
 
 ## 10. Nguồn và gói lưu trữ
 
 - [Concept thẻ combat](Ashborne-Concept-The-Combat.md): tên, sinh vật, chất–nguyên tố và công dụng của bốn lá A.
-- [GDD/FDD](Ashborne-GDD-va-FDD.md): Ấn Thú dùng điểm riêng, mỗi lá một lần xuyên cuộc công thành; bộ mang theo tối đa ba ấn. Bộ bốn lá trong tài liệu là bộ mẫu art, không có nghĩa được mang cả bốn vào cùng lúc.
+- [GDD/FDD](Ashborne-GDD-va-FDD.md): Thủy Tổ dùng điểm riêng, mỗi lá một lần xuyên cuộc công thành; bộ mang theo tối đa ba ấn. Bộ bốn lá trong tài liệu là bộ mẫu art, không có nghĩa được mang cả bốn vào cùng lúc.
 - [Prompt đầy đủ của bốn ảnh](art/aces/v01/generation-prompts.json): tạo bằng **ImageGen tích hợp**; dùng ảnh cảnh chuẩn cho chất tranh, ảnh Veil cho hướng chữ và thẻ 7♦ cũ cho bố cục.
 - [Danh mục Markdown đã rà trước khi tạo](art/aces/v01/markdown-read-manifest.json): 33 file, gồm tài liệu hiện hành và lịch sử.
 - [Gói ảnh và prompt v01](art/aces/v01/Ashborne-four-aces-v01.zip): gói đã tạo cùng bộ ảnh; file Markdown này được lưu riêng tại thư mục gốc dự án.

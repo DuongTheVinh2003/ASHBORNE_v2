@@ -9,30 +9,34 @@ Tài liệu concept cho hệ card quân đội ở Phase 1. Nội dung tổng h�
 
 > **Thuật ngữ cập nhật 27/11/2026:** Elf gọi là **Tiên tộc**; High Elf = **Thượng tiên tộc**, Wood Elf = **Mộc tiên tộc**, Dark Elf = **Hắc tiên tộc**. Các nhánh Quang Mạch/Cổ Lâm/Thạch Ảnh dùng cùng cách gọi mới. **Tinh linh** dùng cho nhóm nhỏ có cánh, bay được (Fairy/Pixie), phân biệt với Elf. Đây là điều chỉnh tên và nhận diện, không tự cấp cơ chế bay trong combat hoặc đổi chỉ số.
 
+**Nhận diện art Tiên tộc — 30/11/2026:** dáng thanh gọn, vai trò kiếm sĩ ma pháp/pháp sư/cung thủ. Ưu tiên kiếm, cung và pháp khí; giáo nhẹ tùy trường hợp. Không áp vũ khí tày nặng của nhóm thân hình to lớn cho Elf. Đây là quy ước minh họa, không tự thêm sở trường hoặc đổi chỉ số binh chủng.
+
+**Cập nhật đã chốt ngày 01/12/2026:** ATK là mức sát thương chung của chủng tộc/đơn vị, dùng cho cả ma pháp và vật lý. Phase 1 giữ bốn chỉ số HP, ATK, DEF, SPD; không tách công phép, công vật lý hoặc kháng theo loại sát thương. Tạm thời khóa ghép để nâng bậc chủng tộc. Bước ghép lá Binh chủng để nâng bậc đã bỏ theo quyết định 24/11 và tiếp tục không dùng. Ghép Chủng tộc + Binh chủng để tạo quân và dung hợp là các cơ chế riêng, không bị đồng nhất với ghép nâng bậc.
+
 ## 1. Cấu trúc một đơn vị
 
 | Thành phần | Quyết định điều gì |
 | --- | --- |
 | Chủng tộc | Đặc tính tự nhiên và mức phù hợp với từng binh chủng. |
 | Binh chủng | Vai trò và cách chiến đấu. |
-| Bậc | Mức tinh nhuệ của binh chủng. |
+| Nâng bậc bằng ghép | Tạm khóa với chủng tộc; không dùng bước ghép nâng bậc binh chủng. |
 
-Ví dụ tên đơn vị **Cự nhân núi Khiên binh bậc III**. Bậc III dùng để minh họa. Tinh nhuệ là mức phát triển. Sĩ quan thuộc nhóm chỉ huy, trọng giáp là đặc tính trang bị và hộ vệ là vai trò.
+Tên đơn vị gồm chủng tộc và binh chủng, ví dụ **Cự nhân núi Khiên binh**. Sĩ quan, trọng giáp và hộ vệ là các hướng vai trò/trang bị, không tạo hệ nâng bậc mới.
 
 ## 2. Luật ghép đã chốt
 
-- **Nâng bậc Binh chủng.** Ghép các lá cùng binh chủng và cùng bậc để tạo một lá cùng binh chủng ở bậc kế tiếp. Công thức tổng quát là `n × Binh chủng X bậc k → Binh chủng X bậc k+1`. Khác loại hoặc khác bậc không thỏa công thức này.
-- **Tạo quân.** Ghép `Chủng tộc R + Binh chủng X bậc k → quân R thuộc binh chủng X bậc k`. Quân lấy bậc từ lá Binh chủng. Muốn có quân bậc cao, nâng lá Binh chủng trước khi ghép với Chủng tộc.
-- **Tương thích.** Tổ hợp ngoài sở trường vẫn tạo được. Chi phí cao và hiệu quả thấp tùy tổ hợp. Bậc và tương thích là hai yếu tố độc lập.
+- **Ghép nâng bậc đang khóa.** Không ghép các lá Chủng tộc hoặc Binh chủng trùng nhau để tạo bậc cao hơn. Không bổ sung hệ số tăng bậc trong Phase 1 hiện tại.
+- **Tạo quân.** Chọn `Chủng tộc R + Binh chủng X → quân R thuộc binh chủng X` tại trại; xem trước chỉ số và chi phí, sản xuất và lưu đạo quân để sử dụng qua các cuộc công thành.
+- **Tương thích.** Tổ hợp ngoài sở trường vẫn tạo được. Chi phí cao và hiệu quả thấp tùy tổ hợp. Tương thích không tạo bậc cho chủng tộc.
 - **Phạm vi.** Dân binh đã bị loại khỏi hướng hiện tại. Có Pháp binh. Tạo quân không mở thêm card vào Library.
 
 ### Dung hợp và chỉ số đạo quân đã chốt
 
-Nâng bậc trước khi dung hợp. Nâng bậc tăng chỉ số mặc định, các chỉ số phụ tăng theo phần trăm. Chồng bài là dung hợp, lấy lá dưới cùng làm gốc. Mỗi đạo quân có bộ chỉ số gọn, tối đa 3–4 chỉ số. Một chỉ số đặc trưng của lá gốc giữ nguyên trong dung hợp. Các chỉ số còn lại tăng hoặc giảm dựa trên bộ chỉ số của các lá tham gia theo quy ước chung sẽ thiết kế sau.
+Chồng bài là dung hợp, lấy lá dưới cùng làm gốc. Mỗi đạo quân có bộ chỉ số gọn, tối đa 3–4 chỉ số. Một chỉ số đặc trưng của lá gốc giữ nguyên trong dung hợp. Các chỉ số còn lại tăng hoặc giảm dựa trên bộ chỉ số của các lá tham gia theo quy ước chung sẽ thiết kế sau.
 
 Binh chủng và chủng tộc có đặc điểm riêng để xác định chỉ số đặc trưng. Bộ binh mở đường có thể thiên về HP hoặc DEF cao, sát thương thấp và chi phí rẻ. Cung thủ thiên về tầm xa, sát thương cao, HP thấp và chi phí cao. Chọn chỉ số gốc và cách kết hợp đặc tính chủng tộc với binh chủng sau khi hoàn thiện bộ chỉ số hai hệ.
 
-Sau ghép quân, người chơi xếp đội hình rồi đợi hệ thống tự mô phỏng giao tranh theo hướng battle simulator hoặc formation strategy. Đạo quân dung hợp tồn tại đến hết Phase 1 theo logic game. Phá thành nhanh tạo buff nhẹ cho tướng vào Phase 2. Thông số và công thức cụ thể sẽ đặc tả sau.
+Sau ghép quân, người chơi xếp đội hình rồi đợi hệ thống tự mô phỏng giao tranh theo hướng battle simulator hoặc formation strategy. Đạo quân đã tạo/dung hợp được lưu tại trại qua các cuộc công thành và chịu tổn thất quân số; không tự mất sau Phase 1. Phá thành nhanh tạo buff nhẹ cho tướng vào Phase 2. Thông số và công thức cụ thể sẽ đặc tả sau.
 
 ### Định hướng về sở trường
 
@@ -41,13 +45,15 @@ Mỗi chủng có tối đa hai binh chủng sở trường. Một lá Chủng t
 | Tổ hợp | Kết quả ở mức concept |
 | --- | --- |
 | Cự nhân núi + Khiên binh | Tổ hợp sở trường thiên về chống chịu. |
-| Cự nhân núi + Pháp binh | Ví dụ tổ hợp rất yếu và đắt. Nâng bậc Pháp binh vẫn giữ bất lợi tương thích. |
+| Cự nhân núi + Pháp binh | Ví dụ tổ hợp rất yếu và đắt. Không mở nâng bậc để bù bất lợi tương thích. |
 | Mộc tiên tộc + Cung binh | Hướng bắn xa chuyên dụng. |
 | Mộc tiên tộc + Giáo binh | Hướng giữ khoảng cách và đánh chặn. |
 
 ## 3. Phạm vi khởi đầu và binh chủng ứng viên
 
-Phạm vi khởi đầu tập trung vào đánh gần và đánh xa, có thể giới thiệu một nhánh trước để thu gọn phần mở đầu. Các nhánh khác thu nhận về sau. Năm binh chủng dưới đây là danh mục ứng viên, thời điểm mở từng binh chủng sẽ thiết kế sau.
+**Phạm vi mở đầu đã chốt — 01/12/2026:** bắt đầu chỉ với Nhân tộc, ba binh chủng Khiên, Giáo, Cung. Kiếm và Pháp mở sau. Bán cự nhân là chủng giới thiệu thêm đầu tiên, Cự nhân núi sau đó; mốc và điều kiện mở cụ thể thiết kế khi đến giai đoạn tương ứng. Các chủng khác để tiến trình sau.
+
+Phạm vi khởi đầu tập trung vào đánh gần và đánh xa, có thể giới thiệu một nhánh trước để thu gọn phần mở đầu. Các nhánh khác thu nhận về sau. Mở đầu dùng Khiên, Giáo, Cung; Kiếm và Pháp mở sau. Năm binh chủng dưới đây giữ vai trò danh mục của hệ quân.
 
 | Binh chủng | Vai trò dự kiến | Hình tượng |
 | --- | --- | --- |
@@ -73,12 +79,14 @@ Mã giữ theo tài liệu nguồn để dễ đối chiếu. Tên và sở trư
 | 04 | Dark Elf — Hắc tiên tộc | Cư dân rừng tối và hang đá; các nhánh NPC có mắt thích nghi thiếu sáng, nghe dư chấn và giấu dấu bằng bóng. Không mặc định cùng một đạo đức hoặc phe phái. | Kiếm, Pháp |
 | 05 | Dwarf — Người lùn | Thành trì trong núi, lò rèn, giáp nặng, gia tộc và bền bỉ. | Khiên, Kiếm |
 | 06 | Orc | Thể lực, chiến tranh, danh dự bộ tộc hoặc chinh phạt; đánh trực diện. | Kiếm, Giáo |
-| 07 | Goblin | Nhỏ con, cơ hội, đông đúc, bẫy, đồ chế và mưu mẹo. | Cung, Pháp |
+| 07 | Goblin | Nhỏ con, mưu mẹo, bẫy và đồ chế; có thiên phú ma pháp bẩm sinh mạnh theo định hướng người dùng ngày 30/11/2026. | Cung, Pháp |
 | 08 | Hobgoblin | Quân đoàn, đội hình, cấp bậc và kỷ luật quân sự. | Giáo, Khiên |
-| 09 | Halfling — Tiểu nhân | Thôn quê, nhanh nhẹn, kín đáo, gan dạ dù vóc dáng nhỏ. | Cung, Kiếm |
+| 09 | Halfling — An cư tộc | Thôn quê, nhanh nhẹn, kín đáo, gan dạ dù vóc dáng nhỏ. | Cung, Kiếm |
 | 10 | Gnome | Tò mò, phát minh, ảo thuật, cơ khí và phép vui quái. | Pháp, Cung |
 
 Những hình tượng dễ nhận diện trong fantasy phương Tây. Elf được tách thành ba hồ sơ tham khảo; nếu đưa cả ba vào Ashborne, mỗi nhánh cần card và bản sắc riêng. Nhân tộc được giới hạn hai sở trường như các chủng khác, không mặc định được lợi ở cả năm binh chủng.
+
+**Cập nhật art ngày 30/11/2026:** Halfling dùng tên **An cư tộc** thay tên cũ mang sắc thái không phù hợp; tên mới đã được xác nhận dùng khi đồng bộ ngày 01/12/2026. Goblin và Quỷ sừng có thiên phú ma pháp mạnh theo thiết lập Ashborne của người dùng. Các chủng thân hình lớn ưu tiên vũ khí to, tày như chùy, chày hoặc búa lớn; có thể dùng kiếm và khiên, không mặc định giáo. Đây là quy ước tạo hình; chưa tự sửa chỉ số hoặc dữ liệu binh chủng đang chạy. Sở trường đề xuất trong bảng cần đối chiếu riêng khi làm gameplay.
 
 ### Các chủng to lớn
 
@@ -87,9 +95,9 @@ Những hình tượng dễ nhận diện trong fantasy phương Tây. Elf đư�
 | 11 | Giant — Cự nhân núi | Cơ thể to lớn gắn với núi đá; các nhánh NPC Sơn Thạch dồn lực bám nền và cảm chấn qua thân, không biến thành chủng pháp sư. | Khiên, Giáo |
 | 12 | Ogre — Quỷ khổng lồ | Nặng nề, phàm ăn, lính đánh thuê hoặc dùng sức áp đảo. | Kiếm, Khiên |
 | 13 | Troll — Hướng tái sinh | Các nhánh NPC tái kết mô theo rêu đầm, nước ấm, hang ẩm hoặc băng ẩm; cần vật chất phù hợp, không hồi sinh vô hạn từ mọi tổn thương. | Kiếm, Khiên |
-| 14 | Cyclops — Độc nhãn cự nhân | Giữ một mắt và thân hình lớn; hướng NPC Băng Nham sống ở Krynd, nghe băng và giữ lực cơ thể tại sườn đá lạnh. | Giáo, Khiên |
+| 14 | Cyclops — Độc nhãn cự nhân | Có đúng một mắt, thân hình lớn và sức mạnh cao; thường chậm hiểu, tư duy đơn giản, không giỏi tính toán hay kỹ nghệ phức tạp. Cảnh art đại diện dùng sinh hoạt đơn giản; không dùng đo đạc/chế tác chính xác. Hướng NPC Băng Nham ở Krynd cần đối chiếu lại khi phát triển riêng. | Giáo, Khiên |
 | 15 | Minotaur — Ngưu đầu nhân | Đầu bò, mê cung, xung phong, sức mạnh và uy hiếp. | Kiếm, Khiên |
-| 16 | Oni — Quỷ sừng | Có sừng, hung dữ hoặc uy nghi, sức mạnh siêu nhiên. | Kiếm, Pháp |
+| 16 | Oni — Quỷ sừng | Có sừng, sức vóc lớn và thiên phú ma pháp bẩm sinh mạnh; uy nghi hoặc hung dữ tùy cá thể. | Kiếm, Pháp |
 | 17 | Bán cự nhân | Các cộng đồng thiểu số miền núi; hướng NPC Tuyết Lĩnh có lớp cơ thể giữ nhiệt, neo bước và truyền tín hiệu qua nền đá. | Giáo, Khiên |
 
 Cự nhân núi là phiên bản được đề xuất để giữ công thức Cự nhân + Pháp binh bất lợi. Đây không phải quy luật của mọi fantasy: D&D có cự nhân mây dùng phép. Troll ở đây chọn hướng quái vật tái sinh; Oni có thể phát triển theo hướng chiến binh có văn hóa và kiếm thuật.
@@ -134,11 +142,13 @@ Các nhãn Long nhân, Điểu nhân và Trùng nhân còn rộng. Khi chọn s�
 
 Satyr và Faun được gom để tham khảo hình tượng, không khẳng định là một loài trong mọi truyền thống. Naga và Lamia được tách hồ sơ vì hướng văn hóa và vai trò khác nhau, dù có thể cùng dùng hình thể người lai rắn. Naga có truyền thống gắn với nước và bảo hộ.
 
+**Tên gọi chốt ngày 30/11/2026:** hồ sơ 37 Harpy đổi tên Việt thành **Dực nhân** để phân biệt với **Điểu nhân** (Birdfolk, 29). Dực nhân giữ bản phác mặt gần người, tay và cánh riêng; đổi tên không tự đổi cơ chế.
+
 ### Linh thể và fantasy phương Đông
 
 | Mã | Chủng hoặc nhánh | Hình tượng | Sở trường đề xuất |
 | --- | --- | --- | --- |
-| 37 | Harpy — Điểu yêu | Thân lai chim, móng vuốt, vách đá, tiếng kêu và tập kích từ không trung. | Kiếm, Cung |
+| 37 | Harpy — Dực nhân | Thân lai chim, móng vuốt, vách đá, tiếng kêu và tập kích từ không trung. | Kiếm, Cung |
 | 38 | Kitsune hoặc Hồ ly | Các nhánh NPC Mộng Triều, rừng lạnh hoặc Vực Câm lưu hương và ảnh cảm giác theo sinh cảnh; không sao chép trọn sức mạnh của sinh vật khác. | Pháp, Kiếm |
 | 39 | Tengu — Thiên cẩu | Núi thiêng, chim hoặc quạ, võ nghệ, kiêu hãnh và phép thuật. | Kiếm, Pháp |
 | 40 | Jinn — Tinh linh kiểu Tây Á | Vô hình, biến hóa, quyền năng, giao ước; không chỉ ban điều ước. | Pháp, Kiếm |
@@ -186,11 +196,19 @@ Hợp với khu rừng bị xâm chiếm, thiên nhiên trả thù hoặc nền 
 
 Elemental, Celestial và Fiend là họ rất rộng: cần chọn một phiên bản cụ thể trước khi sản xuất. Phân nhánh nguyên tố không tự động cho phép vượt giới hạn hai sở trường. Hình thể không cầm được vũ khí cần cách diễn giải hành động tương ứng.
 
+Quy ước hồ sơ art theo yêu cầu ngày 01/12/2026: Ma tượng, Nhân tạo có ý thức, Thạch quỷ và Nguyên tố thể dùng một hình thể đại diện, không dàn cặp nam/nữ vì các chủng này gần như không thể chia giới. Nguyên tố thể triển khai đủ bốn hồ sơ đất, nước, lửa và khí; cả bốn thuộc cùng họ mã 57, không tự thêm bốn chủng hay thay đổi sở trường. Bộ sáu tộc mã 54–59 (chín trang, gồm bốn dạng nguyên tố) đã được người dùng chốt bản phác ngày 01/12/2026 và lưu vào art/concept. Phạm vi duyệt là hồ sơ phác tĩnh, chưa phải asset runtime.
+
+### Tổng hợp tiến độ bản phác chủng tộc — 01/12/2026
+
+Đã có bản phác cho **đủ 60/60 mã tộc** trong danh sách, tương ứng **63 trang hồ sơ** vì Nguyên tố thể có bốn dạng đất, nước, lửa và khí. Các dạng nguyên tố cùng thuộc mã 57; Slime mã 60 đối chiếu hồ sơ sinh vật đã duyệt, không tính thêm một họ khác hoặc dựng trùng.
+
+[Thư viện xem đủ hồ sơ và trạng thái](art/concept/humanoid-races-preparation-v01-2026-11-27/index.html) · [Danh mục máy đọc](art/concept/humanoid-races-preparation-v01-2026-11-27/race-manifest.json).
+
+Đủ **60 mã tộc / 63 trang hồ sơ đã lưu trong dự án**. Ngày 01/12/2026, người dùng duyệt thêm 11 bản xem trước: Jinn (40), Tinh linh (42), Mộc linh (43), Thụ nhân (44), Nấm nhân (46), Khô lâu (47), Hoạt thi (48), Thực thi quỷ (49), U linh (51), Xác ướp (52), Vong binh phục hận (53). Dạ xoa, Tự nhiên linh và Huyết tộc giữ trạng thái concept hiện có; bản chỉnh Nymph da sáng vẫn theo dõi riêng. Duyệt art không tự chốt danh sách gameplay hoặc cơ chế mới.
+
 ## 5. Quân hai chuyên môn — đề xuất
 
-Hai sở trường cho một chủng hai hướng ghép hiệu quả. Để tạo một đơn vị mang đồng thời hai chuyên môn, phương án đang cân nhắc là ghép một lá Chủng tộc với hai lá Binh chủng khác loại, cùng bậc. Ví dụ **Mộc tiên tộc + Cung binh + Giáo binh** có thể bắn xa và chống xung phong.
-
-Hướng cân bằng là tăng chi phí để đổi lấy tính linh hoạt, với hiệu quả từng vai trò thấp hơn quân chuyên dụng. Điều kiện cùng bậc, khả năng dùng chuyên môn ngoài sở trường và chi phí đều cần chốt.
+Hai sở trường cho một chủng hai hướng ghép hiệu quả. Quân mang đồng thời hai chuyên môn vẫn là đề xuất có thể hoàn thiện sau; chưa phải yêu cầu bắt buộc của Phase 1. Không dùng điều kiện cùng bậc khi cơ chế ghép nâng bậc đang khóa.
 
 Hai ý tưởng chủng riêng của Ashborne đang ở mức hình tượng là thụ nhân sống nhờ tro của khu rừng cháy và sinh thể nhân tạo vận hành bằng ký ức người lính.
 
@@ -198,12 +216,12 @@ Hai ý tưởng chủng riêng của Ashborne đang ở mức hình tượng là
 
 | Chủ đề | Quyết định còn mở |
 | --- | --- |
-| Nội dung khởi đầu | Chọn những chủng, binh chủng và bậc xuất hiện trong bộ bài mở đầu. |
-| Nâng bậc | Chốt số lá cần ghép, bậc tối đa và trạng thái lá đầu vào sau ghép. Tỷ lệ 2 thành 1 trong tài liệu nguồn là ví dụ. |
-| Chi phí và chỉ số | Hoàn thiện bộ 3–4 chỉ số, xác định chỉ số đặc trưng giữ nguyên trong dung hợp và ma trận hiệu quả theo tương thích. Công thức tăng bậc và cộng trừ khi dung hợp sẽ thiết kế sau. |
+| Nội dung khởi đầu | Đã chốt Nhân tộc + Khiên/Giáo/Cung. Mốc mở Kiếm/Pháp, Bán cự nhân và Cự nhân núi cụ thể hóa khi mở rộng; ghép nâng bậc tiếp tục khóa. |
+| Nâng bậc | Tạm khóa ghép nâng bậc chủng tộc; bước ghép nâng bậc binh chủng không sử dụng. |
+| Chi phí và chỉ số | Hoàn thiện bộ 3–4 chỉ số, xác định chỉ số đặc trưng giữ nguyên trong dung hợp và ma trận hiệu quả theo tương thích. Chỉ cần chốt công thức dung hợp trong phạm vi sử dụng; không thiết kế tăng bậc lúc đang khóa. |
 | Bố trí đạo quân | Chốt vị trí và tương tác đội hình trong mô phỏng tự động, vai trò sau dung hợp và tác dụng của từng binh chủng đối với công sự hoặc quân thủ thành. |
 | Liên kết với PvE | Đã chốt buff nhẹ theo tốc độ phá thành. Cách đo tốc độ, dạng buff và thời hạn sẽ đặc tả sau. |
-| Quân hai chuyên môn | Chốt có triển khai hay không, công thức hợp lệ, chi phí và cách vận hành. |
+| Quân hai chuyên môn | Chốt có triển khai hay không, công thức hợp lệ, chi phí và cách vận hành khi mở rộng sau. |
 
 ## 7. Quan hệ với tài liệu gameplay
 
@@ -215,6 +233,6 @@ Giữ riêng bộ 60 hồ sơ và luật quân đội hiện hành. Ngoại hìn
 
 Xem [Chủng tộc thích nghi và sinh vật bản địa](Ashborne-Chung-Toc-Thich-Nghi-va-Sinh-Vat-Ban-Dia-De-xuat-v01.md). Họ Niêm thể ở hồ sơ 60 được đối chiếu chung với Slime bản địa, không tính thành hai họ sinh vật độc lập.
 
-[GDD/FDD §03](Ashborne-GDD-va-FDD.md#03-fdd-công-thành) ghi luồng Phase 1 từ chuẩn bị, nâng bậc, dung hợp và xếp đội hình đến mô phỏng công thành và chuyển buff sang Phase 2. Tài liệu này giữ danh mục chủng, binh chủng, luật tạo quân và các hướng mở rộng.
+[GDD/FDD §03](Ashborne-GDD-va-FDD.md#03-fdd-công-thành) ghi luồng Phase 1 từ tạo và lưu quân tại trại, dung hợp và xếp đội hình đến mô phỏng công thành và chuyển buff sang Phase 2. Tài liệu này giữ danh mục chủng, binh chủng, luật tạo quân và các hướng mở rộng.
 
 Quân thủ thành riêng, cơ chế lưu tổ hợp, số ô và tương tác đội hình còn mở. Các thông số cần hoàn thiện bộ chỉ số trước khi quyết định. Nội dung đã chốt và nội dung còn mở được theo dõi trong [Tổng hợp task gameplay](Ashborne-Tong-hop-task-lam-ro-gameplay.md).

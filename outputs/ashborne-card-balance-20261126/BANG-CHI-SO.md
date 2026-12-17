@@ -232,14 +232,14 @@ Hệ số tương đối, 1 là Nhân tộc. Không tự cấp nội tại như 
 | Mã | Chủng | HP | ATK | DEF | SPD | Sở trường |
 | --- | --- | --- | --- | --- | --- | --- |
 | R01 | Human — Nhân tộc | 1 | 1 | 1 | 1 | Giáo binh, Khiên binh |
-| R02 | High Elf — Cao tinh linh | 0.85 | 1.08 | 0.85 | 1.08 | Pháp binh, Kiếm binh |
-| R03 | Wood Elf — Mộc tinh linh | 0.8 | 1.02 | 0.75 | 1.2 | Cung binh, Giáo binh |
-| R04 | Dark Elf — Hắc tinh linh | 0.8 | 1.15 | 0.7 | 1.15 | Kiếm binh, Pháp binh |
+| R02 | High Elf — Thượng tiên tộc | 0.85 | 1.08 | 0.85 | 1.08 | Pháp binh, Kiếm binh |
+| R03 | Wood Elf — Mộc tiên tộc | 0.8 | 1.02 | 0.75 | 1.2 | Cung binh, Giáo binh |
+| R04 | Dark Elf — Hắc tiên tộc | 0.8 | 1.15 | 0.7 | 1.15 | Kiếm binh, Pháp binh |
 | R05 | Dwarf — Người lùn | 1.15 | 1.02 | 1.35 | 0.78 | Khiên binh, Kiếm binh |
 | R06 | Orc | 1.2 | 1.2 | 0.85 | 0.9 | Kiếm binh, Giáo binh |
 | R07 | Goblin | 0.62 | 0.8 | 0.55 | 1.25 | Cung binh, Pháp binh |
 | R08 | Hobgoblin | 1.05 | 1.02 | 1.15 | 0.98 | Giáo binh, Khiên binh |
-| R09 | Halfling — Tiểu nhân | 0.65 | 0.85 | 0.65 | 1.25 | Cung binh, Kiếm binh |
+| R09 | Halfling — An cư tộc | 0.65 | 0.85 | 0.65 | 1.25 | Cung binh, Kiếm binh |
 | R10 | Gnome | 0.65 | 0.98 | 0.65 | 1.12 | Pháp binh, Cung binh |
 | R11 | Giant — Cự nhân núi | 1.8 | 1.45 | 1.5 | 0.55 | Khiên binh, Giáo binh |
 | R12 | Ogre — Quỷ khổng lồ | 1.6 | 1.35 | 1.15 | 0.62 | Kiếm binh, Khiên binh |
@@ -267,12 +267,12 @@ Hệ số tương đối, 1 là Nhân tộc. Không tự cấp nội tại như 
 | R34 | Merfolk — Ngư nhân | 0.92 | 1.02 | 0.9 | 1.05 | Giáo binh, Pháp binh |
 | R35 | Naga — Xà linh | 1.15 | 1.12 | 1.1 | 0.95 | Giáo binh, Pháp binh |
 | R36 | Lamia — Xà nhân | 1.08 | 1.18 | 0.8 | 1.05 | Kiếm binh, Pháp binh |
-| R37 | Harpy — Điểu yêu | 0.72 | 1.08 | 0.6 | 1.3 | Kiếm binh, Cung binh |
+| R37 | Harpy — Dực nhân | 0.72 | 1.08 | 0.6 | 1.3 | Kiếm binh, Cung binh |
 | R38 | Kitsune hoặc Hồ ly | 0.78 | 1.12 | 0.65 | 1.2 | Pháp binh, Kiếm binh |
 | R39 | Tengu — Thiên cẩu | 0.9 | 1.18 | 0.8 | 1.22 | Kiếm binh, Pháp binh |
 | R40 | Jinn — Tinh linh kiểu Tây Á | 0.9 | 1.3 | 0.65 | 1.1 | Pháp binh, Kiếm binh |
 | R41 | Yaksha — Dạ xoa | 1.2 | 1.15 | 1.2 | 0.9 | Khiên binh, Pháp binh |
-| R42 | Fairy hoặc Pixie — Tiểu tiên | 0.5 | 0.95 | 0.4 | 1.45 | Pháp binh, Cung binh |
+| R42 | Fairy hoặc Pixie — Tinh linh | 0.5 | 0.95 | 0.4 | 1.45 | Pháp binh, Cung binh |
 | R43 | Dryad — Mộc linh | 0.9 | 1.1 | 0.85 | 0.95 | Pháp binh, Cung binh |
 | R44 | Treant — Thụ nhân | 1.8 | 1.12 | 1.6 | 0.5 | Khiên binh, Giáo binh |
 | R45 | Nymph — Tự nhiên linh | 0.75 | 1.15 | 0.6 | 1.1 | Pháp binh |
@@ -313,21 +313,21 @@ Chỉ số trên một quân. SPD là hành động/giây; tầm và di chuyển
 | R01-shield | Human — Nhân tộc | Khiên binh | specialty | 16.2 | 1.94 | 3.6 | 0.85 | 2 | 1 |
 | R01-archer | Human — Nhân tộc | Cung binh | off | 7.8 | 3.31 | 0.7 | 0.8 | 3 | 2 |
 | R01-mage | Human — Nhân tộc | Pháp binh | off | 6.6 | 3.86 | 0.4 | 0.6 | 3 | 2 |
-| R02-sword | High Elf — Cao tinh linh | Kiếm binh | specialty | 10.2 | 3.5 | 1.7 | 1.08 | 2 | 1 |
-| R02-spear | High Elf — Cao tinh linh | Giáo binh | off | 10.2 | 2.83 | 1.7 | 1.03 | 3 | 2 |
-| R02-shield | High Elf — Cao tinh linh | Khiên binh | off | 13.77 | 1.79 | 3.06 | 0.92 | 2 | 2 |
-| R02-archer | High Elf — Cao tinh linh | Cung binh | off | 6.63 | 3.58 | 0.6 | 0.86 | 3 | 2 |
-| R02-mage | High Elf — Cao tinh linh | Pháp binh | specialty | 5.61 | 4.9 | 0.34 | 0.65 | 2 | 2 |
-| R03-sword | Wood Elf — Mộc tinh linh | Kiếm binh | off | 9.6 | 2.82 | 1.5 | 1.2 | 2 | 2 |
-| R03-spear | Wood Elf — Mộc tinh linh | Giáo binh | specialty | 9.6 | 3.14 | 1.5 | 1.14 | 2 | 1 |
-| R03-shield | Wood Elf — Mộc tinh linh | Khiên binh | off | 12.96 | 1.69 | 2.7 | 1.02 | 2 | 2 |
-| R03-archer | Wood Elf — Mộc tinh linh | Cung binh | specialty | 6.24 | 3.97 | 0.53 | 0.96 | 2 | 2 |
-| R03-mage | Wood Elf — Mộc tinh linh | Pháp binh | off | 5.28 | 3.94 | 0.3 | 0.72 | 3 | 2 |
-| R04-sword | Dark Elf — Hắc tinh linh | Kiếm binh | specialty | 9.6 | 3.73 | 1.4 | 1.15 | 2 | 1 |
-| R04-spear | Dark Elf — Hắc tinh linh | Giáo binh | off | 9.6 | 3.02 | 1.4 | 1.09 | 3 | 2 |
-| R04-shield | Dark Elf — Hắc tinh linh | Khiên binh | off | 12.96 | 1.9 | 2.52 | 0.98 | 2 | 2 |
-| R04-archer | Dark Elf — Hắc tinh linh | Cung binh | off | 6.24 | 3.81 | 0.49 | 0.92 | 3 | 2 |
-| R04-mage | Dark Elf — Hắc tinh linh | Pháp binh | specialty | 5.28 | 5.22 | 0.28 | 0.69 | 2 | 2 |
+| R02-sword | High Elf — Thượng tiên tộc | Kiếm binh | specialty | 10.2 | 3.5 | 1.7 | 1.08 | 2 | 1 |
+| R02-spear | High Elf — Thượng tiên tộc | Giáo binh | off | 10.2 | 2.83 | 1.7 | 1.03 | 3 | 2 |
+| R02-shield | High Elf — Thượng tiên tộc | Khiên binh | off | 13.77 | 1.79 | 3.06 | 0.92 | 2 | 2 |
+| R02-archer | High Elf — Thượng tiên tộc | Cung binh | off | 6.63 | 3.58 | 0.6 | 0.86 | 3 | 2 |
+| R02-mage | High Elf — Thượng tiên tộc | Pháp binh | specialty | 5.61 | 4.9 | 0.34 | 0.65 | 2 | 2 |
+| R03-sword | Wood Elf — Mộc tiên tộc | Kiếm binh | off | 9.6 | 2.82 | 1.5 | 1.2 | 2 | 2 |
+| R03-spear | Wood Elf — Mộc tiên tộc | Giáo binh | specialty | 9.6 | 3.14 | 1.5 | 1.14 | 2 | 1 |
+| R03-shield | Wood Elf — Mộc tiên tộc | Khiên binh | off | 12.96 | 1.69 | 2.7 | 1.02 | 2 | 2 |
+| R03-archer | Wood Elf — Mộc tiên tộc | Cung binh | specialty | 6.24 | 3.97 | 0.53 | 0.96 | 2 | 2 |
+| R03-mage | Wood Elf — Mộc tiên tộc | Pháp binh | off | 5.28 | 3.94 | 0.3 | 0.72 | 3 | 2 |
+| R04-sword | Dark Elf — Hắc tiên tộc | Kiếm binh | specialty | 9.6 | 3.73 | 1.4 | 1.15 | 2 | 1 |
+| R04-spear | Dark Elf — Hắc tiên tộc | Giáo binh | off | 9.6 | 3.02 | 1.4 | 1.09 | 3 | 2 |
+| R04-shield | Dark Elf — Hắc tiên tộc | Khiên binh | off | 12.96 | 1.9 | 2.52 | 0.98 | 2 | 2 |
+| R04-archer | Dark Elf — Hắc tiên tộc | Cung binh | off | 6.24 | 3.81 | 0.49 | 0.92 | 3 | 2 |
+| R04-mage | Dark Elf — Hắc tiên tộc | Pháp binh | specialty | 5.28 | 5.22 | 0.28 | 0.69 | 2 | 2 |
 | R05-sword | Dwarf — Người lùn | Kiếm binh | specialty | 13.8 | 3.3 | 2.7 | 0.78 | 2 | 2 |
 | R05-spear | Dwarf — Người lùn | Giáo binh | off | 13.8 | 2.67 | 2.7 | 0.74 | 3 | 2 |
 | R05-shield | Dwarf — Người lùn | Khiên binh | specialty | 18.63 | 1.98 | 4.86 | 0.66 | 2 | 2 |
@@ -348,11 +348,11 @@ Chỉ số trên một quân. SPD là hành động/giây; tầm và di chuyển
 | R08-shield | Hobgoblin | Khiên binh | specialty | 17.01 | 1.98 | 4.14 | 0.83 | 2 | 2 |
 | R08-archer | Hobgoblin | Cung binh | off | 8.19 | 3.38 | 0.81 | 0.78 | 3 | 2 |
 | R08-mage | Hobgoblin | Pháp binh | off | 6.93 | 3.94 | 0.46 | 0.59 | 4 | 2 |
-| R09-sword | Halfling — Tiểu nhân | Kiếm binh | specialty | 7.8 | 2.75 | 1.3 | 1.25 | 2 | 1 |
-| R09-spear | Halfling — Tiểu nhân | Giáo binh | off | 7.8 | 2.23 | 1.3 | 1.19 | 2 | 2 |
-| R09-shield | Halfling — Tiểu nhân | Khiên binh | off | 10.53 | 1.41 | 2.34 | 1.06 | 2 | 1 |
-| R09-archer | Halfling — Tiểu nhân | Cung binh | specialty | 5.07 | 3.3 | 0.46 | 1 | 2 | 1 |
-| R09-mage | Halfling — Tiểu nhân | Pháp binh | off | 4.29 | 3.28 | 0.26 | 0.75 | 3 | 2 |
+| R09-sword | Halfling — An cư tộc | Kiếm binh | specialty | 7.8 | 2.75 | 1.3 | 1.25 | 2 | 1 |
+| R09-spear | Halfling — An cư tộc | Giáo binh | off | 7.8 | 2.23 | 1.3 | 1.19 | 2 | 2 |
+| R09-shield | Halfling — An cư tộc | Khiên binh | off | 10.53 | 1.41 | 2.34 | 1.06 | 2 | 1 |
+| R09-archer | Halfling — An cư tộc | Cung binh | specialty | 5.07 | 3.3 | 0.46 | 1 | 2 | 1 |
+| R09-mage | Halfling — An cư tộc | Pháp binh | off | 4.29 | 3.28 | 0.26 | 0.75 | 3 | 2 |
 | R10-sword | Gnome | Kiếm binh | off | 7.8 | 2.7 | 1.3 | 1.12 | 2 | 1 |
 | R10-spear | Gnome | Giáo binh | off | 7.8 | 2.57 | 1.3 | 1.06 | 2 | 2 |
 | R10-shield | Gnome | Khiên binh | off | 10.53 | 1.62 | 2.34 | 0.95 | 2 | 1 |
@@ -488,11 +488,11 @@ Chỉ số trên một quân. SPD là hành động/giây; tầm và di chuyển
 | R36-shield | Lamia — Xà nhân | Khiên binh | off | 17.5 | 1.95 | 2.88 | 0.89 | 3 | 2 |
 | R36-archer | Lamia — Xà nhân | Cung binh | off | 8.42 | 3.91 | 0.56 | 0.84 | 3 | 2 |
 | R36-mage | Lamia — Xà nhân | Pháp binh | specialty | 7.13 | 5.35 | 0.32 | 0.63 | 3 | 2 |
-| R37-sword | Harpy — Điểu yêu | Kiếm binh | specialty | 8.64 | 3.5 | 1.2 | 1.3 | 2 | 1 |
-| R37-spear | Harpy — Điểu yêu | Giáo binh | off | 8.64 | 2.83 | 1.2 | 1.24 | 2 | 2 |
-| R37-shield | Harpy — Điểu yêu | Khiên binh | off | 11.66 | 1.79 | 2.16 | 1.11 | 2 | 2 |
-| R37-archer | Harpy — Điểu yêu | Cung binh | specialty | 5.62 | 4.2 | 0.42 | 1.04 | 2 | 2 |
-| R37-mage | Harpy — Điểu yêu | Pháp binh | off | 4.75 | 4.17 | 0.24 | 0.78 | 3 | 2 |
+| R37-sword | Harpy — Dực nhân | Kiếm binh | specialty | 8.64 | 3.5 | 1.2 | 1.3 | 2 | 1 |
+| R37-spear | Harpy — Dực nhân | Giáo binh | off | 8.64 | 2.83 | 1.2 | 1.24 | 2 | 2 |
+| R37-shield | Harpy — Dực nhân | Khiên binh | off | 11.66 | 1.79 | 2.16 | 1.11 | 2 | 2 |
+| R37-archer | Harpy — Dực nhân | Cung binh | specialty | 5.62 | 4.2 | 0.42 | 1.04 | 2 | 2 |
+| R37-mage | Harpy — Dực nhân | Pháp binh | off | 4.75 | 4.17 | 0.24 | 0.78 | 3 | 2 |
 | R38-sword | Kitsune hoặc Hồ ly | Kiếm binh | specialty | 9.36 | 3.63 | 1.3 | 1.2 | 2 | 1 |
 | R38-spear | Kitsune hoặc Hồ ly | Giáo binh | off | 9.36 | 2.94 | 1.3 | 1.14 | 3 | 2 |
 | R38-shield | Kitsune hoặc Hồ ly | Khiên binh | off | 12.64 | 1.85 | 2.34 | 1.02 | 2 | 2 |
@@ -513,11 +513,11 @@ Chỉ số trên một quân. SPD là hành động/giây; tầm và di chuyển
 | R41-shield | Yaksha — Dạ xoa | Khiên binh | specialty | 19.44 | 2.24 | 4.32 | 0.77 | 2 | 2 |
 | R41-archer | Yaksha — Dạ xoa | Cung binh | off | 9.36 | 3.81 | 0.84 | 0.72 | 3 | 2 |
 | R41-mage | Yaksha — Dạ xoa | Pháp binh | specialty | 7.92 | 5.22 | 0.48 | 0.54 | 3 | 2 |
-| R42-sword | Fairy hoặc Pixie — Tiểu tiên | Kiếm binh | off | 6 | 2.62 | 0.8 | 1.45 | 2 | 1 |
-| R42-spear | Fairy hoặc Pixie — Tiểu tiên | Giáo binh | off | 6 | 2.49 | 0.8 | 1.38 | 2 | 1 |
-| R42-shield | Fairy hoặc Pixie — Tiểu tiên | Khiên binh | off | 8.1 | 1.57 | 1.44 | 1.23 | 2 | 1 |
-| R42-archer | Fairy hoặc Pixie — Tiểu tiên | Cung binh | specialty | 3.9 | 3.69 | 0.28 | 1.16 | 2 | 1 |
-| R42-mage | Fairy hoặc Pixie — Tiểu tiên | Pháp binh | specialty | 3.3 | 4.31 | 0.16 | 0.87 | 2 | 1 |
+| R42-sword | Fairy hoặc Pixie — Tinh linh | Kiếm binh | off | 6 | 2.62 | 0.8 | 1.45 | 2 | 1 |
+| R42-spear | Fairy hoặc Pixie — Tinh linh | Giáo binh | off | 6 | 2.49 | 0.8 | 1.38 | 2 | 1 |
+| R42-shield | Fairy hoặc Pixie — Tinh linh | Khiên binh | off | 8.1 | 1.57 | 1.44 | 1.23 | 2 | 1 |
+| R42-archer | Fairy hoặc Pixie — Tinh linh | Cung binh | specialty | 3.9 | 3.69 | 0.28 | 1.16 | 2 | 1 |
+| R42-mage | Fairy hoặc Pixie — Tinh linh | Pháp binh | specialty | 3.3 | 4.31 | 0.16 | 0.87 | 2 | 1 |
 | R43-sword | Dryad — Mộc linh | Kiếm binh | off | 10.8 | 3.04 | 1.7 | 0.95 | 3 | 2 |
 | R43-spear | Dryad — Mộc linh | Giáo binh | off | 10.8 | 2.88 | 1.7 | 0.9 | 3 | 2 |
 | R43-shield | Dryad — Mộc linh | Khiên binh | off | 14.58 | 1.82 | 3.06 | 0.81 | 3 | 2 |

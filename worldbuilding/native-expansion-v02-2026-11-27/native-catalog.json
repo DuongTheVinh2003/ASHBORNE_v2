@@ -1,0 +1,593 @@
+{
+  "version": "2.0",
+  "date": "2026-11-27",
+  "status": "Bổ sung đề xuất theo yêu cầu; không phải bảng chỉ số combat hoặc danh sách canon đã duyệt toàn bộ.",
+  "userRequirements": {
+    "commonDragonForms": [
+      "Dragon",
+      "Drake",
+      "Wyvern"
+    ],
+    "otherDragonForms": "Hiếm, rải rác trong thế giới; không phủ đều mọi vùng.",
+    "additionalHabitats": [
+      "dưới nước",
+      "bay trên trời",
+      "dưới đất"
+    ],
+    "maxSpeciesPerAdditionalHabitat": 5,
+    "skyClarification": "Người dùng xác nhận nhóm trên cao là sinh vật bay trên trời."
+  },
+  "summary": {
+    "designProfiles": 20,
+    "draconicForms": 8,
+    "commonDraconicForms": 3,
+    "rareDraconicForms": 5,
+    "waterSpecies": 4,
+    "skySpecies": 4,
+    "undergroundSpecies": 4,
+    "reusedDrakeFamily": 1,
+    "newDesignProfiles": 19,
+    "globalOfficialSpeciesCount": null
+  },
+  "policies": {
+    "dragonClassification": "Các dạng đề xuất riêng cho Ashborne, không tuyên bố là danh mục rồng phổ quát cho mọi tác phẩm.",
+    "counting": "Tám dạng rồng là cấp nhóm hình thể; không quy đổi thẳng thành tám loài sinh học. Mười hai loài còn lại có một hồ sơ mỗi loài, chưa nhân theo vùng.",
+    "drakeReuse": "Dùng lại DRK hiện có; không cộng thêm một họ Drake vì đổi tên hoặc làm rõ vai trò.",
+    "geographicSpread": "Chỉ phân bố tại sinh cảnh phù hợp; không bắt buộc mỗi vùng có đủ các loài hoặc một biến thể riêng.",
+    "regionalVariants": "Thủy long, hải long, long quy hoặc rồng nhỏ nếu phát triển sau phải được xếp theo hình thể và sinh thái, không tự cộng thành họ mới chỉ vì tên.",
+    "realmAccess": "Các vị trí nhiều cõi chỉ là phương án quần thể cư trú; không cho cá thể tự mở cổng. Quần thể Linh giới phải đủ sức và được cõi chấp nhận; quần thể Âm giới phải chịu được hắc ám.",
+    "ancestors": "Không gán về 54 thủy tổ, không biến các dạng rồng thành tổ tiên mới của Long nhân hoặc mặc định thuộc năm tồn tại thời kỳ đầu.",
+    "population": "Đông/thưa là thiết kế định tính, chưa có số dân hoặc xác suất xuất hiện.",
+    "historicalDex": "541 vẫn chỉ là kho hồ sơ cũ có phân bố đã rút. Không cộng 19 vào 541 để công bố số loài chính thức.",
+    "previousSuggestions": "Các gợi ý chat như Kelpie, Basilisk, Mandrake hoặc Đỉa hắc khí chưa tự được thêm nếu không có trong danh mục lần này."
+  },
+  "references": [
+    "../../Ashborne-Khung-Tam-Gioi-Da-Chot-2026-11-27.md",
+    "../races-and-native-fauna-v01-2026-11-27/world-populations.json",
+    "../races-and-native-fauna-v01-2026-11-27/dex-index.json"
+  ],
+  "entries": [
+    {
+      "id": "NATIVE-DGN",
+      "group": "dragon",
+      "name": "Dragon — Rồng có cánh",
+      "recordLevel": "dạng rồng",
+      "body": "Bốn chân và một đôi cánh riêng; có nhiều kích thước trưởng thành, không mặc định mọi cá thể khổng lồ.",
+      "abundance": "Một trong ba dạng đông nhất; nhiều quần thể hoang và cộng đồng hợp tác với cư dân.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "habitat": "Thung lũng nhiều thức ăn, sườn núi có chỗ làm tổ, khu nuôi rộng gần tuyến vận tải.",
+      "proposedLocations": [
+        "W: Eldavar",
+        "W: Vaelun",
+        "W: Orvath",
+        "W: Namarai",
+        "L: Bạch Thạch — chỉ quần thể được chấp nhận",
+        "U: Cựu Đô — chỉ quần thể chịu được hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Bay mang tải và giữ năng lượng môi trường trong một cơ quan chuyên hóa; khả năng phóng lực tùy dòng, không mặc định tất cả phun lửa.",
+        "limit": "Mang nặng làm giảm sức bay; dùng năng lực cần ăn và nghỉ. Cá thể nhỏ không kéo được tải của cá thể lớn."
+      },
+      "dailyLifeRole": "Chở hàng giữa các thành, cứu hộ và nâng vật liệu ở nơi đường bộ bị cắt. Các dòng điều khiển tốt nhiệt hoặc hơi nước có thể hỗ trợ xưởng nghề.",
+      "relationshipWithPeople": "Những cá thể giao tiếp và hiểu thỏa thuận là đối tác được thương lượng. Cá thể ít khả năng giao tiếp được huấn luyện phù hợp; không mặc định mọi con là gia súc.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-DRK",
+      "group": "dragon",
+      "name": "Drake — Tiểu long",
+      "recordLevel": "dạng rồng",
+      "body": "Bốn chân, không cánh, cỡ nhỏ đến vừa; cùng họ DRK đã có trong bản địa v01.",
+      "abundance": "Đông nhất trong các dạng rồng sống sát khu dân cư; vẫn có nhiều quần thể hoang.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "habitat": "Đồng cỏ, đồi, bìa rừng, chân núi và một số hang lớn.",
+      "proposedLocations": [
+        "W: Eldavar",
+        "W: Vaelun",
+        "W: Orvath",
+        "W: Sarqesh — sinh cảnh có nguồn thức ăn",
+        "W: Namarai",
+        "L: Lộc Uyển — quần thể được chấp nhận",
+        "U: U Sơn — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm rung qua chân và định hướng bằng mùi; một số dòng có năng lực môi trường nhỏ, giữ mô hình thích nghi đã có.",
+        "limit": "Chỉ cảm được rung gần qua nền liên tục; không phát hiện mọi nguy hiểm hoặc tìm được mọi người mất tích."
+      },
+      "dailyLifeRole": "Giữ đàn, tìm người, kéo xe nhẹ và hỗ trợ khảo sát đường hầm. Không chuyển toàn bộ Drake nhỏ thành rồng kéo tải nặng.",
+      "relationshipWithPeople": "Có giống nuôi phổ biến và quần thể hoang; có thể gây hại gia cầm nếu thiếu quản lý.",
+      "existingFamilyRef": "races-and-native-fauna-v01-2026-11-27/world-populations.json#nativeFamilies.DRK",
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-WYV",
+      "group": "dragon",
+      "name": "Wyvern — Phi long hai chân",
+      "recordLevel": "dạng rồng",
+      "body": "Hai chân sau và hai chi trước biến thành cánh; móng cánh dùng bám vách, không có thêm đôi tay.",
+      "abundance": "Một trong ba dạng đông nhất; thường gặp dọc núi, bờ biển và các tuyến bay có điểm nghỉ.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "habitat": "Vách núi, bờ biển cao và đảo có luồng khí nâng.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Orvath",
+        "W: Eldavar",
+        "W: Vaelun",
+        "L: Ngân Phong — quần thể được chấp nhận",
+        "U: U Sơn — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm luồng khí và lượn rất tiết kiệm sức, cất cánh tốt ở địa hình có gió nâng.",
+        "limit": "Khó mang tải nặng; bão, thương tích cánh hoặc thiếu chỗ đáp làm gián đoạn tuyến bay."
+      },
+      "dailyLifeRole": "Đưa thư, chở người trên chặng phù hợp, trinh sát và chuyển thuốc tới vùng khó tiếp cận.",
+      "relationshipWithPeople": "Được nuôi tại trạm bay; quần thể hoang bảo vệ tổ. Độc đuôi nếu phát triển sau chỉ thuộc một số nhánh, không là đặc điểm bắt buộc.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-WRM",
+      "group": "dragon",
+      "name": "Wyrm — Rồng thân rắn",
+      "recordLevel": "dạng rồng",
+      "body": "Thân dài, không chân và không cánh; dạng cơ bản sống trong nền đất hoặc những khoảng ngầm rộng.",
+      "abundance": "Hiếm, mật độ thấp; mỗi khu thích hợp chỉ có số ít cá thể.",
+      "diet": "Con mồi dưới đất, xác hữu cơ và một phần vật chất giàu năng lượng; không sống chỉ bằng đá thường.",
+      "habitat": "Tầng đất sâu, hang lớn và một số lòng chảo khô.",
+      "proposedLocations": [
+        "W: Sarqesh",
+        "W: Krynd — tầng đất sâu có nguồn mồi",
+        "U: U Sơn"
+      ],
+      "adaptivePower": {
+        "effect": "Dùng rung động làm rời nền đất quanh thân, tạo đường di chuyển qua lớp vật liệu tương đối mềm.",
+        "limit": "Không xuyên tức thì qua mọi đá cứng; đào dài tốn năng lượng và có thể gây sụt nền."
+      },
+      "dailyLifeRole": "Đường đi cũ giúp lộ mạch nước hoặc khoáng, nhưng cư dân thường khoanh vùng tránh thay vì nuôi.",
+      "relationshipWithPeople": "Động vật hoang nguy hiểm khi bị chặn đường hoặc thiếu mồi.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-LND",
+      "group": "dragon",
+      "name": "Lindworm — Rồng hai chân không cánh",
+      "recordLevel": "dạng rồng",
+      "body": "Thân dài, một đôi chân trước khỏe, không cánh; dùng thân quấn để bám và đỡ trọng lượng.",
+      "abundance": "Hiếm, các quần thể cách xa nhau.",
+      "diet": "Thú rừng, cá ở hang nước và động vật kích thước vừa.",
+      "habitat": "Rừng rễ lớn, khe núi ẩm và hang đá có lối rộng.",
+      "proposedLocations": [
+        "W: Vaelun",
+        "W: Orvath — đai rừng",
+        "U: Rừng Hóa Thạch"
+      ],
+      "adaptivePower": {
+        "effect": "Bám nền và truyền lực co siết mạnh qua thân; lớp vảy có thể cứng lên khi ép sát nền khoáng thích hợp.",
+        "limit": "Lúc tăng giáp di chuyển chậm; cần tiếp xúc nền và không duy trì lâu khi đói."
+      },
+      "dailyLifeRole": "Hiếm khi hợp tác kéo vật khỏi khe hoặc cứu sập; dấu vảy và đường trượt giúp người dẫn rừng nhận biết lãnh địa.",
+      "relationshipWithPeople": "Thường tránh người; không mặc định mọi cá thể đều được thuần dưỡng.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-AMP",
+      "group": "dragon",
+      "name": "Amphiptere — Rồng cánh không chân",
+      "recordLevel": "dạng rồng",
+      "body": "Thân dài không chân, một đôi cánh; đuôi có thể quấn khi nghỉ.",
+      "abundance": "Hiếm, chỉ gặp trên một số hành lang gió.",
+      "diet": "Cá, chim nhỏ và sinh vật tầng không.",
+      "habitat": "Hẻm gió, vách biển và rìa đảo mây.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Eldavar — hẻm núi",
+        "L: Vân Hải"
+      ],
+      "adaptivePower": {
+        "effect": "Bẻ luồng gió sát thân để đổi hướng đột ngột khi bay.",
+        "limit": "Chỉ tác động gần thân; không tạo hoặc dập được bão lớn."
+      },
+      "dailyLifeRole": "Lộ trình di cư là dấu hiệu khí lưu đổi mùa; ít nơi hợp tác với cá thể quen người để dẫn đoàn bay.",
+      "relationshipWithPeople": "Đa số sống hoang, nhạy với việc xâm phạm nơi nghỉ.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-LNG",
+      "group": "dragon",
+      "name": "Long — Rồng bay không cánh",
+      "recordLevel": "dạng rồng",
+      "body": "Thân dài, bốn chân, không cánh; bay nhờ cơ quan giữ và điều tiết linh lực.",
+      "abundance": "Hiếm, rải rác ở sinh cảnh có nguồn linh lực ổn định.",
+      "diet": "Cá và các nguồn thức ăn phù hợp; hấp thu linh lực hỗ trợ năng lực nhưng không tự thay mọi nhu cầu sống.",
+      "habitat": "Hồ cổ, thung lũng nhiều sương và núi cao có nguồn linh lực.",
+      "proposedLocations": [
+        "L: Hồ Linh Kính",
+        "L: Ngân Phong",
+        "W: Orvath — hồ núi",
+        "W: Eldavar — thung lũng thích hợp"
+      ],
+      "adaptivePower": {
+        "effect": "Nâng thân bằng linh lực, điều hướng hơi nước và dòng nước trong phạm vi hữu hạn.",
+        "limit": "Nguồn yếu khiến bay thấp hoặc phải đáp; không gọi mưa tùy ý trên cả lục địa."
+      },
+      "dailyLifeRole": "Một số cộng đồng thương lượng để dẫn nước, bảo vệ hồ hoặc cứu người khi lũ.",
+      "relationshipWithPeople": "Thường là đối tác độc lập nếu có khả năng giao tiếp; không tự là thần, tổ tiên Long nhân hoặc thực thể mở cõi.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-HYD",
+      "group": "dragon",
+      "name": "Hydra — Rồng nhiều đầu",
+      "recordLevel": "dạng rồng",
+      "body": "Một thân nặng, nhiều cổ và đầu, bốn chân, không cánh; trong phân loại Ashborne đề xuất là một dạng họ rồng.",
+      "abundance": "Hiếm, quần thể nhỏ và lãnh địa rộng.",
+      "diet": "Cá lớn, động vật đầm và xác; tái tạo làm nhu cầu thức ăn tăng mạnh.",
+      "habitat": "Đầm sâu, hồ có nhiều hang và vùng đất ngập nước ít người.",
+      "proposedLocations": [
+        "W: Vaelun — đầm sâu",
+        "U: Dạ Trạch"
+      ],
+      "adaptivePower": {
+        "effect": "Các đầu phối hợp canh giữ và săn mồi; có thể tái tạo đầu bị mất khi còn sống và đủ dinh dưỡng.",
+        "limit": "Tái tạo cần thời gian và thức ăn; tổn thương cơ quan sống còn vẫn gây chết. Không nhân đầu vô hạn ngay trong một nhát chém."
+      },
+      "dailyLifeRole": "Chủ yếu là loài cư dân phải học cách tránh hoặc quản lý lãnh địa; chưa thiết kế nghề nuôi phổ biến.",
+      "relationshipWithPeople": "Nguy hiểm khi bảo vệ ổ. Nhiều đầu không mặc định nhiều nhân cách hay khả năng nói.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-AQ-MANTA",
+      "group": "water",
+      "name": "Cá đuối chuông",
+      "recordLevel": "loài đề xuất",
+      "body": "Thân dẹt, vây rộng, dưới bụng có các khoang rung hình chuông.",
+      "abundance": "Thường gặp theo đàn tại một số vịnh và vùng biển có nguồn thức ăn.",
+      "diet": "Sinh vật phù du và động vật nhỏ trong nước.",
+      "habitat": "Vịnh có nước tương đối trong, thềm biển và rìa đảo.",
+      "proposedLocations": [
+        "W: Biển Nội Lục",
+        "W: bờ Namarai"
+      ],
+      "adaptivePower": {
+        "effect": "Phát xung âm cảm nhận vật cản; khi hoảng, tạo một đợt ép nước ngắn để đẩy kẻ săn ra xa.",
+        "limit": "Nhiễu âm lớn làm định hướng kém; xung ép nước không bảo vệ được cả con tàu."
+      },
+      "dailyLifeRole": "Cá thể quen người hỗ trợ tìm vật chìm và dẫn thợ lặn qua tuyến quen thuộc.",
+      "relationshipWithPeople": "Thường tránh đối đầu; đàn bị bao vây có thể làm bị thương người lặn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-AQ-CORAL",
+      "group": "water",
+      "name": "San hô di động",
+      "recordLevel": "loài đề xuất",
+      "body": "Tập đoàn nhiều nhánh sống trên một đế mềm có thể bò rất chậm.",
+      "abundance": "Phổ biến cục bộ ở biển ấm phù hợp; không trải đều mọi biển.",
+      "diet": "Sinh vật phù du và vật chất lơ lửng.",
+      "habitat": "Rạn nông, đầm phá và bãi biển ấm ít sóng lớn.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Biển Phương Nam — vùng ấm"
+      ],
+      "adaptivePower": {
+        "effect": "Cả cụm đồng loạt đổi góc nhánh để dẫn dòng nước nhỏ và chuyển sang nơi có thức ăn, ánh sáng phù hợp.",
+        "limit": "Di chuyển rất chậm, dễ chết khi nước bẩn hoặc nhiệt thay đổi quá mạnh."
+      },
+      "dailyLifeRole": "Tạo nơi trú cho cá nhỏ; cư dân có thể hướng cụm về những đoạn bờ cần giữ bùn cát.",
+      "relationshipWithPeople": "Dễ bị khai thác quá mức; cần tránh để cụm bò vào luồng tàu.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-AQ-STAR",
+      "group": "water",
+      "name": "Sao biển khâu thương",
+      "recordLevel": "loài đề xuất",
+      "body": "Thân dẹt nhiều tay mềm, mặt dưới tiết sợi keo sống.",
+      "abundance": "Không quá hiếm tại một số bãi đá, nhưng số cá thể dùng chữa trị có giới hạn.",
+      "diet": "Động vật đáy nhỏ và thức ăn giàu dinh dưỡng.",
+      "habitat": "Bãi triều, khe đá ngập và đầm nước mặn sạch.",
+      "proposedLocations": [
+        "W: bờ Namarai",
+        "W: bờ Biển Nội Lục"
+      ],
+      "adaptivePower": {
+        "effect": "Sợi keo kéo mép vết thương nông lại và hỗ trợ cầm máu khi được đặt đúng cách.",
+        "limit": "Cần giữ ẩm, cần ăn sau khi tiết keo; không mọc lại chi cho người, chữa độc toàn thân hoặc hồi sinh."
+      },
+      "dailyLifeRole": "Được các trạm cứu thương ven biển nuôi để sơ cứu, đi cùng kỹ năng của thầy thuốc.",
+      "relationshipWithPeople": "Dễ tổn thương khi ra khỏi nước lâu; không phải vật phẩm dùng vô hạn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-AQ-SEAHORSE",
+      "group": "water",
+      "name": "Hải mã thủy tinh",
+      "recordLevel": "loài đề xuất",
+      "body": "Cơ thể nhỏ có các mảng giáp trong mờ, đuôi quấn cỏ biển.",
+      "abundance": "Thường gặp cục bộ ở bãi cỏ biển lành mạnh.",
+      "diet": "Giáp xác rất nhỏ và sinh vật trôi trong nước.",
+      "habitat": "Cỏ biển, đầm phá nước trong và vùng kín sóng.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: vịnh kín ở Đại dương Đông"
+      ],
+      "adaptivePower": {
+        "effect": "Bẻ ánh sáng sát thân để hòa vào nước; khi theo đàn tạo ánh chớp giả làm kẻ săn đoán sai hướng.",
+        "limit": "Không vô hình trong mọi điều kiện; nước đục và va chạm gần làm lộ vị trí."
+      },
+      "dailyLifeRole": "Được nuôi quan sát như chỉ dấu bãi cỏ biển đang khỏe; mảnh giáp rụng có thể dùng làm đồ khảm nhỏ.",
+      "relationshipWithPeople": "Dễ suy giảm khi bắt quá nhiều; không sản xuất thủy tinh hoặc khoáng quý vô hạn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SKY-CLOUDFISH",
+      "group": "sky",
+      "name": "Cá mây",
+      "recordLevel": "loài đề xuất",
+      "body": "Thân thon, nhiều màng vây đón gió; có cơ quan cảm nhận linh lực giúp đàn giữ đội hình.",
+      "abundance": "Khá thường gặp tại những vùng mây thích hợp của Linh giới.",
+      "diet": "Sinh vật nhỏ trong tầng không và vật chất hữu cơ theo gió.",
+      "habitat": "Rìa đảo mây và các hành lang khí lưu có nguồn thức ăn.",
+      "proposedLocations": [
+        "L: Vân Hải",
+        "L: Ngân Phong — đai mây"
+      ],
+      "adaptivePower": {
+        "effect": "Cả đàn liên kết cảm nhận để chỉnh luồng khí sát vây và tránh kẻ săn theo nhóm.",
+        "limit": "Tách đàn lâu khiến định hướng kém; bão mạnh vượt khả năng điều chỉnh."
+      },
+      "dailyLifeRole": "Người dẫn đường quan sát đường đàn bơi để nhận biết luồng khí ổn định; là nguồn mồi cho thú săn tầng cao.",
+      "relationshipWithPeople": "Là quần thể đã có khả năng tồn tại và được Linh giới chấp nhận; không tự mở cổng cho người đi theo.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SKY-JELLY",
+      "group": "sky",
+      "name": "Sứa trời",
+      "recordLevel": "loài đề xuất",
+      "body": "Túi thân nhẹ như chuông, nhiều tua; nổi bằng túi khí và cơ quan điều chỉnh sức nâng.",
+      "abundance": "Gặp theo mùa dọc một số bờ biển và vùng khí lưu ẩm.",
+      "diet": "Sinh vật rất nhỏ theo gió và bụi hữu cơ; cần nước ngưng tụ để giữ cơ thể.",
+      "habitat": "Tầng không thấp trên biển ấm và thung lũng ẩm.",
+      "proposedLocations": [
+        "W: Biển Phương Nam — tầng không",
+        "W: bờ Namarai",
+        "W: Vaelun — thung lũng ẩm"
+      ],
+      "adaptivePower": {
+        "effect": "Tích điện yếu từ khí lưu, phóng qua tua khi bị chạm; điều chỉnh độ nổi để đi theo tầng gió.",
+        "limit": "Không tự bay ngược mọi gió; thiếu ẩm hoặc túi thân thủng sẽ rơi."
+      },
+      "dailyLifeRole": "Đàn đổi độ cao giúp người đi biển nhận biết thay đổi khí lưu; có thể gây nguy hiểm cho người bay khi tập trung dày.",
+      "relationshipWithPeople": "Có thể giữ khoảng cách an toàn để quan sát; chưa đề xuất nuôi làm nguồn điện hoặc phương tiện bay.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SKY-THUNDER",
+      "group": "sky",
+      "name": "Chim sét — Thunderbird",
+      "recordLevel": "loài đề xuất",
+      "body": "Chim lớn với lông dẫn và giữ điện, cơ thể chịu được phóng điện của chính nó.",
+      "abundance": "Ít, thường đơn lẻ hoặc theo cặp tại một số vùng có bão.",
+      "diet": "Cá, thú nhỏ và con mồi ở địa hình núi; điện không thay thức ăn.",
+      "habitat": "Vách biển nhiều gió và đai núi thường có giông.",
+      "proposedLocations": [
+        "W: Orvath — bờ biển",
+        "W: núi phía bắc Eldavar",
+        "L: Ngân Phong — quần thể được chấp nhận"
+      ],
+      "adaptivePower": {
+        "effect": "Tích điện từ môi trường giông rồi phóng một đợt ngắn để săn hoặc phòng vệ.",
+        "limit": "Trời khô lặng lâu sẽ cạn điện; không tự tạo bão trên vùng rộng."
+      },
+      "dailyLifeRole": "Lộ trình và hành vi giúp người quan sát cảnh báo giông; cư dân giữ khoảng cách với tổ và tuyến săn.",
+      "relationshipWithPeople": "Đa số sống hoang; không mặc định biến thành thú cưỡi hoặc gia súc phổ thông.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SKY-PHOENIX",
+      "group": "sky",
+      "name": "Phượng hoàng",
+      "recordLevel": "loài đề xuất",
+      "body": "Chim lớn có lông giữ nhiệt và một hạch sống được bảo vệ trong ngực.",
+      "abundance": "Rất hiếm, vài quần thể nhỏ rải rác tại các vùng nhiệt thích hợp.",
+      "diet": "Động vật nhỏ và nguồn dinh dưỡng giàu năng lượng; hấp thu nhiệt hỗ trợ tái tạo.",
+      "habitat": "Vành đai núi lửa có nơi trú, bãi đá ấm và hang thông thoáng.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Sarqesh — vùng địa nhiệt có nguồn mồi"
+      ],
+      "adaptivePower": {
+        "effect": "Khi bị thương nặng có thể thu cơ thể về trạng thái kén tro rồi tái tạo nếu hạch sống còn nguyên.",
+        "limit": "Cần thời gian, nhiệt và dinh dưỡng; hạch bị phá thì chết. Không gọi lại linh hồn đã tan hoặc làm người chết sống lại."
+      },
+      "dailyLifeRole": "Lông rụng tự nhiên có thể giữ ấm ổ ấp hoặc vật phẩm; các cộng đồng bảo vệ nơi làm tổ.",
+      "relationshipWithPeople": "Hiếm và khó tiếp cận, không trở thành vật nuôi chữa mọi bệnh.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SUB-WORM",
+      "group": "underground",
+      "name": "Giun cát",
+      "recordLevel": "loài đề xuất",
+      "body": "Thân nhiều đốt mềm, không vảy rồng, vòng miệng có cấu trúc nghiền; không cùng họ Wyrm.",
+      "abundance": "Khá thường gặp ở một số bồn cát sâu, mật độ phụ thuộc nguồn mồi.",
+      "diet": "Xác hữu cơ, rễ và động vật trong cát; cá thể lớn săn mồi vừa tầm.",
+      "habitat": "Tầng cát sâu và lòng chảo có mạch nước hoặc nguồn hữu cơ.",
+      "proposedLocations": [
+        "W: Sarqesh — các bồn cát thích hợp"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm rung và tiết dịch làm cát quanh thân trượt đi, tạo đường đào nhanh.",
+        "limit": "Kém hiệu quả trong đá đặc hoặc nền ướt kết chặt; đi xa cần nguồn thức ăn."
+      },
+      "dailyLifeRole": "Đường cũ tạo nơi trú cho sinh vật nhỏ; người dẫn đoàn học nhịp di chuyển để tránh mất người và hàng.",
+      "relationshipWithPeople": "Có thể là mối nguy tuyến thương mại, không mặc định mọi cá thể khổng lồ.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SUB-CRICKET",
+      "group": "underground",
+      "name": "Dế địa chấn",
+      "recordLevel": "loài đề xuất",
+      "body": "Côn trùng đào hang có chân trước rộng, râu dài và các mảng cảm rung trên bụng.",
+      "abundance": "Thường gặp theo ổ tại một số tầng đất mềm.",
+      "diet": "Nấm, rễ và động vật đất nhỏ.",
+      "habitat": "Đất ẩm, bìa mỏ và hốc đất ven hang.",
+      "proposedLocations": [
+        "W: Eldavar",
+        "W: Vaelun",
+        "W: Orvath — mùa và đai đất thích hợp"
+      ],
+      "adaptivePower": {
+        "effect": "Phát nhịp rung dò khoảng rỗng gần đó và liên lạc qua nền đất.",
+        "limit": "Không lập được bản đồ toàn bộ mỏ; nước chảy hoặc rung mạnh làm nhiễu."
+      },
+      "dailyLifeRole": "Thợ mỏ nuôi ổ quan sát để có thêm dấu hiệu nền thay đổi; vẫn cần người kiểm tra an toàn.",
+      "relationshipWithPeople": "Có thể phá rễ cây trồng khi số lượng tăng quá nhanh.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SUB-FUNGUS",
+      "group": "underground",
+      "name": "Nấm đèn",
+      "recordLevel": "loài đề xuất",
+      "body": "Cụm nấm bám nền, mạng sợi nối các tai phát sáng; không hình người và không tự đồng nhất với Nấm nhân.",
+      "abundance": "Phổ biến cục bộ ở hang có điều kiện thích hợp.",
+      "diet": "Mùn hữu cơ và nguồn vật chất của hang; cần nền ẩm, không sống chỉ bằng phát sáng.",
+      "habitat": "Hang có mùn, khe đá ẩm và một số đoạn rừng hóa thạch ngầm.",
+      "proposedLocations": [
+        "W: Vaelun — hang ẩm",
+        "W: Eldavar — hang có mùn",
+        "U: Rừng Hóa Thạch — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Hấp thu và giữ một phần năng lượng môi trường để phát sáng; ánh sáng thay đổi khi nền sống bị xáo trộn.",
+        "limit": "Không báo đúng mọi độc khí hoặc mọi nguy hiểm; cạn nguồn, khô hoặc hái quá mức sẽ tắt."
+      },
+      "dailyLifeRole": "Cư dân chăm cụm làm mốc đường và ánh sáng yếu trong hang; giúp phân giải vật hữu cơ.",
+      "relationshipWithPeople": "Là sinh vật hoang, chưa đặt thành chủng NPC mới; bào tử cần được quản lý ở nơi ở kín.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    },
+    {
+      "id": "NATIVE-SUB-ORE",
+      "group": "underground",
+      "name": "Bọ lọc quặng",
+      "recordLevel": "loài đề xuất",
+      "body": "Bọ giáp dày có hàm nghiền và túi bụng tách hạt khoáng.",
+      "abundance": "Thường gặp cục bộ ở mạch khoáng có nền sống phù hợp.",
+      "diet": "Mùn, nấm và hạt khoáng cần cho cơ thể; không tạo chất dinh dưỡng từ kim loại đơn thuần.",
+      "habitat": "Rìa mạch quặng, hang có mùn và khe đá ấm.",
+      "proposedLocations": [
+        "W: Eldavar — vành đai mỏ",
+        "W: Namarai — hang núi lửa đã nguội",
+        "U: Hắc Nham — khe có nguồn sống"
+      ],
+      "adaptivePower": {
+        "effect": "Dịch miệng làm rời một số vật liệu bở; cơ thể tách hạt kim loại sẵn có khỏi vụn khoáng.",
+        "limit": "Lọc chậm, kén loại khoáng và có cặn thải; không sinh kim loại từ hư không hoặc thay toàn bộ ngành luyện kim."
+      },
+      "dailyLifeRole": "Được nuôi quy mô nhỏ để xử lý vụn quặng phù hợp; thợ mỏ quan sát ổ để tìm dấu mạch khoáng.",
+      "relationshipWithPeople": "Có thể làm hỏng vật liệu hoặc lan vào kho nếu không quản lý.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Tên, hình thể, năng lực và điểm phân bố là đề xuất; yêu cầu số lượng và ba dạng rồng phổ biến là chỉ dẫn người dùng."
+    }
+  ]
+}

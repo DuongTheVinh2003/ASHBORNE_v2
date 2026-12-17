@@ -1,0 +1,86 @@
+{
+  "id": "cockatrice",
+  "name": "Kê long",
+  "englishName": "Cockatrice",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "cockatrice-art.png",
+    "source": "cockatrice-sheet.html",
+    "sheet": "cockatrice-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same Cockatrice stands defensively beside a shallow natural nest of three plain eggs, membrane wings spread and beak open at ONE small distant foxlike intruder approaching cautiously. No humans, no stone victim or petrifying gaze beam. Show nest defense and credible danger without attack contact or gore."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature COCKATRICE: sinister lean rooster-dragon, ONE narrow hooked horn-colored BEAK, small mature amber eyes, muted brick-red fleshy comb and throat wattles, slate-dark sparse neck/body feathers, TWO batlike leathery wings, EXACTLY TWO scaled birdlike HINDLEGS with THREE thick forward jointed toes and ONE rear hallux per foot, hooked claws. Long bronze-olive scaled serpentine tail, no mammal forelegs or arms. Lean alert mature proportions, not cute poultry or giant round rooster. Broad simple feather/scale planes and quiet colors. Membrane wings partially spread with clean silhouette; full tail and feet fit.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Hai chân vuốt, mỏ/mào, cánh màng và đuôi vảy; dấu ngón khớp chân thật; xòe cánh bảo vệ ổ trước thú đến gần. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "fa5b4d285311a92de9bda4711e36c9f410c875cdb68345a7b926cb6237d1bdbb"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "6175941d40e475f0e55e3a9fb74484f5785d27d6446df6e291a8dbfcb78311c7",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "6175941d40e475f0e55e3a9fb74484f5785d27d6446df6e291a8dbfcb78311c7",
+    "artSha256": "fa5b4d285311a92de9bda4711e36c9f410c875cdb68345a7b926cb6237d1bdbb",
+    "sourceSha256": "b3c693ba0750af281623077682322f390f11d9af8e865bd8afa68134006f3d64"
+  }
+}

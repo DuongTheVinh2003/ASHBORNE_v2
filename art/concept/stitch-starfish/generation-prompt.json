@@ -1,0 +1,129 @@
+{
+  "id": "stitch-starfish",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: Ashborne STATIC creature dossier art plate. PORTRAIT 1024x1536, opaque warm ivory.\nINPUTS: Image1 binding Ashborne GAME PAINT STYLE; Image2 approved creature dossier LAYOUT ONLY (ignore sea-dragon anatomy, labels and species); Image3 biological ANATOMY reference ONLY. Do not copy photographic rendering, microscopic texture, bright saturation, visible lettering or underwater lighting onto the main isolated figure. Ashborne features specified below are fictional approved designs, not claims about real marine animals or universal D&D creatures.\nSTYLE: hand-painted 2D fantasy, LARGE clean shaped light/midtone/shadow planes, organic silhouette and selective edges, matte broad surfaces and restrained detail, cool layered atmosphere in scenes and warm earth accents on subject. Match image1 lion mass treatment, NOT realistic photos. No glossy 3D, microtexture, dense dot/scale lattice, hatching, thick black outlines, mechanical low-poly facets, cute round toy proportions or ubiquitous glow.\nNO TEXT, pseudo-text, letters, numbers, labels, guide lines, borders, logos, watermarks, spell symbols or diagrams arrows. Real font labels added later. STATIC single specimen design, no animation strip, turnaround or motion montage.\nSTRICT PAGE LAYOUT:\nTop y0–265 EMPTY ivory for title. Center x275–770,y270–365 blank for heading.\nMain ONE complete specimen in x285–750,y390–1070. All extremities uncut; mature calm-alert three-quarter view, species-specific pose. ONLY a soft local grounding shadow if needed, NO rectangular background scene behind main subject. No art bleeding into left paragraph column or right studies.\nLEFT habitat vignette x28–255,y390–680. LEFT x0–270,y705–1155 EMPTY ivory reserved for paragraphs.\nRIGHT one enlarged biology/portrait study x785–995,y390–615. Right y625–695 blank for caption. Three SMALL detail tiles x785–910 at y715–810,840–935,965–1060. Right x925–1024,y700–1080 blank for text, and y1080–1155 empty.\nBOTTOM exactly THREE separate painted tiles y1220–1455: LEFT x30–325 presence signs, CENTER x355–600 body surface, RIGHT x620–995 ONE behavior scene. No split or human-combat second frame. Blank headings band y1160–1215; blank caption band y1470–1536.\nEach inset rough clean painted edges, preserve blank margins. SAME species and body plan/colors in all repeated instances. No random fantasy equipment, glowing powers or extra anatomy. Only the requested species, plus explicitly specified natural fish/prey or people IN BEHAVIOR SCENE ONLY.\n\nSPECIES IDENTITY: One mature ASHBORNE STITCHING SEA STAR: EXACTLY FIVE thick flexible tapering arms continuously joining a single low central disc, asymmetrical natural living posture rather than perfect geometric icon. Matte pale sand-ochre upper skin with muted rusty copper arm tips and subdued blue-grey bands around arm bases, warm ivory underside. Broad grouped low soft tubercles, not dense spikes. One foreground arm gently curls upward to expose its ventral groove containing TWO clear rows of short flexible TUBE FEET and a distinct soft adhesive-filament secreting strip. Very few translucent pale biological adhesive strands at that raised underside, clearly secretion not glowing magic. ALL FIVE arm tips uncut and countable. No eyes, smile, head, fish tail, limbs attached to arms, ornate jewels, healing cross emblem, sparkles or cute toy look.\nHABITAT: Clean shallow coastal tidal pool, partly submerged rock crevices and gently rippled saltwater, no settlement.\nUPPER RIGHT BIOLOGY: Close view of the underside at the central disc and one thick arm: ventral tube-foot grooves and the adjacent adhesive-secreting tissue. This headless animal has NO face.\nTHREE DETAIL STUDIES top to bottom: underside arm groove with TWO rows of simple short tube feet, few grouped clean forms; soft secretion strip releasing a FEW pale adhesive filaments from underside tissue; thick arm tip curling gently with soft dorsal skin bumps and ventral groove.\nBOTTOM LEFT PRESENCE: On damp smooth rock under shallow saltwater, a short chain of tiny paired tube-foot contact marks and ONE faint thin adhesive contact strand. NOT five giant footprints, bear pawpads, a stamped star symbol, wound marks or glowing spell residue. Inferred subtle contact signs.\nBOTTOM CENTER SURFACE: Broad matte sand/copper skin folds and a few grouped soft tubercles above, smooth ivory ventral groove below, restrained wet edge highlights.\nBOTTOM RIGHT SINGLE BEHAVIOR: One NON-GRAPHIC FANTASY FIRST-AID scene at a coastal healer table, close composition on two adult human hands, a resting forearm and the SAME FIVE-armed sea star. A healer gently places the moist sea star on the edge of a very shallow thin pink skin cut on the forearm. Two or three clearly visible PALE BIOLOGICAL ADHESIVE FILAMENTS bridge the small cut edges from the sea star underside. This specific natural creature action must be legible, not a star-shaped sticker covering everything. One shallow saltwater bowl immediately beside it keeps the moisture context clear. No blood, open flesh, needles, medical cross, real modern tools, glowing spell aura or text. Only forearm/hands of people; no busy room or additional panel. Creature remains alive and anatomically FIVE arms.",
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/noaa-seastar.jpg"
+  ],
+  "referenceRoles": [
+    "Binding Ashborne game painting style",
+    "Approved existing creature dossier layout only; not dragon anatomy",
+    "Primary biological body-structure reference only, not photographic rendering"
+  ],
+  "biologicalSource": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201116/",
+  "dndComparison": {
+    "source": "https://www.dndbeyond.com/monsters/16893-giant-sea-horse",
+    "scope": "Giant Sea Horse used only as broad seahorse archetype. Ashborne Glass Seahorse remains small; no giant mount size or Charge attack imported. Exact bell-ray/moving-coral/stitching-seastar variants were not identified in checked official D&D sources; their fantasy anatomy/abilities follow Ashborne and the discussed brief."
+  },
+  "decisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "first_aid_with_resident",
+    "scene": "One NON-GRAPHIC FANTASY FIRST-AID scene at a coastal healer table, close composition on two adult human hands, a resting forearm and the SAME FIVE-armed sea star. A healer gently places the moist sea star on the edge of a very shallow thin pink skin cut on the forearm. Two or three clearly visible PALE BIOLOGICAL ADHESIVE FILAMENTS bridge the small cut edges from the sea star underside. This specific natural creature action must be legible, not a star-shaped sticker covering everything. One shallow saltwater bowl immediately beside it keeps the moisture context clear. No blood, open flesh, needles, medical cross, real modern tools, glowing spell aura or text. Only forearm/hands of people; no busy room or additional panel. Creature remains alive and anatomically FIVE arms."
+  },
+  "selectedImage": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d1b-be3d-78c1-a32e-e76282b0ab47\\exec-0aebdb15-812f-4116-83fe-bc1a1961e219.png",
+  "composition": {
+    "main": [
+      140,
+      380,
+      610,
+      725
+    ],
+    "habitat": [
+      20,
+      395,
+      255,
+      320
+    ],
+    "portrait": [
+      755,
+      395,
+      250,
+      260
+    ],
+    "details": [
+      [
+        752,
+        688,
+        150,
+        102
+      ],
+      [
+        752,
+        808,
+        150,
+        106
+      ],
+      [
+        752,
+        938,
+        150,
+        94
+      ]
+    ],
+    "footer": [
+      [
+        20,
+        1225,
+        315,
+        275
+      ],
+      [
+        340,
+        1225,
+        250,
+        275
+      ],
+      [
+        595,
+        1225,
+        410,
+        275
+      ]
+    ]
+  },
+  "biologicalReferenceImage": {
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2020/11/20201116-hires-1024x576.jpg",
+    "credit": "NOAA Ocean Exploration, Hohonu Moana 2016"
+  },
+  "presenceRevision": {
+    "date": "2026-12-01",
+    "tool": "built-in image_gen",
+    "authorization": "User accepted ecological-presence proposals and instructed: sửa lại bản phác đi.",
+    "scope": "Replace section 05 image/caption only; original body, biology, surface, habitat and activity unchanged.",
+    "prompt": "Use case: precise-object-edit. Asset: replacement presence-sign illustration tile for an existing Ashborne creature concept dossier.\nInput 1 is the existing creature artwork and exact creature identity reference; replace its old bottom-left footprint/trace idea with the scene below. Input 2 is the mandatory Ashborne overall painted style reference. Input 3 is the approved dossier reference for the simple finish and small illustration readability ONLY; do not copy any dragon.\nOUTPUT ONLY ONE self-contained landscape illustration tile, approximately 6:5 aspect ratio, full bleed, no dossier, no borders, no writing, symbols, captions, typography, logos or multiple frames. All text will be native typography outside the image. Keep important content inside central 85% to allow minor fitting.\nMatch the existing creature colors, anatomy and scale relationships. Fantasy 2D hand painting, broad shaped light/midtone/shadow planes, matte restrained surfaces, selective organic edges, cool teal blue layered water, earthy ochre/ivory accents. Clear at 300 pixels wide, no dense noise, photorealism, glossy 3D, neon bloom or thick uniform outlines.\nThis is ecological evidence of PRESENT creatures or their maintained shelter. Not a movement trail, footprints, furrows, lasting swirls, abandoned armor pile or generic magical glyph.\n\nReplacement scene: Tight underwater close view of a small dark shelter crevice between broad blue-gray rocks. A handful of broken ochre/ivory shell fragments and short olive seaweed strips form a low irregular screen at the crevice mouth. FOUR or FIVE short pale-ivory living adhesive filament JOININGS visibly bind the pieces to each other and to opposite nearby rocky lips: each strand has clear attachment endpoints, not floating threads. Organic irregular short stitch-like joins, no human sewing cord, no perfect spider web spanning the frame. One thick tapering ochre/copper sea-star ARM TIP with a muted blue-gray band peeks out from inside the shadowed crevice, matching input 1, not a second whole creature or face. Submerged clean saltwater and a few gently bending seaweed ends convey life. The focal clue is a small deliberately maintained shelter stitched from loose materials by the animal's own secreted adhesive. No dotted tube-foot trail, slime smear, ground tracks, giant star-shaped hole, blood, humans or glowing healing magic. Use broad readable rock and shell masses, strands thick enough to read at small dossier size but still biological.",
+    "references": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/stitch-starfish/stitch-starfish-art.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/sea-dragon/sea-dragon-sheet.png"
+    ],
+    "referenceRoles": [
+      "Existing species identity and artwork",
+      "Mandatory global Ashborne style",
+      "Approved dossier finish/layout only, not species identity"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-297a3245-e10f-451e-b2e7-d160770c732f.png",
+    "workspaceImage": "stitch-starfish-presence.png",
+    "sha256": "82781cca1dbd51d62fe593b6c43b62ad9b15173ad483f27f57dbe87619f12147",
+    "dimensions": [
+      1374,
+      1145
+    ],
+    "caption": "Rong và vỏ vụn được khâu quanh hốc trú.<br>Mối keo ngà gắn vật liệu vào khe đá.",
+    "description": "Dùng ít sợi keo sống gắn rong và vỏ vụn quanh miệng khe đá thành hốc trú. Các mối nối ngà bám vào vật liệu và đá là dấu hiệu nơi trú được duy trì.",
+    "composition": {
+      "target": [
+        30,
+        1215,
+        300,
+        245
+      ],
+      "fit": "cover centered"
+    },
+    "loreProvenance": "Ashborne behavior discussed and authorized by user, not standard D&D or real-world biology."
+  }
+}

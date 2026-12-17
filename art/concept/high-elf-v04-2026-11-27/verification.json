@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "status": "weapons_revised_for_user_review",
+  "sharedTraits": "Elven ear structure only as explicitly fixed; racial identity is not 100% identical appearance",
+  "individualVariation": "Distinct eye/brow/nose/cheek/jaw/chin combinations, with the same identities repeated in daily-life scenes",
+  "outputPixels": [
+    2048,
+    3072
+  ],
+  "renderedInspection": "Passed: final full sheet inspected. Slender adult male/female identities retained in main and daily-life figures; sword/bow/magic equipment follows this lineage. No heavy blunt weapon on any main figure or equipment panel. Actual Veil typography, full bodies, labels and captions checked.",
+  "generation": "built-in image_gen",
+  "newBackupsCreated": false,
+  "newVersionFoldersCreated": false,
+  "gameCodeChanged": false,
+  "layout": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ]
+  },
+  "sheetSha256": "a82a9b7f5b6a50050825baf3f9abe4133a77ff8241da89d36dc75569905a3d9d"
+}

@@ -1,0 +1,568 @@
+[
+  {
+    "id": "sand-worm",
+    "name": "Giun cát",
+    "english": "Sand Worm",
+    "ref": "purple-worm.png",
+    "source": "https://www.dndbeyond.com/monsters/5195174-purple-worm",
+    "body": "A mature powerful SOFT-BODIED segmented sand worm, warm sandstone-ochre upper rings and muted umber belly. Limbless eyeless cylindrical body forms a tall loose S-curve; show entire tapered tail curled low behind with no stinger. Massive circular muscular mouth points three-quarter toward viewer, lined with a single clear outer ring of blunt ivory grinding teeth plus a few broad internal grinding plates. Menacing living heavy animal, no eyes or cute face. Big smooth flexible annular folds, NO DRAGON SCALES, hard armored plates, dorsal spikes, horns, fins or limbs. D&D worm supports radial mouth, burrowing body and bodily menace ONLY; do not copy purple plated armor, giant dorsal spikes, venom stinger, universal stone-tunneling or mandatory colossal scale.",
+    "habitat": "A deep warm sand basin with distant cool layered cliffs, sparse tough plants around a low moist depression and exposed roots. No surface lake required, no buildings.",
+    "portrait": "Same soft ring mouth from three-quarter angle, obvious muscular lip and broad ivory grinding teeth rather than dragon jaw. Keep ring teeth simple and countable.",
+    "details": [
+      "Circular grinding teeth and soft muscular mouth rim, no second jaw",
+      "Two broad soft overlapping annular skin folds bending, no scales",
+      "A narrow glistening secretion film between body fold and slipping sand grains; no acid bubbling"
+    ],
+    "presence": "A concealed sand worm creates a concave inward-draining sand whirlpool at its hiding place. Sand spirals and slides DOWN into a shaded central depression below surrounding ground level; the worm remains hidden. This replaces the raised traveling ridge and is the user-defined Ashborne behavior, not an official D&D track pattern.",
+    "surface": "Close crop of soft ochre annular folds turning from lit sand color into umber shadow, broad matte skin planes with a few clinging sand grains, no armor.",
+    "life": "ONE matching adult sand worm bursts obliquely out of loose sand toward a SMALL desert lizard at the edge of sparse rooted plants. Lizard recoils on sand ahead of open ring mouth. Worm body continues into sand so ambush and vibration-guided hunting are legible. No humans, bloody wounds, dragon head, or gigantic scale implied for every individual.",
+    "text": {
+      "description": "Thân mềm nhiều đốt · Miệng nghiền · Cảm rung",
+      "habitat": "Bồn cát sâu, rìa mạch nước.<br>Sarqesh · nơi có nguồn thức ăn.",
+      "figure": "Thân mềm, vòng miệng nghiền khỏe.<br>Không cùng họ Wyrm.",
+      "powers": [
+        [
+          "Cảm rung",
+          "Dò chuyển động của con mồi<br>qua lớp cát quanh thân."
+        ],
+        [
+          "Đào cát nhanh",
+          "Dịch tiết làm cát trượt đi,<br>giúp thân lách qua nền rời."
+        ]
+      ],
+      "limit": "Đá đặc và nền kết chặt cản trở.<br>Di chuyển dài cần nguồn thức ăn.",
+      "behavior": "Ăn hữu cơ, rễ và động vật cát.<br>Cá thể lớn có thể săn mồi.",
+      "anatomy": "Vòng miệng cơ khỏe, răng nghiền.<br>Cận cảnh cùng cấu tạo hình chính.",
+      "features": [
+        [
+          "Miệng",
+          "Vòng răng;<br>nghiền thức ăn."
+        ],
+        [
+          "Đốt thân",
+          "Nếp mềm;<br>co uốn liên tiếp."
+        ],
+        [
+          "Dịch tiết",
+          "Giúp cát trượt<br>sát cơ thể."
+        ]
+      ],
+      "biology": "Kích thước thay đổi theo cá thể.<br>Thân mềm, không có vảy rồng.",
+      "presence": "Cát xoáy, lún thành phễu ở chỗ ẩn.<br>Hạt cát trượt vào tâm lõm.",
+      "surface": "Nếp da mềm chia thành đốt.<br>Màu cát ấm, bóng nâu trầm.",
+      "life": "Cá thể lớn trồi cát bắt mồi ở rìa cây.<br>Không mặc định mọi cá thể khổng lồ."
+    },
+    "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: A mature powerful SOFT-BODIED segmented sand worm, warm sandstone-ochre upper rings and muted umber belly. Limbless eyeless cylindrical body forms a tall loose S-curve; show entire tapered tail curled low behind with no stinger. Massive circular muscular mouth points three-quarter toward viewer, lined with a single clear outer ring of blunt ivory grinding teeth plus a few broad internal grinding plates. Menacing living heavy animal, no eyes or cute face. Big smooth flexible annular folds, NO DRAGON SCALES, hard armored plates, dorsal spikes, horns, fins or limbs. D&D worm supports radial mouth, burrowing body and bodily menace ONLY; do not copy purple plated armor, giant dorsal spikes, venom stinger, universal stone-tunneling or mandatory colossal scale.\nHABITAT TILE: A deep warm sand basin with distant cool layered cliffs, sparse tough plants around a low moist depression and exposed roots. No surface lake required, no buildings.\nUPPER RIGHT BIOLOGY: Same soft ring mouth from three-quarter angle, obvious muscular lip and broad ivory grinding teeth rather than dragon jaw. Keep ring teeth simple and countable.\nTHREE ANATOMY TILES top to bottom: Circular grinding teeth and soft muscular mouth rim, no second jaw; Two broad soft overlapping annular skin folds bending, no scales; A narrow glistening secretion film between body fold and slipping sand grains; no acid bubbling\nBOTTOM LEFT PRESENCE: A concealed sand worm creates a concave inward-draining sand whirlpool at its hiding place. Sand spirals and slides DOWN into a shaded central depression below surrounding ground level; the worm remains hidden. This replaces the raised traveling ridge and is the user-defined Ashborne behavior, not an official D&D track pattern.\nBOTTOM CENTER SURFACE: Close crop of soft ochre annular folds turning from lit sand color into umber shadow, broad matte skin planes with a few clinging sand grains, no armor.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE matching adult sand worm bursts obliquely out of loose sand toward a SMALL desert lizard at the edge of sparse rooted plants. Lizard recoils on sand ahead of open ring mouth. Worm body continues into sand so ambush and vibration-guided hunting are legible. No humans, bloody wounds, dragon head, or gigantic scale implied for every individual.",
+    "refs": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+      "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/purple-worm.png"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-571e3e2a-3f21-42fb-b245-50c8bd3ad543.png",
+    "composition": {
+      "main": [
+        273,
+        411,
+        415,
+        675
+      ],
+      "habitat": [
+        29,
+        420,
+        236,
+        358
+      ],
+      "portrait": [
+        714,
+        413,
+        287,
+        264
+      ],
+      "details": [
+        [
+          729,
+          703,
+          147,
+          117
+        ],
+        [
+          729,
+          829,
+          147,
+          114
+        ],
+        [
+          729,
+          952,
+          147,
+          121
+        ]
+      ],
+      "presence": [
+        25,
+        1217,
+        308,
+        279
+      ],
+      "surface": [
+        346,
+        1217,
+        227,
+        279
+      ],
+      "life": [
+        585,
+        1217,
+        416,
+        279
+      ]
+    },
+    "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/47139/182/1000/1000/638741964554588188.png",
+    "presenceImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-97daaae3-09ae-4702-9baa-83bfbea5ac2e.png",
+    "presenceEdit": {
+      "date": "2026-12-01",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: precise-object-edit.\nAsset type: replacement ecological-presence vignette for the existing Ashborne sand-worm static concept dossier.\nREFERENCE ROLES: input1 mandatory global Ashborne hand-painted 2D style. Input2 existing sand-worm art-only plate EDIT TARGET; change the CONTENT of its BOTTOM-LEFT ecological-presence tile only, but deliver that replacement tile as ONE STANDALONE LANDSCAPE IMAGE, not a whole dossier. Input3 current finished dossier is layout/finish reference ONLY, no text to copy. Main worm anatomy, portrait, other anatomical studies, habitat and hunting scene remain outside this edit.\nPRIMARY REQUEST / AUTHORITATIVE ASHBORNE CORRECTION: a concealed sand worm makes the ground at its hiding place SINK INTO A SAND WHIRLPOOL. Replace the raised traveling sand ridge with a clearly CONCAVE, INWARD-DRAINING SAND FUNNEL at rest over its hiding place.\nCOMPOSITION: ONE near-square landscape 5:4 painted scene, edge-to-edge, slightly elevated oblique viewpoint so we clearly see INTO the hollow. A broad circular/elliptical depression occupies the lower-middle two-thirds of scene; its level falls BELOW the surrounding flat sand. Three or four asymmetric curved bands of golden sand spiral DOWN AND IN toward a small umber shaded central dimple. Loose grains and thin sheets slide down the inside walls; low natural rim follows existing ground level. This is a SUNKEN BOWL / FUNNEL in the desert ground, NOT a mound, upward coil, raised dune, whirlwind, tornado, open monster mouth or opaque black portal. Worm stays entirely hidden below; no eyes, teeth, tentacles or exposed body. No invented magical light, smoke, flying dust plume, rippling water, compass, arrows, labels or symbols.\nKeep same environment as original presence tile: warm ochre sand basin, restrained cool layered rocky cliffs in distant upper background, sparse tough plant/root at OUTER edge of depression to clarify stable surrounding ground. Shaded inner wall makes depth unambiguous, no raised central peak. Surrounding desert reads as ground above the funnel.\nSTYLE: exactly input1/2 simple broad hand-painted shapes, 3 major value groups, matte surfaces, selective organic edges, quiet cool distant layers and warm sand. LARGE readable inward spiral and concavity at 250px. No realistic micrograins or airbrushed realism, glossy 3D, dense detail, uniform dark outlines or excessive particles. No typography, caption, title, watermark, frame, gutters or other panels.\nDeliver ONLY the revised presence scene. This is the user's fictional creature ecology, not a claim of an official D&D track pattern.",
+      "refs": [
+        "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+        "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-concepts/sand-worm/sand-worm-art.png",
+        "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-concepts/sand-worm/sand-worm-sheet.png"
+      ],
+      "caption": "Cát xoáy, lún thành phễu ở chỗ ẩn.<br>Hạt cát trượt vào tâm lõm.",
+      "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-97daaae3-09ae-4702-9baa-83bfbea5ac2e.png",
+      "authorization": "User requested only sand-worm presence corrected to a subsiding sand vortex at its hiding place; other three dossiers unchanged."
+    },
+    "status": "approved",
+    "approval": {
+      "date": "2026-12-01",
+      "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+      "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+      "sha256": {
+        "art": "413c92a948c811c90ce1a53e2041b9f8061deabc5e5702b3d85b82adbe04d0e4",
+        "source": "27884153213e720b66275ce4f1d2fa41c2b39a719ebac176c7d6f0967a864bf1",
+        "sheet": "9b02bf758eab9a0c442461c094eafc4026d1cb1e16ea3b834ef99b3b0c7f3efd",
+        "presence": "0649e17b208af23bc56c938a679999e341f4579ff5ac6efd0f99e34117ea78ba"
+      }
+    },
+    "workspaceReferences": [
+      "../../style-reference/approved-scene-v2.png",
+      "../glass-seahorse/glass-seahorse-sheet.png",
+      "references/purple-worm.png"
+    ],
+    "exportedTo": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/sand-worm"
+  },
+  {
+    "id": "seismic-cricket",
+    "name": "Dế địa chấn",
+    "english": "Seismic Cricket",
+    "ref": "ankheg.png",
+    "source": "https://www.dndbeyond.com/monsters/16787-ankheg",
+    "body": "ONE mature burrowing CRICKET with EXACTLY SIX LEGS attached to thorax: one pair wide short shovel-shaped digging forelegs, one pair smaller middle walking legs, one pair thick bent folded cricket hindlegs. TWO long tapering antennae arch above head, visible endpoints within central area; compact low oval head, modest grinding mouth, long tapering segmented abdomen with three broad paired lateral vibration-sensitive plates. Dusty olive-brown thorax, warm copper digging forelimbs and abdominal plate accents, pale umber underside. Three-quarter side view with leg pairs separated and readable, abdomen angled slightly down, NO broad beetle elytra, no tail weapon. Preserve cricket silhouette, not mantis, beetle, spider or cute mascot. D&D Ankheg input is burrowing insect / tremor-awareness analogy ONLY; do not copy its high horn crest, huge scythe mandibles, acid spray, upright pose or plated monster body.",
+    "habitat": "Moist layered soil bordering a cool rocky cave, small roots and patches of fungi, freshly loosened earth beside a burrow entry. No human mine props.",
+    "portrait": "Same cricket head, long antenna bases, low protective thoracic collar and compact natural insect mouth. No extra eyes or horns.",
+    "details": [
+      "One broad shovel foreleg with a few stout digging teeth along the edge, distinguish from a foot or claw hand",
+      "Long flexible antenna and its root on compact head, same olive and copper color",
+      "Broad external vibration-sensing plates along abdominal side, attached anatomical plates not levitating magic crystals"
+    ],
+    "presence": "A low fresh earth burrow entrance, fan of moist excavated crumbs. Several TINY pebbles directly at entrance are lifted a few millimeters and falling from a vibration pulse inside. No visible sonic rings or literal waves, text, music notes, footprints or explosion. Vibration conveyed by physical displaced grains and caption later.",
+    "surface": "Olive chitin of thorax transitions to copper-edged abdominal plates and darker flexible joints, large matte painted shapes, no microscopic hairs.",
+    "life": "ONE SINGLE coherent NATURAL SOIL CUTAWAY scene, shallow two-branch burrow sharing continuous compact damp soil. TWO matching crickets in separate chambers, clearly six-legged: LEFT cricket presses its lower abdomen against soil to transmit a pulse; RIGHT cricket pauses with forelegs braced and antennae extended receiving ground vibration. Natural earthy exposed section, not xray see-through body or tech blueprint. No arrows, radiating circles or written labels.",
+    "text": {
+      "description": "Chân đào rộng · Râu dài · Truyền rung qua đất",
+      "habitat": "Đất ẩm, bìa mỏ và hốc ven hang.<br>Eldavar · Vaelun · Orvath.",
+      "figure": "Dáng dế thấp, ba đôi chân tách rõ.<br>Chân trước đào, bụng cảm rung.",
+      "powers": [
+        [
+          "Dò khoảng rỗng",
+          "Phát nhịp rung để cảm nhận<br>khoang gần trong nền đất."
+        ],
+        [
+          "Liên lạc qua nền",
+          "Truyền và nhận nhịp rung<br>giữa các cá thể trong ổ."
+        ]
+      ],
+      "limit": "Rung mạnh, nước chảy gây nhiễu.<br>Chỉ dò vùng nền ở gần.",
+      "behavior": "Ăn nấm, rễ và động vật đất nhỏ.<br>Thường gặp thành ổ.",
+      "anatomy": "Đầu thấp, râu dài, chân đào khỏe.<br>Cấu trúc giữ nhận diện loài dế.",
+      "features": [
+        [
+          "Chân đào",
+          "Bản rộng;<br>mép xúc đất."
+        ],
+        [
+          "Râu",
+          "Dài, linh hoạt;<br>dò môi trường."
+        ],
+        [
+          "Mảng bụng",
+          "Tiếp nhận rung<br>qua nền đất."
+        ]
+      ],
+      "biology": "Sáu chân gắn ở phần ngực.<br>Các mảng cảm rung nằm ở bụng.",
+      "presence": "Đất mới đùn quanh cửa hang.<br>Sỏi nhỏ nảy khi ổ phát nhịp rung.",
+      "surface": "Giáp kitin lì, khớp mềm tối.<br>Mảng bụng lớn, dễ phân biệt.",
+      "life": "Một con áp bụng truyền rung qua đất.<br>Con ở nhánh hang bên cạnh dừng lại nhận."
+    },
+    "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: ONE mature burrowing CRICKET with EXACTLY SIX LEGS attached to thorax: one pair wide short shovel-shaped digging forelegs, one pair smaller middle walking legs, one pair thick bent folded cricket hindlegs. TWO long tapering antennae arch above head, visible endpoints within central area; compact low oval head, modest grinding mouth, long tapering segmented abdomen with three broad paired lateral vibration-sensitive plates. Dusty olive-brown thorax, warm copper digging forelimbs and abdominal plate accents, pale umber underside. Three-quarter side view with leg pairs separated and readable, abdomen angled slightly down, NO broad beetle elytra, no tail weapon. Preserve cricket silhouette, not mantis, beetle, spider or cute mascot. D&D Ankheg input is burrowing insect / tremor-awareness analogy ONLY; do not copy its high horn crest, huge scythe mandibles, acid spray, upright pose or plated monster body.\nHABITAT TILE: Moist layered soil bordering a cool rocky cave, small roots and patches of fungi, freshly loosened earth beside a burrow entry. No human mine props.\nUPPER RIGHT BIOLOGY: Same cricket head, long antenna bases, low protective thoracic collar and compact natural insect mouth. No extra eyes or horns.\nTHREE ANATOMY TILES top to bottom: One broad shovel foreleg with a few stout digging teeth along the edge, distinguish from a foot or claw hand; Long flexible antenna and its root on compact head, same olive and copper color; Broad external vibration-sensing plates along abdominal side, attached anatomical plates not levitating magic crystals\nBOTTOM LEFT PRESENCE: A low fresh earth burrow entrance, fan of moist excavated crumbs. Several TINY pebbles directly at entrance are lifted a few millimeters and falling from a vibration pulse inside. No visible sonic rings or literal waves, text, music notes, footprints or explosion. Vibration conveyed by physical displaced grains and caption later.\nBOTTOM CENTER SURFACE: Olive chitin of thorax transitions to copper-edged abdominal plates and darker flexible joints, large matte painted shapes, no microscopic hairs.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE SINGLE coherent NATURAL SOIL CUTAWAY scene, shallow two-branch burrow sharing continuous compact damp soil. TWO matching crickets in separate chambers, clearly six-legged: LEFT cricket presses its lower abdomen against soil to transmit a pulse; RIGHT cricket pauses with forelegs braced and antennae extended receiving ground vibration. Natural earthy exposed section, not xray see-through body or tech blueprint. No arrows, radiating circles or written labels.",
+    "refs": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+      "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/ankheg.png"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-feafbca1-bc05-449c-8a29-668307b1ddfb.png",
+    "composition": {
+      "main": [
+        125,
+        451,
+        625,
+        601
+      ],
+      "mainClip": "polygon(24% 0,97% 0,97% 58%,100% 58%,100% 100%,0 100%,0 52%,24% 52%)",
+      "habitat": [
+        17,
+        419,
+        257,
+        332
+      ],
+      "portrait": [
+        745,
+        401,
+        263,
+        244
+      ],
+      "details": [
+        [
+          774,
+          656,
+          233,
+          139
+        ],
+        [
+          774,
+          806,
+          233,
+          120
+        ],
+        [
+          774,
+          938,
+          233,
+          148
+        ]
+      ],
+      "presence": [
+        17,
+        1215,
+        291,
+        290
+      ],
+      "surface": [
+        318,
+        1215,
+        224,
+        290
+      ],
+      "life": [
+        553,
+        1215,
+        454,
+        290
+      ]
+    },
+    "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/30761/865/1000/1000/638061096692582271.png",
+    "status": "approved",
+    "approval": {
+      "date": "2026-12-01",
+      "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+      "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+      "sha256": {
+        "art": "06fdd61bc285b6ef9619eb310e7ad867fda7b798b492c657c6874eab1c11bea6",
+        "source": "e8bda02e59e9b8dad3b8ca8303c9f5d15b12e3ce1f0064e4549f244a18d70333",
+        "sheet": "d33015d56659451bdb2a94bf196d0f0099252da6a83f6928dbb9e3f5be57bb20"
+      }
+    },
+    "workspaceReferences": [
+      "../../style-reference/approved-scene-v2.png",
+      "../glass-seahorse/glass-seahorse-sheet.png",
+      "references/ankheg.png"
+    ],
+    "exportedTo": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/seismic-cricket"
+  },
+  {
+    "id": "lamp-fungus",
+    "name": "Nấm đèn",
+    "english": "Lamp Fungus",
+    "ref": "underdark-fungi.jpg",
+    "source": "https://www.dndbeyond.com/posts/1701-managing-travel-in-the-underdark-with-out-of-the",
+    "body": "ONE fixed living FUNGAL COLONY on a small dark organic substrate clump: FIVE uneven-height sturdy cream stalks topped by broad asymmetrical shallow umbrella/bell caps, largest two caps at different heights, three younger smaller caps. Muted slate-teal upper cap skin, warm ivory-amber luminous underside gills drawn as five to seven LARGE readable radial lamella masses, matte cream stems. Visible pale branching mycelial cords connect all stalk bases around decaying wood, contained entirely in main silhouette. Light is localized on gills, NOT bloom drowning out structure. No eyes, mouths, face, arms, legs, humanoid body, fairy creature, crystal cap or floating lamp; recognizably living mushrooms and mycelium. D&D third input supports cave-fungus habitat and biological light ONLY, not exact species identification or artwork style. Ashborne retains cap-growing fixed colony and substrate-disturbance light changes.",
+    "habitat": "A cool damp cave crevice with decaying wood, humus and water beads, a few separate small colonies illuminating nearby rock weakly. Darkness remains around pools of dim light.",
+    "portrait": "Close study of ONE same tall mushroom cap tilted to show thick rim, big radial luminous ivory-gold gills, cream stalk joining cap, blue-grey teal upper surface. No face.",
+    "details": [
+      "A few broad underside radial luminous gills under same slate-teal cap",
+      "Pale branching mycelial cords firmly gripping damp organic substrate",
+      "Young rolled mushroom cap emerging beside a taller mature stem, same biology"
+    ],
+    "presence": "View around a dark moist rocky crevice: faint warm reflected light reveals fungi hidden deeper inside, then an adjacent patch of SOIL newly shifted by a naturally displaced small root. Colony by disturbed soil is distinctly dimmer than an undisturbed glowing colony farther back; mycelium connects visible stalks. Same teal caps and ivory gills. No fake footprints, magic runes, light rays, arrows or humans.",
+    "surface": "Matte slate-teal cap surface transitions to warm ivory broad radial gills and stem skin; broad simple folds, no dense dot pattern or realistic wet sheen.",
+    "life": "ONE natural colony growing THROUGH and AROUND a rotting fallen root/log in a humid cave. A naturally broken decayed end reveals pale mycelial cords penetrating organic wood and humus; small emerging buds, young rolled caps and large mature caps coexist. Same caps, stalks, gill light. No magical energy tendrils, predation, people, or extra species assigned new abilities.",
+    "text": {
+      "description": "Cụm nấm bám nền · Phiến sáng · Mạng sợi liên kết",
+      "habitat": "Hang ẩm, khe đá và nền có mùn.<br>Vaelun · Eldavar · Rừng Hóa Thạch.",
+      "figure": "Tai nấm cao thấp nối bằng mạng sợi.<br>Ánh sáng nằm ở phiến dưới mũ.",
+      "powers": [
+        [
+          "Giữ và phát sáng",
+          "Tích một phần năng lượng<br>môi trường để phát sáng."
+        ],
+        [
+          "Phản ứng nền sống",
+          "Độ sáng thay đổi khi nền<br>có mạng sợi bị xáo trộn."
+        ]
+      ],
+      "limit": "Cần ẩm và nguồn hữu cơ.<br>Khô, cạn nguồn thì ánh sáng tắt.",
+      "behavior": "Phân giải hữu cơ trong nền hang.<br>Mọc cố định thành cụm.",
+      "anatomy": "Mũ, phiến sáng và cuống nấm.<br>Không có cơ thể hình người.",
+      "features": [
+        [
+          "Phiến sáng",
+          "Dưới mũ;<br>mảng sáng rõ."
+        ],
+        [
+          "Mạng sợi",
+          "Bám nền;<br>nối các tai."
+        ],
+        [
+          "Tai non",
+          "Mũ cuộn;<br>mọc cạnh gốc."
+        ]
+      ],
+      "biology": "Ánh sáng yếu, gắn với nền sống.<br>Không báo đúng mọi hiểm nguy.",
+      "presence": "Ánh hắt từ khe đá ẩm có cụm nấm.<br>Cụm sát nền xáo trộn đổi độ sáng.",
+      "surface": "Mũ xanh trầm, phiến ngà ấm.<br>Ánh sáng giữ rõ cấu trúc nấm.",
+      "life": "Tai non và tai trưởng thành trên gỗ mục.<br>Mạng sợi lan trong nguồn hữu cơ ẩm."
+    },
+    "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: ONE fixed living FUNGAL COLONY on a small dark organic substrate clump: FIVE uneven-height sturdy cream stalks topped by broad asymmetrical shallow umbrella/bell caps, largest two caps at different heights, three younger smaller caps. Muted slate-teal upper cap skin, warm ivory-amber luminous underside gills drawn as five to seven LARGE readable radial lamella masses, matte cream stems. Visible pale branching mycelial cords connect all stalk bases around decaying wood, contained entirely in main silhouette. Light is localized on gills, NOT bloom drowning out structure. No eyes, mouths, face, arms, legs, humanoid body, fairy creature, crystal cap or floating lamp; recognizably living mushrooms and mycelium. D&D third input supports cave-fungus habitat and biological light ONLY, not exact species identification or artwork style. Ashborne retains cap-growing fixed colony and substrate-disturbance light changes.\nHABITAT TILE: A cool damp cave crevice with decaying wood, humus and water beads, a few separate small colonies illuminating nearby rock weakly. Darkness remains around pools of dim light.\nUPPER RIGHT BIOLOGY: Close study of ONE same tall mushroom cap tilted to show thick rim, big radial luminous ivory-gold gills, cream stalk joining cap, blue-grey teal upper surface. No face.\nTHREE ANATOMY TILES top to bottom: A few broad underside radial luminous gills under same slate-teal cap; Pale branching mycelial cords firmly gripping damp organic substrate; Young rolled mushroom cap emerging beside a taller mature stem, same biology\nBOTTOM LEFT PRESENCE: View around a dark moist rocky crevice: faint warm reflected light reveals fungi hidden deeper inside, then an adjacent patch of SOIL newly shifted by a naturally displaced small root. Colony by disturbed soil is distinctly dimmer than an undisturbed glowing colony farther back; mycelium connects visible stalks. Same teal caps and ivory gills. No fake footprints, magic runes, light rays, arrows or humans.\nBOTTOM CENTER SURFACE: Matte slate-teal cap surface transitions to warm ivory broad radial gills and stem skin; broad simple folds, no dense dot pattern or realistic wet sheen.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE natural colony growing THROUGH and AROUND a rotting fallen root/log in a humid cave. A naturally broken decayed end reveals pale mycelial cords penetrating organic wood and humus; small emerging buds, young rolled caps and large mature caps coexist. Same caps, stalks, gill light. No magical energy tendrils, predation, people, or extra species assigned new abilities.",
+    "refs": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+      "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/underdark-fungi.jpg"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-61a5d82d-0bd1-453e-9152-621afa9f8679.png",
+    "composition": {
+      "main": [
+        258,
+        415,
+        472,
+        641
+      ],
+      "mainClip": "polygon(8% 0,100% 0,100% 100%,0 100%,0 61%,8% 61%)",
+      "habitat": [
+        19,
+        421,
+        275,
+        374
+      ],
+      "portrait": [
+        739,
+        417,
+        270,
+        256
+      ],
+      "details": [
+        [
+          767,
+          678,
+          191,
+          138
+        ],
+        [
+          767,
+          829,
+          191,
+          127
+        ],
+        [
+          764,
+          972,
+          194,
+          144
+        ]
+      ],
+      "presence": [
+        18,
+        1209,
+        326,
+        300
+      ],
+      "surface": [
+        358,
+        1209,
+        218,
+        300
+      ],
+      "life": [
+        588,
+        1209,
+        419,
+        300
+      ]
+    },
+    "referenceImageUrl": "https://www.dndbeyond.com/attachments/11/293/underdark-fungi.jpg",
+    "status": "approved",
+    "approval": {
+      "date": "2026-12-01",
+      "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+      "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+      "sha256": {
+        "art": "00cd68cc86f3eaec6f08b6e9f94d79432bbcba0fc5e5215e56658fc3b55c7a4a",
+        "source": "e5eb4040be7751ca1c4fede899f12e3addcb59cf485ef047325fc01fcdd3b3f9",
+        "sheet": "c78cd3356096f5e3dc09e0a2ddc87fe90643ad8604579ab77fad53c18f18f71b"
+      }
+    },
+    "workspaceReferences": [
+      "../../style-reference/approved-scene-v2.png",
+      "../glass-seahorse/glass-seahorse-sheet.png",
+      "references/underdark-fungi.jpg"
+    ],
+    "exportedTo": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/lamp-fungus"
+  },
+  {
+    "id": "ore-filter-beetle",
+    "name": "Bọ lọc quặng",
+    "english": "Ore-filter Beetle",
+    "ref": "rust-monster.png",
+    "source": "https://www.dndbeyond.com/monsters/17001-rust-monster",
+    "body": "ONE mature thick-armored BEETLE with EXACTLY SIX short sturdy insect legs attached to thorax, TWO short bent club-ended antennae, wide low armored head and pair of thick opposing grinding mandibles with broad blunt tooth ridges. Broad convex dark slate-charcoal beetle elytra split by ONE clear dorsal center seam. Extended rear abdomen shows TWO large ochre-bronze protective side plates over a modest enlarged natural mineral-sorting sac, not transparent, hanging organ or machine. Short broad wedge shape, stocky high back, no long cricket hindlegs, no tail, no spines or rhinoceros horn. Muted slate armor with restrained earthy copper seams and warm amber abdominal flanks. Main at elevated three-quarter view oriented toward lower-left, all SIX legs separate enough to count. No jewels stuck all over shell, metallic chrome, mining gear or mascot face. D&D Rust Monster input supports armored arthropod/metal-ecology analogy ONLY. Do NOT copy four-leg plan, long feathery antennae, long paddle tail, instant corrosion or iron-only diet.",
+    "habitat": "Cool cave edge with a narrow dull copper/iron mineral seam in friable layered rock, humus and small fungi beneath, a nearby fissure retaining slight volcanic warmth expressed by warm rock color, no lava pool.",
+    "portrait": "Same low slate armored beetle head, TWO short club antennae and opposed thick blunt grinding mandibles, strong biological joints.",
+    "details": [
+      "Pair of broad opposing tooth-ridged mandibles contacting a small friable mineral crumb, no humanoid teeth",
+      "Rear abdomen's two protective ochre side plates over expanded natural sorting sac, exterior intact, no exposed viscera",
+      "One short stout jointed insect foot with two tiny terminal hooks gripping rough rock, not mammal paw"
+    ],
+    "presence": "Close view of a dull mineral vein exposed in friable cave wall: small repeated opposing grinding notches match main mandibles. At its base a SMALL fan of crushed stone waste and a few dull metallic grains separated from rubble, not a heap of minted gold or glowing ore. Subtle moist secretion on fresh crumbly surface, no corrosion melting an entire rock wall.",
+    "surface": "One broad charcoal chitin shell plate with a warm copper-brown seam, adjoining ochre abdominal plate and dark flexible joint. Matte biologic chitin, no metal armor bolted on.",
+    "life": "ONE matching stocky SIX-legged beetle at a friable mineral seam, jaws crushing a small loosened ore fragment while feet brace rock. Small stone crumbs and a few existing metal grains below, fungi and damp humus beside its feeding site. Mineral and organic food sources both visible. No people, tools, furnace, treasure pile or instant destruction of solid bedrock.",
+    "text": {
+      "description": "Giáp dày · Hàm nghiền · Túi bụng lọc khoáng",
+      "habitat": "Rìa mạch quặng, khe đá có mùn.<br>Eldavar · Namarai · Hắc Nham.",
+      "figure": "Lưng giáp vồng, hàm nghiền rộng.<br>Bụng có bộ phận tách hạt khoáng.",
+      "powers": [
+        [
+          "Làm rời vật liệu bở",
+          "Dịch miệng hỗ trợ tách<br>vụn khoáng thích hợp."
+        ],
+        [
+          "Tách hạt kim loại",
+          "Bộ phận lọc ở bụng tách<br>hạt sẵn có trong vụn quặng."
+        ]
+      ],
+      "limit": "Lọc chậm, kén khoáng và có cặn.<br>Cần cả nguồn thức ăn hữu cơ.",
+      "behavior": "Ăn mùn, nấm và hạt khoáng.<br>Sống gần mạch khoáng.",
+      "anatomy": "Hàm nghiền, râu ngắn, giáp đầu.<br>Ba đôi chân chống thân vững.",
+      "features": [
+        [
+          "Hàm nghiền",
+          "Bản khỏe;<br>gờ nghiền thô."
+        ],
+        [
+          "Túi bụng",
+          "Giáp che ngoài;<br>lọc khoáng."
+        ],
+        [
+          "Chân bám",
+          "Khớp ngắn;<br>móc bám đá."
+        ]
+      ],
+      "biology": "Hạt kim loại có sẵn trong quặng.<br>Không sinh kim loại từ hư không.",
+      "presence": "Vết hàm trên quặng bở, cặn đá rơi.<br>Lẫn vài hạt kim loại đã được tách.",
+      "surface": "Giáp kitin tối, mép nâu đồng.<br>Khớp mềm và đốt bụng tách rõ.",
+      "life": "Nghiền vụn quặng ở rìa nền có nấm, mùn.<br>Nguồn khoáng đi cùng nguồn hữu cơ."
+    },
+    "prompt": "Use case: stylized-concept.\nAsset type: ONE portrait 1024x1536 ART-ONLY static creature dossier plate for Ashborne, concept design serving Dex and future gameplay.\nREFERENCE ROLES: input1 is mandatory global hand-painted 2D Ashborne style. Input2 is approved creature dossier layout/finish ONLY; absolutely do not copy the seahorse, sea or aquatic anatomy. Input3 is D&D recognition/ecology analogy ONLY, as specifically restricted below. Ashborne decisions override D&D.\nSTYLE: match input1's SIMPLE LARGE SHAPED PAINTED FORMS, three major light/midtone/shadow planes, matte surfaces and selective organic edges. Clear recognizable silhouette at 180px. Restrained detail, no realistic rendering, no dense microtexture, no shiny 3D, no uniform black outline, no noisy particles, no airbrush gradients. Scene depth by cool layered masses with warm earth accents. Plain warm ivory paper outside study tiles. NO TEXT whatsoever: no titles, numbers, labels, writing, arrows, symbols, captions, logos or watermarks. Native typography added later.\nLAYOUT EXACTLY: Top y0-330 completely blank ivory. Main WHOLE creature largest in center x290-735 y410-1080; keep ENTIRE silhouette including antennae, legs, tail or mycelial base inside this center area with blank margin around it. Creature alone on ivory, a small contact shadow permitted, not on a rectangular background. No overlap of main silhouette with neighboring studies.\nHabitat tile x20-265 y410-710. Large important biology/head closeup x760-1000 y410-650. Three separated anatomy closeup tiles x760-890 at y720-820,y845-945,y970-1070. Bottom row y1220-1460: ecological presence x20-330; body surface detail x350-600; ONE natural behavior scene x620-1000. Large blank ivory gutters, y1100-1210 blank for labels. No humans, tools, saddles, equipment or cooperative scenes.\nKeep IDENTICAL anatomy and color for species in main, detail, presence and natural scene. Not multiple redesign variants.\nSPECIES IDENTITY: ONE mature thick-armored BEETLE with EXACTLY SIX short sturdy insect legs attached to thorax, TWO short bent club-ended antennae, wide low armored head and pair of thick opposing grinding mandibles with broad blunt tooth ridges. Broad convex dark slate-charcoal beetle elytra split by ONE clear dorsal center seam. Extended rear abdomen shows TWO large ochre-bronze protective side plates over a modest enlarged natural mineral-sorting sac, not transparent, hanging organ or machine. Short broad wedge shape, stocky high back, no long cricket hindlegs, no tail, no spines or rhinoceros horn. Muted slate armor with restrained earthy copper seams and warm amber abdominal flanks. Main at elevated three-quarter view oriented toward lower-left, all SIX legs separate enough to count. No jewels stuck all over shell, metallic chrome, mining gear or mascot face. D&D Rust Monster input supports armored arthropod/metal-ecology analogy ONLY. Do NOT copy four-leg plan, long feathery antennae, long paddle tail, instant corrosion or iron-only diet.\nHABITAT TILE: Cool cave edge with a narrow dull copper/iron mineral seam in friable layered rock, humus and small fungi beneath, a nearby fissure retaining slight volcanic warmth expressed by warm rock color, no lava pool.\nUPPER RIGHT BIOLOGY: Same low slate armored beetle head, TWO short club antennae and opposed thick blunt grinding mandibles, strong biological joints.\nTHREE ANATOMY TILES top to bottom: Pair of broad opposing tooth-ridged mandibles contacting a small friable mineral crumb, no humanoid teeth; Rear abdomen's two protective ochre side plates over expanded natural sorting sac, exterior intact, no exposed viscera; One short stout jointed insect foot with two tiny terminal hooks gripping rough rock, not mammal paw\nBOTTOM LEFT PRESENCE: Close view of a dull mineral vein exposed in friable cave wall: small repeated opposing grinding notches match main mandibles. At its base a SMALL fan of crushed stone waste and a few dull metallic grains separated from rubble, not a heap of minted gold or glowing ore. Subtle moist secretion on fresh crumbly surface, no corrosion melting an entire rock wall.\nBOTTOM CENTER SURFACE: One broad charcoal chitin shell plate with a warm copper-brown seam, adjoining ochre abdominal plate and dark flexible joint. Matte biologic chitin, no metal armor bolted on.\nBOTTOM RIGHT ONE NATURAL LIFE SCENE: ONE matching stocky SIX-legged beetle at a friable mineral seam, jaws crushing a small loosened ore fragment while feet brace rock. Small stone crumbs and a few existing metal grains below, fungi and damp humus beside its feeding site. Mineral and organic food sources both visible. No people, tools, furnace, treasure pile or instant destruction of solid bedrock.",
+    "refs": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+      "C:/Users/Admin/.codex/visualizations/2026/11/30/01a22d1b-be3d-78c1-a32e-e76282b0ab47/underground-references/rust-monster.png"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-9724160a-4e8f-40c5-96b5-d40b4485d6ca.png",
+    "composition": {
+      "main": [
+        164,
+        575,
+        591,
+        451
+      ],
+      "mainClip": "polygon(18% 0,100% 0,100% 100%,0 100%,0 46%,18% 46%)",
+      "habitat": [
+        22,
+        419,
+        235,
+        365
+      ],
+      "portrait": [
+        729,
+        411,
+        279,
+        232
+      ],
+      "details": [
+        [
+          784,
+          652,
+          186,
+          134
+        ],
+        [
+          784,
+          795,
+          186,
+          143
+        ],
+        [
+          784,
+          949,
+          186,
+          147
+        ]
+      ],
+      "presence": [
+        22,
+        1222,
+        304,
+        286
+      ],
+      "surface": [
+        342,
+        1222,
+        219,
+        286
+      ],
+      "life": [
+        577,
+        1222,
+        428,
+        286
+      ]
+    },
+    "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/30835/1/1000/1000/638063902184679029.png",
+    "status": "approved",
+    "approval": {
+      "date": "2026-12-01",
+      "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+      "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+      "sha256": {
+        "art": "208de284c4a567df9e469012492b9f38a950402aeff0cbf568effd0c834cb3db",
+        "source": "29fa322166e475b589b1973916e8eddaecbb0b2f4b72f564bd10a5d9ce1dc1a3",
+        "sheet": "84d195be29bc0a4bac676c37ec0dd0d47f47296fffed660cf1b4b2db0d30a458"
+      }
+    },
+    "workspaceReferences": [
+      "../../style-reference/approved-scene-v2.png",
+      "../glass-seahorse/glass-seahorse-sheet.png",
+      "references/rust-monster.png"
+    ],
+    "exportedTo": "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/ore-filter-beetle"
+  }
+]

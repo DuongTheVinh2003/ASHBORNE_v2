@@ -1,0 +1,510 @@
+{
+  "version": "3.0",
+  "status": "Chỉ mục phần bản địa bổ sung hiện hành, không phải tổng Dex toàn thế giới.",
+  "recordCount": 50,
+  "primaryProfiles": 24,
+  "variantProfiles": 26,
+  "officialSpeciesCount": null,
+  "entries": [
+    {
+      "id": "NATIVE-DGN",
+      "name": "Dragon — Rồng có cánh",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-DGN"
+    },
+    {
+      "id": "NATIVE-DRK",
+      "name": "Drake — Tiểu long",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": "races-and-native-fauna-v01-2026-11-27/world-populations.json#nativeFamilies.DRK",
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-DRK"
+    },
+    {
+      "id": "NATIVE-WYV",
+      "name": "Wyvern — Phi long hai chân",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-WYV"
+    },
+    {
+      "id": "NATIVE-WRM",
+      "name": "Wyrm — Rồng thân rắn",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-WRM"
+    },
+    {
+      "id": "NATIVE-LND",
+      "name": "Lindworm — Rồng hai chân không cánh",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-LND"
+    },
+    {
+      "id": "NATIVE-AMP",
+      "name": "Amphiptere — Rồng cánh không chân",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-AMP"
+    },
+    {
+      "id": "NATIVE-LNG",
+      "name": "Long — Rồng bay không cánh",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-LNG"
+    },
+    {
+      "id": "NATIVE-HYD",
+      "name": "Hydra — Rồng nhiều đầu",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-HYD"
+    },
+    {
+      "id": "NATIVE-SDR",
+      "name": "Hải long — Sea Dragon / Sea Serpent",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SDR"
+    },
+    {
+      "id": "NATIVE-CTL",
+      "name": "Coatl — Rồng lông vũ",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-CTL"
+    },
+    {
+      "id": "NATIVE-COC",
+      "name": "Cockatrice — Kê long",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-COC"
+    },
+    {
+      "id": "NATIVE-SAL",
+      "name": "Salamander — Hỏa tích",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "group": "dragon",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SAL"
+    },
+    {
+      "id": "NATIVE-AQ-MANTA",
+      "name": "Cá đuối chuông",
+      "recordLevel": "loài bản địa",
+      "group": "water",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-AQ-MANTA"
+    },
+    {
+      "id": "NATIVE-AQ-CORAL",
+      "name": "San hô di động",
+      "recordLevel": "loài bản địa",
+      "group": "water",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-AQ-CORAL"
+    },
+    {
+      "id": "NATIVE-AQ-STAR",
+      "name": "Sao biển khâu thương",
+      "recordLevel": "loài bản địa",
+      "group": "water",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-AQ-STAR"
+    },
+    {
+      "id": "NATIVE-AQ-SEAHORSE",
+      "name": "Hải mã thủy tinh",
+      "recordLevel": "loài bản địa",
+      "group": "water",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-AQ-SEAHORSE"
+    },
+    {
+      "id": "NATIVE-SKY-CLOUDFISH",
+      "name": "Cá mây",
+      "recordLevel": "loài bản địa",
+      "group": "sky",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SKY-CLOUDFISH"
+    },
+    {
+      "id": "NATIVE-SKY-JELLY",
+      "name": "Sứa trời",
+      "recordLevel": "loài bản địa",
+      "group": "sky",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SKY-JELLY"
+    },
+    {
+      "id": "NATIVE-SKY-THUNDER",
+      "name": "Chim sét — Thunderbird",
+      "recordLevel": "loài bản địa",
+      "group": "sky",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SKY-THUNDER"
+    },
+    {
+      "id": "NATIVE-SKY-PHOENIX",
+      "name": "Phượng hoàng",
+      "recordLevel": "loài bản địa",
+      "group": "sky",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SKY-PHOENIX"
+    },
+    {
+      "id": "NATIVE-SUB-WORM",
+      "name": "Giun cát",
+      "recordLevel": "loài bản địa",
+      "group": "underground",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SUB-WORM"
+    },
+    {
+      "id": "NATIVE-SUB-CRICKET",
+      "name": "Dế địa chấn",
+      "recordLevel": "loài bản địa",
+      "group": "underground",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SUB-CRICKET"
+    },
+    {
+      "id": "NATIVE-SUB-FUNGUS",
+      "name": "Nấm đèn",
+      "recordLevel": "loài bản địa",
+      "group": "underground",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SUB-FUNGUS"
+    },
+    {
+      "id": "NATIVE-SUB-ORE",
+      "name": "Bọ lọc quặng",
+      "recordLevel": "loài bản địa",
+      "group": "underground",
+      "ancestorSeal": null,
+      "existingFamilyRef": null,
+      "source": "native-catalog.json",
+      "sourceRef": "entries:NATIVE-SUB-ORE"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-PLAIN",
+      "name": "Dragon Đồng Nội",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-PLAIN"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-ARCTIC",
+      "name": "Dragon Băng",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-ARCTIC"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-ASH",
+      "name": "Dragon Lò Tro",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-ASH"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-COAST",
+      "name": "Dragon Hải Phong",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-COAST"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-DUNE",
+      "name": "Dragon Cát",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-DUNE"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-WHITESTONE",
+      "name": "Dragon Bạch Thạch",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "L",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-WHITESTONE"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-FEY",
+      "name": "Feydragon — Dragon Mộng",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "L",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-FEY"
+    },
+    {
+      "id": "NATIVE-VAR-DGN-NIGHT",
+      "name": "Dragon Dạ Hành",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DGN",
+      "realm": "U",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DGN-NIGHT"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-GRASS",
+      "name": "Drake Đồng Cỏ",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-GRASS"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-ROOT",
+      "name": "Drake Rễ Rừng",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-ROOT"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-CLIFF",
+      "name": "Drake Núi Đá",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-CLIFF"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-ICE",
+      "name": "Drake Băng Giá",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-ICE"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-SAND",
+      "name": "Drake Cát Sâu",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-SAND"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-BASALT",
+      "name": "Drake Tro Đảo",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-BASALT"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-STONE",
+      "name": "Drake Thạch Linh",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "L",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-STONE"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-HERB",
+      "name": "Drake Linh Thảo",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "L",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-HERB"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-BLACKROCK",
+      "name": "Drake Hắc Nham",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "U",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-BLACKROCK"
+    },
+    {
+      "id": "NATIVE-VAR-DRK-ECHO",
+      "name": "Drake Vọng Âm",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-DRK",
+      "realm": "U",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-DRK-ECHO"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-COAST",
+      "name": "Wyvern Bờ Biển",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-COAST"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-PASS",
+      "name": "Wyvern Đèo Cao",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-PASS"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-PLAIN",
+      "name": "Wyvern Thảo Nguyên",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-PLAIN"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-DUST",
+      "name": "Wyvern Bão Cát",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-DUST"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-ASH",
+      "name": "Wyvern Tro Đảo",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "W",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-ASH"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-SILVER",
+      "name": "Wyvern Ngân Phong",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "L",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-SILVER"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-MIST",
+      "name": "Wyvern Vân Uyên",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "L",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-MIST"
+    },
+    {
+      "id": "NATIVE-VAR-WYV-UMBRA",
+      "name": "Wyvern U Sơn",
+      "recordLevel": "biến thể rồng",
+      "parentId": "NATIVE-WYV",
+      "realm": "U",
+      "ancestorSeal": null,
+      "source": "native-catalog.json",
+      "sourceRef": "variants:NATIVE-VAR-WYV-UMBRA"
+    }
+  ]
+}

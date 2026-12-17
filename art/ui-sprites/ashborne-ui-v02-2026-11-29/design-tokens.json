@@ -1,0 +1,78 @@
+{
+  "version": "2.0.0",
+  "font": {
+    "family": "Ashborne Veil v0.3",
+    "regular": "fonts/AshborneVeil-Regular.ttf",
+    "medium": "fonts/AshborneVeil-Medium.ttf",
+    "italic": "fonts/AshborneVeil-Italic.ttf"
+  },
+  "colors": {
+    "ink": "#0b1522",
+    "deep": "#101e2c",
+    "stone": "#20394a",
+    "light": "#36586b",
+    "edge": "#61818d",
+    "gold": "#bb8b46",
+    "pale": "#e2bf7d",
+    "bronze": "#765028",
+    "text": "#eee3cf",
+    "muted": "#a8bac1",
+    "red": "#b5604d",
+    "water": "#69a8bc",
+    "wind": "#9caf8e",
+    "earth": "#b19463",
+    "fire": "#d29152",
+    "hp": "#ad6757",
+    "mana": "#6798b7"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "typeScale": {
+    "caption": 14,
+    "body": 18,
+    "label": 18,
+    "cardTitle": 23,
+    "heading": 36,
+    "display": 72
+  },
+  "minimumTarget": 44,
+  "states": [
+    "normal",
+    "hover",
+    "pressed",
+    "focus",
+    "disabled",
+    "selected",
+    "used",
+    "locked",
+    "invalid"
+  ],
+  "motion": {
+    "hoverMs": 140,
+    "panelMs": 180,
+    "reducedMotion": true
+  },
+  "layout": {
+    "desktop": [
+      1920,
+      1080
+    ],
+    "compact": [
+      1280,
+      720
+    ],
+    "mobileLandscape": [
+      844,
+      390
+    ],
+    "valuesStatus": "Kích thước thiết kế v01; chưa chốt thông số engine."
+  }
+}

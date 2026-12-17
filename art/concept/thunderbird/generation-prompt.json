@@ -1,0 +1,141 @@
+{
+  "id": "thunderbird",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. STYLE CORRECTION of the existing Ashborne creature plate. Input1 is the edit target; input2 is the APPROVED GAMEPLAY ART STYLE and is the dominant rendering authority; input3 is the approved Cloudfish creature plate supporting simplified large color planes ONLY, never copy its fish anatomy or blue palette.\nThe user rejected input1 because it is TOO REALISTIC and too detailed for gameplay-oriented concept design. Repaint EVERY illustration on the plate to the markedly SIMPLER level of input2. This is a CLEAN PAINTED SHAPE BLOCK-IN, not a polished realistic bestiary illustration. Retain exact species identity, mythic strength, new palette, poses, environmental clues, anatomy and dossier arrangement, but simplify rendering substantially.\nUse large intentional hand-painted color shapes: each material has THREE main values (light, midtone, shadow), few broad soft transitions, crisp organic silhouette edges. Wings built from only FIVE TO SEVEN LARGE OVERLAPPING FEATHER GROUPS per visible wing, not dozens of individually modeled feather rows. Chest and neck use THREE OR FOUR broad interlocking masses total, no scales of tiny feathers. Crest = THREE TO FIVE dominant swept shapes. Tail = a few solid flowing shapes. Biological joins are clear. Adult powerful proportions retained, small serious eyes; no cute chibi/cartoony baby.\nIMPORTANT: no smoothly airbrushed volumetric gradients, no micro-feather barbs, repeated tiny feathers, dense texture, glossy surfaces, metallic photoreal highlights, cinematic fog rendering, realistic fire simulation or high bloom. This is simplified fantasy GAME ART, not photo/3D/polished realism, not a black-outline cartoon, and not vector clipart. Use the SAME broad shape grammar and painterly edge handling as the lion in input2.\nPower remains HUGE, but light is rendered as a FEW SOLID GOLD/IVORY SHAPES and 2-3 clear large lightning branches or flame shapes. Do not use many hairline sparks or layered glow to imply power. Environment scenes use broad layered cloud/rock/forest silhouettes, restrained details; small scenes readable at 250px wide.\nKEEP opaque warm ivory page and exact 1024x1536 portrait layout. Blank top0-330. Main whole bird centered x275-740,y390-1080, all tips/talons intact with blank gutters. Habitat x20-265,y400-710; head portrait x760-1000,y400-650; three anatomy detail tiles x760-900,y710-820/835-945/960-1070. Bottom presence x20-330,y1220-1470, surface x350-600,y1220-1470, life x620-1000,y1220-1470. No text, labels, numbers, watermark, UI or new panels. Important isolated main silhouette must fit its column; side studies never merge into it.\n\nPreserve pale sky-blue/ivory Thunderbird, clear gold accent shafts and golden eye, hooked beak, deep chest, short wedge tail, TWO wings and TWO taloned legs. It hovers above a small compact storm-cloud coil, wings commandingly swept upward, open talons. Keep cool deeper teal shadow blocks so the pale body reads on ivory; no shiny silver feathers. Distant regional perpetual-storm habitat and presence tiles retain big dark cloud bands, several powerful lightning strikes and tiny bird at storm eye. Life tile remains Thunderbird flying ahead of a large moving storm front through a pass. An ordinary-sized nest or small static spark must not replace regional power. Detail tiles: grouped electrically active wing feather, one 3-forward/1-rear taloned foot, alert eye/crest. Reduce all feather group count and tonal complexity drastically relative to input1.",
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-9c60ae01-c5d9-409e-aa4d-7c3e2c860693.png",
+  "references": [
+    "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-97269078-d5e2-4355-a895-d95867950539.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+    "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/cloud-fish/cloud-fish-art.png"
+  ],
+  "referenceRoles": [
+    "Mythic redesign edit target, rendering rejected as too realistic",
+    "Mandatory global painted gameplay style",
+    "Approved creature simplification, no fish anatomy"
+  ],
+  "powerRevision": {
+    "authorization": "User approved revised power, presence and life scenes: làm chúng đi. Then flagged render as too realistic; same approved content simplified.",
+    "prompt": "Use case: precise-object-edit. Revise this existing Ashborne static creature dossier artwork to the newly user-approved MYTHIC POWER level.\nInput 1 is the old creature art being replaced: retain species recognition and the dossier study arrangement, but old weak powers and muted palette are superseded as below. Input 2 is mandatory Ashborne painted style. Input 3 is the approved dossier composition/finish reference only, NOT its seahorse subject. Input 4, when present, is D&D creature recognition only, NOT rendering style or a mandatory lore limit.\nONE portrait 1024x1536 ART-ONLY plate on plain warm ivory. NO words, labels, letters, numbers, captions, watermark or logos. Native Vietnamese text will be added separately.\nSTYLE: Fantasy 2D HAND PAINTED with large clearly shaped light/midtone/shadow masses, organic selective edges, grouped feathers and restrained surface detail, matching input 2. Mythic force shown through commanding anatomy, pose, atmosphere and environment-scale consequences. Power may be luminous and intense, but physical head/chest/wings/feet must stay coherent and readable at reduced size. No photorealism, 3D plastic, dense microfeathers, opaque VFX hiding the body, giant ornamental magic circles, jewelry, crowns, armor, humanoid face or new equipment.\nLAYOUT: leave top y0-330 entirely blank ivory. One whole adult MAIN BIRD, fully contained x275-740,y390-1080; use compact raised/swept wings and perspective to fit all tips and talons, no cropping into sidebars. Habitat tile x20-265,y400-710. Portrait x760-1000,y400-650. Three separate anatomy studies x760-900 at y710-820,835-945,960-1070. Bottom row y1220-1470: ecological presence x20-330; surface detail x350-600; ONE natural-life scene x620-1000. Keep blank gutters and caption bands y1100-1210,y1480-1536. No diagram arrows, extra panels, battle UI, people or riders.\nSame new colors and anatomy in main body, head portrait, detail studies and repeated birds in scenes. These are dangerous mythical creatures whose presence transforms a region; do not depict only shed feathers, minor sparks or small warm patches as the main presence sign.\n\nMAIN IDENTITY AND POWER: Thunderbird is MASTER OF THUNDER, LIGHTNING AND STORMS, not an ordinary bird collecting weak static charge. PALE SKY BLUE and ELECTRIC IVORY feather masses dominate, with warm LIGHTNING-GOLD shafts and eye accents; deep muted blue-teal shadow planes under wings/chest preserve structure and clear silhouette on paper. Strong deep chest, heavy shoulders, short strong neck, angular hooked beak, swept-back storm feather crest, a short broad wedge tail, two powerful taloned legs (three forward toes and one rear per foot). One commanding ADULT HOVERS with broad wings in a compact asymmetrical rising arc and open talons below, head turned alertly to the viewer. Strong white-gold electrical branches follow selected outer feather edges and reach into a SMALL low dark cloud swirl under/behind the feet; do not flood the entire central panel. The long primaries remain visible as feather groups, not metal blades or lightning-shaped claws. Whole body complete. Input4 Roc used for raptor anatomy only; do not copy its palette or ordinary bird power. The main bird should feel like the heart of a living storm.\nHABITAT: A vast high mountain massif encircled by several stacked dark-blue STORM CLOUD BANDS, lightning striking multiple slopes. Its high cliff residence is only a small feature beneath the storm system. This is year-round thunderstorm territory; text later explains permanence. No cozy little empty nest as the only focus.\nPORTRAIT: The SAME pale-blue/ivory raptor head, strong hooked beak, lightning-gold eyes, swept-back crest and deep teal shadow planes. A few clear gold electrical veins on crest edges, no human face or horns.\nTHREE DETAIL STUDIES: 1: Broad pale-blue outer flight feather group with gold-white electrical branches along shafts; 2: one anatomically strong taloned foot with THREE forward toes and ONE rear, ivory/blue-grey scales and gold horn claws; 3: alert golden eye and angular crest/brow with a short electrical discharge into nearby air, all physical tissue visible.\nBOTTOM LEFT PRESENCE: WIDE environmental view of a mountain region trapped beneath a gigantic layered storm canopy: multiple lightning forks strike ridges and valley, dark rain curtains and cloud bands coil around the summit. A very small pale-blue Thunderbird silhouette is faintly visible in the eye of the storm above the summit, establishing cause without becoming a second main specimen. The clue is the persistent regional thunderstorm, not footprints, feathers or two small scorch marks. Clear broad storm masses, a handful of strong readable lightning branches, no particle clutter.\nBOTTOM CENTER SURFACE: Large grouped pale-blue and ivory feathers with darker teal bases, white-gold electrically active shafts; painted feather planes clearly separate from arcs of light, not armor or uniform neon glow.\nBOTTOM RIGHT NATURAL LIFE: The SAME powerful Thunderbird flies across a high MOUNTAIN PASS, carrying a huge advancing STORM FRONT behind it. Its pale body is clearly in front of the cloud wall; large lightning forks extend from the traveling cloud front to mountain ridges. A narrow brighter patch of sky ahead contrasts with the dark moving tempest behind, demonstrating it brings storms with it. This is one natural movement scene, no riders or victims, no ordinary static-charge gathering.",
+    "references": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/thunderbird/thunderbird-art.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/glass-seahorse/glass-seahorse-sheet.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/thunderbird/references/roc.jpg"
+    ],
+    "palette": "pale blue / ivory / lightning gold",
+    "body": "Thunderbird is MASTER OF THUNDER, LIGHTNING AND STORMS, not an ordinary bird collecting weak static charge. PALE SKY BLUE and ELECTRIC IVORY feather masses dominate, with warm LIGHTNING-GOLD shafts and eye accents; deep muted blue-teal shadow planes under wings/chest preserve structure and clear silhouette on paper. Strong deep chest, heavy shoulders, short strong neck, angular hooked beak, swept-back storm feather crest, a short broad wedge tail, two powerful taloned legs (three forward toes and one rear per foot). One commanding ADULT HOVERS with broad wings in a compact asymmetrical rising arc and open talons below, head turned alertly to the viewer. Strong white-gold electrical branches follow selected outer feather edges and reach into a SMALL low dark cloud swirl under/behind the feet; do not flood the entire central panel. The long primaries remain visible as feather groups, not metal blades or lightning-shaped claws. Whole body complete. Input4 Roc used for raptor anatomy only; do not copy its palette or ordinary bird power. The main bird should feel like the heart of a living storm.",
+    "presence": "WIDE environmental view of a mountain region trapped beneath a gigantic layered storm canopy: multiple lightning forks strike ridges and valley, dark rain curtains and cloud bands coil around the summit. A very small pale-blue Thunderbird silhouette is faintly visible in the eye of the storm above the summit, establishing cause without becoming a second main specimen. The clue is the persistent regional thunderstorm, not footprints, feathers or two small scorch marks. Clear broad storm masses, a handful of strong readable lightning branches, no particle clutter.",
+    "life": "The SAME powerful Thunderbird flies across a high MOUNTAIN PASS, carrying a huge advancing STORM FRONT behind it. Its pale body is clearly in front of the cloud wall; large lightning forks extend from the traveling cloud front to mountain ridges. A narrow brighter patch of sky ahead contrasts with the dark moving tempest behind, demonstrating it brings storms with it. This is one natural movement scene, no riders or victims, no ordinary static-charge gathering.",
+    "sourceComparison": {
+      "page": "https://www.dndbeyond.com/posts/780-encounter-of-the-week-death-from-above",
+      "image": "https://www.dndbeyond.com/attachments/thumbnails/7/911/850/654/636252765590929622.jpg",
+      "comparison": "Roc is an anatomical reference for an eagle-like large bird with hooked beak, wings and talons. Not an exact official Thunderbird counterpart; Ashborne electricity, nest sign and charge collection follow its established lore and approved discussion. Roc colossal scale and encounter tactics not imported."
+    },
+    "originalInputArt": {
+      "path": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-9e2e8337-91bd-4298-a587-7c143bb3f62a.png",
+      "sha256": "a8ebbf0b611396c9cdef99b2e6eddd608b855c5e08de081d5d1a561f384cc9f9"
+    }
+  },
+  "composition": {
+    "main": [
+      172,
+      385,
+      603,
+      755
+    ],
+    "mainClip": "polygon(7.2% 0,100% 0,100% 100%,0 100%,0 69%,7.2% 69%)",
+    "habitat": [
+      17,
+      485,
+      195,
+      270
+    ],
+    "portrait": [
+      780,
+      418,
+      229,
+      218
+    ],
+    "details": [
+      [
+        780,
+        646,
+        229,
+        133
+      ],
+      [
+        780,
+        790,
+        229,
+        149
+      ],
+      [
+        780,
+        949,
+        229,
+        148
+      ]
+    ],
+    "presence": [
+      17,
+      1153,
+      328,
+      269
+    ],
+    "surface": [
+      365,
+      1188,
+      220,
+      215
+    ],
+    "life": [
+      604,
+      1165,
+      403,
+      260
+    ]
+  },
+  "nativeText": {
+    "description": "Sấm sét · Bão tố · Lãnh địa giông",
+    "habitat": "Vùng núi cao và vách trời giông.<br>Bão phủ nơi định cư quanh năm.",
+    "figure": "Xanh nhạt, trắng điện, điểm vàng sáng.<br>Cánh lớn, vuốt khỏe, dáng chế ngự bão.",
+    "powers": [
+      [
+        "Làm chủ sấm sét",
+        "Chi phối sấm chớp và bão tố.<br>Uy lực tác động cả vùng trời."
+      ],
+      [
+        "Bão theo đường bay",
+        "Kéo theo những mặt trận giông<br>khi di chuyển qua các miền."
+      ]
+    ],
+    "behavior": "Thống trị vùng trời quanh tổ.<br>Nơi trú có giông quanh năm.",
+    "anatomy": "Đầu chim săn, mắt sáng và mào vuốt sau.<br>Điện bộc lộ ở mắt và các mảng lông.",
+    "features": [
+      [
+        "Lông điện",
+        "Trắng–xanh;<br>mạch vàng."
+      ],
+      [
+        "Chân vuốt",
+        "Ba ngón trước;<br>một ngón sau."
+      ],
+      [
+        "Mắt",
+        "Sắc vàng;<br>điện bộc lộ."
+      ]
+    ],
+    "biology": "Thần thoại làm chủ bão tố.<br>Uy lực tác động cả môi trường.",
+    "presence": "Tầng tầng giông sét phủ kín vùng núi.<br>Lãnh địa bão quanh năm tại nơi trú.",
+    "surface": "Lông xanh nhạt, trắng điện, trục vàng.<br>Khối lông tách rõ khỏi luồng sét.",
+    "life": "Bay qua đèo, mang theo mặt trận giông.<br>Sét lan tới những sườn núi bên dưới.",
+    "name": "Chim sét",
+    "english": "Thunderbird"
+  },
+  "workspaceReferences": [
+    "../../style-reference/approved-scene-v2.png",
+    "../cloud-fish/cloud-fish-art.png",
+    "references/roc.jpg"
+  ]
+}

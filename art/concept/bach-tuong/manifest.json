@@ -1,0 +1,75 @@
+{
+  "id": "bach-tuong",
+  "lineage": "Bách Tướng",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Thiên Mạo",
+      "environment": "Trên không",
+      "newbornForm": "Thân nhỏ linh hoạt, hai cánh màng là chi trước và hai chân sau, đuôi ngắn.",
+      "illustrativeFavorite": "Chim ưng",
+      "illustrativeDeviation": "Một lông đuôi cong dài khác mẫu."
+    },
+    {
+      "index": 2,
+      "name": "Uyên Mạo",
+      "environment": "Dưới nước",
+      "newbornForm": "Thân túi mềm, tám tay ngắn có màng nối, cấu trúc thủy sinh gợi bạch tuộc.",
+      "illustrativeFavorite": "Cá đuối",
+      "illustrativeDeviation": "Đuôi chẻ đôi."
+    },
+    {
+      "index": 3,
+      "name": "Địa Mạo",
+      "environment": "Trên/trong đất",
+      "newbornForm": "Thân dài thấp linh hoạt, bốn chân, cặp chân trước có bàn rộng và móng đào.",
+      "illustrativeFavorite": "Cáo",
+      "illustrativeDeviation": "Một tai tròn trong khi tai còn lại đúng dáng cáo."
+    }
+  ],
+  "power": "Phỏng Tướng: cả ba loài mô phỏng hình thể và mọi khả năng thực sự của loài vật thuộc đúng môi trường của mình. Mỗi diện mạo mô phỏng có một đặc điểm lệch; dấu lệch không mặc định giảm năng lực. Mỗi cá thể có loài ưa thích thường dùng, vẫn đổi được sang mẫu khác đúng môi trường. Mỗi loài có hình thái sơ sinh chung riêng.",
+  "files": {
+    "art": "bach-tuong-thien-mao-uyen-mao-dia-mao-art.png"
+  },
+  "layout": "Ba cột trái sang phải Thiên Mạo, Uyên Mạo, Địa Mạo. Hàng trên là ba hình thái sơ sinh; hàng dưới là ba diện mạo ưa thích minh họa của cùng các cá thể, không phải sáu loài.",
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "đẹp luôn ấy chứ <3 Chốt loài này như vậy nha. Dòng tiếp theo",
+    "scope": "Chốt ba tên loài, hình thái sơ sinh và cơ chế ba môi trường theo thiết lập mới nhất; giữ ba diện mạo/dấu lệch trong ảnh như ví dụ cá thể. Không bắt buộc mọi cá thể thích cùng loài hoặc có cùng dấu lệch.",
+    "artSha256": "8e2faf334625e96610d232416628b9bdf14d96bdcbca5bdf27e61a5ff04702e9"
+  },
+  "references": [
+    {
+      "role": "Approved global art style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "D&D Doppelganger for shapechanging living tissue only; user's full ability-copying rules take priority over D&D limits; exclude humanoid anatomy",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16843-doppelganger",
+      "image": "https://5e.tools/img/bestiary/MM/Doppelganger.webp"
+    },
+    {
+      "role": "D&D Giant Bat forelimb wing anatomy for Thien Mao newborn only",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16875-giant-bat"
+    },
+    {
+      "role": "Natural mimic-octopus flexible anatomy for Uyen Mao newborn only",
+      "sourcePage": "https://www.smithsonianmag.com/science-nature/the-mimic-octopus-34059594/",
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/2011052010240525092_web.jpg"
+    },
+    {
+      "role": "Natural digging forefeet structure for Dia Mao newborn only",
+      "sourcePage": "https://wdfw.wa.gov/species-habitats/living/species-facts/moles"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "approvedSourceImage": "exec-c2022164-fbca-4ca3-af86-47604de6f8c6.png",
+    "prompt": "Use case: stylized-concept.\nCreate ONE wide landscape Ashborne concept illustration arranged in THREE CLEAR VERTICAL COLUMNS and TWO ROWS, with no written labels. It shows THREE species of the BACH TUONG shapeshifter lineage, each with its own COMMON NEWBORN/NATIVE FORM on TOP and ONE EXAMPLE FAVORITE COPIED ANIMAL FORM BELOW. Exactly SIX depictions total, not six species. Left column AIR, middle WATER, right LAND/UNDERGROUND. Top forms are larger and get about 60 percent of picture height; lower favorite forms about 40 percent. Use quiet spacious separation with subdued landscape ground patches, not ornate UI frames. No words, letters, numbers, logo, watermark or extra subjects. Full silhouettes, no cropping, no overlap between columns.\n\nREFERENCE ROLES:\nImage 1 is the ONLY authoritative Ashborne PAINTING STYLE master: dimensional hand-painted 2D with broad shaped light/midtone/shadow planes, readable organic silhouettes, restrained detail, matte materials, cool blue atmosphere and warm focal accents. Do not copy lion, human, armor or scene.\nImage 2, D&D Doppelganger, is CONCEPT and living soft shape-changing tissue reference ONLY. All original newborn forms are NONHUMANOID animals. DO NOT copy its humanlike skull, torso, limbs, hands, feet or nude humanoid anatomy.\nImage 3, D&D Giant Bat, is only a structure reference for the LEFT newborn's TWO membranous forelimb wings and TWO hindlegs. No terrifying adult bat face, realistic fur, horror, or human body.\nImage 4, natural mimic octopus, is only a structure reference for the MIDDLE newborn's EIGHT arms and flexible mantle, not photographic grain or dense black/white zebra stripes.\n\nUSER-DEFINED BIOLOGY:\nAll THREE species copy the form and ALL REAL ABILITIES of animal species belonging to their own environment. No arbitrary weaker powers, no adult form-locking. Every copied appearance contains ONE anomalous feature different from the animal being copied; otherwise it matches. Each individual has a favorite animal form it commonly keeps, but favorites vary among individuals. Newborns of each species share that species' own recognizable starting morphology. Bottom depictions are just three individual's favorite examples, NOT mandatory adult anatomy and NOT the species' only possible copies. This image explains body forms only, not the full copied supernatural powers.\n\nTOP LEFT: THIEN MAO / AIR NEWBORN\nOne small newly born but fully formed original fantasy animal perched on a quiet dark rock, THREE-QUARTER VIEW. Compact streamlined soft slate-blue/lavender body, short nonhumanoid muzzle, TWO small watchful pale amber eyes, low swept-back sensory ear folds, exactly TWO broad membrane wings that are its modified FORELIMBS, and exactly TWO short clawed HINDLEGS resting on rock. Wings open enough to show flexible finger struts and continuous membranes meeting the flanks, no separate front arms. One short tapered balancing tail with a soft narrow tail membrane. A few large supple folds at neck and flank suggest tissue ready to take on new shapes. Matte and unarmored, very sparse dark soft fuzz along nape only, not a normal fuzzy baby bat or baby dragon. No horns, spikes, feathers, stone plates, jewels or humanoid hands. Strong compact winged silhouette, dignified curious young animal, NOT chibi big head, cute toy or hatchling in an egg.\n\nBOTTOM LEFT: FAVORITE EXAMPLE\nONE ordinary-looking mature HAWK, natural brown/slate plumage, compact raptor head, TWO feathered wings folded and TWO taloned legs, perched on a separate low stone. The ONLY wrong feature is ONE clearly visible EXTRA-LONG CENTRAL TAIL FEATHER curving into a loose elegant hook behind the normal short straight hawk tail. It is a real feather, not a tentacle, snake or ribbon accessory. The remainder is a faithful hawk with no horns, extra eyes, jewelry or other distortions. Do not repeat the newborn wings or ears on the hawk.\n\nTOP MIDDLE: UYEN MAO / WATER NEWBORN\nONE small original soft cephalopod-like fantasy creature on a low shallow-water shelf. Compact slightly flattened mantle with TWO small actual eyes and EXACTLY EIGHT SHORT THICK TAPERING ARMS arranged radially, each attached naturally below the head; broad soft WEBBING between arm roots. Keep arms well separated, no ninth/tenth tentacles. A few large flexible mantle folds, smooth matte muted blue-teal/slate skin and pale gray-plum undersides. Tiny simple suckers visible only on some near arm undersides. No armor, shell, fish tail, legs, fluffy fur or dragon head. The juvenile's proportions must differ from the prior imposing adult octopus: small compact mantle and relatively short arms ready to unfold. One coherent aquatic creature with readable eight-arm silhouette, low water not hiding anatomy.\n\nBOTTOM MIDDLE: FAVORITE EXAMPLE\nONE natural-looking small STINGRAY in very shallow clear water, broad flattened gray-blue DIAMOND-shaped body, TWO winglike pectoral fins continuous with body and eyes on top. Side/three-quarter slightly overhead view. The ONLY wrong feature: its otherwise slender tail DIVIDES INTO TWO CLEAR SEPARATE TAPERING TIPS near the end, a distinct Y-shaped fork. No octopus arms, additional fins, horns, feet, tail flowers or extra eyes. All other structure faithful to a ray. Tail fully visible within middle column.\n\nTOP RIGHT: DIA MAO / LAND AND UNDERGROUND NEWBORN\nONE small original soft-bodied quadrupedal burrowing fantasy animal emerging only slightly from a shallow earthy hollow, but whole body remains visible. Long low compact supple slate/lavender-gray body, ONE short tapering tail, a low blunt smooth nonhumanoid head with TWO small amber eyes and subtle tiny external ear folds. Exactly FOUR legs: a pair of large outward-turned paddle-shaped FRONT PAWS with five stout digging digits/claws each, and TWO smaller sturdy HIND PAWS. Feet attach anatomically and stand on earth, not a pile of limbs. Smooth thick flexible skin with a few major flank/neck folds; extremely sparse short dark fuzz along back acceptable, no fluffy fur blanket, pig snout, star-shaped nose, badger stripe, humanoid face, hard armor, horns or glowing core. It should suggest a shapeshifter's pliable native tissue with a natural digging specialization, NOT a normal mole, ordinary puppy or cute plush toy. Strong different silhouette from both winged and eight-armed newborns.\n\nBOTTOM RIGHT: FAVORITE EXAMPLE\nONE faithfully proportioned mature RED FOX standing side-on/three-quarter on dry earth, four normal legs, slender muzzle, ordinary orange-red fur, white throat, black lower legs, long white-tipped bushy tail. The ONLY wrong feature: ONE EAR is small and ROUND like a bear ear, while the other is the normal TRIANGULAR FOX EAR. Make this single mismatch clearly visible. No second tail, wing, horns, abnormal paws, strange patterns, fantasy crest or other deformity. It remains otherwise a faithful red fox. Not juvenile.\n\nLAYOUT AND MEDIUM:\nLeft upper rock/air, middle shallow water, right earth help distinguish habitats. Quiet continuous cool misty background with distant ancient stone silhouettes, very low contrast and sparse detail, no arbitrary props or people. No transformation smoke or visual effects: each top and bottom pairing reads by vertical alignment and clear spacing. Each creature has a grounded pose or water contact and clean readable contours.\nCommon soft upper-left lighting, modest warm amber eye accents on newborns, matte surfaces, clear broad color shapes like image 1, only 3-5 dominant values per material. Young forms are anatomically complete, not injured, raw embryos, goo blobs, faceless humanoids, wet fetuses or infant humans. Biological inspiration, original fantasy design. No photorealism, grain, detailed pores, tiny individual hairs/feathers, glossy 3D, thick uniform black outline, neon bloom, particles, runes, labels or crowded decoration.\nExactly THREE COLUMN PAIRS: AIR native winged young animal above hawk with one curled feather; WATER native eight-armed young animal above ray with one forked tail; LAND native four-legged digging young animal above fox with one rounded ear."
+  },
+  "scope": "Static creature concepts and qualitative power design. No sprites, rig, animation, code integration or runtime validation. Supersedes the two-species Mao Dien/Dinh Tuong proposal."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "long",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: Ashborne STATIC creature dossier ART PLATE. Output PORTRAIT 1024x1536.\nINPUTS: Image1 binding Ashborne GAME PAINT STYLE ONLY. Image2 approved High Elf dossier LAYOUT ONLY, no elf content or text. Image3 and Image4 USER PROVIDED body-type diagrams: use ONLY the requested creature's anatomy archetype, NOT their painting, bright palette or lettering. The explicit Ashborne anatomy below overrides any different limb/head count in diagrams.\nSTYLE STRICT: fantasy 2D hand-painted LARGE CLEAN shaped color planes, organic silhouette, selective edges, broad light/midtone/shadow groupings, restrained surface detail and quiet cool layered backgrounds with warm earth accents. Match simple lion masses of image1, not realistic D&D rendering. No microtexture, no individual-scale lattice, no hatching/noise, no glossy 3D, no mechanical polygon facets, no thick black outline, no cute pet proportions. Subject remains recognizable at small gameplay size.\nPAGE: warm pale ivory paper. NO TEXT, pseudo-text, letters, numbers, diagrams arrows, labels, decorative frames, symbols, watermarks or logos. Real typography composed later. Keep all specified blank zones EMPTY ivory.\nLAYOUT coordinates:\nTOP y0–265 completely blank for title; center x275–770 y270–365 blank for section heading.\nONE complete central full-body creature contained in x285–755,y385–1070, mature calm-alert three-quarter pose. Whole head(s), toes, wings, tail uncut, no parts bleeding into left text column or right studies. Modest local ground/water shadow only, NO rectangular scene behind central subject.\nLEFT one habitat painting x28–255,y390–660; rough clean painted edges. Left x0–270,y685–1155 EMPTY ivory reserved for paragraphs.\nRIGHT head closeup x785–995,y390–610; x785–1024,y620–695 blank for caption. Three detail insets x785–910 at y720–810,845–935,970–1060. Text strip x925–1024,y700–1080 blank. Right x785–1024,y1080–1155 blank.\nBOTTOM: exactly THREE separate vignette tiles y1220–1450: LEFT x30–325 presence traces; CENTER x355–640 body surface/material closeup; RIGHT x675–995 ONE natural behavior scene. Blank headings band y1160–1215 and blank captions band y1470–1536. Keep each tile inside bounds, no giant images behind text. Natural behavior is a SINGLE scene, NO split, NO adjacent combat scene.\nSAME creature identity, colors and EXACT limb/head count in central, portrait, details and natural scene. No humans, humanoids, riders, saddles, harnesses, carts, tools, temples or collaboration in any scene. Natural prey is allowed only as specified, never gore. No animation frames, turnaround, sprites or action montage.\n\nSPECIES IDENTITY: A mature LONG / wingless eastern dragon: ONE long continuous serpentine body, EXACTLY FOUR short but strong clawed legs, absolutely NO wings or wing buds. Muted jade-green large scale masses, warm ivory belly, long dignified angular muzzle with restrained pair of flowing whiskers, two branched antler-like horns and sparse dark mane clumps. Each foot has FOUR distinct articulated scaled toes/claws without mammal pawpads. Graceful open S-shaped floating pose, all four legs separate and visible, full tail fit. No ornate jewelry or divine crown, no magical rings or glowing effects.\nLEFT HABITAT: Quiet ancient mountain lake with cool layered mist and natural rocky shore, no temple or humans.\nRIGHT HEAD: Same long muzzle, paired whiskers and branched horns.\nTHREE SMALL DETAILS, top to bottom: one scaled FOUR-toed clawed foot with no mammal pads; whisker roots and broad muzzle; broad segmented belly plates along long curving torso.\nBOTTOM LEFT TRACE: Four-toed articulated reptilian track impressions and a shallow curved body/tail drag in wet lake-shore silt at a landing spot. No glowing runes, no generic mammal pad or bird print. Clearly a trace from landing, not flight.\nBOTTOM CENTER MATERIAL: Broad jade scale groups meeting ivory belly plates and a small dark mane clump.\nBOTTOM RIGHT NATURAL BEHAVIOR: The same FOUR-legged wingless Long glides low over a misty mountain lake, bending its long neck toward one fish just beneath surface. Four clawed legs visibly distinct, no wings, no riders, no rainstorm, no spell symbols. Small local ripples only.",
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "referenceRoles": [
+    "Binding Ashborne game painting style",
+    "Approved dossier layout only",
+    "User anatomy archetype diagram only; explicit approved Ashborne limb counts override",
+    "User anatomy archetype diagram only; explicit approved Ashborne limb counts override"
+  ],
+  "decisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same FOUR-legged wingless Long glides low over a misty mountain lake, bending its long neck toward one fish just beneath surface. Four clawed legs visibly distinct, no wings, no riders, no rainstorm, no spell symbols. Small local ripples only."
+  },
+  "source": "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+  "dndComparison": {
+    "officialBasicRules": "https://www.dndbeyond.com/sources/dnd/br-2024/creature-stat-blocks",
+    "scope": "D&D identity comparison for Hydra, Cockatrice and Couatl; user body diagrams and Ashborne decisions control this implementation. Salamander intentionally keeps the approved four-legged Ashborne form rather than D&D elemental form. Wyrm/Lindworm/Amphiptere/Long are Ashborne body-group labels, not claimed universal D&D classifications."
+  },
+  "selectedImage": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d1b-be3d-78c1-a32e-e76282b0ab47\\exec-821d1fb6-1a8e-49ed-aca5-e62dbf0d474b.png",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "b8901f1fedb2b76b499cb30845f18953dbc0f1b444240b7c1b45637f6d428cd9",
+    "artSha256": "c0c2c1f49c73f43b26bc757dd5af9f6a8b470577428bb72f737eeaebf13b3faf",
+    "sourceSha256": "40c88b6c8be87a6e66c97619fce308d46a387f30589ae2389ea1aeae69df7a47"
+  }
+}

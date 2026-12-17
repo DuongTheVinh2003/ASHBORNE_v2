@@ -884,7 +884,7 @@ const uiCatalog = {
       "Trong nhiều bản fantasy hiện đại: thân người đuôi rắn, mê hoặc và săn mồi."
     ],
     [
-      "Harpy — Điểu yêu",
+      "Harpy — Dực nhân",
       "37",
       "Kiếm, Cung",
       "Thân lai chim, móng vuốt, vách đá, tiếng kêu và tập kích từ không trung."

@@ -1,0 +1,56 @@
+{
+  "id": "dragon",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "scope": "Static concept revision: coherent reptilian feet/traces, paired natural and human-combat illustrations, real-font folio composition.",
+  "prompt": "Use case: precise-object-edit. Image1 is the Ashborne creature dossier art plate edit target. Image2 is binding broad-plane painted GAME STYLE; image3 approved dossier layout only; image4 official D&D anatomical reference only.\nPreserve the approved main creature's color, head, torso, tail, wings, scale masses and pose. Update ONLY feet anatomy, corresponding foot closeup, and bottom-left trace. No photorealism, microtexture, thick outlines, gloss or 3D; large clean organic painted masses. Opaque ivory page, original 1024x1536 layout, no text or symbols.\nIDENTITY AND NEW FEET: Mature copper/brick Dragon, angular head with two swept ivory horns, ochre belly and wing membrane, long raised neck, long inward curling tail. EXACTLY FOUR walking legs PLUS TWO separate shoulder wings, SIX appendages. Mature broad chest, not cute. Feet are reptilian articulate hands/feet: THREE elongated forward toes plus ONE shorter inner/side gripping digit on each foot, ivory recurved claws, broad overlapping underside scales rather than round mammal pads.\nAll feet on main body and foot closeup must be coherent, with the same toe plan. Preserve original number of legs/wings.\nBottom LEFT trace vignette: Replace generic bear/cat round pawprint with a deep DRACONIC FOOT impression in damp soil: three LONG jointed toe-shaped grooves and one shorter inner-side gripping digit mark, pointed claw punctures, broad angular partial sole contact rather than circular pads. A short trail recedes behind. Match updated main feet.\nKeep habitat vignette, head study, other biology closeups and bottom CENTER surface/material tile unchanged.\nRemove the OLD bottom-right daily-life scene entirely and restore ivory there; a new paired-scene layer will be composed later. Keep this region EMPTY, roughly x600–1024,y1155–1470. Do not move other tiles. No new panels, extra bodies, animation or writing.",
+  "behaviorPrompt": "Use case: stylized-concept. Asset type: two STATIC Ashborne creature behavior illustrations to be laid into paired slanted frames. LANDSCAPE 1536x1024, split EXACTLY into two equal rectangular picture areas: LEFT x0–768 and RIGHT x768–1536, each tall 768x1024. Full-bleed scene in each half; keep every creature, feet, tail, wings and significant human silhouette inset at least 60 pixels from its half's edges so later slightly slanted clipping does not cut them. NO letters, labels, numbers, speech bubbles, VS, halftone, starbursts, logos, watermarks or bright yellow panels.\nReference1 is the current creature IDENTITY only. Ref2 is binding Ashborne GAME PAINT STYLE: hand-painted 2D fantasy with broad clean shaped light/midtone/shadow planes, organic contours, selective edges and restrained detail, quiet layered cool backgrounds, earthy warm accents. NOT realistic D&D texture, NOT thick uniform black outlines, NOT low-poly 3D or gloss. Ref3 user image informs ONLY the two side-by-side slanted FRAME STRUCTURE, NOT color/style/graphics; frames and real-font labels will be composed later, paint simple rectangular scenes now. Ref4 D&D informs anatomical archetype only; user Ashborne lore controls behavior.\nThe SAME individual creature in both halves, color and anatomy consistent. Match silhouette and head in reference1; feet follow new articulated reptile specification below. Single animal per half. LEFT is natural life, strictly NO HUMAN/humanoid, rider, harness, houses or utility equipment. RIGHT is cooperation WITH a human ally IN COMBAT, no transport/mail/cargo/sheep/carts. Battle is non-graphic: no blood, wounds or death. Human ally and one distant opposing shield silhouette only; few large shapes, not a busy army. Keep creature the focus. No animation or multiple frames of motion.\nIDENTITY: Mature copper/brick Dragon, angular head with two swept ivory horns, ochre belly and wing membrane, long raised neck, long inward curling tail. EXACTLY FOUR walking legs PLUS TWO separate shoulder wings, SIX appendages. Mature broad chest, not cute. Feet are reptilian articulate hands/feet: THREE elongated forward toes plus ONE shorter inner/side gripping digit on each foot, ivory recurved claws, broad overlapping underside scales rather than round mammal pads.\nLEFT: SAME Dragon watches from the entrance of its own cool rocky mountain lair, resting one forefoot near a small restrained collection of gold vessels and one angular gem cluster. Alert intelligent ownership, calm watch, no human anywhere, no firebreath. Four feet and two partly folded separate wings readable.\nRIGHT: SAME Dragon pushes forward in a grounded physical combat stance beside an ADULT allied human warrior in simple ochre armor and dark teal cloth at its left flank. Both face ONE opposing armored shield silhouette on far right. Dragon's raised front claw and open jaw threaten the enemy while allied warrior advances with shield, clearly fighting together. No rider, no leash, no cargo harness, no flame or new elemental spell. EXACTLY four walking limbs plus two separate wings; keep anatomy readable. Dragon should fill most scene but fit entirely in its half.",
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-bdac9509-b229-4846-af22-5eaf2b077d38.png",
+  "selectedBehaviorImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-4e26da51-3e70-49b3-9429-bed71c9a5027.png",
+  "references": [
+    {
+      "path": "dragon-art.png",
+      "role": "Current creature identity; edit target / identity reference"
+    },
+    {
+      "path": "../../style-reference/approved-scene-v2.png",
+      "role": "Binding Ashborne painting style"
+    },
+    {
+      "path": "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+      "role": "Approved overall dossier layout only"
+    },
+    {
+      "path": "references/user-two-frame-layout.png",
+      "role": "User reference: ONLY structure of two slanted frames, no surrounding graphics/colors/typography"
+    },
+    {
+      "path": "references/dnd-dragon.png",
+      "role": "Official D&D anatomical archetype; not rendering style or imported game rules"
+    }
+  ],
+  "decisions": {
+    "natural": "Guards own lair and valuables with no humans present.",
+    "human": "Primary relationship with humans is combat cooperation; secondary utility is mainly associated with Drake and omitted from scenes.",
+    "footProposal": "Three main forward digits and one shorter inner gripping digit; long jointed track with claw punctures.",
+    "limits": "No automatic firebreath, universal poison, new spells or combat statistics."
+  },
+  "sources": {
+    "ashborne": "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "art": "Ashborne-Dac-Ta-Art-Ingame.md §23.11",
+    "dnd": "https://www.dndbeyond.com/posts/1989-when-a-dragon-approaches-running-social-encounters"
+  },
+  "priorGenerationProvenance": {
+    "prompt": "Use case: stylized-concept. Asset type: Ashborne STATIC creature dossier art plate, PORTRAIT 1024x1536.\nReference 1 approved game scene controls painting: hand-painted 2D fantasy, LARGE readable shaped color planes, organic contours, selective hard edges, clean matte surfaces with minimal detail. Match lion's simplified mass rendering, NOT its anatomy/armor. Reference 2 approved High Elf dossier controls warm ivory folio layout only, NO elf/humanoid clothing. Reference 3 official D&D illustration informs creature ANATOMY only, NOT its texture/rendering.\nNo text, letters, numbers, mock headings, arrows, symbols, frames or guide lines. Text added later in real game font.\nCOMPOSITION coordinates:\nTop y0–300 blank ivory; center heading x275–770 y278–360 blank.\nONE complete main creature inside x285–755,y390–1070, calm alert three-quarter view facing left, all feet, tail and wings uncut. Modest contained ground shadow, NO scene behind central subject.\nLeft habitat vignette x28–255,y390–660 with rough painted rectangular edges. Left x0–275,y690–1160 EMPTY ivory for text.\nRight head closeup x785–995,y390–610, y620–685 EMPTY for caption.\nRight THREE SMALL detail studies x785–910 at y720–810,845–935,970–1060. Right caption strip x925–1024 EMPTY. Right y1080–1155 EMPTY.\nBottom THREE vignettes y1220–1450: x30–325 traces, x355–640 material, x675–995 everyday behavior. Heading band y1160–1215 and captions y1470–1536 EMPTY.\nExtremely restrained surface detail: no individual scale lattice, no hatching, no gritty noise, no gloss, no photographic realism, no 3D, no mechanical polygon faceting, no thick black outlines. Broad light/midtone/shadow shapes and believable organic volume; cool shadows, restrained warm accents. Each species must remain readable at small game size. Only STATIC design art; no animation, sprite frames or turnarounds. Every repeated creature keeps SAME anatomical limb count and colors.\nDRAGON: mature four-legged winged dragon. EXACTLY FOUR walking legs (2 forelegs,2 hindlegs) PLUS TWO separate wings high behind shoulders = SIX appendages. Show all four feet individually with negative space; wingroots separate from foreleg shoulders. Long elevated S neck, angular dignified head, two swept ivory horns, powerful chest, tail curls inward right. Two broad wings partially folded UPWARD to fit center. Matte muted brick/copper skin, ochre underside and membranes, cool wine shadows, few large plate scales. Mature proportions and small eye, mouth closed, not roaring, no fire.\nHabitat: cool mountain valley, nesting ledge, distant layered peaks.\nRight closeup: same head/horns. Small details: wingroot above foreleg shoulder; muscular clawed foot; large underneck plates. No glowing core.\nBottom: four-clawed prints in ledge dirt; broad brick scales meeting ochre belly; SAME six-appendage dragon beside mountain freight platform with two crates and modest proposed load harness, wings folded. No default firebreath, no treasure hoard.",
+    "artSha256": "e99a9597f1dda08f41e3f81fb24264f9f43c1f82cbb012c8cd8caa7d4120989c"
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "fda373446bfef4495a7ffafcc6d6ecb5e92933fd1117adc01affc7bb200169cb",
+    "artSha256": "ff850c26bffff6b682bc423aa51df402e849eae4fedc7f63aaa8b4d942b11c42",
+    "sourceSha256": "f9915ef5191412685ef08b0fd95f1fcb2bc46fc3a8959e0cb950e253dfbd214d",
+    "behaviorSha256": "139321343e247572e1566b43f0fc2bed1424a8364db931fbdda2daf91365a5e5"
+  }
+}

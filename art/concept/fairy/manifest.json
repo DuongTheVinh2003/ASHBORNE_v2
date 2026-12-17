@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "tool": "built-in ImageGen",
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "discussionRequirement": "Completed: sources, anatomy, presence and life scene presented; user authorized sketch generation.",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "bạn làm bản phác đi",
+    "scope": "Five proposed forms and life scenes from the preceding discussion, including two unsexed adult individuals for Treant and Fungusfolk."
+  },
+  "id": 42,
+  "slug": "tinh-linh",
+  "title": "Tinh linh",
+  "english": "Fairy / Pixie",
+  "ref": "pixie",
+  "anatomy": "Small fully mature humanoid proportions with two arms/two legs, pointed ears and two pairs of delicate butterfly-like wing panels from back; foliage/fiber clothes. Natural leaf scale cues in scene rather than child body. Not Elf size with wings pasted on.",
+  "life": "Nghịch dây giày người lữ hành.<br>Cảnh dựa tập tính Pixie.",
+  "presence": "Tiny humanoid foot contact only when standing; flight does not require persistent magical dust trails.",
+  "sexPlan": "Distinct mature male/female individual faces.",
+  "approvedLifePlan": "Two pixies playing the documented harmless shoelace prank on a resting traveler, without injury or combat.",
+  "tags": "Nhỏ vóc · Cánh mỏng · Ma pháp",
+  "hab": "Tán lá và hốc cây rừng.<br>Lá lớn làm mốc tỷ lệ.",
+  "powers": [
+    [
+      "Bay bằng cánh",
+      "Cánh mỏng nâng thân.<br>Linh hoạt giữa tán lá."
+    ],
+    [
+      "Ẩn mình và tinh nghịch",
+      "Tàng hình, gây rối.<br>Trò nghịch thay đối đầu."
+    ]
+  ],
+  "social": "Thử phản ứng người lạ<br>bằng trò nghịch vô hại.",
+  "common": "Gốc cánh và màng cánh.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Cánh"
+  ],
+  "tools": "Kim gọn · túi sợi · cốc hạt.",
+  "emblem": "Cánh và nụ hoa · đề xuất.",
+  "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.bioFoot{font-size:13px}.bio{top:298px}.common{top:619px;font-size:12px;line-height:1}.sex{top:1060px}.footLabel{top:1142px}",
+  "subject": "TWO fully MATURE tiny PIXIE/FAIRY adults, not children. Heads/body use adult anatomy, realistic adult head-to-body rhythm, TWO humanlike arms/TWO legs each, pointed ears. Each has exactly FOUR delicate butterfly-like wing panels (two upper, two lower) attached at back with clear individual roots; wings held slightly folded upright to fit each individual's lane, no wings sprouting from arms/head, no feather bird wings, no extra insect legs. Natural wing membranes grouped in a few matte translucent sage/ochre shapes with sparse broad veins; no excessive sparkle or neon. Male left adult narrow long face, wider nose, thick brow, short auburn curls; female right adult broad face, flatter small nose, strong chin, differently shaped eyes, dark short leaf-tied hair. Male muted warm-beige skin, female muted pale green; no identical face. Fully modest opaque fiber and leaf clothes with readable woven structure, male rust/brown short sleeved tunic and cropped trousers, female sage layered leaf tunic over opaque knee breeches, simple soft shoes. No revealing costume. Main figures stand on same plain ground with one LARGE natural oak leaf and acorn by their feet x300–700,y1045–1090 as a visual scale cue, no numbers or human-sized person next to main pair. Wings stay within x270–508 and x530–778 and tips all visible. Habitat mossy tree hollow with large leaves giving scale. Main biology a single shared butterfly wing root and membrane study; small adult eye, nose and wing surface. Bottom objects tiny sewing needle in sheath, fiber bag and acorn-cup. Wordless emblem four simple wings around one flower bud. Life SAME TWO tiny mature pixies mischievously tying together loose shoelaces of ONE ordinary adult traveler resting on tree stump; crop traveler mostly to lower legs and boot, tiny pair clear near toes with same faces/wings/clothes. Harmless prank, no assault, no injury, no captive; quiet forest scene.",
+  "prompt": "Use case: stylized-concept. Create ONE original unlettered Ashborne race dossier art plate. Input image1 approved High Elf plate is GEOMETRY/NEGATIVE SPACE ONLY, not its characters, face, skin, clothing, tools or scene. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE. Input image3 species illustration is ANATOMY/IDENTITY reference only, not its paint style, detailed rendering, action pose, imported alignment/rules/origins. User-approved subject design below prevails.\nSTYLE: clean hand-painted fantasy 2D in broad shaped light/mid/shadow masses, organic living silhouettes, natural weight and volume, selective clean edges, matte surfaces, quiet details, layered cool background atmosphere with restrained warm accents. Same big-form language as master; no photorealism, glossy 3D, airbrushed toy look, anime, dense hair/scales/veins, blanket noise, scratch texture, uniform heavy black outlines, neon glow or particles.\nSTRICT 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 COMPLETELY BLANK for separately typeset real font. Main TWO full adult figures x270–778,y315–1090, LEFT male/A, RIGHT female/B as specified. Each separate silhouette, equal prominence, all actual limbs/crown/tips uncut and readable. Main positions x275–505 and x530–775. Keep ENTIRE x20–258,y650–1130 EMPTY for text, including no shadow, limb, wing or root. Quiet calm three-quarter views, adult distinct personal faces/body shapes, no identical face with gender hair swap. Habitat vignette ONLY x25–258,y390–635. Primary anatomy study x790–1000,y390–630; small studies x795–930,y670–755 / y798–883 / y925–1010, leave x940–1015 empty for text labels. Empty label bands y1098–1210. Bottom y1220–1460 contains left equipment/presence study x25–330; center wordless emblem x350–590; right daily-life scene x615–1000 with SAME TWO identities/materials/anatomy/clothing as main. y1470–1536 blank for captions. No borders, page boxes, letters, words, numbers, runes, glyphs, fake writing or watermark. Nonhuman natural bodies are biological and nonsexual; humanoids modestly clothed. Anatomy/culture examples are concept proposals, no numerical claims.\nSUBJECT:\nTWO fully MATURE tiny PIXIE/FAIRY adults, not children. Heads/body use adult anatomy, realistic adult head-to-body rhythm, TWO humanlike arms/TWO legs each, pointed ears. Each has exactly FOUR delicate butterfly-like wing panels (two upper, two lower) attached at back with clear individual roots; wings held slightly folded upright to fit each individual's lane, no wings sprouting from arms/head, no feather bird wings, no extra insect legs. Natural wing membranes grouped in a few matte translucent sage/ochre shapes with sparse broad veins; no excessive sparkle or neon. Male left adult narrow long face, wider nose, thick brow, short auburn curls; female right adult broad face, flatter small nose, strong chin, differently shaped eyes, dark short leaf-tied hair. Male muted warm-beige skin, female muted pale green; no identical face. Fully modest opaque fiber and leaf clothes with readable woven structure, male rust/brown short sleeved tunic and cropped trousers, female sage layered leaf tunic over opaque knee breeches, simple soft shoes. No revealing costume. Main figures stand on same plain ground with one LARGE natural oak leaf and acorn by their feet x300–700,y1045–1090 as a visual scale cue, no numbers or human-sized person next to main pair. Wings stay within x270–508 and x530–778 and tips all visible. Habitat mossy tree hollow with large leaves giving scale. Main biology a single shared butterfly wing root and membrane study; small adult eye, nose and wing surface. Bottom objects tiny sewing needle in sheath, fiber bag and acorn-cup. Wordless emblem four simple wings around one flower bud. Life SAME TWO tiny mature pixies mischievously tying together loose shoelaces of ONE ordinary adult traveler resting on tree stump; crop traveler mostly to lower legs and boot, tiny pair clear near toes with same faces/wings/clothes. Harmless prank, no assault, no injury, no captive; quiet forest scene.",
+  "referenceProvenance": {
+    "id": "pixie",
+    "image": "https://www.dndbeyond.com/attachments/8/718/pixies.jpg",
+    "source": "https://www.dndbeyond.com/posts/1033-4-fey-creatures-that-will-drive-your-party-wild",
+    "role": "Tiny winged fey anatomy and social/prank behavior.",
+    "local": "pixie.jpg"
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared directly to global master and approved folio.",
+    "anatomy": "All five art plates visually inspected for individual identities, body structure and repeated scene.",
+    "scope": "Static concept proposal only; no gameplay implementation or project export.",
+    "typography": "Real Ashborne Veil v0.3 fonts; rendered full sheets visually checked.",
+    "layout": "Caption positions adjusted to actual artwork; no type over wing, branch, root or air silhouettes. Bottom headings raised where generated vignettes start early.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-263d523d-b6a6-4212-8e49-49959c64efeb.png",
+  "art": "tinh-linh-art.png",
+  "typesetting": "tinh-linh.html",
+  "preview": "tinh-linh.png",
+  "sheetSha256": "5fd38bfa3fab96470fa233e1fdf157e98620e88c4c8fa32f28c9d3b6724fa6cc",
+  "race": "Fairy hoặc Pixie — Tinh linh",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "tinh-linh-art.png",
+    "sheet": "tinh-linh.png",
+    "typesetting": "tinh-linh.html"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "tool": "built-in ImageGen",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+  "sourcePreviewDirectory": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\30\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\ashborne-nhan-tao-va-ngoai-gioi",
+  "approval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "ok chốt các tộc này như này đi. Tổng hợp lại cho tôi xem đã làm được bao nhiêu tộc rồi đi",
+    "scope": "Approved static concept dossiers and current visible anatomy, material, presence, behavior and typography; no sprites, animation, runtime integration or new gameplay rules.",
+    "approvedSheetSha256": "aba8898c833a482e5e3265dfaff4e9b42de5970adfc2fdecd197e96b83aa0026",
+    "approvedArtSha256": "292f8fafa9e3f6c979a76bccbb5af910975753b600f544f9395cee1766239800",
+    "typesettingSha256": "8b86c3fabbc359c1ac5f19814a0558a581d60eec780295e8170bdb8b97f3d3a0"
+  },
+  "id": 55,
+  "slug": "nhan-tao-co-y-thuc",
+  "title": "Nhân tạo có ý thức",
+  "english": "Living Construct",
+  "ref": "warforged",
+  "anatomy": "One ungendered assembled wood/fibrous and metal body with individual mask-like face, two articulated arms and legs, restrained personal clothes; no modern robot or compulsory glowing core.",
+  "life": "Trao đổi những kỷ vật tự chọn.<br>Cách dựng cảnh là đề xuất.",
+  "presence": "Constructed feet/boots match selected anatomy and costume; simple ground contact only, no automatic oil leak, sparks, battery symbol or glowing sigil.",
+  "source": "https://www.dndbeyond.com/posts/2017-how-eberron-forge-of-the-artificer-reimagines",
+  "behaviorSource": "https://www.dndbeyond.com/posts/279-welcome-to-eberron-an-introduction-to-a-realm-of",
+  "approvedLifePlan": "Two individuals examine and exchange personally chosen small keepsakes at a quiet bench, expressing choice and identity. Staging proposed from Warforged sentience/purpose beyond war, not a canonical mandatory occupation, repair dependency or Eberron history.",
+  "tags": "Gỗ và kim loại · Khớp ghép · Bản ngã",
+  "hab": "Góc nghỉ cạnh phố đá.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Cơ thể ghép sống",
+      "Gỗ, mô sợi và bản kim loại.<br>Khớp tay, chân có cấu trúc."
+    ],
+    [
+      "Ý thức cá nhân",
+      "Có suy nghĩ và lựa chọn.<br>Không chỉ làm theo lệnh."
+    ]
+  ],
+  "social": "Mang vật dụng tự chọn.<br>Bản ngã của mỗi cá thể.",
+  "common": "Khớp gỗ–kim loại ở tay.",
+  "details": [
+    "Mắt",
+    "Mặt",
+    "Mô sợi"
+  ],
+  "tools": "Bàn chân ghép tì nền · suy từ hình thể.",
+  "emblem": "Mối ghép và vòng mở · đề xuất.",
+  "bioFoot": "Mắt và mặt ghép riêng.<br>Kết cấu gỗ, mô sợi, kim loại.",
+  "layoutCss": ".powers{width:193px}.powers .label{font-size:20px}.powers h3{font-size:18px}.bioFoot{font-size:13px}.feature{font-size:13px}.common{font-size:12px}.social p{font-size:16px}h1{font-size:61px;top:57px}.eng{font-size:23px}.common{top:650px;font-size:11px;line-height:1}",
+  "pairHeading": "Hình thể đại diện · không chia giới",
+  "toolHeading": "Dấu hiện diện",
+  "subject": "Current single-specimen art is specified by prompt; previous pair prompt retained only in singleSpecimenRevision where applicable.",
+  "prompt": "Use case: precise-object-edit. Image1 is the current Ashborne unlettered race dossier and sole EDIT TARGET; image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. USER CORRECTION: this species is not divided into male/female. Replace the main two-specimen display with exactly ONE single UNGENDERED representative, no gender pair, comparison pair, second main individual, or turn-around duplicate.\nCanvas stays exactly 1024x1536. ONLY change central main figure area x270–778,y315–1090. Keep every other page part unchanged: pale paper, blank header, left habitat, all right primary anatomy and three detail studies, bottom-left contact study, bottom-center emblem, bottom-right APPROVED daily-life scene including its existing social participants. Two individuals in a secondary social scene are community/context, NOT gender counterparts; don't recast life scene as a gender diagram. All subjects in small studies must still match species and primary individual where relevant.\nRemove the old RIGHT central individual completely, including its shadow, and restore matching clean paper. Retain the old LEFT individual's recognizable head/material/clothing and primary anatomy, reposition it to center x520, make ONE clear full-body calm three-quarter display with all tips inside x300–760,y325–1090, bottom contact at about y1080. It may grow moderately in width/height to use the central space, natural body proportions stay the same; no stretching, clipping, broadening into unrelated anatomy, or new sexual features. Keep x20–258,y650–1130 EMPTY, no shadow/limbs there. Keep right studies x790–1000 unobstructed. No new setting, pedestal, partners, clothes or props added to main figure.\nDo not use human sex cues (breasts, feminine waist, beard, eyelash gender styling) or add male/female variant. Subject is one original material-based entity. Preserve exactly original Ashborne broad clean hand-painted matte shaped planes, weight and selective edges; not a photoreal or 3D render, dense texture/noise or glossy surface. NO text, names, letters, digits, glyphs, runes, labels, borders or watermark anywhere.\nSUBJECT-SPECIFIC INVARIANTS:\nSENTIENT LIVING CONSTRUCT: keep existing LEFT rectangular patched mask face, russet shoulder scarf, slate waist wrap and belt pouch, wooden fiber inner structure with dull steel plates. Exactly TWO arms/TWO legs, FIVE articulated digits per hand and THREE broad manufactured toe segments per foot; no human flesh, biological sex, neon core, robot screen, or new repair apparatus. Preserve original nimble adult proportions and material construction. Bottom-right remains two distinct community members examining a wooden bird and a bead, a social interaction not a male/female comparison.",
+  "referenceProvenance": {
+    "id": "warforged",
+    "source": "https://www.dndbeyond.com/posts/2017-how-eberron-forge-of-the-artificer-reimagines",
+    "image": "https://www.dndbeyond.com/attachments/12/195/warforged.jpg",
+    "local": "warforged.jpg",
+    "role": "D&D representative identity/anatomy reference only; Ashborne style and decisions take precedence."
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "date": "2026-12-01",
+    "identity": "One ungendered central specimen. Secondary community scenes do not imply sex pairs.",
+    "style": "Directly compared with approved painting master and folio references.",
+    "anatomy": "Stone carving, fabricated wood-metal body, living stone wings/claws, earth-rock mass, water flow, flame body and air vortex remain distinct.",
+    "presence": "Subject-matched contact or active material effects; no shared generic footprint.",
+    "layout": "All seven full sheets inspected; earth/air copy shortened and fire bottom headings moved clear of art; four-element overview inspected.",
+    "typography": "Real Ashborne Veil v0.3 TTF. Full sheets 1024×1536; source-art hashes matched.",
+    "scope": "Static preview only; four elements share parent race ID57."
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-978ed449-614e-4149-ae6e-33473cfafa0c.png",
+  "art": "nhan-tao-co-y-thuc-art.png",
+  "typesetting": "nhan-tao-co-y-thuc.html",
+  "preview": "nhan-tao-co-y-thuc.png",
+  "sheetSha256": "aba8898c833a482e5e3265dfaff4e9b42de5970adfc2fdecd197e96b83aa0026",
+  "singleSpecimenRevision": {
+    "date": "2026-12-01",
+    "userInstruction": "Các chủng này không cần làm hai giới.",
+    "previousGeneratedSource": "C:/Users/Admin/.codex/generated_images/01a22d38-bcee-79c1-bfeb-c7e6143e0e98/exec-418f125f-cec5-470f-aa25-2a09710d1163.png",
+    "previousPrompt": "Use case: stylized-concept. ONE original Ashborne UNLETTERED fantasy race dossier artwork plate.\nInput image1 approved High Elf plate is PAGE GEOMETRY/NEGATIVE SPACE ONLY, replace ALL its elf faces/ears/clothes/tools/scenes. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE only. Input image3 subject illustration is ANATOMY/IDENTITY reference only, not its paint finish, exact costume/action pose, origin, alignment or game rules. User-agreed original form below prevails.\nStyle: clean hand-painted 2D fantasy using broad SHAPED light/mid/shadow color masses, substantial organic living volume and readable silhouette, natural material weight and selective clean edges, matte restrained surfaces, sparse purposeful details, layered cool background atmosphere with quiet warm accents. Same project master language, not photorealism, 3D gloss, toy/plastic look, mechanical polygon faceting everywhere, dense scratches/feathers/pores, blanket noise, black outline, neon glow or particles. Main figures stronger than secondary scenes.\nStrict 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 entirely BLANK for real-font typography later. Main TWO complete adult individuals x275–775,y315–1090, A/male LEFT x275–505 and B/female RIGHT x530–775 as specified; equal prominence/relative scale, different personal face/head/body designs, not a clone with hair change. All actual limbs/crowns/wings/tails fully contained, separate silhouettes, calm neutral three-quarter presentation. Species-specific body count prevails over humanoid template. Grounded contact where actual feet exist, water contact for Water Elemental. Keep x20–258,y650–1130 COMPLETELY EMPTY for abilities/social text, no limb/wing/shadow/cloth there. Habitat vignette ONLY x25–258,y390–635. Shared primary anatomy study x790–1000,y390–630; three small details x795–930 at y670–755, y798–883, y925–1010, leave x940–1015 empty for labels. Blank y1098–1210 for figure labels and section titles. Bottom pictures ONLY y1220–1460: left actual-contact PRESENCE study x25–330, center wordless emblem x350–590, right daily behavior x615–1000 showing SAME TWO identities/materials/clothing/anatomy. y1470–1536 blank for captions. No borders, frames, boxes, text, names, words, labels, digits, glyphs, runes, fake writing or watermark. Humanlike bodies modestly clothed; nonhuman natural bodies nonsexual. No gameplay/animation assets or numerical claims.\nSUBJECT:\nR55 SENTIENT LIVING CONSTRUCT, anatomy inspired by Warforged only, not copied Eberron history/design glyphs. TWO distinctly individual mature constructed people, not male/female biological claim. Exactly TWO arms/TWO legs, FIVE articulated digits per hand and THREE broad fabricated toe segments per bare constructed foot. Nimble adult humanoid scale/proportions, substantially lighter than heavy monolithic Golem. Anatomy: wood/brown fibrous inner bundles at neck, elbow creases, forearms and knees, joined with dull forged gray steel/stone plates at face/chest/limbs; wood is structural tissue/tendon rather than random branch growth. A left broader rectangular individually sculpted mask-face, small dark inset horizontal eyes, wide flat nose bridge and subtle mobile jaw seam, squared cranium with asymmetrical old repair patch; B right tapering rounded faceplate, different narrow eyes/nose bridge, offset cheek plates and smooth crown. Both expressive through face planes and head angle, no generic robot screen, neon lights, central power orb, glowing forehead rune, gear clock, piston, steampunk tubes, modern weapons, plastic/glossy robot suit or fleshy human face. Materials broad matte planes, sparse metal edges/wood grouping, clean Ashborne brushwork. No hair, human breasts or genital forms. Wear practical PERSONAL cloth: A muted russet short shoulder shawl and simple slate waist wrap with belt pouch; B subdued sage hoodless short scarf and flax-gray waist wrap, leaving elbows, forearms, lower legs and constructed feet exposed to read structure. Same cloth color identities in daily scene. Main hands empty.\nHabitat quiet bench by old stone street. Primary anatomy study ONE structural wooden-fiber elbow/wrist with steel joints and five-finger fabricated hand, not a gauntlet worn over human skin. Small inset eye, faceplate cheek/nose and wooden fibrous structure. Bottom LEFT matching bare THREE-segment constructed foot pressing dusty stone with direct local contact shadow, no human paw-like footprint, oil, sparks or dropped screw. Wordless emblem one simple joinery link within an open circle. Life SAME TWO individuals calmly EXAMINE and EXCHANGE personally chosen keepsakes at bench: one carved wooden bird and a simple stone bead, readable small objects with no text or symbols. Shows agency/personal choice, not obligatory mechanical servicing, a master giving orders, factory assembly line or all-people artificer job. No other character.",
+    "communityScene": "Secondary scene may contain several individuals without gender attribution."
+  },
+  "singleSpecimen": true,
+  "projectDirectory": "art/concept/living-construct",
+  "files": {
+    "art": "nhan-tao-co-y-thuc-art.png",
+    "typesetting": "nhan-tao-co-y-thuc.html",
+    "sheet": "nhan-tao-co-y-thuc.png"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "phe-thiet",
+  "lineage": "Phệ Thiết",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Thiết Liêm",
+      "previousProposalName": "Thiết Túc",
+      "form": "Bọ ngựa; hai chi bắt mồi dạng liềm và bốn chân đi, hai râu; khung ngực/lưng, chân và liềm kim loại dày chắc liền mô sống.",
+      "resourceSource": "Kim loại tương thích từ mạch khoáng, theo chỉ định người dùng.",
+      "power": "Đoạt Chất; phân giải kim loại tại tiếp xúc để dựng/vá/gia cố khung."
+    },
+    {
+      "index": 2,
+      "name": "Liêm Khung",
+      "form": "Dơi theo đúng hướng dáng thanh trong ảnh người dùng chọn, cánh màng cong hình liềm, hai chân sau; không dùng dáng ngồi xổm nặng trên đá của bản thử trước.",
+      "resourceSource": "Hấp thụ chọn lọc dưỡng chất và vật liệu cơ thể cần từ mọi phần cơ thể động vật; không giới hạn ở máu hoặc nguồn mạch khoáng.",
+      "power": "Biến thể hấp thụ từ cơ thể con mồi được người dùng chỉ định riêng cho Liêm Khung; không đổi nguồn hấp thụ của toàn dòng."
+    },
+    {
+      "index": 3,
+      "name": "Thiết Lân",
+      "previousProposalName": "Thiết Loa",
+      "form": "Tê tê mõm thuôn, bốn chi có móng đào, đuôi dài và vảy chứa cấu trúc kim loại, giữ tạo hình đã được người dùng đánh giá đẹp.",
+      "resourceSource": "Kim loại tương thích theo nền Đoạt Chất.",
+      "power": "Đoạt Chất; kim loại thuộc cấu trúc chịu lực gắn liền mô sống và các bản vảy."
+    }
+  ],
+  "files": {
+    "art": "phe-thiet-thiet-liem-liem-khung-thiet-lan-art.png"
+  },
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "đẹp luôn chốt như này nha. <3",
+    "scope": "Chốt bộ ba Thiết Liêm, Liêm Khung, Thiết Lân theo đúng ảnh chung mới nhất: bọ ngựa gia cố, dơi khôi phục dáng từ ref người dùng, tê tê giữ tạo hình mới; gồm tên hiện hành và hướng nguồn hấp thụ đã bàn.",
+    "approvedArtSha256": "e7a280923c9d6509574aff956fa467c37ae9005874088a41c06ac933af0025fc"
+  },
+  "references": [
+    {
+      "role": "Global painting style only",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "User-selected bat appearance only, not old arthropod or snail",
+      "userAttachment": "codex-clipboard-dcd9ec78-8b19-4b73-a0f8-0f9f20e269a8.png",
+      "sameBatDesignSource": "exec-8a4530f9-5bae-4f04-874d-a5b11d68c60e.png"
+    },
+    {
+      "role": "Mantis anatomical reference",
+      "sourcePage": "https://www.gera.de/tourismus-freizeit-kultur/museen/objekt-des-monats/2025/dezember-2025-mantis-religiosa-die-europaeische-gottesanbeterin",
+      "image": "https://cms.gera.de/fileadmin/gera_de/_processed_/1/e/csm_Objekt_des_Monats_Mantis_religiosa_MfN_8b2b20be1e.jpg"
+    },
+    {
+      "role": "D&D mantis content reference, not metal power",
+      "sourcePage": "https://www.d20srd.org/srd/monsters/giantPrayingMantis.htm"
+    },
+    {
+      "role": "D&D bat anatomy and content, not whole-body nutrient extraction",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16875-giant-bat",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/47138/848/1000/1000/638741964095504539.png"
+    },
+    {
+      "role": "Pangolin anatomical reference, not metal scales",
+      "sourcePage": "https://www.zsl.org/what-we-do/projects/pangolin-conservation",
+      "image": "https://cms.zsl.org/sites/default/files/styles/responsive/public/720/840/1/2022-08/Pangolin.jpg.webp"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "sourceImage": "exec-cfe75e38-daa1-42a2-89c1-0cc73aa3bbda.png",
+    "prompt": "Use case: precise-object-edit / fantasy creature refinement.\nEdit IMAGE2, the current three-creature comparison, with ONLY TWO CHANGES: toughen the LEFT mantis and restore the CENTER bat exactly from IMAGE3. Preserve the RIGHT pangolin absolutely unchanged. Return one complete landscape comparison image, same framing, no text.\n\nINPUT ROLES:\nIMAGE1 = sole approved Ashborne PAINTING STYLE master, broad shaped light/mid/shadow planes, matte materials, natural organic contours, restrained detail. Do not import its lion, warrior, gold armor or architecture.\nIMAGE2 = MAIN EDIT TARGET. Its RIGHT PANGOLIN is locked: preserve exact face, scales, color distribution, pose, four limbs, claws, tail, outline and position. Preserve background, lighting, image size and spacing.\nIMAGE3 = USER-SELECTED BAT SOURCE ONLY. Take ONLY its central bat, not its left arthropod or right snail. Restore that bat's exact slim body, stance, facial design, moderate fangs, fluffy pale chest, long delicate wing-arm proportions, raised burgundy sickle wings, clawed wing thumbs, lean hindlegs and flat-ground stance. The user prefers this bat because it looks lighter and more capable of flight than IMAGE2's crouching stocky bat. Faithfully reproduce the center bat from IMAGE3; do not redesign, bulk up, add oversized fangs, add armor, enlarge its torso or crouch it on a rock. Remove IMAGE2 bat's little rocky perch and restore simple matching ground contact. Keep its wings fully inside the frame and clear of neighboring subjects.\nIMAGE4 = mantis ANATOMICAL support only, ignore specimen pin, label, dead pose, photo style and colors. Correct living mantis limb plan.\n\nLEFT MANTIS CHANGE:\nKeep the unmistakable actual praying-mantis architecture of IMAGE2: triangular head with two large compound eyes and EXACTLY TWO simple antennae; elongated prothorax; TWO raised folded raptorial forelegs plus exactly FOUR walking legs (two per side), total SIX limbs. Preserve the four legitimate ground-foot locations of IMAGE2, with clear gaps between them, and never add an extra thin leg under the torso. Keep both raptorial forelegs visible and distinguishable. No humanoid arms or torso.\nMake this animal visibly HARDER, STURDIER and more formidable through its body structure, not an effect:\n- Thicken the load-bearing upper segments of all four walking legs moderately; reinforce knees and attachment joints with integrated iron-like outer structure, while retaining tapered insect lower legs and small hooked tarsi. No mammal feet or three-toed dinosaur paws.\n- Reinforce the long prothorax with a coherent angular dark steel frame and broad biological overlapping collar/shoulder surfaces. Give it a somewhat broader, weightier abdomen and substantial closed metallic-veined forewing covers, while maintaining true mantis proportions and an organic living body.\n- Upgrade BOTH raptorial forelegs into stout load-bearing curved iron scythes with thicker proximal segments, broader solid outer faces and a few large inner gripping teeth. These are living anatomical limbs with soft articulation at the joints, not held weapons or robot tools. The cutting arcs should look durable, not thin fragile strips.\n- Mantle/body dark olive and iron-gray, with broad matte steel/blue-gray structural surfaces and limited muted copper repair patches; clear light/mid/shadow planes make the metal rigid and legible. Show a few organic skin/chitin transitions at articulations. The result should look like a fantasy organism that builds a necessary load-bearing skeleton from compatible metal it draws out of natural ore veins.\n- No loose scrap, manufactured armor suit, bolts, gears, rivets, straps, painted ornaments, glowing ore, aura, floating metal, feeding scene or new powers.\nKeep its scale and overall placement consistent with IMAGE2; all antenna tips, scythes, abdomen and FOUR ground feet contained. Do not widen it into the bat.\n\nPOWER CONTINUITY: The mantis takes compatible metal from natural mineral veins to build/repair its structural body. The bat still selectively extracts the nutrients/material it needs from animal prey, from any useful body tissue, as previously specified; restoring its older appearance does NOT reset that power to ore feeding. The pangolin is unchanged. These lore notes do not need literal visual effects.\n\nSTYLE/INVARIANTS: Preserve the quiet slate cave background, common soft upper-left light, large readable 2D painted masses and restrained texture of IMAGE2, matching IMAGE1's game style. The entire pangolin must remain unchanged. The bat must match IMAGE3's selected design. No extra creatures, no snail, no original antlered quadruped, no missing/extra anatomy, no crop, no labels, no watermark, no photorealism, no glossy 3D or dense surface scratches."
+  },
+  "notes": [
+    "All three are living organisms; structural metal/absorption is Ashborne fantasy, not official D&D biology or animal biology.",
+    "Approval does not cover old four-legged arthropod or snail, nor the rejected heavy crouching bat.",
+    "No complete Dex dossier, presence-sign/life illustrations, sprites, animation, rig or runtime validation approved; no game code changed."
+  ]
+}

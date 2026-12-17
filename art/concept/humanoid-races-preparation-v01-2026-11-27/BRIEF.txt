@@ -1,0 +1,118 @@
+ASHBORNE — CHUẨN BỊ VẼ CÁC CHỦNG GẦN DÁNG NGƯỜI v01
+Ngày: 27/11/2026
+Trạng thái cập nhật 30/11/2026: người dùng đã chốt art concept cho 16 hồ sơ hình người của đợt P1. Chi tiết minh họa chưa tự xác lập lore hoặc gameplay. Xem index.html và race-manifest.json.
+
+Bổ sung ngày 30/11/2026: Dạ xoa (41), Tự nhiên linh (45) và Huyết tộc (50) đã có hồ sơ concept sau khi người dùng xem và chuyển sang nhóm bán nhân. Đợt này từng đưa gallery lên 42 hồ sơ; xem tổng hợp hiện hành bên dưới. Contact sheet và danh sách 16 bên dưới ghi nhận đợt ban đầu.
+
+1. PHẠM VI NGƯỜI DÙNG CHỌN
+Dáng gần con người: Nhân tộc, Elf, người lùn, Orc, Goblin, cự nhân…; thú nhân và dạng lai để lượt sau.
+Đây là danh sách công việc art lấy từ 60 hồ sơ ứng viên; không xác nhận cả 60 đã thành chủng chính thức trong thế giới.
+Giữ mã và tên nguồn. Các nhánh thích nghi là NPC/cộng đồng thiểu số, không tạo thẻ, chỉ số hoặc sở trường mới.
+
+2. DANH SÁCH CHÍNH — 16 HỒ SƠ ĐỂ DỰNG HÌNH THỂ NỀN
+Mã | Tên | Hướng phân biệt khi vẽ (đề xuất, trừ phần đã có ảnh)
+01 | Human — Nhân tộc | Mốc so sánh hình thể; trang phục đủ gọn để thấy tỷ lệ. Người Thừa Kế chỉ là một cá nhân, không đại diện ngoại hình của mọi người.
+02 | High Elf — Thượng tiên tộc | Dáng thanh, đường nét dài; diện mạo học thuật. Phân biệt với hai nhánh Elf bằng cấu trúc mặt và tỷ lệ, không chỉ màu da.
+03 | Wood Elf — Mộc tiên tộc | Thân hình gọn, vận động linh hoạt; trang phục rừng có cấu trúc riêng. Không biến thành cơ thể cây.
+04 | Dark Elf — Hắc tiên tộc | Giữ hình người và họ Elf; thể hiện thích nghi thiếu sáng có tiết chế. Không đồng nhất da tối với phe ác.
+05 | Dwarf — Người lùn | Thấp, vai và lồng ngực rộng, chân ngắn; vật liệu rèn chỉ là dấu văn hóa hỗ trợ, không che toàn bộ hình thể.
+06 | Orc | Dáng khỏe, vai và hàm nổi; mức cơ bắp, răng nanh và màu da còn là đề xuất cần duyệt. Tránh coi cả chủng có cùng đạo đức hoặc nghề chiến binh.
+07 | Goblin | Nhỏ, gầy, khớp linh hoạt; đầu/tai và bàn tay có nhịp riêng để khác Gnome và Halfling. Không tự chốt màu xanh.
+08 | Hobgoblin | Khác Goblin ở tỷ lệ người trưởng thành và tư thế; kỷ luật biểu đạt bằng dáng/trang phục, không dùng giáp để thay toàn bộ nhận diện sinh học.
+09 | Halfling — An cư tộc | Người trưởng thành nhỏ vóc, khối mềm và cân đối; tránh dáng trẻ em hoặc người lùn vai bè.
+10 | Gnome | Nhỏ vóc, dáng và đường nét mặt tách khỏi Halfling/Goblin; đồ chế chỉ là phụ trợ, không mặc định cả chủng cùng nghề.
+11 | Giant — Cự nhân núi | Khối thân lớn và nặng; đối chiếu chân dung Cự nhân núi đang có. Không tự suy toàn thân, chiều cao chính thức hoặc khả năng hóa đá từ chân dung.
+12 | Ogre — Quỷ khổng lồ | Khối thân nặng, trọng tâm thấp; phân biệt với Giant bằng tỷ lệ đầu, cổ, bụng và tay. Tỷ lệ cụ thể chưa duyệt.
+13 | Troll — Hướng tái sinh | Dáng người khác Ogre/Giant; đề xuất tay dài, thân dẻo. Chọn sinh cảnh cụ thể trước khi thêm rêu, mô tái kết hoặc băng ẩm.
+14 | Cyclops — Độc nhãn cự nhân | Một mắt và thân hình lớn là nhận diện từ nguồn. Không tự biến mọi Cyclops thành nhánh Băng Nham ở Krynd.
+16 | Oni — Quỷ sừng | Mặt và thân gần người, sừng là điểm nhận diện; sức mạnh thể hiện qua khối, không bắt buộc thêm mặt nạ hoặc chùy.
+17 | Bán cự nhân | Tỷ lệ trung gian giữa Human và Giant là hướng thử; không chỉ thu nhỏ Giant. Chưa tự chốt chiều cao hoặc nguồn gốc phả hệ.
+
+3. DẠNG NGƯỜI NHƯNG LÀ TRẠNG THÁI TỒN TẠI — 7 HỒ SƠ, ĐỢT RIÊNG
+47 Khô lâu; 48 Hoạt thi; 49 Thực thi quỷ; 50 Huyết tộc; 51 U linh; 52 Xác ướp; 53 Vong binh phục hận.
+Tài liệu nguồn không mặc định đây là bảy chủng sinh học. Hình người ở nhóm này có thể phát sinh từ các chủng nền khác nhau.
+Khi phát triển phải xác định chủng nền và trạng thái cơ thể; không mặc định mọi bộ xương hoặc linh hồn đều xuất thân Nhân tộc.
+
+4. HỌ CÓ THỂ CHỌN DẠNG GẦN NGƯỜI NHƯNG CHƯA ĐỦ HÌNH THỂ — 11 HỒ SƠ
+40 Jinn; 41 Dạ xoa; 42 Tiểu tiên; 43 Mộc linh; 45 Tự nhiên linh;
+54 Ma tượng; 55 Nhân tạo có ý thức; 56 Thạch quỷ; 57 Nguyên tố thể; 58 Thiên giới tộc; 59 Ma giới tộc.
+Chưa đưa vào lô 16. Các họ này có hình thể biến thiên, cánh, chất liệu phi sinh học hoặc bản chất linh thể; cần chọn một phiên bản cụ thể khi đến lượt. Nhãn thiên/ma trong danh mục không tự tạo thêm tầng giới ngoài Tam Giới đã chốt.
+
+5. ĐỂ LƯỢT SAU — 26 HỒ SƠ
+15 Ngưu đầu nhân; 18–31 thú nhân và hình thái động vật; 32–36 các dạng lai thần thoại;
+37 Dực nhân; 38 Hồ ly; 39 Thiên cẩu; 44 Thụ nhân; 46 Nấm nhân; 60 Niêm thể.
+Không dùng bản hóa người của Hồ ly để lách phạm vi đang chọn. Không đưa Minotaur vào nhóm cự nhân chỉ vì cùng khối thân lớn.
+
+6. ĐỀ XUẤT CÁCH TRIỂN KHAI ART
+Đợt A: Human, Dwarf, Halfling, Gnome — khóa các khác biệt tỷ lệ dễ nhầm.
+Đợt B: High Elf, Wood Elf, Dark Elf — nhận cùng họ nhưng khác tạo hình.
+Đợt C: Goblin, Hobgoblin, Orc — khóa khác biệt thân hình, đầu và tư thế.
+Đợt D: Bán cự nhân, Giant, Ogre, Troll, Cyclops, Oni — so khối, sức nặng và kích thước.
+Thứ tự là đề xuất sản xuất, chưa phải quyết định chủng nào xuất hiện đầu game.
+
+Theo mẫu hồ sơ được duyệt sau bước chuẩn bị: mỗi hồ sơ có cả nam và nữ trưởng thành toàn thân; khuôn mặt và các nét cá thể phải khác nhau, cả trong cảnh sinh hoạt. Chỉ gộp mẫu giải phẫu cho đúng bộ phận đã xác định dùng chung. Trang phục thể hiện trên hình chính; năng lực bằng chữ; công cụ/vũ khí, biểu trưng đề xuất và đời sống ở hàng dưới. Dùng font Ashborne Veil v0.3 TTF thật. Các cá thể minh họa không mô tả trọn đa dạng của chủng.
+Duyệt silhouette/tỷ lệ/mặt trước; sau đó mở góc trước–nghiêng–sau, chất liệu, biến thể cư dân và trang phục theo vùng.
+Chỉ làm bảng kích thước chung sau khi có các mẫu duyệt; chưa gán mét hoặc số đầu như luật thế giới.
+Nhánh thích nghi địa phương được vẽ sau mẫu nền, với cùng nhận diện chủng; không đẻ thêm 99 mẫu nền độc lập.
+
+7. STYLE VÀ ĐẦU VÀO BẮT BUỘC
+Nguồn style: ../../../style-reference/approved-scene-v2.png (tính từ thư mục này: ../../style-reference/approved-scene-v2.png).
+Đường dẫn chuẩn theo gốc dự án: art/style-reference/approved-scene-v2.png.
+Ảnh chuẩn đã được xem trực tiếp trong cuộc trò chuyện; khi sinh ảnh phải gắn file chuẩn làm đầu vào style.
+Fantasy 2D vẽ tay bằng mảng lớn, khối sáng–trung–tối rõ, silhouette hữu cơ; bề mặt gọn, không phủ noise, không viền đen đồng đều, không render 3D hoặc ảnh thật.
+Nền yên, tương phản thấp; ánh sáng cho đọc vật liệu, giữ tiếp xúc chân. Không bắt mọi chủng có da vàng hoặc đứng trong cùng phế tích xanh.
+Với Giant, có thể thêm art/v2/media/minh-hoa-cong-thanh.png làm tham chiếu nhận diện riêng cho chân dung Cự nhân; không dùng toàn sheet như chuẩn hình thể cho chủng khác.
+Không thêm chữ, khung thẻ, UI, chỉ số hoặc cổ ngữ vào mẫu giải phẫu. Nếu cần bản nhãn, dàn bằng Ashborne Veil v0.3 sau.
+
+8. KIỂM TRA TRƯỚC KHI DUYỆT
+- Nhận được chủng qua bóng dáng, tỷ lệ và cấu trúc mặt, khi bỏ màu và trang bị nghề nghiệp.
+- Không nhầm Dwarf/Halfling/Gnome/Goblin, ba Elf, Goblin/Hobgoblin hoặc Giant/Ogre/Troll.
+- Giữ giải phẫu, số chi, một mắt của Cyclops và sừng của Oni.
+- Không thêm đầu thú, mõm thú, chân móng, đuôi động vật hoặc hình lai vào lô 16.
+- Phân biệt đặc điểm chủng với sở thích/nghề của một cá nhân; không buộc cả chủng vào một phe.
+- Đối chiếu trực tiếp mảng, biên, vật liệu và độ chi tiết với ảnh chuẩn; cùng bảng màu chưa đủ.
+- Mọi ảnh mới là concept cần duyệt; không coi đã có sprite nhiều góc, rig hoặc animation.
+
+9. TỆP ĐI KÈM VÀ NGUỒN
+race-manifest.json: phân loại đủ 60 mã, 16 brief hình thể và thứ tự đề xuất.
+Prompt, ref và trạng thái nằm trong metadata được liên kết ở race-manifest.json; không tạo bản prompt trùng riêng.
+Nguồn: Ashborne-Chung-toc-va-Binh-chung.md; Ashborne-Chung-Toc-Thich-Nghi-va-Sinh-Vat-Ban-Dia-De-xuat-v01.md;
+Ashborne-Khung-Tam-Gioi-Da-Chot-2026-11-27.md; Ashborne-Style-Art-Chung.md; Ashborne-Dac-Ta-Art-Ingame.md.
+
+10. SỬA THEO PHẢN HỒI 30/11/2026
+- Tên thay thế đề xuất cho Halfling: An cư tộc, gợi đời sống làng quê và gắn bó mái nhà; chờ người dùng duyệt tên.
+- Cyclops: mạnh nhưng thường chậm hiểu, ít mưu kế; đúng một mắt ở mọi hình; không dùng đo đạc/chế tác chính xác làm cảnh đại diện.
+- Goblin và Quỷ sừng: thiên phú ma pháp bẩm sinh mạnh là mô tả nền; phép minh họa cụ thể còn là đề xuất.
+- Nhóm thân hình lớn: ưu tiên chùy, chày, búa lớn; có thể dùng kiếm/khiên; không mặc định dùng giáo.
+
+11. VŨ KHÍ TIÊN TỘC — 30/11/2026
+- Vai trò: kiếm sĩ ma pháp, pháp sư, cung thủ; vóc dáng thanh gọn.
+- Kiếm, cung và pháp khí là chính; giáo nhẹ đôi khi dùng; không mặc định vũ khí tày nặng.
+- Đã rà và sửa cả Thượng, Mộc, Hắc tiên tộc; xem đặc tả art §23.6.
+
+
+CHỐT ART BÁN NHÂN — 30/11/2026
+Người dùng duyệt 5 hồ sơ: Ngưu đầu nhân (15, bản đã sửa đầu bò và vóc dáng), Lang nhân (18), Nhân mã (32), Xà nhân (36), Dực nhân (37). Đã xuất nguyên ảnh được duyệt, tranh không chữ, nguồn dàn chữ và prompt/metadata vào các thư mục minotaur, wolfkin, centaur, lamia, harpy trong art/concept.
+Phạm vi: duyệt concept minh họa; không tự xác lập toàn bộ lore, cơ chế, sprite, animation hoặc tích hợp vào màn chơi. Caption đề xuất trên ảnh gốc được giữ nguyên; trạng thái duyệt và checksum lưu trong manifest.json từng hồ sơ và race-manifest.json.
+
+
+CHỐT ART THÚ NHÂN P3 — 30/11/2026
+Người dùng duyệt 6 hồ sơ: Miêu nhân (19), Sư nhân (20), Hùng nhân (21), Trư nhân (22), Thử nhân (23), Linh cẩu nhân (24). Sư nhân dùng bản đã chỉnh thân nam lực hơn, cân với đầu–bờm; hình chính và cảnh sinh hoạt đã đồng bộ.
+Đã lưu nguyên ảnh đã duyệt, tranh không chữ, nguồn dàn chữ Veil v0.3, prompt và ảnh ref nhận diện cùng nguồn D&D vào art/concept/catfolk, lionfolk, bearfolk, boarfolk, ratfolk, gnoll. Phạm vi là concept minh họa; chi tiết văn hóa và biểu trưng chưa tự xác lập lore/gameplay.
+
+
+CHỐT ART MÃ 25-31 — 01/12/2026
+Người dùng duyệt 7 hồ sơ: Tích dịch nhân (25), Kobold (26), Long nhân (27), Quy nhân (28), Điểu nhân (29), Trùng nhân (30), Chu nhân (31). Đã lưu nguyên bản đã duyệt, tranh không chữ, nguồn dàn chữ Veil v0.3, prompt, ảnh ref và nguồn D&D vào các thư mục lizardfolk, kobold, dragonfolk, turtlefolk, birdfolk, insectfolk, spiderfolk trong art/concept.
+Phạm vi duyệt: tạo hình concept và bố cục đã xem. Long nhân dùng dáng tham khảo Dragonborn; Điểu nhân đầu chim có mỏ, tay và cánh riêng; Trùng nhân bốn tay hai chân; Chu nhân thân trên người nối thân nhện tám chân, hai cá thể xếp dọc. Chi tiết văn hóa, biểu trưng chưa tự xác lập lore/gameplay; không nhập nguyên nguồn gốc, đạo đức hay luật D&D.
+
+
+CHỐT ART LAI VÀ PHƯƠNG ĐÔNG — 01/12/2026
+Người dùng duyệt 5 hồ sơ: Dương nhân (33), Ngư nhân (34), Xà linh / Naga (35), Hồ ly (38), Thiên cẩu (39). Đã xuất nguyên ảnh duyệt, tranh không chữ, nguồn dàn chữ Veil v0.3, prompt/metadata và ref vào art/concept/satyr, merfolk, naga, kitsune, tengu.
+Naga dùng bản sửa cuối: thân trên có hai tay cấu tạo bò sát, mặt mãng xà, mỗi cá thể đúng một sừng trên đỉnh đầu, thân dưới rắn không chân. Mẫu đực sừng dài và dày, vân góc; mẫu cái sừng ngắn và thanh, vân vòng. Đây là quyết định riêng của Ashborne, ưu tiên hơn hình thể không chi trong ref D&D cũ. Hình chính, cận cảnh và cảnh sinh hoạt đã đồng bộ.
+Phạm vi: duyệt tạo hình concept; không tự xác lập toàn bộ lore, cơ chế, sprite hoặc animation. Nymph bản chỉnh da sáng và nét thiên nhiên vẫn là preview riêng chưa xuất trong đợt này.
+
+TỔNG HỢP HIỆN HÀNH — 01/12/2026
+Đủ 60/60 mã tộc đã có bản phác, tổng 63 trang hồ sơ. Nguyên tố thể mã 57 gồm đất, nước, lửa, khí nhưng chỉ tính một tộc; Slime mã 60 dùng hồ sơ sinh vật đã duyệt, không dựng hoặc tính trùng.
+49 mã tộc / 52 trang hồ sơ đã có trong dự án. 11 mã tộc / 11 trang còn ở bản xem trước ngoài dự án: 40, 42, 43, 44, 46, 47, 48, 49, 51, 52, 53. Gallery hiện hành liên kết đủ 63 trang và phân biệt trạng thái. Dạ xoa, Tự nhiên linh, Huyết tộc giữ trạng thái concept hiện có; Nymph chỉnh da sáng vẫn là bản xem trước riêng.
+Đợt chốt mới gồm Ma tượng 54, Nhân tạo có ý thức 55, Thạch quỷ 56, Nguyên tố thể 57 (bốn dạng), Thiên giới tộc 58, Ma giới tộc 59: 6 tộc / 9 trang. Ma tượng, Nhân tạo có ý thức, Thạch quỷ và cả bốn dạng nguyên tố dùng một mẫu đại diện không chia giới. Đã xuất đúng PNG đã xem, tranh không chữ, nguồn HTML Veil, prompt và nguồn ref vào golem, living-construct, gargoyle, elemental, celestial, fiend.
+Đây là chốt bản phác tĩnh; không tự chốt toàn bộ lore, chỉ số hoặc sản xuất asset runtime.

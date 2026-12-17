@@ -1,0 +1,70 @@
+{
+  "id": "nghich-cot",
+  "lineage": "Nghịch Cốt",
+  "rootTier": 4,
+  "date": "2026-12-16",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Trọng Cốt",
+      "form": "Cổ thú gợi tê giác bốn chân, thân nặng chắc, sừng mũi rộng dẹt, các gờ mô chịu lực liền thân ở vai/lưng/hông.",
+      "specialty": "Chịu lực, phân phối lực và vận động bằng cơ thể nặng."
+    },
+    {
+      "index": 2,
+      "name": "Nhu Cốt",
+      "form": "Kỳ giông cổ bốn chân, mang ngoài phân nhánh, thân dài, đuôi khỏe và nếp mô lớn quanh thân/khớp.",
+      "specialty": "Linh hoạt cấu trúc và vận động qua không gian chật hoặc sức ép."
+    },
+    {
+      "index": 3,
+      "name": "Tái Cân",
+      "form": "Cổ thú gợi kangaroo, hai chân sau lớn, hai chi trước nhỏ, bàn chân dài, hông và đuôi khỏe.",
+      "specialty": "Bật nhảy, tăng tốc và chuyển hướng bằng tổ chức cơ/gân/khớp."
+    }
+  ],
+  "power": "Cải Thể: trong hồi phục, tái tổ chức xương, mô chịu lực và cơ quan để thích nghi với sức ép đã sống sót qua. Cần nguồn nuôi và thời gian, không tức thì miễn nhiễm. Cả ba cùng năng lực đầy đủ của dòng; sở trường không giới hạn mỗi loài vào riêng xương, mô mềm hoặc cơ/gân. Giữ các giới hạn đã chốt trong hồ sơ dòng.",
+  "files": {
+    "art": "nghich-cot-trong-cot-nhu-cot-tai-can-art.png"
+  },
+  "approval": {
+    "date": "2026-12-16",
+    "userDecision": "ái chà nhìn tuyệt vời quà nhỉ<3, chốt v đi nha, dòng tiếp theo đi",
+    "scope": "Chốt ba tên và tạo hình ở bản phác chung mới nhất, theo năng lực Cải Thể đã thảo luận. Phác tĩnh; chưa có hồ sơ Dex dàn trang, cảnh sinh hoạt/dấu hiện diện riêng, sprite, animation, rig hoặc kiểm chứng runtime.",
+    "artSha256": "7e49c5459f9ec02064708032a248cbe145dd1cfa0da846c340025d52324e0dc9"
+  },
+  "references": [
+    {
+      "role": "Approved global style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Rhino anatomy for Trọng Cốt",
+      "sourcePage": "https://animals.sandiegozoo.org/animals/rhinoceros",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/2016-09/animals_hero_black_rhino_0.jpg"
+    },
+    {
+      "role": "Axolotl anatomy and regeneration context; fluorescent lab coloration explicitly excluded",
+      "sourcePage": "https://nigms.nih.gov/biobeat/2024/03/research-organism-superheroes-axolotls",
+      "image": "https://nigms.nih.gov/sites/nigms/files/wp_content_bio/2024/02/BioBeat-3.6.2024-1.jpg"
+    },
+    {
+      "role": "Kangaroo anatomy for Tái Cân",
+      "sourcePage": "https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/",
+      "image": "https://media.australian.museum/media/dd/thumbnails/images/Eastern_Grey_Kangaroo_Macropus_giganteus_Levi.width-1200.fac67e9.png"
+    },
+    {
+      "role": "D&D Troll regeneration comparison only; no humanoid body, lore or regeneration rules imported",
+      "sourcePage": "https://www.dndbeyond.com/monsters/5195241-troll",
+      "image": "https://5e.tools/img/bestiary/MM/Troll.webp"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "approvedSourceImage": "exec-a830aded-2700-4a03-8de5-cb871c8fdbd0.png",
+    "prompt": "Use case: stylized-concept.\nCreate ONE wide landscape comparison painting of EXACTLY THREE original fantasy creature species for Ashborne's NGHICH COT lineage: TRONG COT on LEFT, NHU COT in CENTER, TAI CAN on RIGHT. Each whole animal fully contained with generous margins, equal visual importance, distinct separated silhouettes. No overlap, duplicate specimens, inset diagrams, words, labels, UI, border or watermark. Static healthy creature-design preview, no combat or regeneration VFX.\n\nREFERENCE ROLES:\nImage 1 is the ONLY authoritative Ashborne PAINTING STYLE master: dimensional hand-painted 2D fantasy, broad deliberately shaped light/midtone/shadow masses, substantial organic bodies, readable silhouettes, matte materials and restrained detail. Do not copy lion, human, armor or exact scene.\nImage 2 is NATURAL RHINOCEROS anatomy reference ONLY for the LEFT creature: low heavy head, broad chest, short thick neck and sturdy four-legged body. No photographic pores, simple stock-animal copy or imported habitat.\nImage 3 is AXOLOTL anatomy reference ONLY for the CENTER creature's broad amphibian head and three pairs of external gill branches. IGNORE fluorescent imaging, glowing eyes, purple laboratory colors and dark photographic background. This is a substantial mature fantasy salamander, not a smiling baby or cute pet.\nImage 4 is NATURAL KANGAROO anatomy reference ONLY for the RIGHT creature: strong hindlegs, long hindfeet, smaller forelimbs and long muscular balancing tail. No copied grass hiding anatomy.\nImage 5 is D&D TROLL reference for living regenerative tissue and substantial anatomical masses ONLY. Do NOT copy its humanoid body, face, bipedal human stance, hands, tattered clothing, green skin, hair, fangs or horror. All three new subjects are nonhumanoid ANIMALS. Adaptive restructuring is Ashborne's fictional ability, not a literal imported Troll rule.\n\nLINEAGE:\nAll three possess CAI THE: regeneration can reorganize bones, muscles, load-bearing tissues and organs in response to pressures they have survived. Differences in visible physique are starting structures and specializations, NOT a restriction that one can only change bone or another only muscle. Show coherent functional anatomy and a few LARGE signs of reconstructed load paths/joints. No random chimera parts, exposed gore, broken limbs, open wounds, skeletal undead, thin scars instead of design, spiny rock armor, magic cores or copied equipment.\n\nLEFT TRONG COT:\nA massive ancient RHINOCEROS-LIKE quadrupedal beast in calm grounded low three-quarter stance, head toward center-right. Exactly FOUR short very sturdy columnar mammalian legs with broad three-toed hooved feet, powerful deep torso, low thick short neck, broad wedge head and two correctly placed small ears. Far-side limbs may be naturally occluded; never add bonus feet. Small watchful amber eyes and firm closed mouth, heavy but intelligent living animal.\nONE distinctive broad flattened forward-sloping nose HORN, keratin-like muted ivory/ochre with a strong wedge profile, rather than a long thin natural rhino spike. No many horns or elaborate antlers.\nFantasy adaptive anatomy: huge reinforced shoulder girdle, wide elbows/wrists and hips, with a few broad rounded bone-supported RIDGES UNDER CONTINUOUS LIVING SKIN around nape, shoulders and haunches. These are integrated anatomy, not overlapping crab plates, stone boulders, tank armor, random spikes or a hollow body assembled from minerals. Deep deliberate skin folds preserve articulation at knees/elbows and neck. A strong slightly raised central nape-to-shoulder line conveys transmission of force into all four legs.\nMatte charcoal-slate hide, restrained warm taupe/ivory highlights over major load-bearing contours, a few muted reddish-brown bands of newer smooth tissue where old and reorganized skin meet. No glowing cracks, shiny metal, rocks glued to back or dense little scales. Short tail visible near rump within frame. Strong compact low silhouette, not an ordinary rhino with a texture filter.\n\nCENTER NHU COT:\nAn imposing mature FOUR-LEGGED SALAMANDER-like fantasy animal, long supple muscular torso and ONE strong laterally flattened tail, held in a gentle S-curve across its own central space. Broad low head facing front-left/three-quarter with TWO alert amber eyes, a long firm closed jaw line, no smile or tiny baby nose. THREE pairs of short broad external gill branches spread from behind the jaw, rendered in a few purposeful fleshy plum/ochre fronds, NOT intricate feathery antlers, wings or hair.\nExactly FOUR well-positioned short amphibian limbs, broad fleshy feet with slim amphibian digits, no claws or hooves. Substantial shoulder and pelvic connections; no extra fins that look like limbs. Front feet rest on a damp low stone; hindfeet show body support. Entire tail inside frame and kept separate from right creature.\nSignature adaptive structure: several LARGE supple skin pleats along flanks, around neck and at shoulders/hips, revealing how the trunk and limbs can bend along different axes while remaining one coherent animal. Slight alternating gentle widths along trunk suggest reorganized flexible support tissues, not a string of armored segments or a boneless slime puddle. Clear continuous back and a low flexible tail-fin ridge. It should read as powerful, elastic and difficult to pin down, not weak or injured.\nMuted deep blue-teal upper skin, pale gray-ochre underside, restrained dark wine-plum at joint folds and gills. Matte softly moist amphibian surface, no glossy jelly or fluorescent glow, no dense scales. One clear biological body with readable joints, not a dragon, eel, fish with fins, octopus or cartoon axolotl.\n\nRIGHT TAI CAN:\nAn athletic ancient KANGAROO-like fantasy ANIMAL in a powerful balanced resting three-quarter pose facing slightly toward center-left. Exactly TWO very muscular long HINDLEGS with enlarged hips/thighs and elongated hindfeet, TWO smaller but capable FORELIMBS with natural animal paws/claws, one long thick tapering TAIL braced on ground and sweeping behind within right space. Two long upright/swept animal ears and a strong narrow marsupial head, TWO amber eyes, firm closed muzzle. NO human face, human pectoral torso, boxer gloves, fists, shorts or clothing. Preserve animal shoulder/hip anatomy, not an anthropomorphic kangaroo warrior.\nSignature adaptive anatomy: oversized but plausible gluteal/thigh masses, strong hock joints, heavy tail-root musculature; clearly modeled broad tendon/collagen ridges running UNDER CLOSED SKIN along haunches and lower legs, with a few large patches of sparse short fur exposing these living sculptural contours. Old and reorganized muscle groups join smoothly. No open tendon, muscle fibers, gore, bone spikes, tubes, chains or mechanical pistons. A low mane of large neck/shoulder fur clumps can reinforce ancient character but keep face and limb joints clear.\nMatte warm russet/umber and charcoal fur in large shaped clumps, pale ash/taupe shorter-furred joint areas and belly, dark sturdy claws. Calm poised strength as though ready to launch a tremendous leap, no exaggerated human bodybuilding stance. Tail tip, ears and feet fully within frame with room to spare.\n\nSCENE AND STYLE:\nSimple ancient stone clearing with quiet cool blue mist and low-contrast broken pillars far behind. Left solid earth/stone, center a small damp ledge/shallow water, right dry ground with room for tail. Subjects occupy most of frame; don't hide anatomy in foliage or water. Common soft warm upper-left light, strong appropriate contact shadows, controlled warm highlights against cool background.\nMatch IMAGE1's clean broad-plane 2D paint, 3-5 dominant values per material, organic substantial mass, selective edges, restrained details readable at card thumbnail size. No photorealism, pores, individual hairs, micro-scales, photographic grain, gritty oil texture, smooth glossy 3D render, thick uniform outlines, particles, glowing organs, magical symbols or bloom. Three coherent original fantasy animals, not a collage of unrelated body parts."
+  },
+  "scope": "Static creature concepts and qualitative power design; no game-code integration."
+}

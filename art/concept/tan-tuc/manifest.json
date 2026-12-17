@@ -1,0 +1,60 @@
+{
+  "id": "tan-tuc",
+  "lineage": "Tàn Tức",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Dẫn Than",
+      "form": "Long quy trên cạn, bốn chân chắc, mai sừng lớn có vân lửa đỏ–cam, vùng giữ than dưới mép mai.",
+      "expression": "Thiên về giữ mồi lửa bền trong vùng được thân/mai che chắn; vân lửa trên mai là nhận diện đã duyệt, không thêm quyền năng."
+    },
+    {
+      "index": 2,
+      "name": "Bộc Diệm",
+      "form": "Cổ thú chim–bò sát có hai chân lớn, đầu mỏ quặp, đuôi dài và vùng họng/ngực tích nguồn nuôi lửa.",
+      "expression": "Thiên về các đợt phát lửa mạnh tiêu hao nguồn nuôi; giữ tạo hình ở bản chung."
+    }
+  ],
+  "power": "Dẫn Tức: nhận mồi lửa tương thích từ bên ngoài, duy trì và dẫn sự cháy bằng nguồn nuôi. Khi tắt hoàn toàn không tự nhóm lại. Khởi động lại cần thân còn khả năng sống; không hồi sinh hoặc hấp thụ lửa để tự chữa thương mặc định.",
+  "files": {
+    "art": "tan-tuc-dan-than-boc-diem-art.png"
+  },
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "cũng cũng rồi á, chốt nha\nđến dòng tiếp theo",
+    "scope": "Chốt tên và ngoại hình hai loài trong ảnh chung mới nhất; Dẫn Than dùng mai đã thêm vân lửa, Bộc Diệm giữ bản đã xem. Phác tĩnh ngoại hình, không gồm asset runtime.",
+    "approvedArtSha256": "e1dd670393e45e4f7bb355a556678596e33cfdc8ae5f875a7ed382974b4a1de6"
+  },
+  "references": [
+    {
+      "role": "Global art style only",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Dragon Turtle shell-bearing reptilian anatomy only, not aquatic habitat or Steam Breath",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16845-dragon-turtle",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/47138/770/1000/1000/638741963987513869.png"
+    },
+    {
+      "role": "Giant Strider beaked two-legged body only; exclude rider and equipment, do not adopt fire-healing",
+      "sourcePage": "https://www.aidedd.org/dnd/monstres.php?vo=giant-strider",
+      "image": "https://www.aidedd.org/dnd/images/firenewt-warlock.jpg"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "initialSourceImage": "exec-508b1dbc-e01c-47c2-aa89-ee31f74f8ac2.png",
+    "approvedSourceImage": "exec-44a41cc3-9a9c-4a4b-a469-a44c2e103110.png",
+    "originalPrompt": "Use case: stylized-concept.\nCreate ONE original landscape comparison concept painting with EXACTLY TWO whole-body fantasy species of the Tan Tuc lineage from Ashborne: DAN THAN on the LEFT and BOC DIEM on the RIGHT. Both given equal importance, clear separation, all head/tail/feet/crest tips contained within generous outer margins, no overlap, no other creatures or people. A preview of anatomy and design, not an action scene, dossier or scientific diagram. No text, labels, borders, closeup panels, UI or watermark.\nREFERENCE ROLES:\nIMAGE1 is the ONLY PAINT STYLE master: approved Ashborne 2D game painting with broad shaped light/midtone/shadow masses, clear natural organic contours, substantial weight, restrained surface detail and matte materials. Do not copy its lion, warrior, armor, ruins or exact colors.\nIMAGE2 D&D Dragon Turtle provides a shell-bearing reptilian body inspiration ONLY for the LEFT creature. Use a broad shell, reptilian head and FOUR weight-bearing legs, but redesign as a terrestrial living ember-keeping long-turtle. Do NOT import ocean, ship, enormous scale, flippers, riders, aquatic abilities, long whiskers, many horns, detailed scales or the reference's painterly realism.\nIMAGE3 D&D Giant Strider with rider provides ONLY the underlying TWO-LEGGED BEAKED REPTILIAN MOUNT anatomy for the RIGHT creature. Ignore and REMOVE ENTIRELY the rider, weapons, saddle, reins, armor and all accessories. No humanoid appears anywhere. Do not merely copy the strider; make the new original fire-sustaining creature described below.\nLINEAGE: Both are living bodies that require a compatible external flame to ignite their life process, then sustain fire using stored fuel. They do not self-reignite after complete extinction, do not regenerate from death and are not made entirely of fire, lava or rock. Express the distinct organs quietly in a resting alert state. No shared copied organ is required.\nLEFT / DAN THAN: A broad low heavy terrestrial LONG-TURTLE, one stout reptilian head, short strong neck, a SINGLE oval domed living shell and exactly FOUR stout weight-bearing legs, with a short tapering tail behind the shell. Set it in grounded side three-quarter stance with head toward the center. Four legs attach in their correct anatomical positions under the shell; far limbs may be partly occluded, but never add extra little feet beneath the central belly. No mammal paw pads or mechanical feet. Head broad and ancient with small amber eyes, blunt horn-brow plates and closed powerful beak-like reptilian jaw; restrained natural cranial ridges, not an ornate dragon crown. The shell is dark charcoal/sooty brown organic horn with only a few LARGE layered growth plates, bold silhouette and a low broad central ridge, not a spiky mountain or boulder. Living warm gray-brown leathery skin visible at neck and joints; legs robust with large scutes implied by a few shapes. Signature: a protective biological ember-keeping chamber beneath the shell, visible ONLY as several modest warm ember-orange slivers deep under natural scalloped gaps along the shell's lower rim. The gaps are organic body anatomy, not a factory furnace, doors, pipes or metal grates. Very subtle warm reflected light touches the nearest skin and ground, perhaps one small wisp of smoke but no glowing fissure network covering the whole shell, no molten lava, no fire burning its entire back. Calm substantial presence, strong low shell silhouette, fully readable anatomy.\nRIGHT / BOC DIEM: A tall powerful original BIRD-REPTILE runner with exactly TWO large muscular hindlegs, NO forearms, NO wings, ONE long tapered counterbalancing tail, one upright strong neck ending in a heavy hooked wedge-like black horn beak. Nonhumanoid pelvis/body, compact forward-sloping bird-reptilian torso and noticeably substantial chest. Broad-clawed digitigrade feet planted naturally, one slightly forward, two legs clearly separated. Long tail curves behind toward far right with tip completely within frame. Deep wine-red matte leathery/scaly living skin, charcoal horn plates at beak, brows and dorsal ridge, pale ash-gray underside. A few deliberate large dark growth plates, not dense tiny scales or rocky skin. Signature: throat and upper chest contain layered thick biological fuel-bearing tissue; several dark red gular folds show a controlled subtle deep orange warmth between them near the mouth/upper throat as it readies a call or breath. The folds make the throat powerful and expandable, not a dangling water balloon. A short swept-back black crest follows the skull, no many antlers or crown. Mouth slightly parted, tiny warm orange light deep within the throat, no huge fire stream, flames, sparks or action VFX. Small amber eyes, alert predatory animal posture. It must read as an ancient capable fantasy animal, not an ordinary ostrich, chicken, cute cartoon dinosaur, feathered phoenix, or miniature dragon. No saddle, rider, reins, straps, tools, jewelry or clothing.\nSCENE AND LIGHT: simple cool blue-slate stone ground, quiet low-contrast layered cavern mist behind them. Both occupy most of the picture with room around silhouettes. Common soft upper-left light, clean contact shadows and restrained local ember accents only at the specified biological openings. Anatomical structure remains visible in shadows. No grand landscape or rubble clutter.\nSTRICT STYLE: Match IMAGE1's broad deliberately shaped color planes and 3-5 major values per material. Organic solid forms, confident selective edges, restrained detail, clear silhouette when reduced to a game-card thumbnail. No photorealism, glossy 3D render, airbrushed blur, dense oil-paint texture, watercolor grain, individual tiny scales, hatching, uniform heavy black outlines, excessive triangular faceting, bloom, lens flare or particle haze. Not a lava-elemental effect painting. Show creature design first.",
+    "fireVeinsEditPrompt": "Use case: precise-object-edit.\nIMAGE1 is the EDIT TARGET, an Ashborne comparison painting of Dan Than (left turtle) and Boc Diem (right bird-reptile). IMAGE2 is the sole approved PAINTING STYLE reference only, not subject matter. Make ONE LOCAL CHANGE to IMAGE1: add a few clearly readable FIRE VEINS on the TOP SURFACE OF THE LEFT TURTLE'S SHELL, so the shell immediately reads as a fire creature's shell rather than ordinary earth/stone turtle armor.\nAdd approximately THREE or FOUR large, restrained, naturally flowing ember-orange vein paths across selected existing upper shell plates, with a few short tapered branches. They follow the shell's organic curvature and layered plate growth, gently flame-shaped and irregular, integrated within the living horn material. Deep red margins, warm amber-orange center, subtle controlled illumination, no white-hot center. A small local orange reflection on nearby shell edges is fine. Preserve plenty of dark charcoal shell surface and all large existing plate masses; veins are selective highlights, not a dense crack network covering every seam. They should remain visible at thumbnail size but must not overpower the body or turn the turtle into molten lava. Keep the existing under-shell orange embers and small smoke wisp.\nSTRICT INVARIANTS: preserve the turtle's complete silhouette, shell shape and plate arrangement, head and expression, horn-brow shapes, FOUR legs, toes, feet, neck, underside, tail, pose, position, proportions and all other anatomy. No new horns, spikes, ports, accessories or flames. Preserve the ENTIRE RIGHT CREATURE exactly unchanged: face, beak, crest, glowing throat, red body, gray underside, two legs, toes, tail, all colors and pose. Preserve background, floor, contact shadows, lighting, framing and image dimensions. Do not reimagine or redraw the scene.\nMaintain Ashborne's broad stylized 2D painted light/mid/shadow shapes, organic volumes, matte materials and restrained detail, matching IMAGE2. No bloom halo, floating flames, particles, sparks, smoke cloud, magic circles, runes, text, watermark, glossy 3D, photoreal texture or noisy scratches. The fire veins are the only requested addition."
+  },
+  "notes": [
+    "One approved image: Dẫn Than left, Bộc Diệm right.",
+    "Original fantasy species; source references do not establish their lineage, life dependence, alignment or game statistics.",
+    "Approval covers static appearance only, no full Dex layout, life/presence-sign illustrations, sprites, animation, rig, runtime tests or game-code integration."
+  ]
+}

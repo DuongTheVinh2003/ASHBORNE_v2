@@ -1,0 +1,129 @@
+{
+  "id": "bell-ray",
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: Ashborne STATIC creature dossier art plate. PORTRAIT 1024x1536, opaque warm ivory.\nINPUTS: Image1 binding Ashborne GAME PAINT STYLE; Image2 approved creature dossier LAYOUT ONLY (ignore sea-dragon anatomy, labels and species); Image3 biological ANATOMY reference ONLY. Do not copy photographic rendering, microscopic texture, bright saturation, visible lettering or underwater lighting onto the main isolated figure. Ashborne features specified below are fictional approved designs, not claims about real marine animals or universal D&D creatures.\nSTYLE: hand-painted 2D fantasy, LARGE clean shaped light/midtone/shadow planes, organic silhouette and selective edges, matte broad surfaces and restrained detail, cool layered atmosphere in scenes and warm earth accents on subject. Match image1 lion mass treatment, NOT realistic photos. No glossy 3D, microtexture, dense dot/scale lattice, hatching, thick black outlines, mechanical low-poly facets, cute round toy proportions or ubiquitous glow.\nNO TEXT, pseudo-text, letters, numbers, labels, guide lines, borders, logos, watermarks, spell symbols or diagrams arrows. Real font labels added later. STATIC single specimen design, no animation strip, turnaround or motion montage.\nSTRICT PAGE LAYOUT:\nTop y0–265 EMPTY ivory for title. Center x275–770,y270–365 blank for heading.\nMain ONE complete specimen in x285–750,y390–1070. All extremities uncut; mature calm-alert three-quarter view, species-specific pose. ONLY a soft local grounding shadow if needed, NO rectangular background scene behind main subject. No art bleeding into left paragraph column or right studies.\nLEFT habitat vignette x28–255,y390–680. LEFT x0–270,y705–1155 EMPTY ivory reserved for paragraphs.\nRIGHT one enlarged biology/portrait study x785–995,y390–615. Right y625–695 blank for caption. Three SMALL detail tiles x785–910 at y715–810,840–935,965–1060. Right x925–1024,y700–1080 blank for text, and y1080–1155 empty.\nBOTTOM exactly THREE separate painted tiles y1220–1455: LEFT x30–325 presence signs, CENTER x355–600 body surface, RIGHT x620–995 ONE behavior scene. No split or human-combat second frame. Blank headings band y1160–1215; blank caption band y1470–1536.\nEach inset rough clean painted edges, preserve blank margins. SAME species and body plan/colors in all repeated instances. No random fantasy equipment, glowing powers or extra anatomy. Only the requested species, plus explicitly specified natural fish/prey or people IN BEHAVIOR SCENE ONLY.\n\nSPECIES IDENTITY: One mature BELL RAY, an Ashborne aquatic ray. Flattened muscular diamond body, EXACTLY TWO broad winglike pectoral fins, short paired cephalic lobes at the terminal mouth, small lateral eyes, and ONE long slender flexible tail. No legs, hands, dragon wings, stinger, horns or human face. Dark muted ocean-teal dorsal surface, warm pale ivory belly and restrained bronze tissue accents. The distinctive Ashborne feature is THREE large biological BELL-SHAPED RESONANCE POCKETS integrated into the ventral midline BETWEEN the gill rows: organic flared cup-like muscle folds with tapered roots, readable at reduced size, neither literal metal bells, jewelry, mechanical speakers nor exposed organs. Every repeated ray has the same three pockets. Main pose gently BANKS toward viewer so whole broad fins and long tail fit in central column and the underside pockets are clearly visible. Mature natural proportions, no smiling cartoon face.\nHABITAT: Clear shallow coastal bay, pale sand, natural reef outcrops, layered cool water and soft restrained sun shafts, no boat/buildings.\nUPPER RIGHT BIOLOGY: Closeup of the broad ray head, paired cephalic lobes and lateral eye; anatomically continuous body, no mammal face.\nTHREE DETAIL STUDIES top to bottom: ONE integrated organic bell-shaped resonance pocket in pale belly tissue, flared muscular lip and tapered root, NO metal hardware; paired gill slits along one side of the belly, separate from the midline resonance pockets; broad thin flexible pectoral fin edge and darker dorsal skin.\nBOTTOM LEFT PRESENCE: A low fan of fine seabed sand visibly displaced by a short local pressure-water burst; a small portion of the same ray fin at the upper edge provides live context. This is a transient sign WHILE PRESENT, not a permanent track. NO footprints, magical glyphs, sound-wave rings or bright VFX.\nBOTTOM CENTER SURFACE: Clean dark teal dorsal skin meeting pale ivory ventral skin and one broad bronze-edged muscle fold, matte living skin, no scales.\nBOTTOM RIGHT SINGLE BEHAVIOR: A small group of THREE matching Bell Rays glides calmly around a natural reef; the nearest banks to reveal the same THREE ventral organic resonance pockets, the two distant rays faint and simplified. No people or predators, no battle, no glowing sonar circles.",
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../sea-dragon/sea-dragon-sheet.png",
+    "references/noaa-manta.jpg"
+  ],
+  "referenceRoles": [
+    "Binding Ashborne game painting style",
+    "Approved existing creature dossier layout only; not dragon anatomy",
+    "Primary biological body-structure reference only, not photographic rendering"
+  ],
+  "biologicalSource": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+  "dndComparison": {
+    "source": "https://www.dndbeyond.com/monsters/16893-giant-sea-horse",
+    "scope": "Giant Sea Horse used only as broad seahorse archetype. Ashborne Glass Seahorse remains small; no giant mount size or Charge attack imported. Exact bell-ray/moving-coral/stitching-seastar variants were not identified in checked official D&D sources; their fantasy anatomy/abilities follow Ashborne and the discussed brief."
+  },
+  "decisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after table discussion of four underwater creatures, signs and behavior scenes.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "scene": "A small group of THREE matching Bell Rays glides calmly around a natural reef; the nearest banks to reveal the same THREE ventral organic resonance pockets, the two distant rays faint and simplified. No people or predators, no battle, no glowing sonar circles."
+  },
+  "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-8d51f7d3-df4a-4660-b224-f25510e30938.png",
+  "composition": {
+    "main": [
+      270,
+      380,
+      470,
+      725
+    ],
+    "habitat": [
+      15,
+      390,
+      255,
+      345
+    ],
+    "portrait": [
+      748,
+      395,
+      260,
+      235
+    ],
+    "details": [
+      [
+        746,
+        704,
+        145,
+        112
+      ],
+      [
+        746,
+        826,
+        145,
+        111
+      ],
+      [
+        746,
+        946,
+        145,
+        108
+      ]
+    ],
+    "footer": [
+      [
+        15,
+        1190,
+        320,
+        270
+      ],
+      [
+        342,
+        1190,
+        260,
+        270
+      ],
+      [
+        605,
+        1190,
+        400,
+        270
+      ]
+    ]
+  },
+  "biologicalReferenceImage": {
+    "url": "https://www.fisheries.noaa.gov/s3/styles/media_750_x500/s3/dam-migration/gillie__pate.jpg?itok=ANPLsWOu",
+    "credit": "Jessica Pate / Marine Megafauna Foundation, served on NOAA Fisheries species page"
+  },
+  "presenceRevision": {
+    "date": "2026-12-01",
+    "tool": "built-in image_gen",
+    "authorization": "User accepted the ecological-presence proposals, asked about static readability, then instructed: sửa lại bản phác đi.",
+    "scope": "Replace section 05 image and caption only; original creature/body/biology/surface/activity images unchanged.",
+    "prompt": "Use case: precise-object-edit. Asset: replacement presence-sign illustration tile for an existing Ashborne creature concept dossier.\nInput 1 is the existing creature artwork and exact creature identity reference; replace its old bottom-left footprint/trace idea with the scene below. Input 2 is the mandatory Ashborne overall painted style reference. Input 3 is the approved dossier reference for the simple finish and small illustration readability ONLY; do not copy any dragon.\nOUTPUT ONLY ONE self-contained landscape illustration tile, approximately 6:5 aspect ratio, full bleed, no dossier, no borders, no writing, symbols, captions, typography, logos or multiple frames. All text will be native typography outside the image. Keep important content inside central 85% to allow minor fitting.\nMatch the existing creature colors, anatomy and scale relationships. Fantasy 2D hand painting, broad shaped light/midtone/shadow planes, matte restrained surfaces, selective organic edges, cool teal blue layered water, earthy ochre/ivory accents. Clear at 300 pixels wide, no dense noise, photorealism, glossy 3D, neon bloom or thick uniform outlines.\nThis is ecological evidence of PRESENT creatures or their maintained shelter. Not a movement trail, footprints, furrows, lasting swirls, abandoned armor pile or generic magical glyph.\n\nReplacement scene: Underwater view into the mouth of a deep rocky bay where two gentle currents meet. A school of THREE Bell Rays partially hidden in layered blue water; the closest is mid-distance, banking so its ivory belly and EXACTLY THREE organically integrated bell-shaped resonance pockets are readable, with dark ocean-teal diamond fins and slender curved tail matching input 1. Two distant ray silhouettes disappear into the blue. A few bent kelp fronds and sparse drifting plankton convey the meeting currents, clear dark foreground rocks frame the deep opening. Calm resonant atmosphere, NOT a violent vortex or storm. The in-world clue is layered distant bell-like resonance from their bodies; communicate the gathering and ventral organ visually; actual sound will be explained by an external caption. NO literal metal bells, musical notes, concentric sonar rings, bubbles arranged as a sound diagram, dust/sand cloud or seabed tracks. The rays occupy at most half the composition, environmental bay context clear.",
+    "references": [
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/bell-ray/bell-ray-art.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/style-reference/approved-scene-v2.png",
+      "C:/Users/Admin/Pictures/Saved Pictures/Card_Game/Card_Game/art/concept/sea-dragon/sea-dragon-sheet.png"
+    ],
+    "referenceRoles": [
+      "Existing species identity and artwork; old presence tile superseded",
+      "Mandatory global Ashborne style",
+      "Approved dossier visual finish/layout only, not creature identity"
+    ],
+    "selectedImage": "C:/Users/Admin/.codex/generated_images/01a22d1b-be3d-78c1-a32e-e76282b0ab47/exec-2c756517-11b0-4c9e-8011-c0fc109e84d1.png",
+    "workspaceImage": "bell-ray-presence.png",
+    "sha256": "49868e93a568543bc309f3e1816676aba9e0f245bb3dc44ab97dad9e848ed866",
+    "dimensions": [
+      1374,
+      1145
+    ],
+    "caption": "Cửa vịnh giao dòng, tiếng ngân chồng lớp.<br>Khoang rung báo đàn đang hiện diện.",
+    "description": "Đàn thường tụ tại nơi hai luồng nước giao nhau, giàu phù du. Khi dò đường, các khoang bụng cộng hưởng thành tiếng ngân chồng lớp như dàn chuông xa dưới nước; âm thanh báo đàn đang hiện diện.",
+    "composition": {
+      "target": [
+        30,
+        1215,
+        300,
+        245
+      ],
+      "fit": "cover centered"
+    },
+    "loreProvenance": "Ashborne invention discussed and authorized by the user; not a standard D&D behavior or a claim about real-world marine biology."
+  }
+}

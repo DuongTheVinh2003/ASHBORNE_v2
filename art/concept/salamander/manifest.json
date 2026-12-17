@@ -1,0 +1,94 @@
+{
+  "id": "salamander",
+  "name": "Hỏa tích",
+  "englishName": "Salamander · Ashborne",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "salamander-art.png",
+    "source": "salamander-sheet.html",
+    "sheet": "salamander-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: bạn làm cho tôi xem với, following discussion of the raised-chest volcanic predator design.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same four-legged Fire Lizard rests half beside a warm geothermal crack and half on a cooler damp shaded ledge, head and one forefoot moving toward the cool stone. Natural temperature regulation after warming, no lava swimming, no human furnace, no smoke disguise or magical flame aura."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "Raised chest, powerful shoulders, lean waist, wedge muzzle, small stern eyes, flame-shaped skin crest and high arching tail. EXACTLY FOUR legs and four articulated digits per foot; no wings; matte protective skin, no Drake armor plates. Head revised with draconic muzzle, jaw/brow and paired short horns; consistent in three depictions.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "New upright forequarter silhouette, stern wedge head, large flesh crest and high arching tail checked at reduced size; skin planes remain broad and matte. Static concept only, no runtime validation."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "c54afbaace3edbb15cef4dfd30e6af20ef6196436717180c65412f7114cf795a"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "ce660c62226bf3f490b6ef168f1a78c7d646cad3ef3f0cb628bfe457cf5ec485",
+    "visualInspection": "Complete revised sheet visually reviewed at 820px width: matching draconic head plan in central animal, portrait and natural scene; short paired horns and muzzle fully visible, body/crest/four legs/tail preserved, captions match; no text overflow/overlap and real Veil fonts loaded."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "redesign": {
+    "date": "2026-12-01",
+    "authorization": "User: bạn làm cho tôi xem với, following discussion of the raised-chest volcanic predator design.",
+    "scope": "Visual concept revision only; four legs, skin protection, thermal behavior and one natural scene retained.",
+    "features": "Raised chest, powerful shoulders, lean waist, wedge muzzle, small stern eyes, flame-shaped skin crest and high arching tail. Dragon-like angular muzzle, thick jaw, projecting brow and pair of short backward-swept horns.",
+    "status": "approved",
+    "latestRequest": "User asked for a more dragon-like head because Salamander has dragon blood."
+  },
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "ce660c62226bf3f490b6ef168f1a78c7d646cad3ef3f0cb628bfe457cf5ec485",
+    "artSha256": "c54afbaace3edbb15cef4dfd30e6af20ef6196436717180c65412f7114cf795a",
+    "sourceSha256": "d114843328ea89a9ce5ad388c43fd243846f9cf3096c69056994381239927c9f"
+  }
+}

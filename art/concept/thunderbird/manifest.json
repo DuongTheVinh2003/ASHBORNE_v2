@@ -1,0 +1,99 @@
+{
+  "id": "thunderbird",
+  "name": "Chim sét",
+  "englishName": "Thunderbird",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "thunderbird-art.png",
+    "source": "thunderbird-sheet.html",
+    "sheet": "thunderbird-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Ashborne approved High Elf v04 creature dossier branch; one natural activity scene",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../cloud-fish/cloud-fish-art.png",
+    "references/roc.jpg"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "https://www.dndbeyond.com/posts/780-encounter-of-the-week-death-from-above",
+    "https://www.audubon.org/magazine/rulers-of-upper-realm-thunderbirds-are-powerful-native-spirits",
+    "https://wizkids.com/dd-icons-of-the-realms-elder-elemental-phoenix/",
+    "https://www.aidedd.org/dnd/monstres.php?vo=phoenix"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User approved revised power, presence and life scenes: làm chúng đi. Then flagged render as too realistic; same approved content simplified.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural",
+    "presence": "WIDE environmental view of a mountain region trapped beneath a gigantic layered storm canopy: multiple lightning forks strike ridges and valley, dark rain curtains and cloud bands coil around the summit. A very small pale-blue Thunderbird silhouette is faintly visible in the eye of the storm above the summit, establishing cause without becoming a second main specimen. The clue is the persistent regional thunderstorm, not footprints, feathers or two small scorch marks. Clear broad storm masses, a handful of strong readable lightning branches, no particle clutter.",
+    "scene": "The SAME powerful Thunderbird flies across a high MOUNTAIN PASS, carrying a huge advancing STORM FRONT behind it. Its pale body is clearly in front of the cloud wall; large lightning forks extend from the traveling cloud front to mountain ridges. A narrow brighter patch of sky ahead contrasts with the dark moving tempest behind, demonstrating it brings storms with it. This is one natural movement scene, no riders or victims, no ordinary static-charge gathering."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "Thunderbird is MASTER OF THUNDER, LIGHTNING AND STORMS, not an ordinary bird collecting weak static charge. PALE SKY BLUE and ELECTRIC IVORY feather masses dominate, with warm LIGHTNING-GOLD shafts and eye accents; deep muted blue-teal shadow planes under wings/chest preserve structure and clear silhouette on paper. Strong deep chest, heavy shoulders, short strong neck, angular hooked beak, swept-back storm feather crest, a short broad wedge tail, two powerful taloned legs (three forward toes and one rear per foot). One commanding ADULT HOVERS with broad wings in a compact asymmetrical rising arc and open talons below, head turned alertly to the viewer. Strong white-gold electrical branches follow selected outer feather edges and reach into a SMALL low dark cloud swirl under/behind the feet; do not flood the entire central panel. The long primaries remain visible as feather groups, not metal blades or lightning-shaped claws. Whole body complete. Input4 Roc used for raptor anatomy only; do not copy its palette or ordinary bird power. The main bird should feel like the heart of a living storm.",
+    "style": "Large grouped feather masses, three main value planes, simplified painted lightning/flame shapes",
+    "runtimeValidation": false
+  },
+  "notes": [
+    "Mythic power follows new user direction; old weak storm limits and life-core/cocoon cycle superseded",
+    "Rendering simplified after explicit user feedback; no runtime gameplay validation claimed",
+    "No animation, rig, sprite sheets, new combat statistics or game-code changes"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "2436545d25683db87f3a122ca8eec3464622bb251c0deffd3eac5b104a17ae1e"
+  },
+  "reviewGallery": "../flying-creatures.html",
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "7520b8412fda31647ab55e5bcd67e7fec69b0280ca9ba3865518b49c107b9d1d",
+    "sourceSha256": "cf3170445240838d575f949f3c6b123d9bc516c2dbd31fe61a8d7f21682ff1e2",
+    "reducedVisualReview": "Reviewed whole-body thumbnails approximately 200–230px wide and complete dossier at 600px. Head, wings, talons and tail remain separable; grouped feathers and flat shaped lightning/flame values replace realistic microdetail and bloom. These are static concept checks, not runtime/gameplay testing.",
+    "visualInspection": "Full dossier visually reviewed after typography/name correction. No cut limbs, no mismatched repeated anatomy, correct ecological presence and life scene, real Vietnamese Veil typography, no overflow/overlap. Power and simple rendering reviewed together.",
+    "otherCreatureFilesUnchanged": 10
+  },
+  "requestedRevision": {
+    "date": "2026-12-01",
+    "reason": "User requests mythic power and danger, storm dominion and Phoenix death/rebirth/healing; old weak limits superseded.",
+    "spec": "Ashborne-Dac-Ta-Art-Ingame.md §23.18",
+    "artUpdated": true,
+    "styleCorrection": "Simplified after user rejected realistic feather/glow rendering",
+    "resolvedByApproval": "2026-12-01"
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "có vể ổn hơn rồi đó, Tiếp theo đến loài nào nè. Mấy bản phác này chốt nhá",
+    "scope": "Current complete static concept dossier. Thunderbird and Phoenix use latest simplified mythic-power revision; includes body, anatomy, presence, life-cycle panels and native text. No runtime or animation approval.",
+    "sha256": {
+      "art": "2436545d25683db87f3a122ca8eec3464622bb251c0deffd3eac5b104a17ae1e",
+      "source": "cf3170445240838d575f949f3c6b123d9bc516c2dbd31fe61a8d7f21682ff1e2",
+      "sheet": "7520b8412fda31647ab55e5bcd67e7fec69b0280ca9ba3865518b49c107b9d1d"
+    }
+  }
+}

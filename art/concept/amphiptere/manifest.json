@@ -1,0 +1,86 @@
+{
+  "id": "amphiptere",
+  "name": "Rồng cánh không chân",
+  "englishName": "Amphiptere",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "amphiptere-art.png",
+    "source": "amphiptere-sheet.html",
+    "sheet": "amphiptere-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "approvedLayout": "Approved Ashborne creature dossier branch of High Elf v04; single natural behavior scene as authorized 2026-12-01.",
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "weights": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ]
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-01.png",
+    "../../../worldbuilding/reference/dragon-types/user-reference-02.png"
+  ],
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23.12",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "userDecisions": {
+    "date": "2026-12-01",
+    "authorization": "User: làm đi, after discussion of nine species identities, traces and natural scenes.",
+    "cooperatesWithPeople": false,
+    "behaviorScenes": 1,
+    "naturalScene": "The same legless membrane-winged Amphiptere coils its tail around a sea-cliff rock spur and spreads BOTH membrane wings to catch rising wind before departure. No humans, buildings, ship, flock or speed lines."
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "anatomy": "A mature AMPHIPTERE: ONE slender long scaled serpentine body and EXACTLY TWO batlike membrane wings attached to the upper torso. Absolutely NO legs or separate arms. Deep muted petrol-teal scales, warm ochre beige wing membranes and pale throat. Narrow angular draconic head, small swept horns, long flexible tapering tail. Wings partly raised/folded so their whole tips fit in central column; both wing roots clearly attached and no extra limbs. Distinct from feathered Coatl: NO feathers.",
+    "style": "Large painted light/midtone/shadow planes; selective detail and clear silhouette",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Không chân, đôi cánh màng; vệt tì trên gờ; quấn đuôi mở cánh đón gió. Large painted planes and distinct silhouette reviewed at reduced preview size; no runtime validation claimed."
+  },
+  "notes": [
+    "No people, collaboration, rider or second combat panel.",
+    "Presence traces are artistic inferences from anatomy and substrate, not universal official D&D tracks.",
+    "No animation, sprite sheet, rig or game-code integration.",
+    "Editable HTML composes separate crops from the original art plate without distorting anatomy; final sheet is 2048×3072."
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "4f01017451221e1416a4d5adbf36ae5f9861bc6d561d4153dfaea3edfa645907"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "e054f625318a0b04fc8ba6e55d75adaf74547e47e38e2dd144209cba3f4d0b02",
+    "visualInspection": "Reviewed complete folio at 700–780px width and compact nine-subject overview; anatomy and limb/head count, matching portrait/details, natural scene and trace proposals checked. Independent native HTML crop composition keeps all text zones clear; Veil typography, loaded images and no text overlap/overflow verified."
+  },
+  "reviewGallery": "../remaining-dragons.html",
+  "updated": "2026-12-01",
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "e054f625318a0b04fc8ba6e55d75adaf74547e47e38e2dd144209cba3f4d0b02",
+    "artSha256": "4f01017451221e1416a4d5adbf36ae5f9861bc6d561d4153dfaea3edfa645907",
+    "sourceSha256": "fe5c21539224f7e6981576de1ffde1e590f567b76502e3264521bb3e32027e64"
+  }
+}

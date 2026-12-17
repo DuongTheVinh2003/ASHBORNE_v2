@@ -1,0 +1,34 @@
+{
+  "version": "0.2",
+  "date": "2026-11-26",
+  "mode": "Built-in image_gen",
+  "artReferences": {
+    "style": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\art\\style-reference\\approved-scene-v2.png",
+    "typography": "C:\\Users\\Admin\\Pictures\\Saved Pictures\\Card_Game\\Card_Game\\art\\fonts\\ashborne-veil-v03\\Ashborne-Veil-preview.png"
+  },
+  "files": [
+    {
+      "file": "01-the-gioi-aethran-v02.png",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a2189c-d8c5-79f0-9dae-6fb6249c5322\\exec-e3e71ed5-c70a-46d8-a52b-b193396322b4.png"
+    },
+    {
+      "file": "02-linh-gioi-v02.png",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a2189c-d8c5-79f0-9dae-6fb6249c5322\\exec-48b3c862-d938-4f9d-b716-50331925857b.png"
+    },
+    {
+      "file": "03-am-gioi-v02.png",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a2189c-d8c5-79f0-9dae-6fb6249c5322\\exec-b703b5f6-3fd4-4c82-8dcc-efae7b4b5c57.png"
+    }
+  ],
+  "visualReview": {
+    "world": "Đã kiểm tra 6 lục địa, 24 tên quốc gia, vị trí Ashborne, nhãn 100% và la bàn.",
+    "spirit": "Đã kiểm tra 12 địa danh, bố cục bốn khối đất, nhãn 50% và la bàn.",
+    "underworld": "Đã kiểm tra 12 địa danh, Vong Hà, ba khối đất cùng đảo Cựu Đô, nhãn 50% và la bàn.",
+    "style": "Đã xem cả ba ảnh ở kích thước đầy đủ và đối chiếu ảnh chuẩn: mảng khối lớn, bề mặt gọn, giảm chi tiết vụn, màu có phân cấp, khung giản lược."
+  },
+  "limits": [
+    "Chữ raster theo mẫu Veil, chưa dàn từ TTF thật.",
+    "Bản đồ concept, không phải GIS hoặc bộ asset phân lớp.",
+    "Tên và địa giới mới vẫn là đề xuất."
+  ]
+}

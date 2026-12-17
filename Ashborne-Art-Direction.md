@@ -1,5 +1,7 @@
 # Ashborne — Định hướng mỹ thuật v0.2 · Bố cục và luồng v0.3
 
+**Hiệu lực bộ Ấn Thú cũ — 02/12/2026:** Các nội dung liên quan bộ Ấn Thú cũ trong tài liệu này, kể cả nơi đã đổi thuật ngữ thành Thủy Tổ, **chỉ dùng tham khảo, không dùng đưa vào game**. Không tự kế thừa danh mục, art, hiệu ứng hoặc cấu trúc UI của bộ cũ cho dàn mới. Phần thiết kế Thủy Tổ mới theo [concept hiện hành](Ashborne-Concept-The-Combat.md#bốn-dòng-thủy-tổ-đã-chốt-nội-dung--02122026); các phần độc lập với bộ cũ tiếp tục theo quyết định riêng.
+
 **Cập nhật 18/11/2026:** chuẩn style chung và font hiện hành nằm tại [Ashborne — Style art chung](Ashborne-Style-Art-Chung.md). Ảnh `approved-scene-v2.png` áp dụng cho mọi thành phần; font đã chọn là **Ashborne Veil v0.3**. Khi các hướng vật liệu, nét vẽ hoặc chữ bên dưới khác chuẩn mới, ưu tiên file style chung. Các mockup và luồng mô tả ở đây là tài liệu tham chiếu cũ, cần đối chiếu luật gameplay hiện hành khi dùng tiếp.
 
 Ashborne là dark fantasy 2D với cảnh chiến đấu vẽ tay theo mảng khối. Người Thừa Kế mặc giáp vàng cũ và khăn đỏ, đối đầu với những sinh vật có tỉ lệ lớn hơn hẳn. Trong Thành Kính Lạnh, đá đen xanh lùi vào nền, ánh đèn hổ phách bắt trên kim loại và ánh xanh lạnh vỡ thành mảng trên mai Rùa Gương. Chủ đề của chiến dịch là giành lại các thành bằng nguồn sức mạnh đã từng phá hủy vương quốc. Trong trận, cái giá của việc dùng sức mạnh ấy xuất hiện ngay trên thanh nguyên tố và HP.
@@ -14,14 +16,14 @@ Ashborne là dark fantasy 2D với cảnh chiến đấu vẽ tay theo mảng kh
 | --- | --- |
 | Phế tích xanh, chiến binh và sư tử vàng | Tranh chia mảng sáng tối rõ, bóng dáng mạnh, lệch tỉ lệ giữa người và quái. Tạo hình lại cảnh, nhân vật và Rùa Gương. |
 | Ảnh giao tranh ngang | Nhân vật trái, địch phải, ý đồ trên địch, sinh lực dưới chân và tay bài dưới màn. Ashborne thêm chồng xem trước ở giữa, thanh bốn nguyên tố bên trái và khay ba ấn bên phải. |
-| Lá bài khóa kim loại | Hạng và chất trên mép dọc, tranh chiếm phần lớn mặt lá, có khóa kim loại và bản tên tách ô luật. Áp dụng nguyên bố cục này cho Ấn Thú. |
+| Lá bài khóa kim loại | Hạng và chất trên mép dọc, tranh chiếm phần lớn mặt lá, có khóa kim loại và bản tên tách ô luật. Áp dụng nguyên bố cục này cho Thủy Tổ. |
 | Bản đồ màu nước trên giấy cổ | Địa hình vẽ bằng mực nâu, hatching, màu nước và mốc kiến trúc. Dùng địa lý riêng của Ashborne và đặt định tuyến ở lớp tương tác bên trên tranh. |
 
 ## Tranh và màu
 
 - **Cảnh đấu.** Tầm máy ngang, sàn sâu về sau và đường chân trời thấp. Đặt mục tiêu đủ lớn để đọc thế thủ và bộ phận báo đòn. Vùng giữa nhân vật và địch dành cho chuyển động khi ra đòn. Giảm tương phản dưới tay bài và quanh số HP. Cảnh mẫu là một bức tranh liền, khi dựng game cần tách nền, sàn, nhân vật, quái và hiệu ứng thành các lớp.
 - **Người Thừa Kế.** Mũ góc cạnh, khăn đỏ kéo sang trái và khiên tròn nhỏ. Vàng xước tập trung ở mũ, tay và chân để dáng nhân vật đọc được trước đá xanh đen.
-- **Rùa Gương.** Đầu thấp, mắt xanh, thân đá phiến, mai là các tấm kính cobalt viền đồng. Giữ ba đặc điểm ấy khi đổi góc nhìn sang chân dung Ấn Thú. Khi thủ, đầu hạ dưới mai. Khi chuẩn bị tấn công, chân trước bám sàn và đầu hướng về người chơi.
+- **Rùa Gương.** Đầu thấp, mắt xanh, thân đá phiến, mai là các tấm kính cobalt viền đồng. Giữ ba đặc điểm ấy khi đổi góc nhìn sang chân dung Thủy Tổ. Khi thủ, đầu hạ dưới mai. Khi chuẩn bị tấn công, chân trước bám sàn và đầu hướng về người chơi.
 - **Màu.** Xanh đen `#0B1524` cho nền UI, ngà `#F5E9CE` cho chữ, đồng `#E5BD73` cho đường viền và nút chính. Lửa `#F68F60`, Nước `#80D9ED`, Gió `#9BDFBD`, Đất `#DFBC72` đi cùng biểu tượng và tên viết. Các mã này là tham chiếu từ bản cũ; đối chiếu [style chung hiện hành](Ashborne-Style-Art-Chung.md) khi dựng lại. Font hiện hành là **Ashborne Veil v0.3**: Italic cho tiêu đề, Medium cho nút/chỉ số và Regular cho nội dung.
 
 ## Luồng mở đầu
@@ -53,14 +55,14 @@ Tại Thành Kính Lạnh, lớp sa đồ dẫn từ trại, qua Cầu Kính, đ
 | Dưới hai nhân vật | Tên, HP và Khiên theo đúng vị trí trên sàn. |
 | Tay bài và chồng | Bài xòe nhẹ, có mana và tên. Khi chọn, số thứ tự hiện ở góc, vùng ngay trên tay bài cho biết lá đáy, tổng mana, mục tiêu, sát thương và nguyên tố. Nút Dùng lá hoặc Chốt chồng nằm cạnh phần xem trước. Bấm lại để tháo lá. |
 | Tích nguyên tố | Bốn thanh có màu, glyph và số. Mốc đầy có nhãn Chờ quá tải. Khi kích hoạt, nhãn nêu hệ và lượng HP mất cuối lượt. |
-| Hai góc dưới | Mana có huy hiệu riêng cạnh bốn thanh nguyên tố bên trái. Ấn Thú và Kết thúc lượt ở phải. Chồng rút nằm ở góc trái và chồng bỏ nằm ở góc phải. Ô Ấn Thú thứ ba để trống trong lần gặp Rùa Gương đầu tiên. |
+| Hai góc dưới | Mana có huy hiệu riêng cạnh bốn thanh nguyên tố bên trái. Thủy Tổ và Kết thúc lượt ở phải. Chồng rút nằm ở góc trái và chồng bỏ nằm ở góc phải. Ô Thủy Tổ thứ ba để trống trong lần gặp Rùa Gương đầu tiên. |
 | Phản hồi lượt | Sát thương và Khiên hiện gần đối tượng nhận hiệu ứng. Khi kết thúc lượt, một dòng ngắn cho biết Rùa Gương vừa làm gì và người chơi đang ở lượt nào. |
 
-Bản xem thử có một tay bài cố định, xem và chốt chồng, phản ứng Khiên, Tiết Chế, Quá tải và màn thu ấn. Số cộng minh họa cho Tàn Lửa và Mạch Nguồn, HP mở màn và một số giá trị thanh được đặt để diễn thử bố cục. Hệ rút bài, luật dùng Ấn Thú và tính toán đầy đủ thuộc bản game. Bản xem thử kết thúc ở atlas sau trận Rùa Gương, các vùng còn lại có thể mở để xem thông tin tuyến. [Luật tham chiếu](Ashborne-Concept-The-Combat.md) · [Ảnh giao tranh điện thoại](art/v2/previews/06-giao-tranh-mobile.png)
+Bản xem thử có một tay bài cố định, xem và chốt chồng, phản ứng Khiên, Tiết Chế, Quá tải và màn thu ấn. Số cộng minh họa cho Tàn Lửa và Mạch Nguồn, HP mở màn và một số giá trị thanh được đặt để diễn thử bố cục. Hệ rút bài, luật dùng Thủy Tổ và tính toán đầy đủ thuộc bản game. Bản xem thử kết thúc ở atlas sau trận Rùa Gương, các vùng còn lại có thể mở để xem thông tin tuyến. [Luật tham chiếu](Ashborne-Concept-The-Combat.md) · [Ảnh giao tranh điện thoại](art/v2/previews/06-giao-tranh-mobile.png)
 
 ## Thiết kế mặt thẻ
 
-- **Ấn Thú.** Mép trái mang chất và hạng, dấu đối góc giúp đọc khi nhìn ngược lá. Khóa ở chính giữa mép trên đóng khung kim loại quanh tranh. Tranh chiếm khoảng hai phần ba chiều cao, tên trên dải sẫm, luật trên nền giấy sáng. Khung thử dùng đồng xước, giấy ngà và mực xanh đậm cho 7♦. Cả bốn chất có thể dùng lại cùng lưới, đổi glyph, mực và vật liệu điểm.
+- **Thủy Tổ.** Mép trái mang chất và hạng, dấu đối góc giúp đọc khi nhìn ngược lá. Khóa ở chính giữa mép trên đóng khung kim loại quanh tranh. Tranh chiếm khoảng hai phần ba chiều cao, tên trên dải sẫm, luật trên nền giấy sáng. Khung thử dùng đồng xước, giấy ngà và mực xanh đậm cho 7♦. Cả bốn chất có thể dùng lại cùng lưới, đổi glyph, mực và vật liệu điểm.
 - **Vũ khí và Nguyên tố.** Viền gọn hơn để đọc cả tay bài. Cách bố trí nhất quán gồm mana ở góc, một hình chính và tên ở đáy. Mỗi lá dùng một bóng dáng chi phối như lưỡi kiếm, mũi giáo hay vòng nước. Chi tiết luật có thể mở ở chế độ xem lớn.
 - **Quân đội.** Giữ tên họ lá và bậc trong mặt thẻ. Dùng lại gương mặt, màu da và tỷ lệ chủng giữa chân dung gốc và phiên bản ghép. Minh họa ghép riêng cho những tổ hợp cần xuất hiện trong hướng dẫn hoặc cốt truyện.
 

@@ -1,0 +1,108 @@
+{
+  "id": 39,
+  "slug": "thien-cau",
+  "title": "Thiên cẩu",
+  "english": "Tengu",
+  "ref": "tengu-mask",
+  "extraRef": "kenku",
+  "tags": "Mũi dài · Cánh đen · Núi cao",
+  "hab": "Nhà nghỉ trên sườn núi.<br>Sinh cảnh đề xuất.",
+  "powers": [
+    [
+      "Võ nghệ",
+      "Kiếm và nhịp thân linh hoạt<br>là hướng minh họa."
+    ],
+    [
+      "Phép thuật",
+      "Hướng nền của hồ sơ.<br>Chưa chốt phép cụ thể."
+    ]
+  ],
+  "social": "Cùng sửa quạt và<br>kiểm tra dây hành trang.",
+  "common": "Sống mũi dài · ví dụ cá thể.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Lông"
+  ],
+  "tools": "Kiếm nhẹ · quạt lông · dây.",
+  "emblem": "Lông đen và đỉnh núi · đề xuất.",
+  "life": "Sửa quạt và buộc lại hành trang.<br>Cảnh sinh hoạt đề xuất.",
+  "subject": "R39 Tengu / Thiên cẩu — original Ashborne visual proposal, not a dog. IMAGE3 is the Met Museum traditional long-nosed Tengu mask: use ONLY its long projecting HUMAN NOSE structure as traditional identity, NOT a mask to be worn, material, exaggerated angry expression, metal surface, holes, ornament or costume. IMAGE4 is D&D KENKU comparison ONLY for matte dark corvid feather grouping and to record D&D comparison; DO NOT copy its crow face, beak, winglessness, curse or lore. This chosen Tengu branch has near-human faces, strongly elongated nasal bridge/nose and separate black feather WINGS, clearly different from R29 eagle-headed Birdfolk and from R37 ordinary-faced Harpy/Dực nhân with taloned legs.\nTwo distinct mature adults, HUMANLIKE full faces with a strongly elongated forward-projecting natural nose roughly twice typical human nose length, continuous living flesh, slightly downturned hooked tip and readable nostrils, not a bird beak or cylindrical Pinocchio rod; no joke caricature. Thick expressive brows, calm composed eyes and mouth. Male muted warm terracotta/red-brown skin, angular long jaw, dark brown-gray hair tied into a short topknot, broad straight projecting nose with heavy bridge; female muted warm copper/ochre skin, broader cheekbones and square chin, different shorter-but-still-clearly-long gently downturned nose, black hair tightly braided into a low knot. Different adults, no copied mask face on both.\nEach exactly TWO human ARMS/HANDS, TWO HUMAN LEGS in wrapped boots (NO bird talons), and TWO BLACK CORVID FEATHER WINGS attached shoulder blades, folded vertically close behind and distinct from arms, wingtips within each silhouette at about calves. No bird head, eagle beak, dog head, fur tail, horns or extra limbs. Athletic compact bodies, natural calm slightly 3/4 stance, full feet and noses visible. Simple Ashborne adapted mountain travel wrap tunics, broad practical sashes, layered cream/flax sleeves and dark olive/slate panels, one russet accent, dull bronze/wood fastenings, trousers and leg wraps. Short mantle made of a few large dark feather clusters, not literal samurai armor or Earth religious vestment; no towering hat, sacred symbols, decorative script or facial mask. More compact feather silhouette and grounded human feet, no wings spread across page.\nHabitat simple stone/timber mountain rest hut among pines and cool mist, no direct copied Japanese temple architecture. Main anatomy head profile clearly showing the long living human nose, not a removable mask. Small separate individual eye, nose tip/nostrils, black feather overlap. Tools one light sheathed slightly curved sword, restrained feather hand-fan and coiled travel cord. Wordless emblem one black feather over a mountain ridge. Daily same two adults repairing a feather fan and checking pack ties beside mountain hut, long noses, black wings, hair and clothes match main pair; no glow, no curse imagery. Form and culture are proposals only, no claim this branch equals D&D Kenku.",
+  "prompt": "Use case: stylized-concept. Produce ONE new original Ashborne race dossier artwork plate with NO TEXT. IMAGE1 is the approved High Elf folio GEOMETRY/NEGATIVE SPACE ONLY; replace ALL Elf people, costume, symbols, equipment and scenes. IMAGE2 approved-scene-v2.png is the sole PAINTING STYLE master, not subjects or scenery. IMAGE3 is subject identity/anatomical reference only; any IMAGE4 has the subject-specific role below. None of these refs imports full lore, rules, alignment or copyright text.\nClean hand-painted stylized fantasy 2D in large shaped light/midtone/shadow masses, organic silhouettes and genuine natural volume, matte materials, selective clean edges, quiet restrained detail, cool layered atmospheric backgrounds and modest warm accents. Match global master, not noisy tiny scales/fur, photo realism, glossy 3D, airbrushed blur, uniformly sharp faceting, dense scratches, thick uniform black outlines, purple magic glow, excessive bloom, particles or anime.\nSTRICT 1024x1536 portrait pale quiet ivory/peach paper. y0–265 ENTIRELY BLANK for later real-font typography. Main two full adult bodies x275–775,y315–1095: male LEFT and female RIGHT, equal prominence and relative scale; species-specific anatomy as specified overrides generic humanoid assumptions. Distinct faces, heads, muzzle/nose, brows, eyes and proportions, not mere recoloring. Calm slightly 3/4 poses, hands relaxed if hands exist. Show all actual body parts and tips fully uncut, no missing/extra anatomy, do not give legs to fish or arms to a full snake. Main silhouettes separated. Feet/contact shadows if grounded anatomy; aquatic subjects instead clearly buoyant. Keep x20–258,y650–1130 completely BLANK for abilities and social text. Habitat only x25–258,y390–635. Main biology study x790–1000,y390–630; small detail patches x795–930 at y670–755,y798–883,y925–1010, with x940–1015 blank for labels. y1098–1210 blank for sex labels and bottom headings. Bottom y1220–1460: left objects x25–330, center wordless emblem x350–590, everyday scene x615–1000 showing THE SAME TWO adults with same identities, personal faces, fur/scale colors, clothes and actual anatomy. y1470–1536 blank for captions. No frame, boxes, extra panels, text, names, letters, numbers, runes, glyphs, pseudo-writing or watermark. Fully modestly clothed adult humanoid upper bodies; nonhumanoid bodies retain their natural biological surface. Anatomy/culture in this original concept is for visual review, not official D&D canon.\n\nR39 Tengu / Thiên cẩu — original Ashborne visual proposal, not a dog. IMAGE3 is the Met Museum traditional long-nosed Tengu mask: use ONLY its long projecting HUMAN NOSE structure as traditional identity, NOT a mask to be worn, material, exaggerated angry expression, metal surface, holes, ornament or costume. IMAGE4 is D&D KENKU comparison ONLY for matte dark corvid feather grouping and to record D&D comparison; DO NOT copy its crow face, beak, winglessness, curse or lore. This chosen Tengu branch has near-human faces, strongly elongated nasal bridge/nose and separate black feather WINGS, clearly different from R29 eagle-headed Birdfolk and from R37 ordinary-faced Harpy/Dực nhân with taloned legs.\nTwo distinct mature adults, HUMANLIKE full faces with a strongly elongated forward-projecting natural nose roughly twice typical human nose length, continuous living flesh, slightly downturned hooked tip and readable nostrils, not a bird beak or cylindrical Pinocchio rod; no joke caricature. Thick expressive brows, calm composed eyes and mouth. Male muted warm terracotta/red-brown skin, angular long jaw, dark brown-gray hair tied into a short topknot, broad straight projecting nose with heavy bridge; female muted warm copper/ochre skin, broader cheekbones and square chin, different shorter-but-still-clearly-long gently downturned nose, black hair tightly braided into a low knot. Different adults, no copied mask face on both.\nEach exactly TWO human ARMS/HANDS, TWO HUMAN LEGS in wrapped boots (NO bird talons), and TWO BLACK CORVID FEATHER WINGS attached shoulder blades, folded vertically close behind and distinct from arms, wingtips within each silhouette at about calves. No bird head, eagle beak, dog head, fur tail, horns or extra limbs. Athletic compact bodies, natural calm slightly 3/4 stance, full feet and noses visible. Simple Ashborne adapted mountain travel wrap tunics, broad practical sashes, layered cream/flax sleeves and dark olive/slate panels, one russet accent, dull bronze/wood fastenings, trousers and leg wraps. Short mantle made of a few large dark feather clusters, not literal samurai armor or Earth religious vestment; no towering hat, sacred symbols, decorative script or facial mask. More compact feather silhouette and grounded human feet, no wings spread across page.\nHabitat simple stone/timber mountain rest hut among pines and cool mist, no direct copied Japanese temple architecture. Main anatomy head profile clearly showing the long living human nose, not a removable mask. Small separate individual eye, nose tip/nostrils, black feather overlap. Tools one light sheathed slightly curved sword, restrained feather hand-fan and coiled travel cord. Wordless emblem one black feather over a mountain ridge. Daily same two adults repairing a feather fan and checking pack ties beside mountain hut, long noses, black wings, hair and clothes match main pair; no glow, no curse imagery. Form and culture are proposals only, no claim this branch equals D&D Kenku.",
+  "layoutCss": ".powers{width:185px}.powers .label{font-size:20px}",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-53ab58fb-fe84-4340-9d1c-1ec2653b91e8.png",
+  "art": "thien-cau-art.png",
+  "typesetting": "thien-cau.html",
+  "preview": "thien-cau.png",
+  "sheetSha256": "fc934a23db1a757bbff1135a121ee66ea3ad4fef5d59f2379983a5d355627224",
+  "status": "concept_approved",
+  "referenceProvenance": [
+    {
+      "id": "kenku",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/25746/857/340/340/637880558322752046.png",
+      "source": "https://www.dndbeyond.com/species/1026394-kenku",
+      "role": "D&D corvid humanoid comparison only, not identity of the selected long-nosed Tengu form",
+      "local": "kenku.png"
+    },
+    {
+      "id": "tengu-mask",
+      "image": "https://images.metmuseum.org/CRDImages/aa/original/LC-36_25_263-005.jpg",
+      "source": "https://www.metmuseum.org/art/collection/search/24145",
+      "local": "tengu-mask.jpg",
+      "role": "Traditional Tengu long human nose morphology only; not mask costume, metal, finish or project paint style",
+      "title": "Mask in the Shape of a Mountain Demon's Face"
+    }
+  ],
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared to approved global style and folio.",
+    "typography": "Veil v0.3 real TTF; final rendering visually checked.",
+    "identity": "Adult pair, anatomy and repeated daily scene checked.",
+    "layout": "Labels match actual biological studies; no text over main figures or tail/wing silhouettes.",
+    "scope": "Visual concept only; representative forms, culture and emblems remain proposals."
+  },
+  "race": "Thiên cẩu",
+  "englishName": "Tengu",
+  "date": "2026-12-01",
+  "tool": "built-in ImageGen",
+  "files": {
+    "art": "thien-cau-art.png",
+    "typesetting": "thien-cau.html",
+    "sheet": "thien-cau.png"
+  },
+  "typography": {
+    "family": "Ashborne Veil v0.3 real TTF",
+    "directory": "../../fonts/ashborne-veil-v03",
+    "license": "../../fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "referenceRoles": [
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "approved global painting style"
+    },
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+      "role": "approved dossier geometry only"
+    },
+    {
+      "path": "references/kenku.png",
+      "role": "D&D corvid humanoid comparison only, not identity of the selected long-nosed Tengu form",
+      "source": "https://www.dndbeyond.com/species/1026394-kenku"
+    },
+    {
+      "path": "references/tengu-mask.jpg",
+      "role": "Traditional Tengu long human nose morphology only; not mask costume, metal, finish or project paint style",
+      "source": "https://www.metmuseum.org/art/collection/search/24145"
+    }
+  ],
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "scope": "Five visual dossiers 33,34,35,38,39; Naga uses the latest user-directed anatomy revision.",
+    "sheetSha256": "fc934a23db1a757bbff1135a121ee66ea3ad4fef5d59f2379983a5d355627224"
+  },
+  "notes": [
+    "Approved concept art; illustrated culture, abilities and emblems do not automatically establish lore or gameplay.",
+    "No sprite, animation or gameplay integration implied."
+  ]
+}

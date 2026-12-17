@@ -1,0 +1,67 @@
+{
+  "id": "tram-hong",
+  "lineage": "Trầm Hống",
+  "rootTier": 4,
+  "date": "2026-12-07",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Chấn Giáp",
+      "form": "Thú giáp bốn chân, đầu bè hình nêm, cổ ngắn, vai cao, giáp lưng lớn, chân ghì nền.",
+      "art": "chan-giap-approved-source.png",
+      "approvedSubject": "Chỉ sinh vật bốn chân bên trái ảnh nguồn. Rắn xanh bên phải là phương án cũ đã bị thay, không thuộc tạo hình duyệt.",
+      "groundContact": "Bốn chân chịu lực áp nền; phát chấn theo thiết kế Chấn Mạch."
+    },
+    {
+      "index": 2,
+      "name": "Trầm Xà",
+      "form": "Rắn thân tím than liền mạch, bụng ngà xám bản rộng, mào xương ba nhánh cong ngược và cung xương ngà sống ôm ngoài thân.",
+      "art": "tram-xa-art.png",
+      "groundContact": "Thân và vảy bụng áp nền; cơ thân phát xung chấn theo quyền năng Chấn Mạch. Cung xương và mào là cấu trúc sống fantasy Ashborne."
+    }
+  ],
+  "power": "Chấn Mạch; giữ nguyên quyền năng và giới hạn trong Ashborne-Concept-The-Combat.md. Không thêm năng lực từ hình minh họa.",
+  "files": {
+    "chanGiapSource": "chan-giap-approved-source.png",
+    "tramXaArt": "tram-xa-art.png"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "userDecision": "cũng cũng rồi á; chốt 2 con này nha",
+    "scope": "Chốt tên và ngoại hình Chấn Giáp trong ảnh chung đã sửa chân, Trầm Xà trong ảnh riêng tím than với mào/cung xương mới nhất. Phác tĩnh ngoại hình, không duyệt rắn xanh cũ.",
+    "sha256": {
+      "chan-giap-approved-source.png": "d6ca0226948115865f92936b71fff83cc9e179e7aae19f990e009b1978cc6384",
+      "tram-xa-art.png": "4b511b06842253253ed1e967a69aaba57f7d2d63cc94f948bdb8c54caaf0a2f2"
+    }
+  },
+  "references": [
+    {
+      "role": "Global painting style only",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Bulette anatomy reference only",
+      "sourcePage": "https://www.dndbeyond.com/monsters/16818-bulette",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/30762/8/1000/1000/638061103017271419.png"
+    },
+    {
+      "role": "Giant Constrictor Snake continuous snake anatomy only; external bones original to Ashborne",
+      "sourcePage": "https://www.dndbeyond.com/monsters/5195015-giant-constrictor-snake",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/47138/856/1000/1000/638741964104306226.png"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "chanGiapSource": "exec-1e1ac8a8-2190-4fa6-96e7-f2941a4798dd.png",
+    "tramXaSource": "exec-ad7fd309-fd47-46d2-8bcd-ec26e9a48aa8.png",
+    "pairOriginalPrompt": "Use case: stylized-concept.\nAsset: ONE wide original Ashborne creature concept comparison painting, preview of exactly TWO species of the Tram Hong lineage. Two distinct full-body subjects, equal visual importance, clear separation and generous outer margins. LEFT Chan Giap, RIGHT Tram Xa. No other characters, no text, no labels, no diagrams, no dossier, no inset closeups, no panel borders.\nINPUT IMAGE ROLES: Image1 approved-scene-v2.png is the sole PAINTING STYLE master: broad shaped light/midtone/shadow masses, natural organic contours, substantial readable volumes, selective edges and restrained detail. Do not copy its subjects, armor, props or setting. Image2 D&D Bulette is anatomy inspiration ONLY for an original sturdy burrowing quadruped with wedge-shaped head, robust short limbs and large natural armor plates; do not copy the airborne open-mouth action pose or dense texture. Image3 D&D Giant Constrictor Snake is snake anatomy reference ONLY for one continuous heavy muscular limbless body, one head and one tapered tail; do not copy its vertical rock-coiling composition or detailed scales. Reference sources do not impose full D&D lore or extra powers.\nSCENE: quiet cool blue-gray atmospheric studio-like rocky backdrop with only a few broad vague distant cave shapes, minimal stone ground plane and contact shadows. Both creatures entirely unobscured and contained, separate on left/right ground patches, no confrontation or fighting. Light from upper left. Emphasize anatomy rather than visual effects.\nLEFT / CHAN GIAP: a broad heavy low-slung land creature on exactly FOUR stout legs, all four feet discernible, with thick front shoulders, very short neck, broad flattened wedge-shaped head and a powerful wide jaw held nearly closed. The body slopes down toward a single short heavy tapering tail behind. A few large interlocking NATURAL keratin armor plates cover skull, shoulders and back, warm weathered slate-brown with muted ochre edges; soft tan-gray folds visible at lower belly and limb joints. Not metal armor, not a rock elemental. Robust digging toes with short blunt claws, no paw pads. Calm braced posture: lower body toward ground, forefeet spread and planted firmly as though pressing vibration through the stone. Broad solid belly/chest muscle mass is easy to read. One small amber eye visible. Show creature in side three-quarter view with head toward the center, near foreleg offset from far foreleg, all feet readable and full tail visible. Keep large structural plates simple, not many tiny spines; no oversized horns, no fins, no glowing seams, no decorative jewelry, no anthropomorphic arms or torso.\nRIGHT / TRAM XA: a completely different animal, a heavy muscular ancient SNAKE inspired by a constrictor. Exactly ONE head, ONE continuous long cylindrical limbless body and ONE smoothly tapering tail. Low broad head and wide jaw, modest brow, small amber eyes, no cobra hood, no horns, no legs, no wings, no human elements. A thick front third transitions naturally into the narrower rear body. Broad overlapping belly scutes are slightly enlarged and thicker than those of an ordinary snake; subtle fantasy refinement, not a plated dragon. Muted moss-slate green upper body with broad subdued dark bands and warm gray-ochre belly. Arrange whole body in TWO WIDE LOOSE low S-shaped curves pressed across the ground; head extends forward low near the ground in a vibration-sensing pose, jaw a small distance above stone, with a subtle forked tongue if needed. Snake curves separated with an easy-to-follow continuous body and visible tapering tail. Small portions roll enough to show the broad belly scutes. Snake is substantial and alert, not a thin decorative ribbon. No stacked upright coils, no snake wrapped around a rock, no disjointed or duplicated body sections, no stone embedded in skin.\nThe lineage power transmits directed tremors through contact with ground. Convey this through bracing and grounded body contact, not sonic rings, aura, floating rocks, particles, glow or massive destruction. At most two modest dark hairline ground fissures near the quadruped, no glowing cracks.\nSTYLE STRICT: Match image1's clear stylized 2D GAME PAINTING with large clean planes of color, 3-5 main value groups per material, natural living volume and organic silhouettes. No photoreal wildlife texture, glossy 3D, oil-paint microdetail, individual tiny scale tessellation, airbrushed blur, scratchy sketch lines, uniform heavy black outline, noisy paper grain or dense facets. Limit scales to a few defining large shapes and imply the rest through color masses. Each species independently recognizable at thumbnail size. High anatomy clarity. No writing or watermark.",
+    "tramXaPrompt": "Use case: stylized-concept.\nCreate ONE original SINGLE-CREATURE full-body concept painting for Ashborne: TRAM XA, an unmistakably fantastical ancient serpent that transmits tremors through the ground. This is a redesign, not an ordinary enlarged python. Show exactly ONE living limbless serpent, one head, one continuous fleshy body, one tapering tail, entirely visible with all silhouette tips contained.\nREFERENCE ROLES: Image1 is the approved Ashborne PAINT STYLE master only: large shaped light/mid/shadow planes, clear organic contours, restrained details, matte surfaces, strong living volume, atmospheric depth. Do not copy the lion, warrior, scenery or their anatomy. Image2 D&D Giant Constrictor Snake provides the continuous muscular snake anatomy ONLY, not its green python markings, upright rock-wrapped pose or rendering style. The new external osseous anatomy below is an original fantasy design, not a claim about the D&D creature.\nDESIGN IDENTITY: A deep charcoal-violet muscular snake with a warm gray-ivory external osseous framework growing organically ON TOP of its living skin. Keep a complete solid continuous soft body beneath the framework. These are healthy integrated body structures, NOT an undead skeleton, skull mask, exposed internal ribs, missing flesh, costume or jewelry.\nHEAD: low broad recognizably serpentine head with intact dark violet living face, closed mouth and a small amber eye. A striking natural bony cranial CREST grows back from the crown into THREE large backward-curving branches, forming one organic crown-like silhouette. Broad clean sturdy curved branches, not a row of many tiny spikes. The crest is anatomically fused at its root to the skull, with skin transition at the base. No actual worn crown, no dragon whiskers, no mammal ears.\nBODY: approximately SIX widely spaced large paired BONE ARCHES anchored along the upper back of the thick front and middle body. Each arch curves out and around the sides like an open protective rib-hoop, ending near the lower flanks without becoming legs or touching the ground as feet. The arches have a small clear air gap above parts of the violet skin, showing that they wrap OUTSIDE a fully intact body, joined at their dorsal roots. Visible large spaces of living violet flank between neighboring arches. Irregular organic size progression, biggest near front third, smaller toward tail; do not mechanically repeat dozens of identical segments. Keep the body soft, muscular and flexible between arches. The last tail section is slender, flesh-covered and mostly free of hoops. Broad gray-ivory belly scutes underneath make a grounded contact strip. Surface details sparse and selective; avoid individual tiny scale mosaics. Bone surfaces smooth weathered matte warm ivory with large tan shadow planes, not dirty porous horror bones.\nPOSE / COMPOSITION: landscape single subject, filling most of the frame with breathing room. Slight elevated three-quarter view. Head in foreground left-of-center held low but clear above the stone, showing the three-branched crest. One thick grounded S-shaped turn curves toward back right, another loose turn returns into a tapering tail visible at far right. A continuous anatomically readable body path, no disconnected loops, duplicate head or extra tails. Broad belly and side sections contact stone; NOT hovering. The head crest and external rib-hoops must stand out clearly against the background. Quiet alert primeval animal presence, capable and imposing.\nSCENE: only a simple blue-slate stone floor and low-contrast misty cavern shapes, nothing covering body. Soft directional light from upper left, living violet body differentiated from warm ivory framework, small amber eye. No other animals, no people, no props, no action scene. No magical rings, glow, lightning, floating rocks, crystal ornaments, runes or particles. Tremor power remains unchanged and is suggested by low ground-contact stance, not newly added visual powers.\nSTYLE STRICT: match Image1's stylized 2D game painting, confident broad painted color planes, 3-5 main value groups per material, substantial organic anatomy, clear silhouette at thumbnail size, selective hard edges and soft atmospheric edges. Not photoreal, not glossy 3D, not airbrushed muddy realism, not intricate oil painting, not tiny-scale texture, not pencil hatching, not heavy uniform outlines, not overly faceted triangles. NO text, labels, borders, dossier panels, watermark, alternate angles or extra creatures."
+  },
+  "notes": [
+    "Chấn Giáp source image is preserved intact to retain the exact approved drawing; its right-hand old green snake is superseded by tram-xa-art.png.",
+    "Snail concept reserved for possible later lineage, not included in these two species.",
+    "No full Dex sheet, presence-sign or life-scene illustrations approved; no sprite, animation, rig, runtime verification or game-code integration."
+  ]
+}

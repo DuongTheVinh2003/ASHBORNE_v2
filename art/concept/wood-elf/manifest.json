@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-30",
+  "asset": "Mộc tiên tộc — Wood Elf",
+  "status": "concept_approved",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit.\nInput 1 is the EXACT EXISTING TEXT-FREE DOSSIER ART TO EDIT. Input 2 is the binding Ashborne painting style.\nThe user rejects the near-identical male/female faces. Their request for a shared ELF EAR STRUCTURE never meant identical faces, hair, eyes, noses, jaws or entire bodies. Shared racial identity must coexist with individual variation. Revise ONLY the MAIN DUO's HEAD/FACE/LOCAL HAIR and the SAME PEOPLE'S faces in the LOWER-RIGHT everyday-life vignette. Keep layout, central body placement/scale, clothes, body pose, books/weapons, ear TYPE, all other panels, plain paper and all blank typography bands unchanged as closely as possible.\nABSOLUTE REQUIREMENT: two clearly different adult identities, not twins and not the same androgynous face with a changed braid. Distinguish at least brow shape, eye shape/spacing, nose length/bridge, cheek mass, lower-face length, jaw and chin. Use controlled adult sexual dimorphism AND individual-specific differences, not caricature or hypersexualization. Both are equally dignified and adult, with calm neutral reserved expressions, heads level, no sneer, haughty raised chin or contempt. Identity difference must remain obvious when hair is ignored.\nThe shared pointed fleshy ear STRUCTURE is the only part explicitly fixed for both; preserve the ONE ear study, not duplicate male/female ear panels. The right eye/nose/forehead studies are examples of an individual's anatomy, NOT immutable traits of the whole people. Keep them as representative crops, not full portraits, and compatible with one of the revised adults.\nAll repeated people in the lower-right vignette must visibly retain their own new face proportions, noses, brows and hairstyles, even at small scale. Do not leave the life-vignette pair as the old same-face twins.\nMaintain binding approved-scene rendering: organic large 2D hand-painted light/midtone/shadow masses, matte surfaces, selective edges, restrained detail. No photorealism, anime, 3D, linework-heavy makeover, extra portraits, figures, widgets, text, labels, glyphs, logos or watermark.\nNo other changes. This is a precise identity correction to two distinct adults, not a new page design or a change to racial lore. No baked-in text.\nWOOD ELF specifics: Keep the practical moss-green/ochre/brown forest clothes and copper/chestnut hair family; do not make them resemble the High Elf pair.\nMale: adult forest hunter with a broad weathered diamond face, strong cheekbones, a broad short jaw and slightly square chin, heavier irregular straight brows, deep-set narrow amber eyes, a wider bridge with a subtly crooked nose, and medium closed lips. A tiny healed brow scar is an individual recognition mark, not a racial trait. Keep tied-back chestnut hair with loose side braids.\nFemale: different adult forest hunter with an elongated oval face and a little more forehead, a narrow defined jaw and distinct pointed-but-natural chin, separated gently angled brows, larger rounded-almond muted gray-green eyes, a straighter slimmer longer nose than this male, and a different relaxed mouth shape. Keep her long practical braid, with a distinct hairline and individual cheek structure. Do not reproduce the male's jaw, nose or brow on her face.\nIn the lower-right woodland scene, the man tending the sapling and the woman repairing the bow must have their own revised identities. Keep the actions, clothes, tools and environment.",
+  "references": [
+    {
+      "path": "art/style-reference/approved-scene-v2.png",
+      "role": "binding overall painting style"
+    },
+    {
+      "path": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+      "role": "approved dossier layout and finish, not Wood Elf identity"
+    }
+  ],
+  "sourceFiles": [
+    "Ashborne-Chung-toc-va-Binh-chung.md (profile 03)",
+    "worldbuilding/races-and-native-fauna-v01-2026-11-27/Nhanh-NPC-thieu-so.md (Cổ Lâm branches)",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23",
+    "Ashborne-Style-Art-Chung.md",
+    "QUY_TAC_LAM_VIEC.md updated 2026-11-30"
+  ],
+  "typography": {
+    "family": "Actual Ashborne Veil v0.3 TTF",
+    "source": "art/fonts/ashborne-veil-v03/",
+    "title": "Italic",
+    "smallLabels": "Medium",
+    "body": "Regular"
+  },
+  "deliverables": {
+    "art": "moc-tien-toc-art.png",
+    "typesetting": "moc-tien-toc-sheet.html",
+    "sheet": "moc-tien-toc-sheet.png"
+  },
+  "proposalNotes": [
+    "Only the ear structure is shared by explicit instruction; face and other traits may vary by sex and individual.",
+    "Distinct eye, brow, nose, cheek, jaw and chin combinations; consistent identities in repeated scenes.",
+    "Cộng sinh is specific to certain Cổ Lâm NPC branches.",
+    "Anatomy crops are individual examples, not universal face templates."
+  ],
+  "filePolicy": "Updated existing files; no new version, font copy or backup created. No game code changes.",
+  "verification": {
+    "date": "2026-11-30",
+    "status": "weapons_revised_for_user_review",
+    "sharedTraits": "Elven ear structure only as explicitly fixed; racial identity is not 100% identical appearance",
+    "individualVariation": "Distinct eye/brow/nose/cheek/jaw/chin combinations, with the same identities repeated in daily-life scenes",
+    "outputPixels": [
+      2048,
+      3072
+    ],
+    "renderedInspection": "Passed: final full sheet inspected. Slender adult male/female identities retained in main and daily-life figures; sword/bow/magic equipment follows this lineage. No heavy blunt weapon on any main figure or equipment panel. Actual Veil typography, full bodies, labels and captions checked.",
+    "generation": "built-in image_gen",
+    "newBackupsCreated": false,
+    "newVersionFoldersCreated": false,
+    "gameCodeChanged": false,
+    "layout": {
+      "overlaps": [],
+      "overflow": [],
+      "fonts": [
+        true,
+        true,
+        true
+      ]
+    },
+    "sheetSha256": "b871d9e04e1ff38a79d52b339e363aea121bca229196659c8d70e94199f6745b"
+  },
+  "lastUpdatedDate": "2026-11-30",
+  "faceCorrection": "Common ear structure is not an identical face rule. Separate adult identities in main figures and everyday-life scene. Anatomy crops are individual examples; same-sex individuals can vary.",
+  "inputTargetSha256BeforeEdit": "78A40CD5E09788A7B268509C49539E8DABBC691D37DA571BF6AB77EA646CC938",
+  "lastEdit": {
+    "date": "2026-11-30",
+    "mode": "built-in image_gen edit",
+    "prompt": "Use case: precise-object-edit. EDIT ONLY the first reference image, the existing ELF dossier art plate. Second reference is Ashborne binding painting STYLE ONLY: hand-painted 2D, controlled large light/mid/shadow masses, matte materials, selective edges, restrained detail. Do not copy warrior/lion subjects.\nKeep the source portrait 2:3 layout, blank warm ivory title band and left text column, two adult full bodies, habitat, emblem, biological column and daily-life vignette. Keep the male and female's DIFFERENT facial identities, skin/hair/ears, slim agile adult body proportions, clothing and quiet level-headed expressions. They are elves with ordinary humanoid scale, not bulky giants. Never give both people the same face. Retain separate identities in the daily-life scene. ONE shared ear sample, isolated facial crops, no portrait panels.\nONLY update carried weapons/magic cues and bottom-left equipment as specified. ABSOLUTELY NO MACE, CLUB, MAUL, WARHAMMER, GIANT SHIELD OR HEAVY BLUNT WEAPON. Wands have thin shafts and TINY crystal tips, NOT big round stone striking heads. Elf roles here are spellblade, mage, archer, with occasional light spear. Clear light elegant weapon silhouettes, not exaggerated heavy giant weapons.\nNo text, labels, numbers, runes, lettering, watermark or new frame. Keep every painting inside its existing slot; keep empty gaps for real font typography. Bottom paintings stay around y1220-1450 on a 1024x1536-equivalent canvas, captions band below remains blank. No all-body glow or excessive effects, no extra figures, no cropped feet, no duplicated limbs.\nWOOD ELF specific target: chestnut-haired mature male with broad weathered diamond face and the distinct long-braided woman with longer oval face, moss/ochre forest clothing. Keep exact identities and body shapes.\nMAIN FIGURES: keep their BOWS and QUIVERS as the foremost role cues, hands relaxed. Ensure each visible sidearm is a LIGHT SHORTSWORD in a slender sheath, not an axe/mace/giant weapon. Keep both full-body silhouettes and faces.\nBOTTOM LEFT: one elegant functional LONG BOW, several ARROWS and a LIGHT STRAIGHT SHORTSWORD. Remove the old foreground spear from this particular equipment assortment so archery is the primary silhouette; occasional light spears remain allowed in elven culture, not needed in this illustration. Keep equipment slim and suited to dexterity. No chunky shields or blunt heads.\nKeep the sapling-tending male and bow-maintaining female in the lower-right scene, all faces distinct and consistent, all other panels unchanged.",
+    "references": [
+      {
+        "path": "art/concept/wood-elf/moc-tien-toc-art.png",
+        "role": "edit target before in-place update",
+        "sha256BeforeEdit": "daf11c81ab91ac7d57fe17968e8ba1b6e173794ddd02116353ad9076329c8f80"
+      },
+      {
+        "path": "art/style-reference/approved-scene-v2.png",
+        "role": "binding painting style"
+      }
+    ],
+    "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d69-15f5-7843-a7a6-796b49d1a3d5\\exec-36c482d1-df45-468c-ac5c-a8cdf0d79148.png",
+    "roleDirection": "Cung thủ; cung, tên và kiếm nhẹ. Giáo nhẹ là lựa chọn tùy trường hợp.",
+    "researchReferences": [
+      "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/races#Elf",
+      "https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Elf"
+    ],
+    "status": "weapons_revised_for_user_review"
+  },
+  "roleDirection": "Cung thủ; cung, tên và kiếm nhẹ. Giáo nhẹ là lựa chọn tùy trường hợp.",
+  "weaponArtPolicy": "Slender swords, bows and magical weapons/foci; occasional light spear. No heavy blunt weapons or giant body proportions.",
+  "conceptApproval": {
+    "date": "2026-11-30",
+    "by": "user",
+    "scope": "P1 visual concept",
+    "sheetSha256": "b871d9e04e1ff38a79d52b339e363aea121bca229196659c8d70e94199f6745b"
+  }
+}

@@ -1,0 +1,1867 @@
+{
+  "version": "3.0",
+  "date": "2026-11-27",
+  "status": "Danh mục Dex thiết kế hiện hành cho phần bản địa bổ sung; nội dung tên, năng lực và phân bố là thiết kế có thể tinh chỉnh.",
+  "userRequirements": {
+    "commonDragonForms": [
+      "Dragon",
+      "Drake",
+      "Wyvern"
+    ],
+    "otherDragonForms": "Hiếm, rải rác trong thế giới; không phủ đều mọi vùng.",
+    "additionalHabitats": [
+      "dưới nước",
+      "bay trên trời",
+      "dưới đất"
+    ],
+    "maxSpeciesPerAdditionalHabitat": 5,
+    "skyClarification": "Người dùng xác nhận nhóm trên cao là sinh vật bay trên trời.",
+    "dragonReferenceScope": "12 nhóm rồng và long thú theo danh mục vừa thảo luận từ hai ảnh người dùng.",
+    "manyVariantsForCommonDragons": true,
+    "variantImplementation": "8 Dragon, 10 Drake, 8 Wyvern là số lượng triển khai do Codex đề xuất; chỉ dẫn người dùng là ba nhóm có nhiều biến thể.",
+    "mountedCombatClarification": "01/12/2026: Drake chậm, bền bỉ, chịu đòn tốt; chiến binh dùng vũ khí cán dài cưỡi càn quét tuyến trước. Wyvern thiên tốc độ; pháp sư hoặc cung thủ kỹ năng cao cưỡi tập kích tuyến sau. Thiết lập Ashborne do người dùng xác định.",
+    "remainingDragonGroups": "01/12/2026: Chín nhóm rồng/long thú còn lại không hợp tác với con người; hồ sơ có một cảnh sinh hoạt tự nhiên, không chia hai khung.",
+    "dragonConceptApproval": "01/12/2026: Người dùng chốt toàn bộ 12 hồ sơ phác tĩnh, gồm Hỏa tích đầu rồng mới nhất; chưa bao gồm animation/runtime."
+  },
+  "summary": {
+    "primaryProfiles": 24,
+    "dragonAndDragonkinGroups": 12,
+    "commonDragonGroups": 3,
+    "rareDragonGroups": 9,
+    "waterSpecies": 4,
+    "skySpecies": 4,
+    "undergroundSpecies": 4,
+    "commonDragonVariants": 26,
+    "variantsByGroup": {
+      "Dragon": 8,
+      "Drake": 10,
+      "Wyvern": 8
+    },
+    "dexDesignRecords": 50,
+    "additionalPrimaryGroupsSinceV02": 4,
+    "reusedDrakeFamily": 1,
+    "globalOfficialSpeciesCount": null
+  },
+  "policies": {
+    "dragonClassification": "12 nhóm rồng và long thú dùng cho Ashborne. Danh mục 8 nhóm trước được mở rộng bằng Hải long, Coatl, Cockatrice và Salamander.",
+    "counting": "24 hồ sơ nền + 26 biến thể = 50 mục thiết kế. Nhóm hình thể và biến thể không cộng thành 50 loài sinh học độc lập.",
+    "drakeReuse": "Dùng lại DRK hiện có; không cộng thêm một họ Drake vì đổi tên hoặc làm rõ vai trò.",
+    "geographicSpread": "Chỉ phân bố tại sinh cảnh phù hợp; không bắt buộc mỗi vùng có đủ các loài hoặc một biến thể riêng.",
+    "regionalVariants": "Arctic Dragon và Feydragon là hai nhánh Dragon có mã riêng. Long quy hoặc tên môi trường khác chưa tự được thêm nếu chưa có hồ sơ.",
+    "realmAccess": "Các vị trí nhiều cõi chỉ là phương án quần thể cư trú; không cho cá thể tự mở cổng. Quần thể Linh giới phải đủ sức và được cõi chấp nhận; quần thể Âm giới phải chịu được hắc ám.",
+    "ancestors": "Không gán về 54 thủy tổ, không biến các dạng rồng thành tổ tiên mới của Long nhân hoặc mặc định thuộc năm tồn tại thời kỳ đầu.",
+    "population": "Đông/thưa là thiết kế định tính, chưa có số dân hoặc xác suất xuất hiện.",
+    "historicalDex": "Không cộng 50 vào 541 hồ sơ lịch sử để công bố tổng loài. Drake dùng lại họ DRK, các Ấn Thú dưới nước đã có không được thêm trùng.",
+    "previousSuggestions": "Các gợi ý chat như Kelpie, Basilisk, Mandrake hoặc Đỉa hắc khí chưa tự được thêm nếu không có trong danh mục lần này.",
+    "manyVariants": "Biến thể dựa trên sinh cảnh và cách sống; cùng một biến thể có thể ở nhiều địa danh. Không phủ đủ mỗi vùng một biến thể.",
+    "oldDrakeVariants": "10 nhánh Drake trong v03 là bộ đang sử dụng cho phần bản địa. 58 biến thể theo địa danh ở v01 là kho đề xuất cũ để đối chiếu, không tự cộng hoặc triển khai song song.",
+    "size": "Chưa chốt kích thước số học, kích thước ngang đảo hoặc tăng kích thước các Ấn Thú trong lần bổ sung này.",
+    "combatPriority": "Dragon, Drake và Wyvern chủ yếu phục vụ chiến đấu cạnh con người. Các công dụng dân sinh trước đây là công dụng phụ; vận chuyển và các tiện ích khác thường do Drake đảm nhiệm."
+  },
+  "references": [
+    "../../Ashborne-Khung-Tam-Gioi-Da-Chot-2026-11-27.md",
+    "../native-expansion-v02-2026-11-27/native-catalog.json",
+    "../races-and-native-fauna-v01-2026-11-27/world-populations.json",
+    "../reference/dragon-types/sources.json"
+  ],
+  "entries": [
+    {
+      "id": "NATIVE-DGN",
+      "group": "dragon",
+      "name": "Dragon — Rồng có cánh",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Bốn chân và một đôi cánh riêng; có nhiều kích thước trưởng thành, không mặc định mọi cá thể khổng lồ.",
+      "abundance": "Một trong ba dạng đông nhất; nhiều quần thể hoang và cộng đồng hợp tác với cư dân.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "habitat": "Thung lũng nhiều thức ăn, sườn núi có chỗ làm tổ, khu nuôi rộng gần tuyến vận tải.",
+      "proposedLocations": [
+        "W: Eldavar",
+        "W: Vaelun",
+        "W: Orvath",
+        "W: Namarai",
+        "L: Bạch Thạch — chỉ quần thể được chấp nhận",
+        "U: Cựu Đô — chỉ quần thể chịu được hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Bay mang tải và giữ năng lượng môi trường trong một cơ quan chuyên hóa; khả năng phóng lực tùy dòng, không mặc định tất cả phun lửa.",
+        "limit": "Mang nặng làm giảm sức bay; dùng năng lực cần ăn và nghỉ. Cá thể nhỏ không kéo được tải của cá thể lớn."
+      },
+      "dailyLifeRole": "Chở hàng giữa các thành, cứu hộ và nâng vật liệu ở nơi đường bộ bị cắt. Các dòng điều khiển tốt nhiệt hoặc hơi nước có thể hỗ trợ xưởng nghề.",
+      "relationshipWithPeople": "Những cá thể giao tiếp và hiểu thỏa thuận là đối tác được thương lượng. Cá thể ít khả năng giao tiếp được huấn luyện phù hợp; không mặc định mọi con là gia súc.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "phổ biến",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/dragon/dragon-sheet.html",
+        "sheet": "../../art/concept/dragon/dragon-sheet.png",
+        "behaviorSceneCount": 2,
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "fda373446bfef4495a7ffafcc6d6ecb5e92933fd1117adc01affc7bb200169cb",
+          "artSha256": "ff850c26bffff6b682bc423aa51df402e849eae4fedc7f63aaa8b4d942b11c42",
+          "sourceSha256": "f9915ef5191412685ef08b0fd95f1fcb2bc46fc3a8959e0cb950e253dfbd214d",
+          "behaviorSha256": "139321343e247572e1566b43f0fc2bed1424a8364db931fbdda2daf91365a5e5"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-DRK",
+      "group": "dragon",
+      "name": "Drake — Tiểu long",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Bốn chân, không cánh, cỡ nhỏ đến vừa; cùng họ DRK đã có trong bản địa v01.",
+      "abundance": "Đông nhất trong các dạng rồng sống sát khu dân cư; vẫn có nhiều quần thể hoang.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "habitat": "Đồng cỏ, đồi, bìa rừng, chân núi và một số hang lớn.",
+      "proposedLocations": [
+        "W: Eldavar",
+        "W: Vaelun",
+        "W: Orvath",
+        "W: Sarqesh — sinh cảnh có nguồn thức ăn",
+        "W: Namarai",
+        "L: Lộc Uyển — quần thể được chấp nhận",
+        "U: U Sơn — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm rung qua chân và định hướng bằng mùi; một số dòng có năng lực môi trường nhỏ, giữ mô hình thích nghi đã có.",
+        "limit": "Chỉ cảm được rung gần qua nền liên tục; không phát hiện mọi nguy hiểm hoặc tìm được mọi người mất tích."
+      },
+      "dailyLifeRole": "Công dụng phụ: Giữ đàn, tìm người, kéo xe nhẹ và hỗ trợ khảo sát đường hầm. Không chuyển toàn bộ Drake nhỏ thành rồng kéo tải nặng.",
+      "relationshipWithPeople": "Chủ yếu làm thú cưỡi chiến đấu tuyến trước: chậm nhưng bền bỉ, chịu đòn tốt, thường do chiến binh dùng vũ khí cán dài cưỡi càn quét. Chỉ cá thể đủ tầm vóc/thể lực mới mang người cưỡi. Có giống nuôi và quần thể hoang; có thể gây hại gia cầm nếu thiếu quản lý.",
+      "existingFamilyRef": "races-and-native-fauna-v01-2026-11-27/world-populations.json#nativeFamilies.DRK",
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "phổ biến",
+      "combatRole": {
+        "mount": true,
+        "emphasis": "Chậm, bền bỉ, chịu đòn tốt",
+        "target": "Tuyến trước",
+        "rider": "Chiến binh cầm vũ khí cán dài",
+        "source": "Người dùng, 01/12/2026"
+      },
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/drake/drake-sheet.html",
+        "sheet": "../../art/concept/drake/drake-sheet.png",
+        "behaviorSceneCount": 2,
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "d2f9237dd7379deba97df34203a0b4ce85dbcbe001aa653df3066b42872d9321",
+          "artSha256": "b1e39c351a5e0bdd07be34d8e50e35e3efcb57d665c3aa15c68ef5558eee1de5",
+          "sourceSha256": "30d1d43f590f37eef7a3471005e37b99cd5842c9f891a80bb1e615f6d11bd182",
+          "behaviorSha256": "ba964cfcdbc3af71bedd65e8e2b318338b0ad68fa06c5582bfcf167c2969928d"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-WYV",
+      "group": "dragon",
+      "name": "Wyvern — Phi long hai chân",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Hai chân sau và hai chi trước biến thành cánh; móng cánh dùng bám vách, không có thêm đôi tay.",
+      "abundance": "Một trong ba dạng đông nhất; thường gặp dọc núi, bờ biển và các tuyến bay có điểm nghỉ.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "habitat": "Vách núi, bờ biển cao và đảo có luồng khí nâng.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Orvath",
+        "W: Eldavar",
+        "W: Vaelun",
+        "L: Ngân Phong — quần thể được chấp nhận",
+        "U: U Sơn — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm luồng khí và lượn rất tiết kiệm sức, cất cánh tốt ở địa hình có gió nâng.",
+        "limit": "Khó mang tải nặng; bão, thương tích cánh hoặc thiếu chỗ đáp làm gián đoạn tuyến bay."
+      },
+      "dailyLifeRole": "Công dụng phụ: Đưa thư, chở người trên chặng phù hợp, trinh sát và chuyển thuốc tới vùng khó tiếp cận.",
+      "relationshipWithPeople": "Chủ yếu làm thú cưỡi chiến đấu thiên tốc độ, tập kích tuyến sau; thường do pháp sư hoặc cung thủ kỹ năng cao cưỡi. Quần thể hoang bảo vệ tổ. Độc đuôi chỉ thuộc một số nhánh nếu phát triển sau.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "phổ biến",
+      "combatRole": {
+        "mount": true,
+        "emphasis": "Tốc độ",
+        "target": "Tuyến sau",
+        "rider": "Pháp sư hoặc cung thủ kỹ năng cao",
+        "source": "Người dùng, 01/12/2026"
+      },
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/wyvern/wyvern-sheet.html",
+        "sheet": "../../art/concept/wyvern/wyvern-sheet.png",
+        "behaviorSceneCount": 2,
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "28fc53cde5dcd91af3ccfb7bb3907b2770cf50a6dda907db7d89fb9aa1d5b753",
+          "artSha256": "b878796ad98e89304d715016e2b98952983f124ca6606b16951dce6e0f8f7ec3",
+          "sourceSha256": "8084263855db8deae9acc79ba00c5f7a68aa0ee534693e654e62a54d7f065cf8",
+          "behaviorSha256": "809deb82763d5f3814512fb2d6a45bf380e2ebef48ae353c2f4e4bff57990958"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-WRM",
+      "group": "dragon",
+      "name": "Wyrm — Rồng thân rắn",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Thân dài, không chân và không cánh; dạng cơ bản sống trong nền đất hoặc những khoảng ngầm rộng.",
+      "abundance": "Hiếm, mật độ thấp; mỗi khu thích hợp chỉ có số ít cá thể.",
+      "diet": "Con mồi dưới đất, xác hữu cơ và một phần vật chất giàu năng lượng; không sống chỉ bằng đá thường.",
+      "habitat": "Tầng đất sâu, hang lớn và một số lòng chảo khô.",
+      "proposedLocations": [
+        "W: Sarqesh",
+        "W: Krynd — tầng đất sâu có nguồn mồi",
+        "U: U Sơn"
+      ],
+      "adaptivePower": {
+        "effect": "Dùng rung động làm rời nền đất quanh thân, tạo đường di chuyển qua lớp vật liệu tương đối mềm.",
+        "limit": "Không xuyên tức thì qua mọi đá cứng; đào dài tốn năng lượng và có thể gây sụt nền."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người. Đường đi có thể lộ mạch nước/khoáng nhưng đó là hệ quả tự nhiên, không phải giúp cư dân. Cư dân khoanh vùng tránh; nguy hiểm khi bị chặn đường hoặc thiếu mồi.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/wyrm/wyrm-sheet.html",
+        "sheet": "../../art/concept/wyrm/wyrm-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Thân không chi/cánh; rãnh trườn và cửa đào; đào luồn theo con mồi.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "3daf442cc7b3bbf5c7d687f4fec599b49a2601f857f5b1079939f238b0a5e231",
+          "artSha256": "fb8c049a005a19f037db5cc6b4d55156eced9ba8f335212941ab8fb249cf6f1a",
+          "sourceSha256": "631a9b6b592dc425601474c3b8962b1545887740c8e0706fa5a714e5ff6c26e9"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-LND",
+      "group": "dragon",
+      "name": "Lindworm — Rồng hai chân không cánh",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Thân dài, một đôi chân trước khỏe, không cánh; dùng thân quấn để bám và đỡ trọng lượng.",
+      "abundance": "Hiếm, các quần thể cách xa nhau.",
+      "diet": "Thú rừng, cá ở hang nước và động vật kích thước vừa.",
+      "habitat": "Rừng rễ lớn, khe núi ẩm và hang đá có lối rộng.",
+      "proposedLocations": [
+        "W: Vaelun",
+        "W: Orvath — đai rừng",
+        "U: Rừng Hóa Thạch"
+      ],
+      "adaptivePower": {
+        "effect": "Bám nền và truyền lực co siết mạnh qua thân; lớp vảy có thể cứng lên khi ép sát nền khoáng thích hợp.",
+        "limit": "Lúc tăng giáp di chuyển chậm; cần tiếp xúc nền và không duy trì lâu khi đói."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất kéo vật hoặc cứu sập. Thường tránh người; dấu vảy và đường trượt giúp nhận biết lãnh địa.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/lindworm/lindworm-sheet.html",
+        "sheet": "../../art/concept/lindworm/lindworm-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Hai chân trước, không cánh/chân sau; dấu ngón xen rãnh thân; quấn rễ rình thú.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "8f60a504363ad70fd22d13ae0c53cd2d3c4d5cae70dc6899dbc05a071e842c0b",
+          "artSha256": "348dfbe9efbc52b513e4649b244c44cb524318adbe9a5fc4e098d0ffa518d5f0",
+          "sourceSha256": "17d9030add15ce53f2cddda9322470fdfcb186245f00a98a15ec53aa0e4073ae"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-AMP",
+      "group": "dragon",
+      "name": "Amphiptere — Rồng cánh không chân",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Thân dài không chân, một đôi cánh; đuôi có thể quấn khi nghỉ.",
+      "abundance": "Hiếm, chỉ gặp trên một số hành lang gió.",
+      "diet": "Cá, chim nhỏ và sinh vật tầng không.",
+      "habitat": "Hẻm gió, vách biển và rìa đảo mây.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Eldavar — hẻm núi",
+        "L: Vân Hải"
+      ],
+      "adaptivePower": {
+        "effect": "Bẻ luồng gió sát thân để đổi hướng đột ngột khi bay.",
+        "limit": "Chỉ tác động gần thân; không tạo hoặc dập được bão lớn."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất dẫn đoàn bay. Lộ trình di cư có thể phản ánh khí lưu đổi mùa; nhạy với việc xâm phạm nơi nghỉ.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/amphiptere/amphiptere-sheet.html",
+        "sheet": "../../art/concept/amphiptere/amphiptere-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Không chân, đôi cánh màng; vệt tì trên gờ; quấn đuôi mở cánh đón gió.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "e054f625318a0b04fc8ba6e55d75adaf74547e47e38e2dd144209cba3f4d0b02",
+          "artSha256": "4f01017451221e1416a4d5adbf36ae5f9861bc6d561d4153dfaea3edfa645907",
+          "sourceSha256": "fe5c21539224f7e6981576de1ffde1e590f567b76502e3264521bb3e32027e64"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-LNG",
+      "group": "dragon",
+      "name": "Long — Rồng bay không cánh",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Thân dài, bốn chân, không cánh; bay nhờ cơ quan giữ và điều tiết linh lực.",
+      "abundance": "Hiếm, rải rác ở sinh cảnh có nguồn linh lực ổn định.",
+      "diet": "Cá và các nguồn thức ăn phù hợp; hấp thu linh lực hỗ trợ năng lực nhưng không tự thay mọi nhu cầu sống.",
+      "habitat": "Hồ cổ, thung lũng nhiều sương và núi cao có nguồn linh lực.",
+      "proposedLocations": [
+        "L: Hồ Linh Kính",
+        "L: Ngân Phong",
+        "W: Orvath — hồ núi",
+        "W: Eldavar — thung lũng thích hợp"
+      ],
+      "adaptivePower": {
+        "effect": "Nâng thân bằng linh lực, điều hướng hơi nước và dòng nước trong phạm vi hữu hạn.",
+        "limit": "Nguồn yếu khiến bay thấp hoặc phải đáp; không gọi mưa tùy ý trên cả lục địa."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất dẫn nước, bảo vệ hồ hoặc cứu người theo thỏa thuận. Sống độc lập; không tự là thần, tổ tiên Long nhân hoặc thực thể mở cõi.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/long/long-sheet.html",
+        "sheet": "../../art/concept/long/long-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Bốn chân, không cánh; dấu tại bờ hồ khi đáp; lượn sát hồ bắt cá.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "b8901f1fedb2b76b499cb30845f18953dbc0f1b444240b7c1b45637f6d428cd9",
+          "artSha256": "c0c2c1f49c73f43b26bc757dd5af9f6a8b470577428bb72f737eeaebf13b3faf",
+          "sourceSha256": "40c88b6c8be87a6e66c97619fce308d46a387f30589ae2389ea1aeae69df7a47"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-HYD",
+      "group": "dragon",
+      "name": "Hydra — Rồng nhiều đầu",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Một thân nặng, nhiều cổ và đầu, bốn chân, không cánh; trong phân loại Ashborne đề xuất là một dạng họ rồng.",
+      "abundance": "Hiếm, quần thể nhỏ và lãnh địa rộng.",
+      "diet": "Cá lớn, động vật đầm và xác; tái tạo làm nhu cầu thức ăn tăng mạnh.",
+      "habitat": "Đầm sâu, hồ có nhiều hang và vùng đất ngập nước ít người.",
+      "proposedLocations": [
+        "W: Vaelun — đầm sâu",
+        "U: Dạ Trạch"
+      ],
+      "adaptivePower": {
+        "effect": "Các đầu phối hợp canh giữ và săn mồi; có thể tái tạo đầu bị mất khi còn sống và đủ dinh dưỡng.",
+        "limit": "Tái tạo cần thời gian và thức ăn; tổn thương cơ quan sống còn vẫn gây chết. Không nhân đầu vô hạn ngay trong một nhát chém."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người. Cư dân tránh hoặc quản lý lãnh địa; nguy hiểm khi bảo vệ ổ. Nhiều đầu không mặc định nhiều nhân cách hay khả năng nói.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/hydra/hydra-sheet.html",
+        "sheet": "../../art/concept/hydra/hydra-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Một thân bốn chân, năm đầu tách rõ ở cá thể minh họa; dấu ngón sâu và vệt bụng/đuôi; phục trong đầm canh nhiều hướng.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "523b36182358911f0e65df3f5c77ae0d0958715c6101c439e4e7223503ad3759",
+          "artSha256": "41c2902680e518b0f129abec6d6b72e7879db837b80ac7b4e5f0a339f58f6c2c",
+          "sourceSha256": "6d809b031fa616fa4cefeef2a3790fc11cf3eca27dd8fd40a0930975ab3fe72b"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-SDR",
+      "group": "dragon",
+      "name": "Hải long — Sea Dragon / Sea Serpent",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Thân dài chuyên bơi, đuôi khỏe, các chi tiêu giảm hoặc thành vây; hô hấp thích hợp ở nước. Tách với Dragon ven biển vẫn có chân và cánh.",
+      "abundance": "Hiếm; số ít quần thể rải rác tại sinh cảnh phù hợp.",
+      "diet": "Cá, động vật biển và nguồn mồi lớn; mật độ phụ thuộc lượng thức ăn.",
+      "habitat": "Biển sâu, rìa thềm biển và một số hồ lớn có nguồn mồi phù hợp.",
+      "proposedLocations": [
+        "W: Đại dương Đông",
+        "W: Biển Phương Nam",
+        "W: ngoài Namarai",
+        "U: Hắc Hải — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Điều chỉnh áp lực nước gần thân để tăng tốc, giữ thăng bằng và làm dịu một khoảng sóng nhỏ khi nổi.",
+        "limit": "Không dập được bão trên cả vùng biển; săn và dùng lực đều cần hồi sức. Không mặc định mọi cá thể chịu được mọi độ sâu hay độ mặn."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất dẫn tàu. Sống hoang, cư dân tránh lãnh địa. Có cá thể lớn nhưng chưa ấn định số đo hoặc ngang kích thước đảo.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/sea-dragon/sea-dragon-sheet.html",
+        "sheet": "../../art/concept/sea-dragon/sea-dragon-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Thân bơi dài, cặp vây ngực và đuôi dẹt của mẫu phác; vệt thân tại hốc nghỉ; áp sát đàn cá quanh rạn.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "70c8ee9c3eda8a2076895d74cbabed228c0c6b99dc6c7449354fc86c2b1cc5e4",
+          "artSha256": "5c627a61dddd86b1bbd35f076c939ce5776e400f681bd4a530ec767c20565c50",
+          "sourceSha256": "0ea230e28fbb8113a5df6c4d28c7e76bb7565e1dcc3bcfef5d9f52b52c536295"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-CTL",
+      "group": "dragon",
+      "name": "Coatl — Rồng lông vũ",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Thân dài phủ lông vũ, cánh có lông, không chân trong phương án Ashborne; khác Amphiptere vảy và cánh màng.",
+      "abundance": "Hiếm; số ít quần thể rải rác tại sinh cảnh phù hợp.",
+      "diet": "Chim, cá, động vật nhỏ và thức ăn tùy sinh cảnh; linh lực hỗ trợ khả năng cảm nhận.",
+      "habitat": "Tầng tán rừng cao, thung lũng ẩm và một số rừng linh.",
+      "proposedLocations": [
+        "W: Vaelun — rừng cao",
+        "L: Thiên Diệp",
+        "L: Cổ Linh Lâm"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm biến động khí lưu qua lông; dải lông tích linh quang có thể phát tín hiệu định hướng ngắn giữa tán cây và sương.",
+        "limit": "Cần nguồn lực nạp lại; không thấy mọi vật xuyên núi hoặc ra lệnh cho mọi loài chim."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất dẫn đoàn hoặc tìm đường cho cư dân. Hiếm, khó tiếp cận. Tên Quetzalcoatl/Coatyl trên ảnh chỉ gợi ý hình thể, không tự nhập thần linh hoặc tín ngưỡng.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/coatl/coatl-sheet.html",
+        "sheet": "../../art/concept/coatl/coatl-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Không chân, đôi cánh lông vũ; lông rụng/vệt tì trên cành; quấn cành chăm lông.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "930d3ee4404ec1d783b03780aec6c8fe528a5856e86779d41d28a5fedc6a793f",
+          "artSha256": "182383f6358dc5d383cc795e5362163bde9363a22bea65d23e8ce06c8aa93ad2",
+          "sourceSha256": "b216421fc9ca1e23a5ef730f4118e97fbc88a86ebe633ff304289c098800d64d"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-COC",
+      "group": "dragon",
+      "name": "Cockatrice — Kê long",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Long thú có mỏ, mào, hai chân có vuốt, cánh và đuôi dài mang vảy; hình thể có đặc điểm chim, chưa chốt nguồn gốc lai.",
+      "abundance": "Hiếm; số ít quần thể rải rác tại sinh cảnh phù hợp.",
+      "diet": "Hạt, động vật nhỏ và côn trùng; tùy dòng có thể thiên săn mồi.",
+      "habitat": "Bìa rừng khô, bụi đá và ruộng cũ ít người.",
+      "proposedLocations": [
+        "W: Eldavar — bìa rừng",
+        "W: Vaelun — miền khô",
+        "W: Sarqesh — vùng có cây bụi"
+      ],
+      "adaptivePower": {
+        "effect": "Tuyến miệng tạo chất gây co cứng cơ tạm thời qua vết cắn hoặc cào bị nhiễm dịch.",
+        "limit": "Cần tiếp xúc và đúng liều; nạn nhân không tự biến toàn thân thành đá chỉ vì nhìn thấy. Dùng độc liên tục làm tuyến cạn."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất nuôi nghiên cứu dược chất. Cư dân tránh ổ. Không là gia cầm phổ thông hay mặc định hậu duệ của một Ấn mang hình chim/rắn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/cockatrice/cockatrice-sheet.html",
+        "sheet": "../../art/concept/cockatrice/cockatrice-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Hai chân vuốt, mỏ/mào, cánh màng và đuôi vảy; dấu ngón khớp chân thật; xòe cánh bảo vệ ổ trước thú đến gần.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "6175941d40e475f0e55e3a9fb74484f5785d27d6446df6e291a8dbfcb78311c7",
+          "artSha256": "fa5b4d285311a92de9bda4711e36c9f410c875cdb68345a7b926cb6237d1bdbb",
+          "sourceSha256": "b3c693ba0750af281623077682322f390f11d9af8e865bd8afa68134006f3d64"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-SAL",
+      "group": "dragon",
+      "name": "Salamander — Hỏa tích",
+      "recordLevel": "nhóm rồng hoặc long thú",
+      "body": "Long thú nhỏ, bốn chân, không cánh; da giữ ẩm có dịch bảo vệ, khác giáp vảy Drake. Mẫu phác đã duyệt có ngực cao, vai khỏe, đầu rồng với sừng ngắn và mào da lưỡi lửa, đuôi cuộn cao.",
+      "abundance": "Hiếm; số ít quần thể rải rác tại sinh cảnh phù hợp.",
+      "diet": "Động vật nhỏ, nấm và thức ăn phù hợp; nhiệt là nguồn hỗ trợ chứ không thay dinh dưỡng.",
+      "habitat": "Khe đá địa nhiệt, rìa lò cổ và đất núi lửa có nơi nghỉ mát.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Sarqesh — điểm địa nhiệt",
+        "U: Hắc Nham — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Hút và giữ nhiệt trong cơ thể, tiết dịch chống bỏng rồi tỏa nhiệt có kiểm soát khi nghỉ.",
+        "limit": "Có ngưỡng chịu nhiệt, cần nước và chỗ nguội; không bơi trong mọi dòng dung nham hoặc cung cấp nhiệt vô hạn."
+      },
+      "dailyLifeRole": "Sinh hoạt tự nhiên tại sinh cảnh của loài; không có vai trò hợp tác với con người.",
+      "relationshipWithPeople": "Không hợp tác với con người; bỏ đề xuất nuôi gần lò, báo nhiệt và hỗ trợ nghề. Hiếm và kén sinh cảnh địa nhiệt; giữ thiết kế cơ thể Ashborne hiện hành trong khi đối chiếu ref.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "abundanceClass": "hiếm",
+      "cooperatesWithPeople": false,
+      "conceptBehaviorPanels": 1,
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/salamander/salamander-sheet.html",
+        "sheet": "../../art/concept/salamander/salamander-sheet.png",
+        "behaviorSceneCount": 1,
+        "description": "Đã duyệt bản đầu rồng mới nhất; giữ bốn chân, da có dịch bảo vệ và một cảnh điều hòa nhiệt tự nhiên.",
+        "runtimeValidated": false,
+        "approval": {
+          "date": "2026-12-01",
+          "source": "User: đẹp ngay chốt dàn rồng này nha",
+          "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+          "sheetSha256": "ce660c62226bf3f490b6ef168f1a78c7d646cad3ef3f0cb628bfe457cf5ec485",
+          "artSha256": "c54afbaace3edbb15cef4dfd30e6af20ef6196436717180c65412f7114cf795a",
+          "sourceSha256": "d114843328ea89a9ce5ad388c43fd243846f9cf3096c69056994381239927c9f"
+        }
+      }
+    },
+    {
+      "id": "NATIVE-AQ-MANTA",
+      "group": "water",
+      "name": "Cá đuối chuông",
+      "recordLevel": "loài bản địa",
+      "body": "Thân dẹt, vây rộng, dưới bụng có các khoang rung hình chuông.",
+      "abundance": "Thường gặp theo đàn tại một số vịnh và vùng biển có nguồn thức ăn.",
+      "diet": "Sinh vật phù du và động vật nhỏ trong nước.",
+      "habitat": "Vịnh có nước tương đối trong, thềm biển và rìa đảo.",
+      "proposedLocations": [
+        "W: Biển Nội Lục",
+        "W: bờ Namarai"
+      ],
+      "adaptivePower": {
+        "effect": "Phát xung âm cảm nhận vật cản; khi hoảng, tạo một đợt ép nước ngắn để đẩy kẻ săn ra xa.",
+        "limit": "Nhiễu âm lớn làm định hướng kém; xung ép nước không bảo vệ được cả con tàu."
+      },
+      "dailyLifeRole": "Cá thể quen người hỗ trợ tìm vật chìm và dẫn thợ lặn qua tuyến quen thuộc.",
+      "relationshipWithPeople": "Thường tránh đối đầu; đàn bị bao vây có thể làm bị thương người lặn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/bell-ray/bell-ray-sheet.html",
+        "sheet": "../../art/concept/bell-ray/bell-ray-sheet.png",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "description": "Thân dẹt, vây rộng, khoang rung liền mô bụng; mẫu phác có ba khoang. Đàn lướt quanh rạn, cá thể gần nghiêng lộ bụng. Cát bị đẩy chỉ là dấu hiệu lúc xung nước đang xảy ra.",
+        "runtimeValidated": false,
+        "presenceSign": "Đàn thường tụ tại nơi hai luồng nước giao nhau, giàu phù du. Khi dò đường, các khoang bụng cộng hưởng thành tiếng ngân chồng lớp như dàn chuông xa dưới nước; âm thanh báo đàn đang hiện diện.",
+        "presenceRevisionDate": "2026-12-01",
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier including revised ecological-presence artwork; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-AQ-CORAL",
+      "group": "water",
+      "name": "San hô di động",
+      "recordLevel": "loài bản địa",
+      "body": "Tập đoàn nhiều nhánh sống trên một đế mềm có thể bò rất chậm.",
+      "abundance": "Phổ biến cục bộ ở biển ấm phù hợp; không trải đều mọi biển.",
+      "diet": "Sinh vật phù du và vật chất lơ lửng.",
+      "habitat": "Rạn nông, đầm phá và bãi biển ấm ít sóng lớn.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Biển Phương Nam — vùng ấm"
+      ],
+      "adaptivePower": {
+        "effect": "Cả cụm đồng loạt đổi góc nhánh để dẫn dòng nước nhỏ và chuyển sang nơi có thức ăn, ánh sáng phù hợp.",
+        "limit": "Di chuyển rất chậm, dễ chết khi nước bẩn hoặc nhiệt thay đổi quá mạnh."
+      },
+      "dailyLifeRole": "Tạo nơi trú cho cá nhỏ; cư dân có thể hướng cụm về những đoạn bờ cần giữ bùn cát.",
+      "relationshipWithPeople": "Dễ bị khai thác quá mức; cần tránh để cụm bò vào luồng tàu.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/walking-coral/walking-coral-sheet.html",
+        "sheet": "../../art/concept/walking-coral/walking-coral-sheet.png",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "description": "Tập đoàn nhánh/polyps trên đế mềm, không gán đầu hoặc chân thú. Đế bò để lại vệt cát; cảnh chuyển tới nơi có dòng nước phù hợp và cá nhỏ trú trong nhánh.",
+        "runtimeValidated": false,
+        "presenceSign": "Cá nhỏ trú sát giữa các nhánh và chuyển theo khi cụm đổi chỗ, tạo một cụm cá tập trung nổi bật giữa khoảng đáy trống.",
+        "presenceRevisionDate": "2026-12-01",
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier including revised ecological-presence artwork; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-AQ-STAR",
+      "group": "water",
+      "name": "Sao biển khâu thương",
+      "recordLevel": "loài bản địa",
+      "body": "Thân dẹt nhiều tay mềm, mặt dưới tiết sợi keo sống.",
+      "abundance": "Không quá hiếm tại một số bãi đá, nhưng số cá thể dùng chữa trị có giới hạn.",
+      "diet": "Động vật đáy nhỏ và thức ăn giàu dinh dưỡng.",
+      "habitat": "Bãi triều, khe đá ngập và đầm nước mặn sạch.",
+      "proposedLocations": [
+        "W: bờ Namarai",
+        "W: bờ Biển Nội Lục"
+      ],
+      "adaptivePower": {
+        "effect": "Sợi keo kéo mép vết thương nông lại và hỗ trợ cầm máu khi được đặt đúng cách.",
+        "limit": "Cần giữ ẩm, cần ăn sau khi tiết keo; không mọc lại chi cho người, chữa độc toàn thân hoặc hồi sinh."
+      },
+      "dailyLifeRole": "Được các trạm cứu thương ven biển nuôi để sơ cứu, đi cùng kỹ năng của thầy thuốc.",
+      "relationshipWithPeople": "Dễ tổn thương khi ra khỏi nước lâu; không phải vật phẩm dùng vô hạn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/stitch-starfish/stitch-starfish-sheet.html",
+        "sheet": "../../art/concept/stitch-starfish/stitch-starfish-sheet.png",
+        "behaviorSceneCount": 1,
+        "sceneType": "first_aid_with_resident",
+        "description": "Mẫu phác năm tay dày, chân ống theo hàng và mô tiết keo ở mặt dưới. Vệt tiếp xúc nhỏ; cảnh thầy thuốc dùng sợi keo sơ cứu vết thương nông cho cư dân, có bát nước giữ ẩm.",
+        "runtimeValidated": false,
+        "presenceSign": "Dùng ít sợi keo sống gắn rong và vỏ vụn quanh miệng khe đá thành hốc trú. Các mối nối ngà bám vào vật liệu và đá là dấu hiệu nơi trú được duy trì.",
+        "presenceRevisionDate": "2026-12-01",
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier including revised ecological-presence artwork; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-AQ-SEAHORSE",
+      "group": "water",
+      "name": "Hải mã thủy tinh",
+      "recordLevel": "loài bản địa",
+      "body": "Cơ thể nhỏ có các mảng giáp trong mờ, đuôi quấn cỏ biển.",
+      "abundance": "Thường gặp cục bộ ở bãi cỏ biển lành mạnh.",
+      "diet": "Giáp xác rất nhỏ và sinh vật trôi trong nước.",
+      "habitat": "Cỏ biển, đầm phá nước trong và vùng kín sóng.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: vịnh kín ở Đại dương Đông"
+      ],
+      "adaptivePower": {
+        "effect": "Bẻ ánh sáng sát thân để hòa vào nước; khi theo đàn tạo ánh chớp giả làm kẻ săn đoán sai hướng.",
+        "limit": "Không vô hình trong mọi điều kiện; nước đục và va chạm gần làm lộ vị trí."
+      },
+      "dailyLifeRole": "Được nuôi quan sát như chỉ dấu bãi cỏ biển đang khỏe; mảnh giáp rụng có thể dùng làm đồ khảm nhỏ.",
+      "relationshipWithPeople": "Dễ suy giảm khi bắt quá nhiều; không sản xuất thủy tinh hoặc khoáng quý vô hạn.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "source": "../../art/concept/glass-seahorse/glass-seahorse-sheet.html",
+        "sheet": "../../art/concept/glass-seahorse/glass-seahorse-sheet.png",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "description": "Cơ thể nhỏ, mõm ống, đuôi quấn và giáp trong mờ trên lớp cơ thể sống. Dấu hiện diện là giáp rụng vướng cỏ; cảnh quấn cỏ biển bắt giáp xác nhỏ.",
+        "runtimeValidated": false,
+        "presenceSign": "Khi có bóng lớn đi ngang, đàn quấn cỏ biển tạo những chớp khúc xạ ngắn lệch vị trí thật. Một số đường thân và đuôi quấn vẫn hé lộ giữa cỏ.",
+        "presenceRevisionDate": "2026-12-01",
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier including revised ecological-presence artwork; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-SKY-CLOUDFISH",
+      "group": "sky",
+      "name": "Cá mây",
+      "recordLevel": "loài bản địa",
+      "body": "Thân thon, nhiều màng vây đón gió; có cơ quan cảm nhận linh lực giúp đàn giữ đội hình.",
+      "abundance": "Khá thường gặp tại những vùng mây thích hợp của Linh giới.",
+      "diet": "Sinh vật nhỏ trong tầng không và vật chất hữu cơ theo gió.",
+      "habitat": "Rìa đảo mây và các hành lang khí lưu có nguồn thức ăn.",
+      "proposedLocations": [
+        "L: Vân Hải",
+        "L: Ngân Phong — đai mây"
+      ],
+      "adaptivePower": {
+        "effect": "Cả đàn liên kết cảm nhận để chỉnh luồng khí sát vây và tránh kẻ săn theo nhóm.",
+        "limit": "Tách đàn lâu khiến định hướng kém; bão mạnh vượt khả năng điều chỉnh."
+      },
+      "dailyLifeRole": "Người dẫn đường quan sát đường đàn bơi để nhận biết luồng khí ổn định; là nguồn mồi cho thú săn tầng cao.",
+      "relationshipWithPeople": "Là quần thể đã có khả năng tồn tại và được Linh giới chấp nhận; không tự mở cổng cho người đi theo.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "art": "art/concept/cloud-fish/cloud-fish-art.png",
+        "source": "art/concept/cloud-fish/cloud-fish-sheet.html",
+        "sheet": "art/concept/cloud-fish/cloud-fish-sheet.png",
+        "gallery": "art/concept/flying-creatures.html",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "presenceSign": "Bóng vây đổi hướng dưới rìa mây. Tiếng màng vây rì rào báo đàn ở gần.",
+        "scene": "Đàn đón thức ăn quanh rìa đảo mây. Kiếm ăn theo khí lưu, không bơi trong nước.",
+        "runtimeValidated": false,
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier, latest simplified mythic revisions for Thunderbird/Phoenix; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-SKY-JELLY",
+      "group": "sky",
+      "name": "Sứa trời",
+      "recordLevel": "loài bản địa",
+      "body": "Túi thân nhẹ như chuông, nhiều tua; nổi bằng túi khí và cơ quan điều chỉnh sức nâng.",
+      "abundance": "Gặp theo mùa dọc một số bờ biển và vùng khí lưu ẩm.",
+      "diet": "Sinh vật rất nhỏ theo gió và bụi hữu cơ; cần nước ngưng tụ để giữ cơ thể.",
+      "habitat": "Tầng không thấp trên biển ấm và thung lũng ẩm.",
+      "proposedLocations": [
+        "W: Biển Phương Nam — tầng không",
+        "W: bờ Namarai",
+        "W: Vaelun — thung lũng ẩm"
+      ],
+      "adaptivePower": {
+        "effect": "Tích điện yếu từ khí lưu, phóng qua tua khi bị chạm; điều chỉnh độ nổi để đi theo tầng gió.",
+        "limit": "Không tự bay ngược mọi gió; thiếu ẩm hoặc túi thân thủng sẽ rơi."
+      },
+      "dailyLifeRole": "Đàn đổi độ cao giúp người đi biển nhận biết thay đổi khí lưu; có thể gây nguy hiểm cho người bay khi tập trung dày.",
+      "relationshipWithPeople": "Có thể giữ khoảng cách an toàn để quan sát; chưa đề xuất nuôi làm nguồn điện hoặc phương tiện bay.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "art": "art/concept/sky-jelly/sky-jelly-art.png",
+        "source": "art/concept/sky-jelly/sky-jelly-sheet.html",
+        "sheet": "art/concept/sky-jelly/sky-jelly-sheet.png",
+        "gallery": "art/concept/flying-creatures.html",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "presenceSign": "Tua đọng sương buông khỏi mây thấp. Lép bép khi các tua chạm nhau.",
+        "scene": "Đàn hạ vào tầng sương để thu nước. Tua miệng lọc thức ăn theo khí lưu.",
+        "runtimeValidated": false,
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier, latest simplified mythic revisions for Thunderbird/Phoenix; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-SKY-THUNDER",
+      "group": "sky",
+      "name": "Chim sét — Thunderbird",
+      "recordLevel": "loài bản địa",
+      "body": "Thần điểu làm chủ sấm sét và bão tố; thường mang sắc vàng hoặc xanh nhạt. Mẫu phác dùng xanh nhạt, trắng điện và điểm vàng.",
+      "abundance": "Ít, thường đơn lẻ hoặc theo cặp tại một số vùng có bão.",
+      "diet": "Cá, thú nhỏ và con mồi ở địa hình núi; điện không thay thức ăn.",
+      "habitat": "Núi cao, vách trời và vùng định cư bị giông bao phủ quanh năm.",
+      "proposedLocations": [
+        "W: Orvath — bờ biển",
+        "W: núi phía bắc Eldavar",
+        "L: Ngân Phong — quần thể được chấp nhận"
+      ],
+      "adaptivePower": {
+        "effect": "Chi phối sấm sét và bão tố. Nơi định cư có giông quanh năm; khi di chuyển kéo theo những mặt trận giông và lượng sấm sét lớn.",
+        "limit": "Chưa chốt giới hạn định lượng cho quyền năng thần thoại."
+      },
+      "dailyLifeRole": "Sự hiện diện làm biến đổi thời tiết của cả vùng trời. Cư dân nhận ra lãnh địa và đường bay qua các vùng bão thường trực hoặc đang dịch chuyển.",
+      "relationshipWithPeople": "Sinh vật thần thoại nguy hiểm; không mặc định thành thú cưỡi hoặc gia súc phổ thông.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "art": "art/concept/thunderbird/thunderbird-art.png",
+        "source": "art/concept/thunderbird/thunderbird-sheet.html",
+        "sheet": "art/concept/thunderbird/thunderbird-sheet.png",
+        "gallery": "art/concept/flying-creatures.html",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "presenceSign": "Tầng tầng giông sét phủ kín vùng núi. Lãnh địa bão quanh năm tại nơi trú.",
+        "scene": "Bay qua đèo, mang theo mặt trận giông. Sét lan tới những sườn núi bên dưới.",
+        "runtimeValidated": false,
+        "revisionDate": "2026-12-01",
+        "mythicPower": true,
+        "style": "Simplified broad game-art planes after user rejected realistic rendering",
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier, latest simplified mythic revisions for Thunderbird/Phoenix; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-SKY-PHOENIX",
+      "group": "sky",
+      "name": "Phượng hoàng",
+      "recordLevel": "loài bản địa",
+      "body": "Chim thần mang điềm lành, ánh sáng, chữa lành và sự tái sinh; đồng thời có hỏa lực hủy diệt rất lớn.",
+      "abundance": "Rất hiếm, vài quần thể nhỏ rải rác tại các vùng nhiệt thích hợp.",
+      "diet": "Động vật nhỏ và nguồn dinh dưỡng giàu năng lượng.",
+      "habitat": "Đỉnh cao, vách đá và vùng địa nhiệt là sinh cảnh của mẫu phác; quyền năng ánh sáng và hỏa lực không bị ràng vào nơi trú.",
+      "proposedLocations": [
+        "W: Namarai",
+        "W: Sarqesh — vùng địa nhiệt có nguồn mồi"
+      ],
+      "adaptivePower": {
+        "effect": "Xua tan bóng tối ở nơi bay qua, mang điềm lành và chữa lành. Có thể chủ động dùng lửa và thân nhiệt thiêu rụi vùng bay qua. Khi chết bùng đại hỏa thiêu rụi cả cơ thể và vùng xung quanh; một quả trứng nằm trong tro chờ ngày nở.",
+        "limit": "Chưa chốt giới hạn định lượng hoặc cơ chế chữa lành cụ thể. Chu kỳ hiện hành là chết — đại hỏa — tro — trứng tái sinh."
+      },
+      "dailyLifeRole": "Được coi là điềm lành và biểu tượng tái sinh; ánh sáng phục hồi sự sống, nhưng ý chí hỏa diệt hoặc cái chết của nó có thể gây thảm họa lớn.",
+      "relationshipWithPeople": "Rất hiếm, có uy lực và mức nguy hiểm của sinh vật thần thoại; không mặc định thành vật nuôi.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "date": "2026-12-01",
+        "art": "art/concept/phoenix/phoenix-art.png",
+        "source": "art/concept/phoenix/phoenix-sheet.html",
+        "sheet": "art/concept/phoenix/phoenix-sheet.png",
+        "gallery": "art/concept/flying-creatures.html",
+        "behaviorSceneCount": 1,
+        "sceneType": "natural",
+        "presenceSign": "Ánh sáng mở lối xuyên qua hắc ám. Cây cỏ hồi xanh trên đường bay.",
+        "scene": "Trứng chờ nở giữa tro sau đại hỏa. Vùng xung quanh bị thiêu rụi khi nó chết.",
+        "runtimeValidated": false,
+        "lifeArtwork": "art/concept/phoenix/phoenix-life.png",
+        "revisionDate": "2026-12-01",
+        "mythicPower": true,
+        "style": "Simplified broad game-art planes after user rejected realistic rendering",
+        "approvalDate": "2026-12-01",
+        "approvalScope": "Current static dossier, latest simplified mythic revisions for Thunderbird/Phoenix; runtime not validated."
+      }
+    },
+    {
+      "id": "NATIVE-SUB-WORM",
+      "group": "underground",
+      "name": "Giun cát",
+      "recordLevel": "loài bản địa",
+      "body": "Thân nhiều đốt mềm, không vảy rồng, vòng miệng có cấu trúc nghiền; không cùng họ Wyrm.",
+      "abundance": "Khá thường gặp ở một số bồn cát sâu, mật độ phụ thuộc nguồn mồi.",
+      "diet": "Xác hữu cơ, rễ và động vật trong cát; cá thể lớn săn mồi vừa tầm.",
+      "habitat": "Tầng cát sâu và lòng chảo có mạch nước hoặc nguồn hữu cơ.",
+      "proposedLocations": [
+        "W: Sarqesh — các bồn cát thích hợp"
+      ],
+      "adaptivePower": {
+        "effect": "Cảm rung và tiết dịch làm cát quanh thân trượt đi, tạo đường đào nhanh.",
+        "limit": "Kém hiệu quả trong đá đặc hoặc nền ướt kết chặt; đi xa cần nguồn thức ăn."
+      },
+      "dailyLifeRole": "Đường cũ tạo nơi trú cho sinh vật nhỏ; người dẫn đoàn học nhịp di chuyển để tránh mất người và hàng.",
+      "relationshipWithPeople": "Có thể là mối nguy tuyến thương mại, không mặc định mọi cá thể khổng lồ.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "approvalDate": "2026-12-01",
+        "folder": "art/concept/sand-worm",
+        "sheet": "art/concept/sand-worm/sand-worm-sheet.png",
+        "source": "art/concept/sand-worm/sand-worm-sheet.html",
+        "gallery": "art/concept/underground-creatures.html",
+        "approvalScope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+        "style": "Broad painted game-art planes; static Dex and future gameplay design basis",
+        "runtimeValidation": false
+      }
+    },
+    {
+      "id": "NATIVE-SUB-CRICKET",
+      "group": "underground",
+      "name": "Dế địa chấn",
+      "recordLevel": "loài bản địa",
+      "body": "Côn trùng đào hang có chân trước rộng, râu dài và các mảng cảm rung trên bụng.",
+      "abundance": "Thường gặp theo ổ tại một số tầng đất mềm.",
+      "diet": "Nấm, rễ và động vật đất nhỏ.",
+      "habitat": "Đất ẩm, bìa mỏ và hốc đất ven hang.",
+      "proposedLocations": [
+        "W: Eldavar",
+        "W: Vaelun",
+        "W: Orvath — mùa và đai đất thích hợp"
+      ],
+      "adaptivePower": {
+        "effect": "Phát nhịp rung dò khoảng rỗng gần đó và liên lạc qua nền đất.",
+        "limit": "Không lập được bản đồ toàn bộ mỏ; nước chảy hoặc rung mạnh làm nhiễu."
+      },
+      "dailyLifeRole": "Thợ mỏ nuôi ổ quan sát để có thêm dấu hiệu nền thay đổi; vẫn cần người kiểm tra an toàn.",
+      "relationshipWithPeople": "Có thể phá rễ cây trồng khi số lượng tăng quá nhanh.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "approvalDate": "2026-12-01",
+        "folder": "art/concept/seismic-cricket",
+        "sheet": "art/concept/seismic-cricket/seismic-cricket-sheet.png",
+        "source": "art/concept/seismic-cricket/seismic-cricket-sheet.html",
+        "gallery": "art/concept/underground-creatures.html",
+        "approvalScope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+        "style": "Broad painted game-art planes; static Dex and future gameplay design basis",
+        "runtimeValidation": false
+      }
+    },
+    {
+      "id": "NATIVE-SUB-FUNGUS",
+      "group": "underground",
+      "name": "Nấm đèn",
+      "recordLevel": "loài bản địa",
+      "body": "Cụm nấm bám nền, mạng sợi nối các tai phát sáng; không hình người và không tự đồng nhất với Nấm nhân.",
+      "abundance": "Phổ biến cục bộ ở hang có điều kiện thích hợp.",
+      "diet": "Mùn hữu cơ và nguồn vật chất của hang; cần nền ẩm, không sống chỉ bằng phát sáng.",
+      "habitat": "Hang có mùn, khe đá ẩm và một số đoạn rừng hóa thạch ngầm.",
+      "proposedLocations": [
+        "W: Vaelun — hang ẩm",
+        "W: Eldavar — hang có mùn",
+        "U: Rừng Hóa Thạch — quần thể chịu hắc ám"
+      ],
+      "adaptivePower": {
+        "effect": "Hấp thu và giữ một phần năng lượng môi trường để phát sáng; ánh sáng thay đổi khi nền sống bị xáo trộn.",
+        "limit": "Không báo đúng mọi độc khí hoặc mọi nguy hiểm; cạn nguồn, khô hoặc hái quá mức sẽ tắt."
+      },
+      "dailyLifeRole": "Cư dân chăm cụm làm mốc đường và ánh sáng yếu trong hang; giúp phân giải vật hữu cơ.",
+      "relationshipWithPeople": "Là sinh vật hoang, chưa đặt thành chủng NPC mới; bào tử cần được quản lý ở nơi ở kín.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "approvalDate": "2026-12-01",
+        "folder": "art/concept/lamp-fungus",
+        "sheet": "art/concept/lamp-fungus/lamp-fungus-sheet.png",
+        "source": "art/concept/lamp-fungus/lamp-fungus-sheet.html",
+        "gallery": "art/concept/underground-creatures.html",
+        "approvalScope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+        "style": "Broad painted game-art planes; static Dex and future gameplay design basis",
+        "runtimeValidation": false
+      }
+    },
+    {
+      "id": "NATIVE-SUB-ORE",
+      "group": "underground",
+      "name": "Bọ lọc quặng",
+      "recordLevel": "loài bản địa",
+      "body": "Bọ giáp dày có hàm nghiền và túi bụng tách hạt khoáng.",
+      "abundance": "Thường gặp cục bộ ở mạch khoáng có nền sống phù hợp.",
+      "diet": "Mùn, nấm và hạt khoáng cần cho cơ thể; không tạo chất dinh dưỡng từ kim loại đơn thuần.",
+      "habitat": "Rìa mạch quặng, hang có mùn và khe đá ấm.",
+      "proposedLocations": [
+        "W: Eldavar — vành đai mỏ",
+        "W: Namarai — hang núi lửa đã nguội",
+        "U: Hắc Nham — khe có nguồn sống"
+      ],
+      "adaptivePower": {
+        "effect": "Dịch miệng làm rời một số vật liệu bở; cơ thể tách hạt kim loại sẵn có khỏi vụn khoáng.",
+        "limit": "Lọc chậm, kén loại khoáng và có cặn thải; không sinh kim loại từ hư không hoặc thay toàn bộ ngành luyện kim."
+      },
+      "dailyLifeRole": "Được nuôi quy mô nhỏ để xử lý vụn quặng phù hợp; thợ mỏ quan sát ổ để tìm dấu mạch khoáng.",
+      "relationshipWithPeople": "Có thể làm hỏng vật liệu hoặc lan vào kho nếu không quản lý.",
+      "existingFamilyRef": null,
+      "ancestorSeal": null,
+      "origin": "Sinh vật bản địa độc lập với 54 dòng Ấn Thú",
+      "newCard": false,
+      "combatStats": null,
+      "status": "Đã thêm vào Dex thiết kế theo yêu cầu; chi tiết năng lực và phân bố có thể tiếp tục điều chỉnh.",
+      "concept": {
+        "status": "approved",
+        "approvalDate": "2026-12-01",
+        "folder": "art/concept/ore-filter-beetle",
+        "sheet": "art/concept/ore-filter-beetle/ore-filter-beetle-sheet.png",
+        "source": "art/concept/ore-filter-beetle/ore-filter-beetle-sheet.html",
+        "gallery": "art/concept/underground-creatures.html",
+        "approvalScope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+        "style": "Broad painted game-art planes; static Dex and future gameplay design basis",
+        "runtimeValidation": false
+      }
+    }
+  ],
+  "sourceCatalogSha256": "187b421acc0bcd95607c3c0483f25d85f6a2941516342f693236c0d5cd8b9d6a",
+  "supersedes": "native-expansion-v02-2026-11-27/native-catalog.json",
+  "variants": [
+    {
+      "id": "NATIVE-VAR-DGN-PLAIN",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Đồng Nội",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Ashborne",
+        "Theryn"
+      ],
+      "habitat": "Đồng bằng có thức ăn và bãi đáp rộng.",
+      "body": "Ngực rộng, cánh dài, chân chịu lực tốt.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Nén một luồng khí ngắn dưới thân khi cất và hạ cánh để đỡ tải, giảm va đập.",
+        "limit": "Không nâng được tải vượt sức thân hoặc giữ khí đệm liên tục."
+      },
+      "dailyLifeRole": "Chở hàng giữa các thành, nâng vật liệu và cứu người ở nơi đường bộ bị cắt.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-ARCTIC",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Băng",
+      "aliases": [
+        "Arctic Dragon"
+      ],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Hraevik",
+        "Veygard",
+        "Caldris"
+      ],
+      "habitat": "Bờ băng, đai núi tuyết và thung lũng lạnh.",
+      "body": "Vảy giữ nhiệt, màng cánh dày và bàn chân bám băng.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Ngưng hơi ẩm thành lớp băng mỏng có kiểm soát, tạo điểm bám hoặc giữ lạnh hàng hóa.",
+        "limit": "Cần hơi ẩm; lạnh cực đoan và đói vẫn gây suy kiệt, không sinh nước từ hư không."
+      },
+      "dailyLifeRole": "Cứu hộ băng tuyết và bảo quản thực phẩm trên tuyến vận tải lạnh.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-ASH",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Lò Tro",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Nameri",
+        "Talun"
+      ],
+      "habitat": "Đất núi lửa có nguồn mồi và nơi làm tổ đã nguội.",
+      "body": "Vảy đen nâu, khe vảy tỏa nhiệt, cơ quan giữ nhiệt phát triển.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Tích nhiệt rồi thở luồng nóng ổn định trong thời gian ngắn.",
+        "limit": "Cần ăn, nghỉ và thoát nhiệt; không ở mãi trong dung nham hoặc thay mọi lò luyện."
+      },
+      "dailyLifeRole": "Hỗ trợ nung, sấy và vận chuyển qua vành đai núi lửa.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-COAST",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Hải Phong",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Namarai — bờ đảo",
+        "Iskareth — bờ biển"
+      ],
+      "habitat": "Vách biển có bãi săn và nguồn nước.",
+      "body": "Cánh dài chịu gió, cơ quan thải muối và túi giữ nước.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Phun một màn sương nước sát thân để hạ nhiệt, giữ màng cánh và dập đám cháy nhỏ.",
+        "limit": "Phải nạp nước; không hô hấp lâu dưới nước như Hải long hoặc dập cháy cả hạm đội."
+      },
+      "dailyLifeRole": "Cứu nạn ven biển và hỗ trợ các cảng, tàu gặp nạn.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-DUNE",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Cát",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Qadresh",
+        "Sulmara",
+        "Eshra"
+      ],
+      "habitat": "Miền khô có điểm nước và con mồi.",
+      "body": "Vảy sáng, cánh có nếp che mắt và khoang giữ ẩm.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Tạo lớp khí lưu mỏng sát vảy để đẩy cát và giảm tích nhiệt khi di chuyển.",
+        "limit": "Chỉ bảo vệ gần thân; cần nước và chỗ nghỉ, không phá được bão cát lớn."
+      },
+      "dailyLifeRole": "Chở hàng qua miền khô và tìm người bị kẹt tại rìa bão cát.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-WHITESTONE",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Bạch Thạch",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "L",
+      "proposedLocations": [
+        "Bạch Thạch",
+        "Tịch Quang"
+      ],
+      "habitat": "Nền đá và thung lũng có nguồn linh quang ổn định.",
+      "body": "Vảy sáng có các mảng giữ linh quang; cơ thể và ý thức đủ sức cư trú ở cõi.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Giữ linh quang rồi phát những dải sáng định hướng quanh đường bay.",
+        "limit": "Cần nạp lại tại sinh cảnh; ánh sáng không mở cửa cõi hoặc ép Linh giới chấp nhận ai."
+      },
+      "dailyLifeRole": "Dẫn đường, báo hiệu trong sương và hỗ trợ cứu hộ tại nền đá khó đi.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-FEY",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Feydragon — Dragon Mộng",
+      "aliases": [
+        "Feydragon",
+        "Fey Dragon"
+      ],
+      "recordLevel": "biến thể rồng",
+      "realm": "L",
+      "proposedLocations": [
+        "Mộng Triều",
+        "Thiên Diệp"
+      ],
+      "habitat": "Tán rừng và các miền dư âm cảm giác mạnh.",
+      "body": "Kích thước nhỏ trong họ Dragon, cánh nhiều sắc; sức chịu linh lực và sự tập trung cao.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Chiếu vài hình bóng sai lệch quanh thân để đánh lạc hướng kẻ săn hoặc báo hiệu.",
+        "limit": "Ảnh ở phạm vi gần, không đọc hay điều khiển tâm trí; mất tập trung thì tan."
+      },
+      "dailyLifeRole": "Cá thể hợp tác giúp dẫn đường và che người bị thương trong lúc rút khỏi nguy hiểm.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DGN-NIGHT",
+      "parentId": "NATIVE-DGN",
+      "parentName": "Dragon — Rồng có cánh",
+      "name": "Dragon Dạ Hành",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "U",
+      "proposedLocations": [
+        "Cựu Đô",
+        "U Sơn"
+      ],
+      "habitat": "Vùng tối có nguồn mồi và chỗ trú đủ lớn.",
+      "body": "Vảy tối, cơ quan lọc hắc ám và giác quan tìm đường trong ánh sáng yếu.",
+      "diet": "Thịt, cá hoặc khẩu phần chăn nuôi phù hợp từng dòng; cần lượng thức ăn đáng kể.",
+      "adaptivePower": {
+        "effect": "Giữ một phần hắc khí tiếp nhận rồi thải thành màn mờ sát thân để che chuyển động.",
+        "limit": "Tích quá mức phải nghỉ và thải; vẫn cần ăn, không thanh lọc được cả miền hoặc miễn nhiễm mọi hắc ám."
+      },
+      "dailyLifeRole": "Hợp tác chở hàng, cứu hộ và hộ tống qua các tuyến tối nguy hiểm.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-GRASS",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Đồng Cỏ",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Ashborne",
+        "Theryn"
+      ],
+      "habitat": "Đồng cỏ và khu chăn thả có nguồn thức ăn.",
+      "body": "Chân chắc, ngực sâu, màu vảy hòa vào cỏ.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Phát nhịp rung và tiếng trầm giúp đàn vật nuôi quen nó giảm hoảng loạn.",
+        "limit": "Chỉ hữu hiệu với con vật đã quen; không khống chế mọi thú hoang hoặc dừng một cuộc tháo chạy lớn ngay lập tức."
+      },
+      "dailyLifeRole": "Giữ đàn và kéo xe nhẹ giữa làng, trạm.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-ROOT",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Rễ Rừng",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Sylvar",
+        "Lorath",
+        "Duskell"
+      ],
+      "habitat": "Rừng có rễ lớn và đất ẩm.",
+      "body": "Thân linh hoạt, móng cong và các mảng cảm nhận dưới chân.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Khi chạm rễ sống có thể cảm được hướng nước đang chuyển qua đoạn rễ gần đó.",
+        "limit": "Cần tiếp xúc; không lập bản đồ toàn rừng hoặc tìm nước trong cây chết."
+      },
+      "dailyLifeRole": "Dẫn người tìm nguồn nước, tìm đường qua rừng và vận chuyển nhỏ.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-CLIFF",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Núi Đá",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Vardask",
+        "Morcant",
+        "Qadresh — miền núi"
+      ],
+      "habitat": "Sườn đá có khe và gờ bám.",
+      "body": "Thân thấp, bàn chân bè có lớp vảy bám.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Lớp đệm chân cứng mềm luân phiên để khóa vào gờ đá và giữ thân trên sườn dốc.",
+        "limit": "Cần bề mặt có điểm bám; không trèo trên mọi vách kính hoặc chở quá tải."
+      },
+      "dailyLifeRole": "Đưa dụng cụ lên đèo và hỗ trợ người khảo sát, cứu hộ.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-ICE",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Băng Giá",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Hraevik",
+        "Kryss",
+        "Nivar"
+      ],
+      "habitat": "Bờ băng và nền tuyết có nguồn mồi.",
+      "body": "Thân giữ nhiệt, móng bám băng và hơi thở nhiều ẩm.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Kết tuyết thành một đoạn lối bám ngắn giữa những mặt băng sát nhau.",
+        "limit": "Cầu nhỏ, ngắn và dễ tan; không nối các vực lớn hoặc bảo đảm nền băng bên dưới an toàn."
+      },
+      "dailyLifeRole": "Dẫn đoàn trên tuyết và hỗ trợ cứu người trượt băng.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-SAND",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Cát Sâu",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Qadresh",
+        "Sulmara",
+        "Eshra"
+      ],
+      "habitat": "Cồn thấp và miền khô có sương theo mùa.",
+      "body": "Chân bè, vảy dẫn giọt nước vào các rãnh giữ ẩm.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Gom sương ở khoảng gần thành giọt và giữ trong các khoang nhỏ.",
+        "limit": "Phụ thuộc độ ẩm; không tạo nước giữa không khí khô kiệt hoặc cấp nước cho cả đoàn vô hạn."
+      },
+      "dailyLifeRole": "Đi cùng người dẫn đường và giữ nguồn nước dự phòng nhỏ.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-BASALT",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Tro Đảo",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Nameri",
+        "Talun",
+        "Sairu"
+      ],
+      "habitat": "Đất bazan, hang nguội và vành đai nhiệt.",
+      "body": "Vảy dày có đường thoát nhiệt, chân chịu nền đá nóng.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Hút một phần nhiệt bề mặt rồi tỏa dần ở nơi mát.",
+        "limit": "Có ngưỡng tích nhiệt và cần hạ nhiệt; không chịu mọi dòng dung nham."
+      },
+      "dailyLifeRole": "Dẫn người qua nền còn ấm và hỗ trợ chuyển đồ ở rìa vùng phun trào.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-STONE",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Thạch Linh",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "L",
+      "proposedLocations": [
+        "Bạch Thạch",
+        "Cổ Linh Lâm"
+      ],
+      "habitat": "Đường đá và chân rừng có nguồn linh lực.",
+      "body": "Vảy có hạt khoáng, chân cảm rung; quần thể đủ sức và được cõi chấp nhận.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Truyền lực qua chân để ép khép những khe đá rất nhỏ hoặc giữ mảnh đá lỏng tại chỗ trong chốc lát.",
+        "limit": "Không sửa cột gãy, vực lớn hoặc giữ một công trình đang sập."
+      },
+      "dailyLifeRole": "Giúp dò và xử lý điểm trượt nhỏ trên đường đi, hỗ trợ thợ bảo trì.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-HERB",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Linh Thảo",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "L",
+      "proposedLocations": [
+        "Lộc Uyển",
+        "Bách Hoa"
+      ],
+      "habitat": "Đất trồng và bãi cỏ có dinh dưỡng, nước.",
+      "body": "Thân gọn, cơ quan giữ linh lực gần hầu, thích hợp ở vườn linh.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Hơi thở kích thích hạt đang ngủ bắt đầu nảy mầm khi điều kiện nền đủ tốt.",
+        "limit": "Không làm cây trưởng thành tức thì, phục hồi cây chết hoặc bỏ qua nhu cầu đất nước."
+      },
+      "dailyLifeRole": "Hợp tác với người chăm vườn, nhân giống cây và phục hồi bãi cỏ bị tổn hại.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-BLACKROCK",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Hắc Nham",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "U",
+      "proposedLocations": [
+        "Hắc Nham",
+        "U Sơn"
+      ],
+      "habitat": "Khe đá có nguồn mồi và nơi thải lớp vảy cũ.",
+      "body": "Lớp vảy khoáng giữ và cô lập phần hắc ám tiếp nhận.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Kết phần hắc khí bám vào vảy thành một lớp giáp giòn rồi bong bỏ.",
+        "limit": "Lớp giáp phải được thay; bão hòa vẫn gây tổn thương, mảnh thải cần tránh tiếp xúc tùy tiện."
+      },
+      "dailyLifeRole": "Kéo xe nhẹ và đi cùng người khảo sát vùng đá nhiễm hắc khí.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-DRK-ECHO",
+      "parentId": "NATIVE-DRK",
+      "parentName": "Drake — Tiểu long",
+      "name": "Drake Vọng Âm",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "U",
+      "proposedLocations": [
+        "Cựu Đô",
+        "Vực Câm"
+      ],
+      "habitat": "Đường đá và hang có nền truyền rung liên tục.",
+      "body": "Hàm và bàn chân có cơ quan giữ nhịp rung ngắn.",
+      "diet": "Động vật nhỏ, cá, trứng và thức ăn nuôi theo dòng; săn quá mức có thể làm giảm con mồi.",
+      "adaptivePower": {
+        "effect": "Ghi lại một mẫu rung vừa tiếp nhận rồi tái phát ở đoạn nền gần để báo hiệu hoặc đánh lạc hướng.",
+        "limit": "Chỉ giữ mẫu ngắn; không đọc ký ức người chết, truyền xuyên nền đứt hoặc phát âm xa trong vùng tắt tiếng."
+      },
+      "dailyLifeRole": "Giúp đoàn đi trong hang liên lạc qua mặt đất và giữ dấu đường vừa đi.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-COAST",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Bờ Biển",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Namarai — bờ đảo",
+        "Iskareth — bờ biển"
+      ],
+      "habitat": "Vách biển và tuyến đảo có điểm nghỉ.",
+      "body": "Cánh dài chống gió, móng bám vách và vảy thải muối.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Tạo xung khí ngắn ở mép cánh để giữ thăng bằng khi gặp gió giật.",
+        "limit": "Không chống được mọi bão; hàng hóa vẫn bị giới hạn bởi sức bay."
+      },
+      "dailyLifeRole": "Đưa thư, chở thuốc và cứu người giữa các đảo.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-PASS",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Đèo Cao",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Vardask",
+        "Veygard",
+        "Caldris"
+      ],
+      "habitat": "Đèo cao, khí lạnh và vách núi nhiều luồng nâng.",
+      "body": "Ngực lớn, cánh chịu lạnh và lớp vảy giữ nhiệt.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Nén rồi nhả khí quanh cánh để vượt một đoạn khí loãng hoặc nâng độ cao trong thời gian ngắn.",
+        "limit": "Dùng liên tục gây kiệt sức; không bay vượt mọi độ cao hoặc mang tải như Dragon lớn."
+      },
+      "dailyLifeRole": "Nối các trạm đèo và đưa người, thuốc qua những đoạn đường bị tuyết chặn.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-PLAIN",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Thảo Nguyên",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Theryn",
+        "Ashborne"
+      ],
+      "habitat": "Đồng bằng rộng và hành lang bay có trạm nghỉ.",
+      "body": "Thân gọn, cánh dài và các khoang điều tiết khí sát ngực.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Giữ một lớp khí lưu thuận dọc thân khi bay đều để giảm hao sức.",
+        "limit": "Phải giữ nhịp bay ổn định; đổi hướng gấp hoặc mang quá tải làm lớp khí tan."
+      },
+      "dailyLifeRole": "Đưa thư và chở hàng nhẹ trên các chặng dài.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-DUST",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Bão Cát",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Dorvaan",
+        "Sulmara"
+      ],
+      "habitat": "Miền khô có vách đá làm tổ.",
+      "body": "Màng mắt dày, cánh có các dải tạo tĩnh điện yếu.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Đẩy bụi khỏi mắt và mép cánh bằng điện tích cục bộ.",
+        "limit": "Chỉ bảo vệ sát thân, không xóa bão cát; sương ẩm nặng làm hiệu quả giảm."
+      },
+      "dailyLifeRole": "Trinh sát rìa bão và chuyển tin qua các tuyến bụi cát.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-ASH",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Tro Đảo",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "W",
+      "proposedLocations": [
+        "Talun",
+        "Nameri"
+      ],
+      "habitat": "Rìa vùng tro bay có điểm nước và tổ an toàn.",
+      "body": "Màng cánh chịu bụi, đường thở lọc tro và túi tiết ẩm.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Gắn tro quanh thân thành một màn mỏng phía sau để che đường bay hoặc báo dấu bằng vệt tro.",
+        "limit": "Cần tro và nước; không vô hình, tro nóng hoặc đặc quá vẫn gây hại."
+      },
+      "dailyLifeRole": "Tìm đường và vận chuyển thuốc quanh vùng núi lửa đang bất ổn.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-SILVER",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Ngân Phong",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "L",
+      "proposedLocations": [
+        "Ngân Phong",
+        "Vân Hải"
+      ],
+      "habitat": "Hành lang gió và rìa đảo có nguồn linh lực.",
+      "body": "Cánh có những đường cảm khí lưu, tinh thần ổn định trong khí lưu linh.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Để lại một vệt khí nâng ngắn giúp đồng loại bay ngay sau bám đúng nhịp.",
+        "limit": "Chỉ hữu hiệu gần, tồn tại ngắn và tan trong gió hỗn loạn; không nâng cả đoàn quá sức."
+      },
+      "dailyLifeRole": "Dẫn đoàn bay giữa các đảo và giữ đội hình khi cứu hộ.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-MIST",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern Vân Uyên",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "L",
+      "proposedLocations": [
+        "Vân Uyên",
+        "Biển Linh Quang"
+      ],
+      "habitat": "Tầng sương dày trên thủy vực linh.",
+      "body": "Màng cánh có cơ quan phát và nhận xung linh quang yếu.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Phát xung qua sương để cảm vị trí vật cản gần.",
+        "limit": "Không nhìn xuyên đá, phát hiện mọi sinh vật hoặc giữ khả năng khi nguồn lực đã cạn."
+      },
+      "dailyLifeRole": "Tìm người lạc sương và dẫn tuyến bay tầm gần ở nơi khó quan sát.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    },
+    {
+      "id": "NATIVE-VAR-WYV-UMBRA",
+      "parentId": "NATIVE-WYV",
+      "parentName": "Wyvern — Phi long hai chân",
+      "name": "Wyvern U Sơn",
+      "aliases": [],
+      "recordLevel": "biến thể rồng",
+      "realm": "U",
+      "proposedLocations": [
+        "U Sơn",
+        "Băng Mộ — vách thích hợp"
+      ],
+      "habitat": "Vách núi tối có nguồn mồi và điểm trú.",
+      "body": "Cánh tối, lớp lọc hắc khí và khả năng bám vách trong ánh sáng yếu.",
+      "diet": "Cá, thú nhỏ và khẩu phần thịt nuôi; cần bãi săn hoặc nguồn thức ăn ổn định.",
+      "adaptivePower": {
+        "effect": "Thải hắc khí đã tiếp nhận thành vệt mờ ngắn che đoàn đang bay sát sau.",
+        "limit": "Dùng quá mức gây bão hòa; không bảo vệ người đi cùng khỏi mọi ảnh hưởng của Âm giới."
+      },
+      "dailyLifeRole": "Hộ tống và tiếp tế qua các tuyến núi tối; người cưỡi vẫn phải tự chịu được môi trường cõi.",
+      "abundance": "Có thể sống tại nhiều vùng có cùng sinh cảnh; không suy số dân từ số biến thể.",
+      "ancestorSeal": null,
+      "newCard": false,
+      "combatStats": null,
+      "origin": "Nhánh thích nghi của họ rồng bản địa; không quy về 54 Ấn Thú.",
+      "status": "Biến thể đã bổ sung vào Dex thiết kế; tên và đặc tính do Codex đề xuất theo yêu cầu nhiều biến thể."
+    }
+  ],
+  "referenceInterpretations": {
+    "files": [
+      "../reference/dragon-types/user-reference-01.png",
+      "../reference/dragon-types/user-reference-02.png"
+    ],
+    "ChineseDragonAndLungDragon": "NATIVE-LNG",
+    "SeaSerpentAndSeaDragon": "NATIVE-SDR",
+    "QuetzalcoatlAndCoatylVisualDirection": "NATIVE-CTL",
+    "ArcticDragon": "NATIVE-VAR-DGN-ARCTIC",
+    "Feydragon": "NATIVE-VAR-DGN-FEY",
+    "Hydra": "Giữ dạng nhiều đầu đã mô tả trong Ashborne; không theo hình một đầu ở ảnh thứ nhất.",
+    "artScope": "Chỉ tham khảo hình thể. Không thay chuẩn art chung hoặc tạo ảnh mới."
+  }
+}

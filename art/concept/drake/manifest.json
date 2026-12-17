@@ -1,0 +1,94 @@
+{
+  "id": "drake",
+  "name": "Tiểu long",
+  "englishName": "Drake",
+  "date": "2026-11-30",
+  "status": "approved",
+  "approvedLayout": "High Elf v04 creature dossier branch, with user-directed two-frame behavior footer (§23.11, 2026-12-01).",
+  "files": {
+    "art": "drake-art.png",
+    "source": "drake-sheet.html",
+    "sheet": "drake-sheet.png",
+    "behavior": "drake-behavior.png",
+    "prompt": "generation-prompt.json"
+  },
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md"
+  ],
+  "references": [
+    "art/style-reference/approved-scene-v2.png",
+    "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "art/concept/high-elf-v04-2026-11-27/references/approved-wireframe-v02.png",
+    "references/dnd-drake.png",
+    "../dragon/references/user-two-frame-layout.png"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "files": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "art/fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "notes": [
+    "Static concept dossier for Dex and future gameplay design; current output approved by user on 2026-12-01.",
+    "Two slanted frames show natural life without humans and combat cooperation with humans.",
+    "Only the two frame structures are taken from the user reference; Ashborne painting style and Veil v0.3 typography retained.",
+    "Toe plans and footprints are anatomical art proposals, not verified universal D&D tracks.",
+    "No sprites, animation, rig, gameplay prototype or game-code integration produced.",
+    "Mounted combat correction: Slow, tough frontline combat mount, ridden by a warrior with a long-shaft polearm to sweep enemy front ranks. User setting confirmed 2026-12-01; output approved by user on 2026-12-01."
+  ],
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "pairedFrames": 2,
+    "dimensions": [
+      2048,
+      3552
+    ],
+    "sha256": "d2f9237dd7379deba97df34203a0b4ce85dbcbe001aa653df3066b42872d9321",
+    "visualInspection": "Complete dossier visually checked at 820px width: real Vietnamese Veil typography, two slanted frames, natural behavior retained, clearly seated mounted rider, species limb count preserved. Drake: low sturdy four-legged wingless mount with polearm rider facing shield front line. Wyvern: two hindlegs and wing forelimbs in forward flight with archer rider bypassing distant front line toward enemy ranged backline. Layout checks passed; static concept only."
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "promptAndProvenance": "generation-prompt.json",
+    "artSha256": "b1e39c351a5e0bdd07be34d8e50e35e3efcb57d665c3aa15c68ef5558eee1de5",
+    "behaviorSha256": "ba964cfcdbc3af71bedd65e8e2b318338b0ad68fa06c5582bfcf167c2969928d"
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "structure": "Four walking legs, no wings",
+    "feetAndTraces": "Scaled articulated feet and species-specific trace proposals checked together",
+    "style": "Large painted color planes and restrained detail",
+    "runtimeValidation": false,
+    "reducedVisualReview": "Main silhouette and paired scenes inspected at 800–850px folio preview width; no runtime readiness claimed.",
+    "combatRole": "Slow, tough frontline combat mount, ridden by a warrior with a long-shaft polearm to sweep enemy front ranks."
+  },
+  "updated": "2026-12-01",
+  "revision": {
+    "date": "2026-12-01",
+    "naturalScene": "Guards the entrance of a natural forest-edge den with no humans present.",
+    "humanScene": "Slow, tough frontline combat mount, ridden by a warrior with a long-shaft polearm to sweep enemy front ranks.",
+    "behaviorFrameCount": 2,
+    "footDesignProposal": "Four broad fanned jointed digits, scaled underside and long digit channels; no rounded mammal pawpads.",
+    "scope": "Static dossier only; no game-code changes."
+  },
+  "approval": {
+    "date": "2026-12-01",
+    "source": "User: đẹp ngay chốt dàn rồng này nha",
+    "scope": "Current static concept dossier: anatomy, head/detail studies, presence traces, surface and approved behavior scene(s). Salamander includes the latest dragon-like head revision.",
+    "sheetSha256": "d2f9237dd7379deba97df34203a0b4ce85dbcbe001aa653df3066b42872d9321",
+    "artSha256": "b1e39c351a5e0bdd07be34d8e50e35e3efcb57d665c3aa15c68ef5558eee1de5",
+    "sourceSha256": "30d1d43f590f37eef7a3471005e37b99cd5842c9f891a80bb1e615f6d11bd182",
+    "behaviorSha256": "ba964cfcdbc3af71bedd65e8e2b318338b0ad68fa06c5582bfcf167c2969928d"
+  }
+}

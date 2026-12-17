@@ -1,0 +1,85 @@
+{
+  "id": "slime",
+  "name": "Niêm thể hoang",
+  "englishName": "Slime",
+  "date": "2026-11-30",
+  "status": "approved_static_concept",
+  "approvedLayout": "high-elf-v04 / approved-wireframe-v02, creature branch",
+  "files": {
+    "art": "slime-art.png",
+    "source": "slime-sheet.html",
+    "sheet": "slime-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "sources": [
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md §23",
+    "Ashborne-Chung-Toc-Thich-Nghi-va-Sinh-Vat-Ban-Dia-De-xuat-v01.md",
+    "worldbuilding/races-and-native-fauna-v01-2026-11-27/Dex-sinh-vat-ban-dia.md",
+    "Ashborne-Ra-soat-Nen-tang-The-gioi-2026-11-27.md"
+  ],
+  "references": [
+    "art/style-reference/approved-scene-v2.png",
+    "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-approved-layout-v04.png",
+    "art/concept/high-elf-v04-2026-11-27/references/approved-wireframe-v02.png",
+    "references/dnd-slime.jpg"
+  ],
+  "typography": {
+    "family": "Ashborne Veil v0.3",
+    "files": [
+      "Regular",
+      "Medium",
+      "Italic"
+    ],
+    "license": "art/fonts/ashborne-veil-v03/OFL.txt"
+  },
+  "notes": [
+    "Static concept art for Dex and future gameplay design; no sprites, animation, rig or gameplay integration.",
+    "Shared Ashborne style and real Ashborne Veil v0.3 TTF preserved.",
+    "D&D references inform archetype; user-defined Ashborne behavior is recorded separately."
+  ],
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "06301595459c53aac8f7470c5eaab8ce28ab090c2ce6003e377efcdfdaf4d96a",
+    "visualInspection": "Main design retained; bottom trace shows etched substrate and corroded scrap; behavior shows wood, metal and stone losing material at gel contact."
+  },
+  "temperament": "Does not initiate attacks on player unless controlled or player attacks first; can retaliate.",
+  "designStatus": "User approved current static dossier including revised signs, behavior and lore text on 2026-12-01. No runtime asset or animation approval implied.",
+  "approval": {
+    "date": "2026-12-01",
+    "userDecision": "chốt 3 loài đầu như này nha",
+    "scope": "Current static creature dossier, main identity, revised signs, behavior illustrations and related text",
+    "approvedSheetSha256": "06301595459c53aac8f7470c5eaab8ce28ab090c2ce6003e377efcdfdaf4d96a"
+  },
+  "updated": "2026-12-01",
+  "revision": {
+    "date": "2026-12-01",
+    "scope": "Static concept dossier only",
+    "decisions": [
+      "Slime can decompose all material types in Ashborne; show wood, metal and stone eroding at gel contact.",
+      "Keep neutral temperament and approved main amorphous design."
+    ],
+    "prompt": "generation-prompt.json",
+    "runtimeChanges": false,
+    "status": "approved_by_user"
+  },
+  "approvalHistory": [
+    {
+      "date": "2026-11-30",
+      "userDecision": "duyệt 2 bản này nha",
+      "scope": "Static creature design/dossier; same style and design intended to support both Dex and later gameplay.",
+      "approvedSheetSha256": "be207ec5958fec4c2194e5756e55bda115587bd786bafe4e58c576b98c118dc7"
+    }
+  ]
+}

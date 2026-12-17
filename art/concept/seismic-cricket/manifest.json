@@ -1,0 +1,84 @@
+{
+  "id": "seismic-cricket",
+  "name": "Dế địa chấn",
+  "englishName": "Seismic Cricket",
+  "date": "2026-12-01",
+  "status": "approved",
+  "files": {
+    "art": "seismic-cricket-art.png",
+    "source": "seismic-cricket-sheet.html",
+    "sheet": "seismic-cricket-sheet.png",
+    "prompt": "generation-prompt.json"
+  },
+  "references": [
+    "../../style-reference/approved-scene-v2.png",
+    "../glass-seahorse/glass-seahorse-sheet.png",
+    "references/ankheg.png"
+  ],
+  "sources": [
+    "https://www.dndbeyond.com/monsters/16787-ankheg",
+    "Ashborne-Rong-va-Sinh-Vat-Ban-Dia-v03.md",
+    "Ashborne-Style-Art-Chung.md",
+    "Ashborne-Dac-Ta-Art-Ingame.md"
+  ],
+  "userDecisions": {
+    "authorization": "User: làm thử đi, after four-species anatomy/presence/natural-behavior discussion.",
+    "body": "ONE mature burrowing CRICKET with EXACTLY SIX LEGS attached to thorax: one pair wide short shovel-shaped digging forelegs, one pair smaller middle walking legs, one pair thick bent folded cricket hindlegs. TWO long tapering antennae arch above head, visible endpoints within central area; compact low oval head, modest grinding mouth, long tapering segmented abdomen with three broad paired lateral vibration-sensitive plates. Dusty olive-brown thorax, warm copper digging forelimbs and abdominal plate accents, pale umber underside. Three-quarter side view with leg pairs separated and readable, abdomen angled slightly down, NO broad beetle elytra, no tail weapon. Preserve cricket silhouette, not mantis, beetle, spider or cute mascot. D&D Ankheg input is burrowing insect / tremor-awareness analogy ONLY; do not copy its high horn crest, huge scythe mandibles, acid spray, upright pose or plated monster body.",
+    "presence": "A low fresh earth burrow entrance, fan of moist excavated crumbs. Several TINY pebbles directly at entrance are lifted a few millimeters and falling from a vibration pulse inside. No visible sonic rings or literal waves, text, music notes, footprints or explosion. Vibration conveyed by physical displaced grains and caption later.",
+    "scene": "ONE SINGLE coherent NATURAL SOIL CUTAWAY scene, shallow two-branch burrow sharing continuous compact damp soil. TWO matching crickets in separate chambers, clearly six-legged: LEFT cricket presses its lower abdomen against soil to transmit a pulse; RIGHT cricket pauses with forelegs braced and antennae extended receiving ground vibration. Natural earthy exposed section, not xray see-through body or tech blueprint. No arrows, radiating circles or written labels.",
+    "behaviorSceneCount": 1,
+    "sceneType": "natural"
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "artSha256": "06fdd61bc285b6ef9619eb310e7ad867fda7b798b492c657c6874eab1c11bea6"
+  },
+  "verification": {
+    "overlaps": [],
+    "overflow": [],
+    "fonts": [
+      true,
+      true,
+      true
+    ],
+    "images": true,
+    "mainPlate": 1,
+    "splitBehaviorFrames": 0,
+    "dimensions": [
+      2048,
+      3072
+    ],
+    "sha256": "d33015d56659451bdb2a94bf196d0f0099252da6a83f6928dbb9e3f5be57bb20",
+    "sourceSha256": "e8bda02e59e9b8dad3b8ca8303c9f5d15b12e3ce1f0064e4549f244a18d70333",
+    "visualInspection": "Reviewed complete native dossier at 650px and isolated main silhouette at 225px. Full antennae, worm tail, fungal base and insect limbs preserved. Three leg pairs in insect design; presence and natural scene checked against agreed ecology. No runtime validation.",
+    "exportCheck": {
+      "images": true,
+      "fonts": [
+        true,
+        true,
+        true
+      ],
+      "missingText": false,
+      "matchesApprovedPixels": true,
+      "date": "2026-12-01"
+    }
+  },
+  "gameplayDesignCheck": {
+    "stage": "Static concept only",
+    "runtimeValidation": false,
+    "style": "Broad painted value planes, restrained surface detail; reduced-size visual review before delivery"
+  },
+  "reviewGallery": "../underground-creatures.html",
+  "referenceImageUrl": "https://www.dndbeyond.com/avatars/thumbnails/30761/865/1000/1000/638061096692582271.png",
+  "referenceComparison": "D&D source is analogue only: Ashborne body, powers and ecology take precedence. Presence signs and natural scenes are design inference approved for this trial, not standard D&D tracks.",
+  "approval": {
+    "date": "2026-12-01",
+    "userMessage": "ok chốt như này nhá. mấy loài bên trên cũng chốt nha",
+    "scope": "Current complete static creature dossier: body, anatomy, palette, presence, natural-life scene and native text. Sand worm uses corrected inward-draining sunken sand vortex at hiding place. No runtime or animation approval.",
+    "sha256": {
+      "art": "06fdd61bc285b6ef9619eb310e7ad867fda7b798b492c657c6874eab1c11bea6",
+      "source": "e8bda02e59e9b8dad3b8ca8303c9f5d15b12e3ce1f0064e4549f244a18d70333",
+      "sheet": "d33015d56659451bdb2a94bf196d0f0099252da6a83f6928dbb9e3f5be57bb20"
+    }
+  }
+}

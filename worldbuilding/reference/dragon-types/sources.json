@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "providedBy": "user",
+  "references": [
+    {
+      "file": "user-reference-01.png",
+      "sourcePath": "C:\\Users\\Admin\\AppData\\Local\\Temp\\codex-clipboard-57ca242a-cdf0-4be6-bc73-96c326718233.png",
+      "sha256": "85e746bf760f3b5ddec159503752dcd38427e5d1b82de895f95a79667838cb31",
+      "role": "Tham khảo nhóm hình thể rồng; không thay chuẩn art của game."
+    },
+    {
+      "file": "user-reference-02.png",
+      "sourcePath": "C:\\Users\\Admin\\AppData\\Local\\Temp\\codex-clipboard-ca5a11f8-006b-42b9-8d87-2e241298cf34.png",
+      "sha256": "f3178ca02b3c8e52820f9665a1a2e03feca3733d3c79ea17ecb663293ee1582b",
+      "role": "Tham khảo nhóm hình thể rồng; không thay chuẩn art của game."
+    }
+  ]
+}

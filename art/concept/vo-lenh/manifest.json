@@ -1,0 +1,53 @@
+{
+  "id": "vo-lenh",
+  "lineage": "Vô Lệnh",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_species_concept",
+  "species": [
+    {
+      "index": 1,
+      "name": "Thụ Lệnh",
+      "nature": "Tượng có ý thức, có thể mang bất kỳ hình dáng và chất liệu nào. Khác hình dáng hoặc chất liệu không tự tạo thành loài khác.",
+      "power": "Ứng Lệnh: nhận nhiệm vụ từ bên ngoài để bắt đầu hoạt động; sau khi nhận, chỉ trở lại bất động theo cơ chế nhiệm vụ khi hoàn thành hoặc chính người giao hủy nhiệm vụ. Vẫn có nhận thức khi bất động.",
+      "retainedRule": "Có thể từ chối trước khi nhận nhiệm vụ; bỏ điều kiện tự từ bỏ nhiệm vụ để trở về bất động."
+    }
+  ],
+  "files": {
+    "illustrativeIndividual": "thu-lenh-bird-example-art.png"
+  },
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "ok đẹp rồi á chốt loài này như vậy nha",
+    "scope": "Chốt một loài Thụ Lệnh theo làm rõ mới nhất về tượng không giới hạn hình dáng/chất liệu và hai điều kiện dừng. Ảnh tượng chim là minh họa một cá thể, không phải hình thể bắt buộc hoặc giới hạn chất liệu cho loài.",
+    "illustrationSha256": "7a947996e82d18d6cbe798568d8b92c56ca247681f21397ab53552f7aafca18c"
+  },
+  "references": [
+    {
+      "role": "Approved global painting style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "Natural shoebill anatomy for the illustrative bird individual only",
+      "sourcePage": "https://animals.sandiegozoo.org/animals/shoebill",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/2019-09/shoebill03.jpg"
+    },
+    {
+      "role": "D&D construct material/articulation reference only. Do not import humanoid form, amulet dependence or obedience rules.",
+      "sourcePage": "https://www.dndbeyond.com/monsters/17012-shield-guardian",
+      "image": "https://www.dndbeyond.com/avatars/thumbnails/30835/840/1000/1000/638063922477985887.png"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "sourceImage": "exec-89b1b04e-59a9-4071-b3e0-a2f5845b87ed.png",
+    "illustrativeIndividualPrompt": "Use case: stylized-concept.\nCreate ONE landscape static creature concept painting for Ashborne, showing exactly ONE THU LENH, an ancient non-humanoid SHOEBILL-BIRD STATUE that has gradually developed its own consciousness. The user approved trying the image of an old object becoming aware. It has a mind of its own and chooses whether to accept a specific externally given task; accepting a task allows it to begin purposeful movement. We are showing its physical design just as it takes a first deliberate step. This is NOT a robot, ordinary bird wearing armor, humanoid golem, possessed shell with a creature inside, or dead animal. Its own old sculpted mineral body is alive and aware.\n\nREFERENCE ROLES:\nImage 1 is the authoritative Ashborne PAINTING STYLE ONLY: large clean shaped color masses, strong readable organic silhouette, dimensional but hand-painted 2D, restrained purposeful detail, matte materials, cool receding background and warm focal accents. Do not copy lion, human, armor design or scene content.\nImage 2 is NATURAL SHOEBILL anatomy reference ONLY for the distinctive huge deep shoe-shaped bill with hooked tip, large solemn head, inset thoughtful eyes, compact S-curved neck and avian body proportions. Do not import photographic feather detail, wetland habitat, organic flesh or gray plumage.\nImage 3 is D&D SHIELD GUARDIAN reference ONLY for the coherent weight-bearing construction and distinct solid articulated material masses of an ancient construct. Do not copy ANY humanoid anatomy, helmet, hands, fists, armor suit, heavy pauldrons, visible industrial bolts or wood muscles. No amulet or bound master. Conscious choice and task activation are Ashborne's own concept.\n\nSUBJECT AND ANATOMY:\nOne imposing ancient avian creature in full-body three-quarter view, head facing slightly toward viewer and right. It has a compact heavy bird torso, large intelligent shoebill head and bill, exactly TWO substantial long avian legs, broad splayed carved bird toes, exactly TWO sculpted wings folding along its sides, and a short tapered avian tail. All anatomy is coherent and load bearing. One foot is planted, the other making a modest forward step, neck gently extending as attention awakens; near wing raised slightly away from the body to reveal it can articulate, far wing remains folded. Keep the complete bill, crest, both feet and wing tips inside the frame with generous margin. No human arms or hands.\n\nCONSTRUCTION AND IDENTITY:\nEntire body made from ancient matte warm ivory-gray sculpted stone with ceramic-like smoothness in places. The large shoebill bill is ONE powerful shaped mineral beak with only one clear seam separating mandibles and a darker aged ochre tip. Use a small number of broad sculpted feather forms on head, neck and chest, NOT real fluffy feathers, fur, dense realistic scales or dozens of little ornament plates. A short backward swept crest of THREE bold carved forms, reminiscent of the shoebill crest, gives an ancient fantasy silhouette without an elaborate crown.\nThe folded wings are made from FIVE OR SIX LARGE overlapping curved feather-shaped stone plates per wing, dark desaturated blue-gray outer plates, ivory shoulder/root, with a few restrained old bronze edges. These plates form a beautiful bird wing shape, NOT a human shield or generic shoulder armor. Leg articulation has dark narrow natural-looking hinge gaps and a few recessed aged bronze collars; keep hardware almost invisible. Legs substantial enough to support a heavy statue yet recognizably bird-like, no spindly crane wire legs, no mammal paws.\nEyes small amber-inlaid, readable and thoughtful with dark pupils, never beams or a glowing mask. No glowing chest core, engine, magic symbols, spell circles or runic writing.\nAge shown by ONLY a few broad chips at tail/wing edges, softened beak edges and a small restrained patch of dull moss on one shoulder, leaving the silhouette and joint structure clear. The statue feels like it has watched centuries pass, not like a pile of broken rubble. Ancient sculptural material and coherent avian anatomy matter more than ornament. No wires, screws, gears, clockwork, steam, straps, saddle, clothes or jewelry.\n\nSCENE:\nA quiet old stone terrace in cool blue mist with a few softly receding pillars and a low worn pedestal BEHIND the bird as a contextual hint that it once stood there. Pedestal is separate from the feet and never attached to the body. Bird occupies most of image, camera low enough to convey dignified weight but not aggressive caricature. No other birds, no people, no narrative panel, no comparison duplicate, no label, text, border or watermark.\nSoft directional warm light from upper left shapes the pale stone head, bill and chest, bronze accents restrained. Strong grounded contact shadow beneath planted foot. Clear light/midtone/shadow planes, 3-5 dominant values per material, confident selective edges, broad paint like image 1. Background quieter than creature. No photorealism, airbrushed glossy 3D, granular texture, thick uniform black outlines, micro-carving, bloom, particles or luminous cracks.\nThe result must read immediately as an original ancient avian stone being that has awakened, not an ordinary shoebill with a stone texture filter.",
+    "promptScope": "Image predates user's clarification: its bird anatomy and inorganic materials are not species-wide requirements. Its task activation description is subject to the approved revised rules above."
+  },
+  "scope": "Species concept and static example only; no sprites, rig, animation, runtime validation or code integration.",
+  "openItems": [
+    "Kết cục lịch sử và hiện trạng cá thể Thủy Tổ cần chỉnh theo hai điều kiện dừng mới; chưa chốt kết cục thay thế.",
+    "Cơ chế thức tỉnh/truyền dòng cụ thể và thông số chiến đấu còn mở."
+  ]
+}

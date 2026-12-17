@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "status": "concept_approved",
+  "exportedToProject": true,
+  "tool": "built-in ImageGen",
+  "scope": "Approved static race dossier; current anatomy, presence and life scene. No runtime implementation.",
+  "styleReference": "art/style-reference/approved-scene-v2.png",
+  "layoutReference": "art/concept/high-elf-v04-2026-11-27/thuong-tien-toc-art-no-text-v04.png",
+  "typography": "Ashborne Veil v0.3 real TTF",
+  "discussionRequirement": "Completed: sources, anatomy, presence and life scene presented; user authorized sketch generation.",
+  "contentAgreement": {
+    "date": "2026-12-01",
+    "by": "user",
+    "instruction": "bạn làm bản phác đi",
+    "scope": "Five proposed forms and life scenes from the preceding discussion, including two unsexed adult individuals for Treant and Fungusfolk."
+  },
+  "id": 43,
+  "slug": "moc-linh",
+  "title": "Mộc linh",
+  "english": "Dryad",
+  "ref": "dryad",
+  "anatomy": "Slender humanlike tree-spirit body, fine living wood grain skin, leaf hair and modest fiber/leaf clothing, two arms/two legs. Clearly separate from Nymph humanlike skin/markings and Treant whole trunk/root body.",
+  "life": "Giao tiếp với cây và thú rừng.<br>Cách dựng cảnh là đề xuất.",
+  "presence": "If shown, humanlike feet on soil, not Treant root drag marks; bark/leaf appearance alone is not proof of a unique trail.",
+  "sexPlan": "Male/female examples proposed for Ashborne; do not claim the female source illustration establishes D&D-wide sex anatomy.",
+  "approvedLifePlan": "Two dryads communicating with a living tree and a woodland deer; speech with plants/beasts is directly supported, quiet staging is proposed. No sacrificial ritual or imported curse.",
+  "tags": "Linh hồn cây · Da thớ gỗ · Tóc lá",
+  "hab": "Khoảng rừng quanh cây sống.<br>Sinh cảnh minh họa.",
+  "powers": [
+    [
+      "Giao tiếp tự nhiên",
+      "Nói với cây và thú.<br>Tham khảo Dryad."
+    ],
+    [
+      "Liên hệ với cây",
+      "Bước qua cây sống.<br>Hướng phép tham khảo."
+    ]
+  ],
+  "social": "Lắng nghe cây sống<br>và thú rừng.",
+  "common": "Da gỗ sống ở cẳng tay.",
+  "details": [
+    "Mắt",
+    "Mũi",
+    "Tóc lá"
+  ],
+  "tools": "Gậy gỗ · túi hạt · chén gỗ.",
+  "emblem": "Thớ gỗ và lá · đề xuất.",
+  "bioFoot": "Hai cá thể nam/nữ đề xuất.<br>Không phải khuôn mặt cả tộc.",
+  "layoutCss": ".powers{width:195px}.powers .label{font-size:20px}.common{top:631px;font-size:12px;line-height:1}.footLabel{top:1142px}.sex{top:1080px}",
+  "subject": "TWO MATURE DRYAD tree-spirit adults, slim near-human framework, TWO arms/TWO legs, distinct humanlike faces made of fine living wood grain. Clear continuity of wood material at skin, hands, neck, face, no human skin painted with tattoos. NOT whole tree trunks, not Treants, not Nymph human skin with green lines. Matte pale warm wood and subdued gray-olive wood. Male left longer angular adult face, broad strong nose, low thick brow and square chin, short dense leaf hair swept back in broad clusters. Female right adult wider cheeks and different nose/eyes/chin, leaf clusters and a few slender living twig strands arranged like a short loose braid; no root beard, antlers or crown. Modest functional opaque woven bark-fiber clothing over chest/waist/hips, male muted rust/flax wrapped vest and knee-length layered tunic over fitted gray-brown trousers, female moss/flax layered sleeved wrap over loose ankle trousers; no naked torso, breast-shaped bark armor or bikini. Skin/wood exposed on face/forearms/hands and bare humanlike WOOD FEET with five toes, no sprawling root foot. Hands empty and relaxed. Quiet neutral expressions. Only a few fine wood-grain sweeps, no dense scratch bark texture. Main study wood forearm/hand with organic subtle grain. Smaller eye, nose/jaw and leaf-hair growth. Habitat living old tree grove. Bottom tools simple wooden staff (compact diagonal), seed pouch, wooden cup; no ritual knife. Wordless emblem tree-ring arc with one leaf. Daily SAME TWO dryads listening to a living tree, hands lightly touching bark, a calm woodland deer beside them looking toward dryad; implied communication with plants/beasts, no speech balloons, no glowing tree portal, sacrifice, human job or magic harvest. One adult male proposed for Ashborne, do not turn female into generic wood Elf face.",
+  "prompt": "Use case: stylized-concept. Create ONE original unlettered Ashborne race dossier art plate. Input image1 approved High Elf plate is GEOMETRY/NEGATIVE SPACE ONLY, not its characters, face, skin, clothing, tools or scene. Input image2 approved-scene-v2.png is GLOBAL PAINT STYLE. Input image3 species illustration is ANATOMY/IDENTITY reference only, not its paint style, detailed rendering, action pose, imported alignment/rules/origins. User-approved subject design below prevails.\nSTYLE: clean hand-painted fantasy 2D in broad shaped light/mid/shadow masses, organic living silhouettes, natural weight and volume, selective clean edges, matte surfaces, quiet details, layered cool background atmosphere with restrained warm accents. Same big-form language as master; no photorealism, glossy 3D, airbrushed toy look, anime, dense hair/scales/veins, blanket noise, scratch texture, uniform heavy black outlines, neon glow or particles.\nSTRICT 1024x1536 portrait quiet pale ivory/peach paper. Top y0–265 COMPLETELY BLANK for separately typeset real font. Main TWO full adult figures x270–778,y315–1090, LEFT male/A, RIGHT female/B as specified. Each separate silhouette, equal prominence, all actual limbs/crown/tips uncut and readable. Main positions x275–505 and x530–775. Keep ENTIRE x20–258,y650–1130 EMPTY for text, including no shadow, limb, wing or root. Quiet calm three-quarter views, adult distinct personal faces/body shapes, no identical face with gender hair swap. Habitat vignette ONLY x25–258,y390–635. Primary anatomy study x790–1000,y390–630; small studies x795–930,y670–755 / y798–883 / y925–1010, leave x940–1015 empty for text labels. Empty label bands y1098–1210. Bottom y1220–1460 contains left equipment/presence study x25–330; center wordless emblem x350–590; right daily-life scene x615–1000 with SAME TWO identities/materials/anatomy/clothing as main. y1470–1536 blank for captions. No borders, page boxes, letters, words, numbers, runes, glyphs, fake writing or watermark. Nonhuman natural bodies are biological and nonsexual; humanoids modestly clothed. Anatomy/culture examples are concept proposals, no numerical claims.\nSUBJECT:\nTWO MATURE DRYAD tree-spirit adults, slim near-human framework, TWO arms/TWO legs, distinct humanlike faces made of fine living wood grain. Clear continuity of wood material at skin, hands, neck, face, no human skin painted with tattoos. NOT whole tree trunks, not Treants, not Nymph human skin with green lines. Matte pale warm wood and subdued gray-olive wood. Male left longer angular adult face, broad strong nose, low thick brow and square chin, short dense leaf hair swept back in broad clusters. Female right adult wider cheeks and different nose/eyes/chin, leaf clusters and a few slender living twig strands arranged like a short loose braid; no root beard, antlers or crown. Modest functional opaque woven bark-fiber clothing over chest/waist/hips, male muted rust/flax wrapped vest and knee-length layered tunic over fitted gray-brown trousers, female moss/flax layered sleeved wrap over loose ankle trousers; no naked torso, breast-shaped bark armor or bikini. Skin/wood exposed on face/forearms/hands and bare humanlike WOOD FEET with five toes, no sprawling root foot. Hands empty and relaxed. Quiet neutral expressions. Only a few fine wood-grain sweeps, no dense scratch bark texture. Main study wood forearm/hand with organic subtle grain. Smaller eye, nose/jaw and leaf-hair growth. Habitat living old tree grove. Bottom tools simple wooden staff (compact diagonal), seed pouch, wooden cup; no ritual knife. Wordless emblem tree-ring arc with one leaf. Daily SAME TWO dryads listening to a living tree, hands lightly touching bark, a calm woodland deer beside them looking toward dryad; implied communication with plants/beasts, no speech balloons, no glowing tree portal, sacrifice, human job or magic harvest. One adult male proposed for Ashborne, do not turn female into generic wood Elf face.",
+  "referenceProvenance": {
+    "id": "dryad",
+    "image": "https://www.dndbeyond.com/avatars/thumbnails/30782/916/1000/1000/638061981460060607.png",
+    "source": "https://www.dndbeyond.com/monsters/16849-dryad",
+    "role": "Tree-associated humanoid fey; plant communication and Tree Stride.",
+    "local": "dryad.png"
+  },
+  "visualReview": {
+    "status": "concept_approved",
+    "style": "Compared directly to global master and approved folio.",
+    "anatomy": "All five art plates visually inspected for individual identities, body structure and repeated scene.",
+    "scope": "Static concept proposal only; no gameplay implementation or project export.",
+    "typography": "Real Ashborne Veil v0.3 fonts; rendered full sheets visually checked.",
+    "layout": "Caption positions adjusted to actual artwork; no type over wing, branch, root or air silhouettes. Bottom headings raised where generated vignettes start early.",
+    "approvalDate": "2026-12-01"
+  },
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a22d38-bcee-79c1-bfeb-c7e6143e0e98\\exec-3d13ca0d-29ae-4f66-9a3f-9d25fd3e47ac.png",
+  "art": "moc-linh-art.png",
+  "typesetting": "moc-linh.html",
+  "preview": "moc-linh.png",
+  "sheetSha256": "56dcb894670802081632a471b563d248f0ca8e19f87d29cc2199d20cccdeacda",
+  "race": "Dryad — Mộc linh",
+  "approvalRequirement": "Visual approval received on 2026-12-01.",
+  "conceptApproval": {
+    "date": "2026-12-01",
+    "by": "user",
+    "userDecision": "Duyệt 11 tộc có bản xem trước",
+    "scope": "Approved existing static concept dossiers; no new combat abilities or runtime assets."
+  },
+  "files": {
+    "art": "moc-linh-art.png",
+    "sheet": "moc-linh.png",
+    "typesetting": "moc-linh.html"
+  }
+}

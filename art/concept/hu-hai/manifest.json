@@ -1,0 +1,59 @@
+{
+  "id": "hu-hai",
+  "lineage": "Hư Hài",
+  "rootTier": 4,
+  "date": "2026-12-12",
+  "status": "approved_static_creature_concepts",
+  "species": [
+    {
+      "index": 1,
+      "name": "Thạch Nang",
+      "form": "Sinh vật fantasy nhỏ có thân tím và sáu thùy lớn ngà–vàng quanh mặt; không định danh là sên.",
+      "home": "Nhận cả ngọn núi làm nhà và đưa núi đi cùng. Núi cố định khi nó ngủ hoặc được để lại khi nó chuyển nhà."
+    },
+    {
+      "index": 2,
+      "name": "Dịch Hài",
+      "form": "Sinh vật fantasy nhỏ thân tím–lam lục, đầu thuôn và hai màng xếp nếp lớn; không định danh là sên.",
+      "home": "Nhận cả khu rừng làm nhà và đưa khu rừng đi cùng."
+    }
+  ],
+  "power": "Ở nhờ khu vực theo hướng người dùng xác định: cơ thể sinh vật nhỏ, có thể kiểm soát ngôi nhà ở quy mô núi hoặc rừng. Quy mô nhà không phải kích thước thân.",
+  "files": {
+    "art": "hu-hai-thach-nang-dich-hai-art.png",
+    "territoryAbilityArt": "hu-hai-thach-nang-dich-hai-territory-art.png"
+  },
+  "approval": {
+    "date": "2026-12-12",
+    "userDecision": "cũng cũng tuy nhìn hơi buồn cười. mà bọn này có phải sên đâu\nthôi kệ chốt vậy đã nha\ndòng tiếp theo",
+    "scope": "Chấp nhận dùng tạo hình và bản thể hiện năng lực hiện tại; ghi nhận người dùng còn thấy cách thể hiện hơi buồn cười, không diễn giải thành hoàn toàn hài lòng. Hai loài không phải sên. Phác tĩnh, không phải asset runtime.",
+    "sha256": {
+      "art": "aeb3c935067bf0de0bd91ae82a920c557782a32890f7c355af4137feea0942f8",
+      "territoryAbilityArt": "137620f704d9f4b6b6858e7da2c60ef20ad184772fc57eeec5c3a952d53236bc"
+    }
+  },
+  "references": [
+    {
+      "role": "Approved Ashborne global painting style",
+      "path": "art/style-reference/approved-scene-v2.png"
+    },
+    {
+      "role": "D&D Chwinga reference for inhabiting natural matter; do not import humanoid anatomy or rules",
+      "sourcePage": "https://www.dndbeyond.com/posts/48-d-ds-tomb-of-annihilation-monsters",
+      "image": "https://5e.tools/img/bestiary/IDRotF/Chwinga.webp"
+    },
+    {
+      "role": "Natural rock-inhabiting reference only, not taxonomic identification of either Ashborne species",
+      "sourcePage": "https://www.wildlifetrusts.org/wildlife-explorer/marine/bivalves/piddock"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "sourceChatId": "01a24f7b-bf11-7731-994e-ccf8aadae536",
+    "anatomySourceImage": "exec-b900f331-6dad-41f7-97fe-ba5c24c016ae.png",
+    "territorySourceImage": "exec-86199f43-e055-4027-8318-c7ae6ff43631.png",
+    "anatomyPrompt": null,
+    "territoryPrompt": "Use case: identity-preserve / fantasy ability concept.\nEDIT AND RECOMPOSE reference image 1 into ONE wide landscape ability illustration with TWO equal side-by-side scenes and a modest magnified creature callout in each scene. This is Ashborne static concept art, preview. Preserve BOTH creature identities and their anatomy, colors, facial shapes and soft sculptural forms from reference 1. Change camera scale, environment and action to demonstrate the newly defined ability. Reference 2 is the authoritative PAINTING STYLE reference only, not content.\n\nCORE REQUEST: Each SMALL creature claims an ENTIRE TERRITORY as its borrowed home, and can MOVE THAT HUGE TERRITORY along with itself. The creature is NOT the size of its home. Show the enormous contrast in scale and the territory visibly displacing across the ground, not a creature merely sitting in a cave or a log. Mountain and forest remain recognizable landscapes, NOT anatomical body parts or giant monsters.\n\nCOMPOSITION: Two painterly panels divided only by a quiet narrow gutter. Upper approximately 75 percent of each scene is a dramatic wide establishing view of the ENTIRE MOVING HOME and its tiny occupant. Lower corner of each panel has one clearly bounded round magnification callout (about 20 percent of panel size), showing the SAME tiny resident in close-up, linked with a fine neutral callout line to its real tiny position. Callout is a conceptual magnifier, not a second giant specimen. No other extra characters, no text, letters, numbers, UI, titles or watermark.\n\nLEFT / THACH NANG:\nShow an entire tall jagged MOUNTAIN, complete summit, rocky flanks, small trees on its slopes, and a broad foundation of rock and earth, MOVING ACROSS a valley floor toward the lower right. Three-quarter wide view far enough away to fit the whole mountain. At the advancing base, displaced boulders and a rolling bank of dust; at the rear, a broad freshly exposed mountain-shaped depression and long heavy scraping furrows show that this mountain has LEFT ITS ORIGINAL PLACE. The mountain remains a continuous solid geological mass. A low shadow and broken earth at the base make the displacement unmistakable, but it stays near the ground, not an island flying in the sky. NO stone humanoid limbs, face on the mountain, giant eyes or golem.\nThe actual Thach Nang is TINY, visible as a small ochre focal spot at the mouth of a little cave low on the moving mountain's forward flank. Only its own small body moves actively; mountain comes with it. A restrained fine amber trace connects its cave to a FEW long seams across the mountain foundation, visually indicating its influence on the whole home, not a magical glowing core.\nIn the left magnification callout, preserve the EXACT LEFT creature of reference 1: continuous soft slate-purple body, coiled rear, short neck, radial crown of SIX large thick folded ivory-ochre lobes, narrow dark face with TWO amber eyes, a few short soft curved feelers over the cave lip. Same proportions and recognizable silhouette. Body is flesh, not rock.\n\nRIGHT / DICH HAI:\nShow an ENTIRE GROVE / SMALL FOREST with MANY tall mature trees, about twenty or more legible trunks and overlapping large canopies, on one broad coherent mass of forest soil, roots, moss and fallen wood, migrating across an open valley toward the lower right. The whole forest canopy and rooted earth move TOGETHER, not merely one walking tree or moving log. At the advancing edge, the continuous root mat heaves forward and drags soil across the valley; trailing roots and a wide stripped trench behind reveal the forest's previous footprint. Some roots lift and flex as one underlayer, not uniform monster legs. Dust and disturbed ground make motion clear. Keep the forest at ground level, NO flying sky island, giant tree person or forest creature face.\nThe actual Dich Hai is TINY beside an ordinary fallen hollow trunk at the front edge of the mobile forest, no larger than a low woodland animal compared to its nearby trees. Fine restrained amber traces from that spot pass into a few roots and continue to the outer root mat, indicating the SMALL resident controlling the WHOLE region. No giant creature hidden under the soil.\nIn right magnification callout, preserve the EXACT RIGHT creature of reference 1: long flexible plum-purple and teal body, small low wedge-shaped head, TWO amber eyes, TWO large pleated soft membranes flaring laterally as broad fans, muted teal membranes with warm ochre edges, small soft gripping appendages on the wood rim, coiled soft main body sheltered inside. The broad membranes are sensory body folds, not new wings or flower petals.\n\nPAINTING STYLE: match reference 2 in bold hand-painted 2D large planes, clear shaped shadows, readable silhouettes, matte surfaces, restrained purposeful detail, cool blue/teal atmospheric landscape and warm amber creature accents. Keep original creatures' look from image 1. Strong geological and forest scale through many small trees, distant layered mountains, and perspective. No photorealism, gritty microtexture, glossy 3D, thick uniform outlines, excessive glow, magical circles or text. Emphasize IMMENSE MOVING BORROWED HOMES and VERY SMALL distinct occupants."
+  },
+  "scope": "Static creature and power concepts only. Moving roots, ground trails and amber visual links illustrate the ability; no independent approval of precise movement mechanics, radius, statistics, sprites, animation, rig, runtime tests or code integration."
+}
