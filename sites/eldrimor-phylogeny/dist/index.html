@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101e2b">
+<meta name="description" content="Khám phá phả hệ Quái Cổ qua đủ năm tầng, 40 dòng và phương án 152 loài của Ashborne.">
+<title>Phả hệ Quái Cổ · Ashborne</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">A</span><div><span class="eyebrow">ASHBORNE</span><h1>Phả hệ Quái Cổ</h1></div></div>
+  <div class="header-meta"><span>Eldrimor</span><span class="proposal-badge">Bản đề xuất · 07.12.2026</span></div>
+</header>
+<main class="workspace">
+<section class="map-shell" aria-label="Sơ đồ phả hệ năm tầng">
+  <div class="toolbar">
+    <div class="search-wrap"><label class="sr-only" for="search">Tìm dòng hoặc loài</label><input id="search" type="search" placeholder="Tìm dòng hoặc loài…" autocomplete="off"><div id="search-results" class="search-results" hidden></div></div>
+    <div class="zoom-controls" role="group" aria-label="Điều chỉnh sơ đồ"><button id="zoom-out" type="button" aria-label="Thu nhỏ">−</button><output id="zoom-value" aria-live="polite">100%</output><button id="zoom-in" type="button" aria-label="Phóng to">+</button><button id="fit" type="button">Toàn cây</button><button id="readable" type="button">Cỡ dễ đọc</button></div>
+    <button id="download" class="export-button" type="button">Tải sơ đồ</button>
+  </div>
+  <div class="map-meta"><span><strong>5</strong> tầng</span><span><strong>40</strong> dòng đã chốt</span><span><strong>152</strong> loài trong phương án</span><span class="map-hint">Kéo nền để di chuyển · Cuộn để phóng to</span></div>
+  <nav class="tier-nav" aria-label="Đi tới tầng"><span>Đi tới</span><button type="button" data-tier="1">Tầng 1</button><button type="button" data-tier="2">Tầng 2</button><button type="button" data-tier="3">Tầng 3</button><button type="button" data-tier="4">Tầng 4</button><button type="button" data-tier="5">Tầng 5</button></nav>
+  <div id="viewport" class="viewport" tabindex="0" aria-label="Cây phả hệ. Kéo để di chuyển, dùng nút cộng trừ hoặc bàn phím để phóng to.">
+    <svg id="tree" xmlns="http://www.w3.org/2000/svg" role="group" aria-labelledby="tree-title tree-desc"><title id="tree-title">Phả hệ Quái Cổ đủ năm tầng</title><desc id="tree-desc">Một cụm năm nguồn ở tầng một; hai cụm tầng hai; bốn cụm tầng ba; tám nhánh với 28 dòng tầng bốn; hậu duệ tầng năm. Quan hệ từng nhánh từ tầng ba xuống tầng bốn còn mở. Chọn tên dòng hoặc loài để xem chi tiết.</desc><defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d9e1e6"/></pattern></defs><g id="scene"></g></svg>
+    <div class="map-overlay"><span id="selection-label">Đang xem toàn bộ phả hệ</span><span>Đường mảnh: liên hệ cụm · Đường đứt: tuyến rút gọn được chọn</span></div>
+  </div>
+  <footer class="map-legend"><span><i class="legend-line"></i>Quan hệ đã xác định ở cấp cụm / dòng</span><span><i class="legend-gap"></i>Tầng 3–4: đường nối chưa chốt</span><span><i class="legend-dot confirmed"></i>Loài tầng 5 đã chốt</span><span><i class="legend-dot proposed"></i>Loài đề xuất</span></footer>
+</section>
+<aside id="inspector" class="inspector" aria-label="Chi tiết dòng và loài">
+  <div class="inspector-heading"><span class="eyebrow">HỒ SƠ PHẢ HỆ</span><button id="clear-selection" type="button">Bỏ chọn</button></div>
+  <div id="detail" aria-live="polite"></div>
+  <div class="directory-heading"><h2>Danh mục 40 dòng</h2><span>Chọn để định vị</span></div>
+  <nav id="directory" class="directory" aria-label="Danh mục dòng Quái Cổ"></nav>
+</aside>
+</main>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

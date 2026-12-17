@@ -1,0 +1,6 @@
+{
+  "name": "ashborne-eldrimor-phylogeny",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node serve.mjs", "check": "node --check dist/app.js && node --check dist/data.js" }
+}
